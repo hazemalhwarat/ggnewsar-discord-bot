@@ -1,8 +1,5 @@
 {
   "urls": [
-    "https://news.google.com/rss/articles/CBMinAFBVV95cUxOWjhaVTVUTVBqVkpDR3hpT1JNS3NOdGFhbWFwZVVCalVlenBKQmpwUGtFZVpHWnpNZVgyYXhZQ2lRZ1hVd2hiUV9GeDd6bWllSHhpZEJFb1pyNU5sdUNhNTRaTmZSM0VxcDB2TlppNld6WFVtSjkzMGhESWJiSU16NzBoS3FNNk1jRWpVb3NQNGgwclhnSll1eWxKeVc?oc=5",
-    "https://news.google.com/rss/articles/CBMisAFBVV95cUxQSDFLb2J4VF9BRDdiMy1ZX3otd2Y3VExZM19CYmFWcWF3WElPN1ZoYW9OTDJ4WFZsUS1WUUtyaXNUY0hDd0trTjdJNjd4MGxaOGI5N0U5SmlCOG5aUlFtdmo3MWhPZjZHaU9sNUVqNS1WMEp1dlpMNXV3azY0OEQxQ3FkMnNyUjVlNXZQYVBNc0FMSzBWeXViT2ZOczVPM3UxbWk3T2NGT3lnckxMN3FaVQ?oc=5",
-    "https://news.google.com/rss/articles/CBMimgFBVV95cUxNVDc4c2tYcnY0VHZLUFBOTXFXRE5fbERmT09CVkw0LTVXbkl2d290OURrSVRPQVRaNGozdGZEUXI3QUhoOWw3ZHFXd0JwQXJEb1V4dzQ4V2taN3h3NnFiOExibURhQzZwbUYzOF9VM08tZmxSZFBIaU0wQml1d20xQUlwQkVJQTZYRGl6akY0X0dBVkNWMG5jWHpB?oc=5",
     "https://www.invenglobal.com/articles/28231/rockstar-shares-new-gta-vi-screenshots-in-launch-gallery-two-weeks-before-release",
     "https://www.invenglobal.com/articles/28230/fenris-creations-confirms-layoffs-on-eve-frontier-team",
     "https://www.invenglobal.com/articles/28229/massive-effect-the-bioware-story-documentary-set-for-2027-premiere",
@@ -7999,12 +7996,12 @@
     "https://pley.gg/cs2/molodoy-cs2-settings/",
     "https://pley.gg/cs2/astralis-navi-13-11-ancient-upset/",
     "https://pley.gg/cs2/mibr-imperial-16-14-mirage-lnz-clutches/",
-    "https://pley.gg/cs2/fut-100-thieves-13-8-cache-5-7-comeback/"
+    "https://pley.gg/cs2/fut-100-thieves-13-8-cache-5-7-comeback/",
+    "https://pley.gg/cs2/best-cs2-setup/",
+    "https://pley.gg/cs2/jorko-32-kills-liquid-outlast-eternal-fire-19-17/",
+    "https://pley.gg/cs2/belchonokk-ace-the-one-mongolz-13-10-mirage/"
   ],
   "title_hashes": [
-    "604685b574a4ed0ee49c048322804a2d",
-    "fdb25da69c879c3b4f4eabf1aa246e25",
-    "de2bf5d74758c2796166ebf31dc165cd",
     "f6a654400f4253ae5af6e72c231cb2fc",
     "91a4b61f029c6588e923f34c755d2c4e",
     "0c4734d30f04d19b9ae5ed759ae09ccd",
@@ -16001,7 +15998,10 @@
     "2d3359368befd7abc3b2e6c7422ad55d",
     "9fc7227f8f6800d43b76c65255c5780d",
     "c9be5e55b12368fdd1f02ca394bfd481",
-    "19cf7912ba2ed362144d71e725d2fcd1"
+    "19cf7912ba2ed362144d71e725d2fcd1",
+    "79d556e4ed9b36921f9de7694aec5b42",
+    "134847244d1174e02dcf41a5bd5ca893",
+    "b2fca386667e492689260e06ecb00643"
   ],
   "transfers": {
     "pages": {
@@ -21032,6 +21032,18 @@
     {
       "t": "100 13 5 7 8 against break cache fut into map saturday second side their thieves time trailed turn won",
       "ts": 1795892727.6838212
+    },
+    {
+      "t": "2026 964 best budget complete cs2 gear headset keyboard monitor mouse mousepad picked play pro pros setup setups three use what",
+      "ts": 1795892732.8448515
+    },
+    {
+      "t": "0 17 19 32 against anubis eternal finds fire g2 had jorko kills liquid morning needed outlast overtimes put six two",
+      "ts": 1795892736.273927
+    },
+    {
+      "t": "0 11 2 8 ace answered belchonokk fightback four had halts held kills make mirage mongolz morning one puts rounds row won",
+      "ts": 1795892739.8124926
     }
   ]
 }
