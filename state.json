@@ -1,10 +1,5 @@
 {
   "urls": [
-    "https://www.vlr.gg/785114/nongshim-redforce-adds-hype-and-persia-to-coaching-booth",
-    "https://www.hltv.org/news/45899/hltv-prospects-ranking-november-2026",
-    "https://www.hltv.org/news/45921/falcons-put-academy-team-on-hold",
-    "https://www.hltv.org/news/45919/w0nderful-and-b1t-surge-in-popularity-for-iem-beijing-playoffs-fantasy",
-    "https://www.hltv.org/news/45918/blast-rivals-season-2-talent-announced",
     "https://thegamehaus.com/fantasy-football/fantasy-football-week-9-quarterback-rankings-and-updates/2026/11/04/",
     "https://thegamehaus.com/gaming/what-time-does-gta-6-come-out-release-times-explained/2026/11/05/",
     "https://thegamehaus.com/gaming/how-much-storage-is-gta-6-for-ps5-and-xbox-series-x-s/2026/11/05/",
@@ -7999,14 +7994,14 @@
     "https://www.dotabuff.com/blog/2026-11-05-new-hero-speculations-roundup",
     "https://www.hltv.org/news/46075/hltv-awards-womens-categories-paused-for-upcoming-edition",
     "https://www.hltv.org/news/46086/krabeni-everyone-in-the-team-wants-to-play-so-much-the-same-as-furia",
-    "https://www.hltv.org/news/46085/fame-its-been-very-hard-preparation-we-were-at-bootcamp-for-two-and-a-half-weeks"
+    "https://www.hltv.org/news/46085/fame-its-been-very-hard-preparation-we-were-at-bootcamp-for-two-and-a-half-weeks",
+    "https://www.hltv.org/news/46090/pgl-major-stage-2-round-3-matchups-set",
+    "https://www.hltv.org/news/46089/flyquest-send-parivision-to-the-elimination-zone-in-singapore",
+    "https://www.hltv.org/news/46087/astralis-defeat-navi-to-enter-2-0-pool",
+    "https://esports-news.co.uk/2026/11/28/1w-team-end-gamerlegions-blast-slam-season-9-run-to-set-up-parivision-tie/",
+    "https://www.nerfplz.com/2026/11/lol-champion-titles-10-of-best-riot.html"
   ],
   "title_hashes": [
-    "f20004f2616068a1aa047d09a371698a",
-    "7a6457ac79d33588d5aede6351c6b3bf",
-    "d650098aed9cac2543beec28c4ab550e",
-    "60ba9755eab9d537ddbd360201bfb579",
-    "b64850518448a1cd43b6345ad54f3ee3",
     "bf9ed39a13c9afa52f3e2707d0694ad4",
     "04b29480233f4def5c875875b6bdc3b1",
     "791a2f03d54a1f163df3755e9e7213f9",
@@ -16001,7 +15996,12 @@
     "3dbb5354015f9d2ef974e49efb5eba6a",
     "ea07f7ec1755a3d1a6a88a4b3b61bfbf",
     "66d287a024b9d24fafc4d7df1dfc495a",
-    "3163b33d3f407b38cd78fd5057db98c3"
+    "3163b33d3f407b38cd78fd5057db98c3",
+    "7d6759a22908e7b868a225007cd72600",
+    "e3879669da24947e6480fb9f463e5394",
+    "93358a79076075b5a2c1d44463366fa0",
+    "48207614a6d734e637d4507f50be3520",
+    "c257c68615edbe212a478063d5932824"
   ],
   "transfers": {
     "pages": {
@@ -20932,6 +20932,26 @@
     {
       "t": "1win 2 been bootcamp fame groove half hard have heavy helped preparation suit them two very weeks",
       "ts": 1795892631.481513
+    },
+    {
+      "t": "1 1win 2 3 g2 headline liquid major match matchups natus pgl pool qualification round set stage vincere",
+      "ts": 1795892636.8436904
+    },
+    {
+      "t": "climb company continue elimination flyquest have jame major mountain parivision pgl run send singapore their zone",
+      "ts": 1795892640.452916
+    },
+    {
+      "t": "0 2 agonizingly astralis came close comeback completing defeat enter navi pool",
+      "ts": 1795892643.8191698
+    },
+    {
+      "t": "1w 8217 9 alive ari autumn blast bracket britain continue defeats end gamerlegion lower parivision reading reversed run season set slam stay team tie two",
+      "ts": 1795892647.3907285
+    },
+    {
+      "t": "10 almost any best better champion ever every had has lol lore need nobody one reads riot ten than that them they titles writing wrote",
+      "ts": 1795892650.9621038
     }
   ]
 }
