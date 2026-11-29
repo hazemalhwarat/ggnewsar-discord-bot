@@ -1,10 +1,5 @@
 {
   "urls": [
-    "https://www.gamesindustry.biz/sega-q2-results-exceed-expectations-driven-by-surge-in-operating-income-for-pachislot-and-pachinko-machines",
-    "https://news.google.com/rss/articles/CBMie0FVX3lxTE5YZmtyUk1Pb2JsT3BBSHIwTGhpbU9sbUVobGZvQXV2N3VYaXVoQWYwSWRGMEZJYW9kSzFBZXk2TzFqUVQ4cGpINUxYZWVoSUFyeVhLcTZPRWdqSXZpQXNYM29jbWZSVnYxS2Q5aGU2SDVudkVKOVlOcGpzTQ?oc=5",
-    "https://news.google.com/rss/articles/CBMihgFBVV95cUxPQ3VMUVhocEpON0ZoYUdIaS1WUHNmNmpuMjVKcmdPTzFjVWVUblJpeUJfWklpYnFoc2d6NUM4QVRHX2NSanAzTkNNOWYzRWZBSmFqcjNCV3pQZnZ1b2pJWHJjbHJkVmZkTHNjQ21EX050OW0ybjk2d0VvVGU0ZGp2cG94WktYUQ?oc=5",
-    "https://news.google.com/rss/articles/CBMilgFBVV95cUxOMnQtdWxmQ3JFSDVETy1ZWm84VHdUMGRsemNkMVpDUlZBOGpJUFZGYXBGa1FQejk0YS1Xa0ZleDQyRGFfNy1ONUhNampGb1QwdnNhY1VUZEpnLWZDeDV5Qm5JdGozU0ltaG1XWV9kSzFuUzlnd0ZoT0xQV2xJU21DZzlRdjhMcTc0UzNEMGJVcmtFY0dwaGc?oc=5",
-    "https://www.talkesport.com/news/gaming/wow-forever-launch-empty-cities-layering-blizzard/",
     "https://www.talkesport.com/news/gaming/ratchet-clank-ranger-rumble-cancelled/",
     "https://www.talkesport.com/news/cs2/pgl-cs2-withdrawal-fine-30000-2027-rulebook/",
     "https://www.talkesport.com/news/cs2/iem-beijing-2026-navi-betboom-semifinals/",
@@ -7999,14 +7994,14 @@
     "https://pley.gg/cs2/fut-astralis-2-0-mirage-stage-3/",
     "https://pley.gg/valorant/best-valorant-setup/",
     "https://pley.gg/valorant/yosemite-agrees-edg-move-sheep-esports-reports/",
-    "https://pley.gg/cs2/r1nkle-18-9-inferno-g2-stage-3-unbeaten/"
+    "https://pley.gg/cs2/r1nkle-18-9-inferno-g2-stage-3-unbeaten/",
+    "https://pley.gg/cs2/kvem-berettas-keep-eternal-fire-alive-singapore/",
+    "https://pley.gg/cs2/hltv-pause-womens-awards-as-cs2-circuit-runs-dry/",
+    "https://pley.gg/cs2/singapore-major-fewest-bo1-upsets-four-majors/",
+    "https://pley.gg/cs2/siuhy-on-liquid-it-really-impacted-me-mentally/",
+    "https://pley.gg/cs2/techno-23-kills-mongolz-flyquest-13-8-inferno/"
   ],
   "title_hashes": [
-    "dfdd3df403571b7b0b4c6c7d3cda11de",
-    "0364762320e21edd8b6c9fa06720dfa8",
-    "7f3d0d2f64161de5e611d03872ef270d",
-    "ac32bf0c82acfb00ec6e929f6faa703e",
-    "cf8efb9efbed9aaff170187393c7cb67",
     "928fe6e509dc587ca89b9abe8cb1e419",
     "69dda18181b9036321d493d3cf4be6f8",
     "c14882280a89b388aa605fdf1fcfbe78",
@@ -16001,7 +15996,12 @@
     "0410cbd2c2876aaba2f192d60a7bd306",
     "1d76430312ad926b276ba3f8e095faa9",
     "0b8cafeb09b30e715c35584efe8462ab",
-    "704f232b5a08dfa5b9ab4fb8180ff11b"
+    "704f232b5a08dfa5b9ab4fb8180ff11b",
+    "0d6ce481add89032e516f17c1aa4b3a2",
+    "dde1062238ec538baea334612bb6be7f",
+    "eee52c153dda71998b2ba0edfbab02cc",
+    "6cf65a0f616b3d630ae4fe4ee7f6a292",
+    "203d54a25e48fa95bc8647fcd46a5ac7"
   ],
   "transfers": {
     "pages": {
@@ -20940,6 +20940,26 @@
     {
       "t": "13 18 2026 3 6 9 beat dust2 g2 inferno losing major map one pgl r1nkle reach sends singapore stage unbeaten without",
       "ts": 1795970764.1870825
+    },
+    {
+      "t": "27 9 against alive berettas eternal finished fire five gave jottaaa keep kvem led lynn maps only rounds scoring singapore two vision",
+      "ts": 1795970769.575969
+    },
+    {
+      "t": "2026 after awards circuit cs2 dry esl far has hltv impact judge name not pause player runs scene shelved shrunk team too will women year",
+      "ts": 1795970773.2666588
+    },
+    {
+      "t": "13 2 2026 40 bo1 bo1s fewest four has just last lower major majors only pgl produced seed singapore stage upsets went",
+      "ts": 1795970776.7069898
+    },
+    {
+      "t": "astralis confidence game him his hit impacted leader liquid major mentally really rebuilding says singapore siuhy still that time",
+      "ts": 1795970780.1227267
+    },
+    {
+      "t": "10 13 2 23 8 9 beat comeback ended flyquest inferno kills mongolz moved posts round tec techno went",
+      "ts": 1795970783.61543
     }
   ]
 }
