@@ -1,10 +1,5 @@
 {
   "urls": [
-    "https://www.gamesindustry.biz/unity-reportedly-in-acquisition-talks-with-silver-lake-and-public-investment-fund-two-firms-involved-in-eas-55bn-buyout",
-    "https://www.gamesindustry.biz/how-to-get-investment-for-your-video-game-in-2026",
-    "https://europeangaming.eu/portal/press-releases/2026/11/06/217561/heaven-of-7-kitsunes-fortune-hold-and-win/",
-    "https://europeangaming.eu/portal/latest-news/2026/11/06/217555/allwyn-uk-leadership-restructure/",
-    "https://europeangaming.eu/portal/press-releases/2026/11/06/217550/creedroomz-two-moons-baccarat/",
     "https://europeangaming.eu/portal/press-releases/2026/11/06/217543/enjoy-gaming-4-power-diamonds-hold-and-win/",
     "https://europeangaming.eu/portal/latest-news/2026/11/06/217539/genius-sports-q3-2026-results/",
     "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5xRnhERmxVLUhaY0FnODNwM0Vla3BKTlJXWmFMc0x0SjhiS2hYdlNPdElCTmNjUVROazhSdUdIX0xJdkI2WndGWlR2aUMtUFg0dEVCMy0ycy02ek0tQzEybllLNmxlMEhi?oc=5",
@@ -7999,14 +7994,14 @@
     "https://www.invenglobal.com/articles/29252/tt-dominates-behind-gwemuljwis-stellar-performance-hojong-blaze-pulls-off-a-miracle",
     "https://insider-gaming.com/nyt-connections-hints-solutions-november-29-1267/",
     "https://insider-gaming.com/supermassive-games-unannounced-horror-adventure/",
-    "https://esportsinsider.com/2026/11/enterprise-esports-edge-giantx-in-three-maps-to-end-losing-run-in-europe-qualifier"
+    "https://esportsinsider.com/2026/11/enterprise-esports-edge-giantx-in-three-maps-to-end-losing-run-in-europe-qualifier",
+    "https://thegamehaus.com/college-football/5-things-to-watch-in-conference-championship-week/2026/11/29/",
+    "https://thegamehaus.com/nfl-draft/nfl-draft-prospects-to-watch-in-college-football-week-13-recap/2026/11/29/",
+    "https://thegamehaus.com/college-football/5-things-learned-from-college-football-week-13/2026/11/29/",
+    "https://thegamehaus.com/college-football/college-football-playoff-bracketology-november-29/2026/11/29/",
+    "https://www.hltv.org/news/46100/lynn-vision-ceo-on-pulling-support-for-the-team-they-havent-fulfilled-their-potential"
   ],
   "title_hashes": [
-    "d2ecc76b8f15670c91578949b27fc2eb",
-    "7d0cb0d2384d187f6ce0e9d2eba583a3",
-    "f2ab5fb218da8b84623f45579aa4ba11",
-    "0358909f5446b8c414783b939e5ea53d",
-    "2a2cd6b8950246fb41a19fe31f70ef05",
     "8925ddb6622d94f5dd3bb23923c82944",
     "8d6346084de50cad716f2f7971204305",
     "ce69f847e36095ddb2014c1a5de61453",
@@ -16001,7 +15996,12 @@
     "15d34c272872f230063b7a9b7cc756e1",
     "7cda4bbe03d000744d98d5e660f9287f",
     "8b8ffcca33db51d678a5ff0c1a48b172",
-    "29a663c4847b285ae6974bb19152cb7b"
+    "29a663c4847b285ae6974bb19152cb7b",
+    "0a291e9e39d0da29d059b9b7bdcb1151",
+    "7ae1fa6c600c33cdb9c231c7a51980f2",
+    "5dd1330633d83267ffc1b7da0276bae5",
+    "864afa57b6041c8df2fddc9776291e08",
+    "58c0bc17bb865d16408f50c891ccb97e"
   ],
   "transfers": {
     "pages": {
@@ -20820,6 +20820,26 @@
     {
       "t": "1 2 2027 based beat british decider defeat emea enterprise esports europe exit four giantx handed its kickoff knock maps out qualifier result round sets side stage swiss third three vct",
       "ts": 1795970647.1515217
+    },
+    {
+      "t": "1 5 always back bid big championship college conference every football full here indiana season swing ten there things watch week",
+      "ts": 1795970652.5344286
+    },
+    {
+      "t": "13 2027 college different distance draft drafted each early far field football matchups nfl now off players presents prospects recap still this unique watch week while who will",
+      "ts": 1795970656.1050491
+    },
+    {
+      "t": "13 5 after away books can college every fans field football happened here learned related take things week what",
+      "ts": 1795970659.6250305
+    },
+    {
+      "t": "29 already bracketology but college defeated each effort fighting football have make matters most november played playoff position ranked teams they week what who will",
+      "ts": 1795970663.2442179
+    },
+    {
+      "t": "ceo citing explained fulfilled has haven inconsistent lynn mistakes plans potential project pulling repeated results running souljeff stop support team their they vision why",
+      "ts": 1795970666.7342587
     }
   ]
 }
