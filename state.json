@@ -1,7 +1,5 @@
 {
   "urls": [
-    "https://esportsinsider.com/2026/11/the-mongolz-end-furias-winning-run-as-navi-send-falcons-out-of-iem-beijing",
-    "https://www.esports.net/news/gaming/blg-sweep-unbeaten-dplus-kia-to-reach-worlds-2026-semifinals-possible-t1-rematch-looms/",
     "https://www.vlr.gg/785427/gen-g-announces-its-next-generation-with-dambi-mako",
     "https://www.dexerto.com/league-of-legends/perkz-deletes-x-account-after-being-fired-by-g2-over-controversial-post-3425336/",
     "https://www.hltv.org/news/45923/navi-reverse-sweep-parivision-to-make-the-semi-finals-in-beijing",
@@ -7999,11 +7997,11 @@
     "https://news.google.com/rss/articles/CBMimgFBVV95cUxNVDc4c2tYcnY0VHZLUFBOTXFXRE5fbERmT09CVkw0LTVXbkl2d290OURrSVRPQVRaNGozdGZEUXI3QUhoOWw3ZHFXd0JwQXJEb1V4dzQ4V2taN3h3NnFiOExibURhQzZwbUYzOF9VM08tZmxSZFBIaU0wQml1d20xQUlwQkVJQTZYRGl6akY0X0dBVkNWMG5jWHpB?oc=5",
     "https://pley.gg/cs2/b1t-navi-rout-liquid-13-2-mirage/",
     "https://pley.gg/cs2/adamb-ace-nip-mibr-13-10-nuke/",
-    "https://pley.gg/cs2/nemiga-final-eight-rounds-device-32-kills-nuke/"
+    "https://pley.gg/cs2/nemiga-final-eight-rounds-device-32-kills-nuke/",
+    "https://pley.gg/cs2/pgl-major-singapore-2026-live-stage-2-day-2/",
+    "https://news.google.com/rss/articles/CBMiyAFBVV95cUxON2ZOTk5wdVNhMXJzUHNBRmJ0OUlORl9OaGYtRE9jeTdYQzJoTWk0dHBmQ0ZCa2pkMjVoaHZCMG1rWHA0OVg0VzUzQXZGWENUZVFZaUNFT2JqTXpoa0w0R0ZGUDlMc0l1dnRjUExqZU9ULU9PQW1GTlZfeWJGYnNPVUotWGZBMFVCNjlPZzNXOFAxdENhN0hxdm1wRWQ2RWh1LURVUV9TT1liSEZpRGxicWtoOE5mdFREb0tZQXl4NXM4MUdoS1RhetIBzwFBVV95cUxNMklLNGxJTkFWSjh1TGl0dW5ISDFnY1d0SzBkUWxhWmVRaEN2R2dqNVlLSUxZLTZidGRUR3J1a1padEU1b3l1d0o0SEIwUUdNc0JqcjNTM0lxQ1VERlBiNTlucmhSQ1NDVVF4TDROY2dISlRBZkRpRlZOWXBJTTdxaU5VOFprM1l1a01vOU5nX2Y0SzZaNE9pZmRmdFZSYnFLMlhaNU1UTjAxS0MwWnNzOHFyWFU5SG5SdDNpVlJ3QjJsbzNmelJFS1ZYdTlxdkU?oc=5"
   ],
   "title_hashes": [
-    "701de3ca846de527161c87789952d6ff",
-    "592dfd93040d199678fc7e3c6f5acd88",
     "ec22155b6c358b384e6a6b819cae2639",
     "3c3c59cc6e874eb281063d99bfc072c8",
     "d77432a835258f81d726203f83e4137b",
@@ -16001,7 +15999,9 @@
     "16bddc314e8e06a4efc5f6bbe6459fb6",
     "99bad18e7745e7f8a1b33ab0aa3bc5c0",
     "dd1d05241869e5e989b2b9ef2fb03196",
-    "0b5e5c2c0634fb6d7d3099dfd5de88f6"
+    "0b5e5c2c0634fb6d7d3099dfd5de88f6",
+    "609aea84723948d819c46d4bd892b30c",
+    "d2959efb9f36f2f558cbd18e85e2db99"
   ],
   "transfers": {
     "pages": {
@@ -20928,6 +20928,10 @@
     {
       "t": "100 11 15 32 5 both device eight final last led lost nemiga nuke pistol rounds spoil take then thieves won",
       "ts": 1795939165.5502236
+    },
+    {
+      "t": "00 07 1 2 3 bo1s bo3s can cet day exits first four into line live major out pgl places pool send singapore stage teams that then two",
+      "ts": 1795939170.249509
     }
   ]
 }
