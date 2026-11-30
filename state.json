@@ -1,10 +1,5 @@
 {
   "urls": [
-    "https://insider-gaming.com/rainbow-six-siege-blast-osaka-agreement/",
-    "https://www.hotspawn.com/counter-strike/news/mouz-demolish-betboom-and-head-to-iem-beijing-2026-grand-final",
-    "https://www.hotspawn.com/counter-strike/news/the-mongolz-reach-iem-beijing-2026-grand-final",
-    "https://news.google.com/rss/articles/CBMidEFVX3lxTE9ENV84ZXZnN0NnSXpiZUswYi1kdF8wNHV3UkZ3aGl4VFFBdENZNEs2Nm9VUkwtbHJBV1hCOExEbVd0eUJDS2o1RUxyZlI4WTBPR0dUQWpUV2VtT1AwMnpLUkF6SkNZbjNGaWl0Z2NGRWVfOHZG?oc=5",
-    "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5xb1BJTUR2VGVwcGNTWDBTdzJHUHZ4NHJvdm16OTdPVVpzQXJWSlRJUFR6MmpLaWxERTF5RGJNaFU2SHJCMjJKOHM5TQ?oc=5",
     "https://news.google.com/rss/articles/CBMizAFBVV95cUxPakR0eE4xRWpUQ0V2SEcxTE1NUVFELWdBX09rQld4dzJTeXJpaU1xZUl4ZGdydVJnbHFMekRlbTRGQkNRQ0ZnSGpMX1hkVXFBM1FCRFBoeEtJM3lUaEdsYXNYbkdnMmpBVExmVUVObm1zNG9HeGNiYWZSNUIzMkJBanNodFBMdi1ZdVY3RzJKR0xZT3RjNTRQSWtSTjg5OXhkTm0zRmg0ZlBXd01pY3M4WXNJWjNXcU1abkU2NnJBT0lRYmtocklKcjlOSjY?oc=5",
     "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9IVU9fR2hRRm9tME9pUVJERVM5OF9TUFROZXk1c3lONE5jTU9JTWlHRWVLbmh4OFpkTXU2SXJjOGk3ZGJqS01sSUtDNTVEQjlDWGc?oc=5",
     "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1adUR5UVloT1JOMHZYcmN3VHlXSnRxRFg3dlE2SmtlU1d4SWw1QUhiQ2Zfa1FDUDhrcnNMVzdXX1RZYjA1YmY5WV9Lbnl6cTdaWVE?oc=5",
@@ -7999,14 +7994,14 @@
     "https://www.invenglobal.com/articles/29268/captain-kim-su-ho-returns-ill-take-responsibility-for-your-grinding-sessions",
     "https://www.invenglobal.com/articles/29267/wemade-concludes-ymir-cup-season-3-kings-wins-back-to-back-titles",
     "https://www.invenglobal.com/articles/29266/cfs-2026-group-stage-concludes-four-teams-advance",
-    "https://www.invenglobal.com/articles/29265/mabinogi-unveils-winter-roadmap-featuring-g29-hymn-of-the-end"
+    "https://www.invenglobal.com/articles/29265/mabinogi-unveils-winter-roadmap-featuring-g29-hymn-of-the-end",
+    "https://www.invenglobal.com/articles/29264/fortnite-to-host-chapter-7-finale-on-december-6",
+    "https://www.invenglobal.com/articles/29263/2026-esports-college-league-finals-crown-champions-across-four-universities",
+    "https://www.invenglobal.com/articles/29262/valorant-vct-korea-qualifiers-begin-december-4",
+    "https://www.invenglobal.com/articles/29261/nexon-unveils-lore-and-daily-life-content-for-pareidolia",
+    "https://www.invenglobal.com/articles/29260/nexon-replay-adds-screening-free-lab-track"
   ],
   "title_hashes": [
-    "07c8aca0839abda7e3b0528e9dc809d9",
-    "98e72090fb6a0c1ba3a15b987d1b6a28",
-    "17012c600c768cf393d1e1ee73de70de",
-    "22ccd1d7a638874c8e7d5002e4ac2ad4",
-    "b52101141a947e7d414f719fb21a2b57",
     "918660c5b929bb2cf19c2d1abb13ef27",
     "f22278afbe9385c523a980a0ad1b9857",
     "0cfc5a22cb3108f04213b69eb9724bc8",
@@ -16001,7 +15996,12 @@
     "dd1f1f21040565153ba64b0307d274c7",
     "3ce6fdcc1cb080838eb6123acf92f849",
     "1e5dbd32f14cd019062617a44f6d0662",
-    "89dbb4c4546cf5444602b300068b6ffa"
+    "89dbb4c4546cf5444602b300068b6ffa",
+    "06bed332f36e76c2627f7faf31324a62",
+    "fded9a8e14de87399f30f907fc8837ee",
+    "30a16de81f19320b16a13658f88dae2e",
+    "1f21e5577c64e514503a188f684f60e5",
+    "0744188d16555f1e32715b1cf5680771"
   ],
   "transfers": {
     "pages": {
@@ -20832,6 +20832,26 @@
     {
       "t": "10 30 announced december end featuring g29 generation has hymn mabinogi new nexon november parts released revealing roadmap that two unveiled unveils update will winter",
       "ts": 1796050057.4971097
+    },
+    {
+      "t": "4 6 7 chapter december event finale fortnite host its out time will",
+      "ts": 1796050062.4511926
+    },
+    {
+      "t": "2026 30th across announced association champions claimed college crown divisions esports finals four hallym jeonbuk kespa korea league national osan respective shingu sports that their universities university victory",
+      "ts": 1796050065.8176072
+    },
+    {
+      "t": "2027 4 6 announced begin champions december games host kickoff korea one pacific playoffs qualifier qualifiers represent riot select team that this tour tournament valorant vct will",
+      "ts": 1796050069.194926
+    },
+    {
+      "t": "combat content daily exploration has its life lore new nexon pareidolia revealed title unveils world",
+      "ts": 1796050072.5051827
+    },
+    {
+      "t": "30 adds announced beta free has introduced its lab nexon november open replay screening that track",
+      "ts": 1796050075.8610353
     }
   ]
 }
