@@ -1,11 +1,5 @@
 {
   "urls": [
-    "https://thegamehaus.com/nfl/nfl-trade-targets-offense/2026/11/06/",
-    "https://gameriv.com/wardogs-bans-185000-accounts-ahead-of-season-3-launch/",
-    "https://gameriv.com/gears-of-war-e-day-november-6-patch-notes/",
-    "https://gameriv.com/valorant-patch-13-10-leak-reveals-sentinel-buffs-for-cypher-killjoy-vyse-and-sage/",
-    "https://insider-gaming.com/microsoft-ai-use-your-gpu/",
-    "https://insider-gaming.com/jynxzi-rainbow-six-siege-esports-ownership/",
     "https://insider-gaming.com/rainbow-six-siege-blast-osaka-agreement/",
     "https://www.hotspawn.com/counter-strike/news/mouz-demolish-betboom-and-head-to-iem-beijing-2026-grand-final",
     "https://www.hotspawn.com/counter-strike/news/the-mongolz-reach-iem-beijing-2026-grand-final",
@@ -7999,15 +7993,15 @@
     "https://www.invenglobal.com/articles/29274/first-ever-no-1-game-soundtrack-gta6-tops-billboard-chart",
     "https://www.invenglobal.com/articles/29273/freestyle-football-2-kicks-off-early-access-begins-november-30",
     "https://www.invenglobal.com/articles/29272/building-a-lancer-on-the-new-server-skill-purchase-priority-heroic-gear-guide",
-    "https://www.invenglobal.com/articles/29271/grand-chase-classic-employee-terminated-after-leaking-unreleased-information"
+    "https://www.invenglobal.com/articles/29271/grand-chase-classic-employee-terminated-after-leaking-unreleased-information",
+    "https://www.invenglobal.com/articles/29270/stoic-entertainment-launches-the-last-squad-in-steam-early-access-on-december-1",
+    "https://www.invenglobal.com/articles/29269/beginning-of-december-brings-new-release-surge-and-agf-opening",
+    "https://www.invenglobal.com/articles/29268/captain-kim-su-ho-returns-ill-take-responsibility-for-your-grinding-sessions",
+    "https://www.invenglobal.com/articles/29267/wemade-concludes-ymir-cup-season-3-kings-wins-back-to-back-titles",
+    "https://www.invenglobal.com/articles/29266/cfs-2026-group-stage-concludes-four-teams-advance",
+    "https://www.invenglobal.com/articles/29265/mabinogi-unveils-winter-roadmap-featuring-g29-hymn-of-the-end"
   ],
   "title_hashes": [
-    "0857d8603fa0d685d770502cfd55f293",
-    "6da8b0b0016280fda90469a36b11ab77",
-    "8c66f6728e0cdeb81694f84149b3671f",
-    "04d6c772c275e17f045d339facefe5c4",
-    "643bf0c9c30ff042cba347cd24f70610",
-    "0597d4e3c165f61a5e2afbcb667b0794",
     "07c8aca0839abda7e3b0528e9dc809d9",
     "98e72090fb6a0c1ba3a15b987d1b6a28",
     "17012c600c768cf393d1e1ee73de70de",
@@ -16001,7 +15995,13 @@
     "8b04d5e3775d298e78455efc5ca404d5",
     "04c9937582f53d32cdd5c201eef9ecf0",
     "276bf5bd86e387a482926512dc271da0",
-    "b7b82ae79311a7c30b6f3ba2dbd7528c"
+    "b7b82ae79311a7c30b6f3ba2dbd7528c",
+    "77ed7ba0ae1bb3b00610ea5ac5aae399",
+    "ada00a71a7859fd820df79840a2a5b1b",
+    "dd1f1f21040565153ba64b0307d274c7",
+    "3ce6fdcc1cb080838eb6123acf92f849",
+    "1e5dbd32f14cd019062617a44f6d0662",
+    "89dbb4c4546cf5444602b300068b6ffa"
   ],
   "transfers": {
     "pages": {
@@ -20812,6 +20812,26 @@
     {
       "t": "after chase classic development employee external grand has information internal kog leaked leaking parties terminated unreleased who",
       "ts": 1796050038.446528
+    },
+    {
+      "t": "1 1gta6 2 2world 3 3path 4 4call 5overgeared 6the agf beginning brings december duty exile forever game legend modern new opening rankings release surge top warcraft warfare weekly zelda",
+      "ts": 1796050043.4909534
+    },
+    {
+      "t": "bosses captain care check even event grinding his hunting ins kim let maplestory military player refused responsibility returns serving sessions smartphone tackled take there took weekdays weekends while who your",
+      "ts": 1796050046.85879
+    },
+    {
+      "t": "28 29 3 back championship claimed concludes consecutive cup held hosted jamsi kings november season second title titles tournament wemade wins world ymir",
+      "ts": 1796050050.1903427
+    },
+    {
+      "t": "2026 advance announced cfs concludes crossfire esports finals four global grand group have next phase secured smilegate spots stage stars teams that their tournament",
+      "ts": 1796050053.7709246
+    },
+    {
+      "t": "10 30 announced december end featuring g29 generation has hymn mabinogi new nexon november parts released revealing roadmap that two unveiled unveils update will winter",
+      "ts": 1796050057.4971097
     }
   ]
 }
