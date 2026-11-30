@@ -1,8 +1,5 @@
 {
   "urls": [
-    "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9WWEhMX09sdlRma3A0dkVPNFFtVFFEc0NxR3I3eDVVckRzQTItcGRoeE9zYmtjMmFRNEVmbXE2ci1zNXU5aUNub09sSE04WUh5YlVCY29B?oc=5",
-    "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5NN3ptTzJRcENUMGE2RkJPT3VBV2xpU09fajVZdzNXcDdaTWNCMEEyb09LUUxfLU40bkR1MEVJY3VaaEN5WjM4TkhWUnkydlM5TV8wa3lWLV9zWkhWRGFpN2pBOExZUQ?oc=5",
-    "https://news.google.com/rss/articles/CBMiW0FVX3lxTE51ZE8wamJOb0ZVX3B5TE5YMlczdldDWE4waTRuRTVuRmJKeG5OcVVuTV94c0p5X3p4bmxvOVdkUEE5OUVyQ0NQMlFvcy00dUVFUmwzd0hWOFdsTEk?oc=5",
     "https://news.google.com/rss/articles/CBMickFVX3lxTE5lRHl3YU9CckJFRW9nN1NmckNoZkJCdTdER0dQZXZkX3pubTQtU0EtcWJ5dS05Y0R5QnczdDNNTnU1TUx5SDhPOFZWN3RQS0RUdUkyYVVzN0VaSy0zbVplczVWdlJtS1FYSHpFZXh4TmZDQQ?oc=5",
     "https://news.google.com/rss/articles/CBMickFVX3lxTFAyekFsX1V5R0VydGxPQUs5ZEFDVEZhdkZjQlhBUkx2QTZRM2psdVNvNk5KZVIwMDk3M2YzQklTbzNzRVE1QTRvRnlXNTZSeklJQ0tOQmRGNGROMTc5TnhVU3hvZVZ0SFR3THlaOWJwNnp2QQ?oc=5",
     "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9JWXhpQ1BxR005R1QzRTdfblg2R0NFdzVSQUlRRktWdUhrdk1DUzRxaXNJeVZfaFFaS0tRQkdfUFRCTTJpMGRlYkRpblJ0Vk5KUTVBbg?oc=5",
@@ -7999,12 +7996,12 @@
     "https://www.talkesport.com/news/rob-run-cheaters-200000-bans/",
     "https://www.talkesport.com/gta-6/gta-6-title-update-930-087-001-patch-notes/",
     "https://www.talkesport.com/gta-6/gta-6-best-settings-ps5-pro-xbox-graphics/",
-    "https://www.talkesport.com/news/dota2/blast-dota-2-lockout-draft-format/"
+    "https://www.talkesport.com/news/dota2/blast-dota-2-lockout-draft-format/",
+    "https://www.talkesport.com/chess/bhavesh-mahajan-konstantin-kostin-photo-bounty-fide/",
+    "https://www.talkesport.com/mobile-gaming/bgmi/pmgc-2026-group-green-day-2-match-timings-teams-points-table-and-more/",
+    "https://www.talkesport.com/news/valorant/revenant-xspark-win-vct-2027-pacific-kickoff-south-asia-qualifier-kryon/"
   ],
   "title_hashes": [
-    "3ff0f56fa4ba61df5dafd31d873a978d",
-    "ff7ce6f5d088f5a22eb9807e53235822",
-    "0407f1a093e9723516b914e6a02fd5ae",
     "61e99ad5f54e861a6e2dcec89a5ddef7",
     "f161e0335b3b9eb633c5da451c815506",
     "36ab58ad2cec4462ed3dcf72733abafa",
@@ -16001,7 +15998,10 @@
     "e1585b2056561ab10e09164fb21a70f4",
     "af6a0c56786c0a3571ce01ce8f907357",
     "f9008bbd7af05503ef97fe87dfe1f1e9",
-    "4461e4ace1127215fb530076b55c219a"
+    "4461e4ace1127215fb530076b55c219a",
+    "dc8877158185a3fa72ed47d640f0fbae",
+    "4b7cc1929496e1c96822723d6bd000d1",
+    "be0793231ae5d83196d1c577c176b9ba"
   ],
   "transfers": {
     "pages": {
@@ -21052,6 +21052,18 @@
     {
       "t": "2 all best blast certain competitive current dota draft drafting even format fresh implementing landscape lockout newly put revealed shakes system teams test twist",
       "ts": 1796050262.4608867
+    },
+    {
+      "t": "accuses bha bhavesh bounty brother chess club family fide her indian investigate konstantin kostin mahajan offered over photo player post preksha reward russian says she telegram wants",
+      "ts": 1796050267.3597665
+    },
+    {
+      "t": "2 2026 30 70 after currently day first flash followed games green group leading match more november old overall played pmgc points six standings table team teams timings today total will",
+      "ts": 1796050270.74601
+    },
+    {
+      "t": "1 2027 3 asia beat beating esports first kickoff kryon lcq pacific post quali qualifier revenant seed south spot vct will win xspark",
+      "ts": 1796050274.3833575
     }
   ]
 }
