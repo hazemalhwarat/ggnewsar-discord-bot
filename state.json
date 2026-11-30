@@ -1,10 +1,5 @@
 {
   "urls": [
-    "https://news.google.com/rss/articles/CBMizAFBVV95cUxPakR0eE4xRWpUQ0V2SEcxTE1NUVFELWdBX09rQld4dzJTeXJpaU1xZUl4ZGdydVJnbHFMekRlbTRGQkNRQ0ZnSGpMX1hkVXFBM1FCRFBoeEtJM3lUaEdsYXNYbkdnMmpBVExmVUVObm1zNG9HeGNiYWZSNUIzMkJBanNodFBMdi1ZdVY3RzJKR0xZT3RjNTRQSWtSTjg5OXhkTm0zRmg0ZlBXd01pY3M4WXNJWjNXcU1abkU2NnJBT0lRYmtocklKcjlOSjY?oc=5",
-    "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9IVU9fR2hRRm9tME9pUVJERVM5OF9TUFROZXk1c3lONE5jTU9JTWlHRWVLbmh4OFpkTXU2SXJjOGk3ZGJqS01sSUtDNTVEQjlDWGc?oc=5",
-    "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1adUR5UVloT1JOMHZYcmN3VHlXSnRxRFg3dlE2SmtlU1d4SWw1QUhiQ2Zfa1FDUDhrcnNMVzdXX1RZYjA1YmY5WV9Lbnl6cTdaWVE?oc=5",
-    "https://news.google.com/rss/articles/CBMiT0FVX3lxTFA4dGNJNUFmMG1WekoxdHg1ZG1tX1ZfVE5kRnRmSTh3VnhwSGtmR18zRXhLRG96N0l1cEpTNTFXM3hNZXlMV2FTWG54WlNaNEU?oc=5",
-    "https://news.google.com/rss/articles/CBMijAFBVV95cUxNXzUtcEdRaTdMUTU0RWxwbEJsYlpFMlpnZmttRzQ0SWthS0FITm8xV21LZ0RaMWJSdGlOSFp1VGxiaUNtTFd3bVp2cVA1aTUyTHJvTU9aV1dLV0V0c0tETmV3YkFrclhQM1N4cUVWbHp6bUlJcFJ3bmdWYXFSREtfOVFhc1o2UXZMcVAwaw?oc=5",
     "https://news.google.com/rss/articles/CBMiVEFVX3lxTE11NmZzMFdzUFdfOXVnWW1kNS1Fa3E5OHR6RUxoV01yMzVmSlRpLUZhTTZOcDRPWFU1M2ZZWWFmcUJMOTlpNTJiZ2FnZUtNZG9fdHJFZA?oc=5",
     "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5YekdQeXpSWWxBc0sza21RSUFkTmt3M0lkTGZZWkM5enh6cXlOUDFkS3dmeFdUalBwU1dzUXMyZ1hGb2xXcVMyY1c4cmctSEdOeDJsUFlzLW5pVXM?oc=5",
     "https://news.google.com/rss/articles/CBMiXkFVX3lxTE00SWluQXE4LXNQRGR2N3ZZRHFHcThPV19STjFlZ0puVm90aHozQU1mdnRxamIzdm84a0g5R29RYlY3Q1dzc0kzN0J6LVRrNUJoeWoyendYOWNtZkIwa0E?oc=5",
@@ -7999,14 +7994,14 @@
     "https://www.invenglobal.com/articles/29263/2026-esports-college-league-finals-crown-champions-across-four-universities",
     "https://www.invenglobal.com/articles/29262/valorant-vct-korea-qualifiers-begin-december-4",
     "https://www.invenglobal.com/articles/29261/nexon-unveils-lore-and-daily-life-content-for-pareidolia",
-    "https://www.invenglobal.com/articles/29260/nexon-replay-adds-screening-free-lab-track"
+    "https://www.invenglobal.com/articles/29260/nexon-replay-adds-screening-free-lab-track",
+    "https://www.invenglobal.com/articles/29259/line-games-to-showcase-4-upcoming-titles-at-indie-live-expo",
+    "https://www.invenglobal.com/articles/29258/beyond-healing-vibes-to-classic-catharsis-the-charming-world-of-azur-promilia",
+    "https://esportsinsider.com/2026/11/g2-first-into-stage-3-at-pgl-major-singapore-after-unbeaten-stage-2-run",
+    "https://esportsinsider.com/2026/11/2game-esports-sweep-team-solid-for-fourth-straight-win-in-brazil-kickoff-qualifier",
+    "https://esports-news.co.uk/2026/11/30/team-liquid-beat-team-yandex-3-2-to-win-blast-slam-season-9-grand-final/"
   ],
   "title_hashes": [
-    "918660c5b929bb2cf19c2d1abb13ef27",
-    "f22278afbe9385c523a980a0ad1b9857",
-    "0cfc5a22cb3108f04213b69eb9724bc8",
-    "850d1d695ede7a8ff8904a779f7082ca",
-    "248e17e74de8ec3baebce51002957a8d",
     "846703809a325b2a5cd908301c4016b6",
     "7a834c1c99575ac144f54661a4f4a335",
     "32c3da7eb3dc9f459464c59b47bf9cdd",
@@ -16001,7 +15996,12 @@
     "fded9a8e14de87399f30f907fc8837ee",
     "30a16de81f19320b16a13658f88dae2e",
     "1f21e5577c64e514503a188f684f60e5",
-    "0744188d16555f1e32715b1cf5680771"
+    "0744188d16555f1e32715b1cf5680771",
+    "d7fb370467aebaa65b3c6e4695d47ac0",
+    "2e2af183d3d5eec4d7722348d083b736",
+    "da4fb92459bf6bb759ab5aec4f141ac7",
+    "7012ae59b156badd5e4aa37276f764a6",
+    "58a79d8f3773c1d6fd935b8be58e59fd"
   ],
   "transfers": {
     "pages": {
@@ -20852,6 +20852,26 @@
     {
       "t": "30 adds announced beta free has introduced its lab nexon november open replay screening that track",
       "ts": 1796050075.8610353
+    },
+    {
+      "t": "1 4 7 december expo four game games indie its kicks line live off online showcase titles upcoming which will",
+      "ts": 1796050080.8829963
+    },
+    {
+      "t": "26 anticipated azur been beyond catharsis charming classic collector creature fans generation has healing launched next november officially one open promilia rpgs several subculture vibes which world years",
+      "ts": 1796050084.1834278
+    },
+    {
+      "t": "0 2 3 after clubs dropping esports europe first g2 has into leading major map now one perfect pgl record run singapore stage team through unbeaten while without",
+      "ts": 1796050087.5370908
+    },
+    {
+      "t": "2game against americas both bracket brazil esports final fourth kickoff maps perfect post qualifier second semi solid still straight sweep team upper vct win won",
+      "ts": 1796050090.8578799
+    },
+    {
+      "t": "2 3 9 after beat beating blast champions continue elo final five game grand leaders liquid reading season slam team win yandex",
+      "ts": 1796050094.2217371
     }
   ]
 }
