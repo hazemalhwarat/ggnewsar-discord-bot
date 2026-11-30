@@ -1,11 +1,5 @@
 {
   "urls": [
-    "https://news.google.com/rss/articles/CBMiT0FVX3lxTE4waC1teWZJaEpsMk9fTmhVMlZfcFRTSzZVVGZfQjJ3UWFsanZBb3VBVmZobmRUeldKbHdCZlowOFAwRVRjcHdLQWRoZ3Vxanc?oc=5",
-    "https://news.google.com/rss/articles/CBMinwFBVV95cUxPTHZGSS1tbTl6ZXlpUWpVbWVCOEFIWENOYmZxNWNTdWI3dThxTTFTdDdzSTJBNGVBbkZwdlhSdnAtdU53VkMtS3ZIY2ppUExGeEdOSnJJZGg1YjgyYVpMTERxZXlVRWhidWkyaXNJX1VZRHZpelhmUU8zWWdOWS1jTk5nbFpJaFo4YXczUFFCSjhWeDhSZG5BWWZHVUVpSzg?oc=5",
-    "https://news.google.com/rss/articles/CBMikAFBVV95cUxPT2Jiam9TVzhYS2lhRERFN3RtWWFubTN0QkFzaDBLU2lrcXVsb0hZUzlpSGk3MFFYVnhaOHJSRG9HaGlYM1ZBY04xT3dXbVpzaVA2c3Y2UXZ0clpuZDVlSVhlaURPazZnWWRHYzFUZVNlNjhKTV9ZYmNaaXpDcTRmUzh0YWRYVEJOdjBmQlZDR1g?oc=5",
-    "https://news.google.com/rss/articles/CBMisAFBVV95cUxObl9SS1JxTGtpQXhYX2Rnc2NfY0k3WkJic2I5OU9WSXFYYnloOVdLQVE5YlBCSFVQVHhid3FnM2xXYjZoNV82Z1VWalNaUFc5bGVlZWVGS21SNHFkWnd4bXBCSWRBS2JCc2VtV3pXMzhCNHhSS3JKVVJSTnJFSUkxWTA3N0xFVW1sNGJhUDFDaDc2TG9IS0hGcHFIZXdCZ0FyZ0dyUnRabXppcW83bjc3aQ?oc=5",
-    "https://news.google.com/rss/articles/CBMie0FVX3lxTE9CUzhDWVBOT3dlZ1oyRHdxTk0wR3hFRFlrd3p1QzVibFJ2a3RPWVVvWTFZR09ZRE1JWXNmUFRZWjVWMXhRelpDRDk2ZGp1MWpUQjRyWUFqWjhTb1ZrTThUYmJGMGdxem1jZGdpWjFPRlkzQzNQU2I5LXNKSQ?oc=5",
-    "https://news.google.com/rss/articles/CBMisgFBVV95cUxNRjh5YV9qM1R5NHdWekdZbkV6d2tIQUhtY24xZkFNNEc0UU9lN0lmM2dFMzl6MlotTHJwVk4zaWhldm0yZVlJVjR6UFc5ekNkN1RXZ3hEQmJtcldsU1hubnFNTlIyQVlkbEpPbTlqMC1DZHlaZTFaaklWM1kxNDE2RlNOMmJqNlVCRVczUWJsWkZrTy1mT09WZTh0dno0bmgybVQwbmF1T0t1UlprSEZwVi1R0gG3AUFVX3lxTE9WYmFGTUdUa3VXX2E2dlo5bUhXUXp5LW5XcWhjOG1qUmhFR2p5bW9hTjI0dUdLTkVmUWNDb19nWWZUOWhCVGhYbTlMYzl1NUtoN3B4eEpFQUx2RUwtYUE4eGllQTdyaUhnMWI0ODRNekFjSkZkTEFPeVJlek5GWE14NXFyV0pvNXN2LVprZXRWcF83RUlsQ0RlVGZVWWFmMnVwblNveFR6cnNPN2tKQnpZTnF2TTlwWQ?oc=5",
     "https://news.google.com/rss/articles/CBMijAFBVV95cUxQRk4zZ0RMdExvdExkdWFhT0FGdVU0MDVUamRtWjE5czNfQTJqRmd4WWVFNnEtdEJUMmxuX2Z2QlRtazJOaFpYcWRMZjJLV2JmT3B2d0FDdE1xQXdFU1BZazdCWFlBTzQ2cUNaTUtwVlFabUQwUDVVdFp2WWtoTEwzcXpsX19JWTJJdWtWUQ?oc=5",
     "https://news.google.com/rss/articles/CBMinwFBVV95cUxQdEotNHBmT2xvbVhrdjhRNTNxQTRDbGRDRVVGV3dMX19ObHNzbHkzeGhNX0FRTlI3NXpUSWlzdDFtbnZuS0gxNTFUSXRUSXBlbG5naGRKcUFydzliQlJWb3Y2azE1bkRYTGJTT2dyUEVWY1ZTYUtVNEtBQTBHaUNWNFRUTUV6UlBod1Z3NVF0akdtalNPam10WWVRamVRbkk?oc=5",
     "https://news.google.com/rss/articles/CBMilAFBVV95cUxOX2cwaW13N3JOSTJSNm1PcTJUUDNlQkVwOWdHMy1DM1JXRkFlNWN0aVJmN01kZ011QU1uVERQOC1WQVBEWFdET0RmSDlMT3M4S0c3WEhMT2VxdFEtWkJVOTRDQ3JaNW1kVHFVNEZXbl9pSEJJdUdQQWF2S1JMbTBVZGc3MzBzQVc4c0xEM2VITG1nYVI30gFXQVVfeXFMUEZMMWxVQlU0Y3hjX1JTWDJkblZadEtXZmVCVHpLbkEycVM0cmw5Q3dzVW16cFdSd2RsSDdLTVpfNkZSS1p6Qi12WDJYNEt5el9IMW5xU1Bv?oc=5",
@@ -7999,15 +7993,15 @@
     "https://www.hltv.org/news/46107/flyquest-squeeze-past-eternal-fire-into-2-2-pool",
     "https://www.hltv.org/news/46106/1win-through-to-stage-3-over-nemiga",
     "https://www.hltv.org/news/46103/mibr-defeat-liquid-to-stay-alive-in-singapore",
-    "https://www.vlr.gg/795874/krx-signs-xons-apex-ngen-in-new-team-to-be-led-by-glow-xeta"
+    "https://www.vlr.gg/795874/krx-signs-xons-apex-ngen-in-new-team-to-be-led-by-glow-xeta",
+    "https://www.esports.net/news/gaming/g2-and-fut-reach-pgl-major-singapore-stage-3-at-3-0-without-dropping-a-map/",
+    "https://insider-gaming.com/gta-6-rampages/",
+    "https://insider-gaming.com/uk-youtuber-is-being-sued-for-nearly-200-million-by-build-a-rocket-boy-over-mindseyes-failure/",
+    "https://insider-gaming.com/rockstar-games-addresses-weather-related-issues-in-new-gta-6-update/",
+    "https://insider-gaming.com/features-missing-gta-6/",
+    "https://insider-gaming.com/is-gta-6-money-glitch-fixed-gta-update/"
   ],
   "title_hashes": [
-    "f30c440bd266d17e828c1bbecea8f694",
-    "40ce972fdb58f25e29d44a5d79afe682",
-    "d023281a80df96bc6c8489a0fe3a9ec5",
-    "8d40ac76b4828668b32df66ac2304ff8",
-    "eafe7040a6cbf1af4de9afdf7939239c",
-    "7036fc3b52baac7ac414507126a2f392",
     "d3e5675262edb966193eea6f5e637ec5",
     "985f4e247e92f2eab67a38b86e1a8e74",
     "225d675229938894f2eaa4795408d754",
@@ -16001,7 +15995,13 @@
     "2c730bae859551cbd893b2ae8150c5cf",
     "9cf0e150c9c0590c2ffda7e07cddbd2c",
     "88c8dc9d1d763ad5a130f273d3be052a",
-    "77ff9f96c66f69dc8841fd4a56ae413d"
+    "77ff9f96c66f69dc8841fd4a56ae413d",
+    "a29127d0c86d46257a0b77f3d2538376",
+    "5fc6732317e5d795d8180e5d7280e24f",
+    "34550331dc1058104eeb35201c0ab12c",
+    "268d62b6e9191929948629807ad2e291",
+    "11d25178dbecc9ea2a3763706605c2d5",
+    "9ac3aed5de1de77a8764c761b669b14d"
   ],
   "transfers": {
     "pages": {
@@ -20892,6 +20892,26 @@
     {
       "t": "apex gauntlet glow korean krx led looks new ngen qualifier set signs take team xeta xons youthful",
       "ts": 1796050112.4410594
+    },
+    {
+      "t": "0 2 3 adds against astralis chapter cmtr comeback dropping each esports finishing first fut g2 losing major map new pgl reach singapore stage teams through without",
+      "ts": 1796050117.376894
+    },
+    {
+      "t": "6 activities appeared auto but carries does famous first gaming grand gta have insider into let most one over post rampages see side theft tradition",
+      "ts": 1796050121.5328434
+    },
+    {
+      "t": "200 being boy build cyberboi developer failure goes has mill million mindseye name nearly over post rocket said sued who youtuber",
+      "ts": 1796050124.856854
+    },
+    {
+      "t": "13 6 absolutely auto big but compared features game games grand gta has missing omitted post previous rockstar seen some theft titles unbelievable",
+      "ts": 1796050128.204718
+    },
+    {
+      "t": "6 appeared breakdown does explained find following glitch gta has latest money most out patched post recent rockstar still this unlimited update work",
+      "ts": 1796050131.5677488
     }
   ]
 }
