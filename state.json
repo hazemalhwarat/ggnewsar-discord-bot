@@ -1,10 +1,5 @@
 {
   "urls": [
-    "https://estnn.com/call-of-duty-mobile-season-10-verdansk-launch-perks-rewards/",
-    "https://www.esportsgroup.net/the-marketers-guide-to-gaming-culture-part-three/",
-    "https://www.esportsgroup.net/the-marketers-guide-to-gaming-culture-part-two/",
-    "https://www.esportsgroup.net/the-marketers-guide-to-gaming-culture-part-one/",
-    "https://www.esportsgroup.net/gaming-influencer-marketing-explained-part-three/",
     "https://www.esportsgroup.net/gaming-influencer-marketing-explained-part-two/",
     "https://www.esportsgroup.net/gaming-influencer-marketing-explained-part-one/",
     "https://www.esportsgroup.net/gaming-media-mix/",
@@ -7999,14 +7994,14 @@
     "https://esportsradar.gg/how-player-culture-shapes-the-story-mobs-approach-to-communications/",
     "https://esportsradar.gg/steve-lee-steps-down-as-gen-g-esports-vp-of-global-strategy-and-business-development/",
     "https://esportsradar.gg/shanghai-district-offers-esports-teams-up-to-75k-and-venues-up-to-450k-in-new-policy/",
-    "https://www.gamesindustry.biz/they-cut-off-everyone-elses-legs-instead-of-dealing-with-the-actual-problem-the-industry-reacts-to-valve-cancelling-steam-next-fest"
+    "https://www.gamesindustry.biz/they-cut-off-everyone-elses-legs-instead-of-dealing-with-the-actual-problem-the-industry-reacts-to-valve-cancelling-steam-next-fest",
+    "https://www.gamesindustry.biz/niko-partners-asia-and-mena-player-spending-forecast-to-grow-45-to-928bn-in-2026",
+    "https://www.gamesindustry.biz/star-wars-eclipse-staff-reportedly-affected-by-quantic-dream-restructuring",
+    "https://www.gamesindustry.biz/fenris-creations-reduces-headcount-in-reykjavik-similar-plans-proposed-for-london-studio",
+    "https://www.gamesindustry.biz/french-indie-runes-studio-announces-2m-funding-round-to-co-invest-in-games-and-benefit-from-their-success",
+    "https://www.gamesindustry.biz/valve-cancels-february-2027s-steam-next-fest-to-address-delays-in-review-and-onboarding-processes"
   ],
   "title_hashes": [
-    "7cb1b3a9020d46d34de505f86ec3e1a4",
-    "dd01160bcad718e859b17dac4196fe24",
-    "08efa028f22c8c9fa983e0c124fd70ff",
-    "1fab92e08d14046be85ba3033d779a51",
-    "ad1a50b2b202cb65a0e603d2645f0ca0",
     "697d6aa9d4bb4b1518c2a7407ec32807",
     "4b04fa40829a1f53233acbf8c6491066",
     "269e27598280947331b9add16b54ccf7",
@@ -16001,7 +15996,12 @@
     "12e13ed4ec953ddbb4b425a426d04852",
     "7fad2b0bf75232fabf987e89da83ad1c",
     "1e3efcdb13d378ed1cffef55c4d22523",
-    "6be0ae022718246149f5f1682d295cc8"
+    "6be0ae022718246149f5f1682d295cc8",
+    "ff316a6da578192303b9a138f938be7d",
+    "0b4fcb33231407522329648a4dc70a0d",
+    "5b57b311d89d23c48cf5ee49a4cfe83e",
+    "509a439352efd02bce3445c3e96df323",
+    "aa6cc1962cc6f96e60ebbf43f5e9a937"
   ],
   "transfers": {
     "pages": {
@@ -20988,6 +20988,26 @@
     {
       "t": "actual announced cancelling cut dealing else event everyone february fest industry instead its legs monday more next off place problem reacts read scheduled showcase steam take that they upcoming valve which",
       "ts": 1796169318.6251729
+    },
+    {
+      "t": "1 2026 3 4 5 76 8 8bn 92 asia base billion expected forecast games generate grow markets mena more niko partners player read spending year",
+      "ts": 1796169323.4870431
+    },
+    {
+      "t": "affected been began dream earlier eclipse employees have impacted more quantic read reportedly restructuring staff star that this wars working year",
+      "ts": 1796169327.1442983
+    },
+    {
+      "t": "amidst announced continued creations developer eve fenris footing games has headcount industry itself layoffs london more online plans proposed put read reduces reykjavik similar studio sustainable uncertainty",
+      "ts": 1796169330.7563574
+    },
+    {
+      "t": "203 2m announces benefit developer euro french funding game games has indie invest investment its one ownership per pipeline projects received round runes shipping stake studio success support taking their until upcoming view year",
+      "ts": 1796169334.10587
+    },
+    {
+      "t": "2027 address cancelled cancels caused content delays due february fest games has increase its more next onboarding process processes read related review steam submission substantial valve which",
+      "ts": 1796169337.491341
     }
   ]
 }
