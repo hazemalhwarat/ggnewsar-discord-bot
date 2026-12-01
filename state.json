@@ -1,11 +1,5 @@
 {
   "urls": [
-    "https://www.dexerto.com/call-of-duty/dave-portnoys-pro-call-of-duty-team-staff-car-crash-wrong-side-of-road-3341190/",
-    "https://www.dexerto.com/esports/thai-esports-pro-boyfriend-sentenced-to-6-months-in-prison-for-cheating-in-tournament-3337352/",
-    "https://www.dexerto.com/overwatch/team-liquid-drops-overwatch-pro-after-using-a-racial-slur-3336237/",
-    "https://www.dexerto.com/battlefield/how-to-sign-up-for-optics-10000-battlefield-redsec-cup-3332628/",
-    "https://www.dexerto.com/tech/why-logitech-gs-pro-x2-superstrike-is-a-complete-game-changer-3318844/",
-    "https://www.dexerto.com/esports/thai-esports-player-and-her-boyfriend-arrested-for-cheating-after-he-played-instead-3318750/",
     "https://www.hotspawn.com/counter-strike/news/mouz-win-iem-beijing-2026",
     "https://theloadout.com/g2-part-ways-with-league-of-legends-coach-perkz-who-then-deletes-his-x-account",
     "https://gameriv.com/the-legend-of-zelda-ocarina-of-time-all-100-gold-skulltula-locations/",
@@ -7999,14 +7993,15 @@
     "https://www.dexerto.com/smash/team-liquid-smash-bros-coach-and-commentator-l4st-banned-after-sexual-assault-allegations-3363393/",
     "https://www.hltv.org/news/46115/sjuush-we-always-felt-like-we-had-the-level-of-the-tier-one-teams",
     "https://www.hltv.org/news/46113/jame-we-still-havent-fully-formed-our-vision-of-how-we-should-play",
-    "https://www.hltv.org/news/46112/siuhy-now-im-able-to-lead-the-team-in-a-way-where-i-know-that-i-can-be-very-effective"
+    "https://www.hltv.org/news/46112/siuhy-now-im-able-to-lead-the-team-in-a-way-where-i-know-that-i-can-be-very-effective",
+    "https://www.hltv.org/news/46108/mistem-we-know-we-can-play-with-the-top-dogs",
+    "https://www.hltv.org/news/46105/syph0-we-dont-have-pressure-at-the-major-like-we-didnt-have-pressure-at-pgl-masters",
+    "https://www.hltv.org/news/46118/fallen-to-continue-playing-after-2026",
+    "https://www.hltv.org/news/46104/jt-we-have-higher-aspirations",
+    "https://www.hltv.org/news/46117/short-news-week-47",
+    "https://www.hltv.org/news/46114/pgl-major-stage-2-round-5-matchups-set"
   ],
   "title_hashes": [
-    "8c3cf0ae058abb9d4a3e529f0590a860",
-    "36dbca210b169789493fc5e69c8af04c",
-    "f3657cd69cef17a232da51a1cc6c4c57",
-    "3e4c832809293017aadea2166cd11554",
-    "bf9ed39a13c9afa52f3e2707d0694ad4",
     "073a07a55a8ce47f8ed7af52491c732a",
     "073a07a55a8ce47f8ed7af52491c732a",
     "098d1339207ab4d33bbfb92ee5aa84a4",
@@ -16001,7 +15996,12 @@
     "b08b33fe1d31fb8014d33fa14b9f64f1",
     "fc5798d962a9f83f4940ce8ae61965e3",
     "cf3094784e0b48184d3fd185c6f63f56",
-    "81525b19dc945e5a254c871dddfe7c82"
+    "81525b19dc945e5a254c871dddfe7c82",
+    "dd28732a59ba09e6b9d1c19f8869cb23",
+    "fb27f9f4dd33f8a89e297da1962e2565",
+    "39b0c2119e12044a3cd9e1b422a75f2e",
+    "cd4d776e159510e486116827b80d0368",
+    "17db10342f197104e0e9cd06a755cebd"
   ],
   "transfers": {
     "pages": {
@@ -21120,6 +21120,26 @@
     {
       "t": "able astralis can control effective had has know last lead liquid more now pole siuhy team than that very way where year",
       "ts": 1796102123.3368971
+    },
+    {
+      "t": "2 can captain could dogs eternal fire further gone have know made major mistem play stage their they thinks top",
+      "ts": 1796102128.3801038
+    },
+    {
+      "t": "aren but didn don feeling have insists like major masters nemiga pgl pressure singapore star syph0 team their they youngest",
+      "ts": 1796102131.791174
+    },
+    {
+      "t": "2026 after brazilian cancelled continue end fallen has his igl plans playing retire storied year",
+      "ts": 1796102135.3910267
+    },
+    {
+      "t": "2 aspirations big despite events have higher lead liquid out promising some stage under",
+      "ts": 1796102138.716248
+    },
+    {
+      "t": "2 5 day decider face final major matches matchups mongolz navi off one pgl round set stage three will",
+      "ts": 1796102142.0313876
     }
   ]
 }
