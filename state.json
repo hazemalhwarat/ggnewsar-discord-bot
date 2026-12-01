@@ -1,10 +1,5 @@
 {
   "urls": [
-    "https://www.vlr.gg/786658/brothers-for-meteor-and-tenten-team-up-on-qt-dig",
-    "https://www.vlr.gg/786622/loud-bids-farewell-to-tkzin",
-    "https://www.vlr.gg/786620/shopify-rebellion-black-unveils-new-roster",
-    "https://www.vlr.gg/786615/pcific-releases-full-roster",
-    "https://www.vlr.gg/786593/cloud9-adds-alym-derrek-nightz-to-complete-2027-roster",
     "https://www.dexerto.com/valorant/valorant-pro-player-sym-dies-aged-21-after-car-accident-3361442/",
     "https://www.dexerto.com/twitch/xqc-claims-overwatch-league-was-viewbotted-to-hide-the-real-viewership-3359642/",
     "https://www.dexerto.com/counter-strike-2/m0nesy-on-fixing-falcons-mistakes-switching-to-new-mouse-and-grinding-faceit-3355849/",
@@ -7999,14 +7994,14 @@
     "https://www.invenglobal.com/articles/29308/final-fantasy-xiv-fan-festival-2027-in-seoul-set-for-march-2027",
     "https://www.invenglobal.com/articles/29306/kakao-games-unveils-teaser-for-odin-q-valkyries-call",
     "https://www.invenglobal.com/articles/29307/where-winds-meet-heads-to-jiangnan",
-    "https://www.invenglobal.com/articles/29305/nexon-appoints-kim-chang-seop-as-head-of-maple-division-to-oversee-maplestory-ip"
+    "https://www.invenglobal.com/articles/29305/nexon-appoints-kim-chang-seop-as-head-of-maple-division-to-oversee-maplestory-ip",
+    "https://www.invenglobal.com/articles/29304/pubg-global-championship-2026-opens-as-32-teams-clash",
+    "https://www.invenglobal.com/articles/29303/mega-squad-survivors-sets-february-3rd-2027-release-date-and-joins-steam-bullet-heaven-festival-40",
+    "https://www.invenglobal.com/articles/29302/playwith-korea-unveils-rohan-one-title-and-bi",
+    "https://www.invenglobal.com/articles/29301/ntmr-wins-the-finals-tgm26-for-second-consecutive-year",
+    "https://www.invenglobal.com/articles/29300/browndust-2-unveils-winter-event-pack-ahead-of-dec-3-update"
   ],
   "title_hashes": [
-    "ff284e13489de3162ccf3ec1c9530308",
-    "d0b4c3be76d2afeb762b89a1a295b124",
-    "49060d5497dc51dcb8ca62031ea89a86",
-    "4ec1745b13cbaafd72df7ec75ed8cfa0",
-    "a4fd157e00589ce4dc3d32efea2d91fb",
     "6025024931ea5b528b1c6cb27abe46b1",
     "2b3f0273c057b3985292499d85b2aab9",
     "a5fae350680f639c0650a48a042f9c7e",
@@ -16001,7 +15996,12 @@
     "3376c958e03abd17bc30a198a01dc351",
     "7c3cea88608018de27fb6b21d17cd408",
     "324cc610b9e25ef873a63be52ad6ccaa",
-    "dac8bfb9ad4719ee732a3a1eb9dc1fbd"
+    "dac8bfb9ad4719ee732a3a1eb9dc1fbd",
+    "bcc1b11a4fbede5c140213db017f1234",
+    "8ee51b49cd0c733b5256431c87e0d4cf",
+    "2b58a625bd27676ab2dc883afc208cca",
+    "874c6804afcf95143da67f2e6f9e399a",
+    "3f8726683648c9cc257729ebf3606bdf"
   ],
   "transfers": {
     "pages": {
@@ -21000,6 +21000,26 @@
     {
       "t": "appoints chang deputy director division domestic general head kim lead maple maplestory nexon oversee promoted seop who will",
       "ts": 1796102012.4291148
+    },
+    {
+      "t": "000 1 2026 32 5 500 around awarded base championship clash featuring global hosting krafton million opens pgc pool prize professional pubg team teams winning world",
+      "ts": 1796102017.5216188
+    },
+    {
+      "t": "0 2027 3rd 4 bullet confirmed date february festival has heaven indie its joins kingdoms korean launch mega part plotrick release roguelite sets south squad steam studio survivors taking that three will",
+      "ts": 1796102020.8758955
+    },
+    {
+      "t": "brand company confirmed first global has identity its korea new official one playwith project targeting title unveiled unveils",
+      "ts": 1796102024.2554054
+    },
+    {
+      "t": "1 2026 announced becoming champions consecutive december esports finals global grand major nexon ntmr second tgm26 that tournament wins won world year",
+      "ts": 1796102027.8322802
+    },
+    {
+      "t": "2 3 ahead announced browndust christmas dec december developed event events gamfs introducing its mark mobile neowiz operation pack rpg seasonal serviced that two unveils update winter",
+      "ts": 1796102031.1637044
     }
   ]
 }
