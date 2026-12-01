@@ -1,10 +1,5 @@
 {
   "urls": [
-    "https://news.google.com/rss/articles/CBMimwFBVV95cUxPUFRtZEU0bmZTbVhGYm1va0Z3OGJqbHlIVW1HYWxWSDBrNXc2dkZOdi1PNjJ6VVdTOC1rcURZd1V0LVBBX0J0NDVQYTBCTjNGU0V2TVhCZ09NYnpwQkN1MVBvX0dMMDgtOFRBYUpZalZicXVlRk1zYXE0ZXduM1k0V3ZvMnowcEtiUzlndUNwTU5IT2JHSFNLeHJZVQ?oc=5",
-    "https://news.google.com/rss/articles/CBMikgFBVV95cUxOdHMyY2UyUk92T3VEQlN2dWJhS0toVVhUdEQ1RF9qcTBla2RFU24zSUN4bmpGaC02cG5DVkkzOW14VlUwNVB4S1ZvOEtCNl9Bb2tkN1ktMVYxY3RRM2ZJWUFwYU8xaHVocm16NXZKM2k5VUpib2VzUC13YjEwa09FazIzM2RnYXVoODRQeFdmZGtaZw?oc=5",
-    "https://pley.gg/cs2/navi-avenge-bucharest-loss-to-take-third-in-beijing/",
-    "https://www.invenglobal.com/articles/28316/fierce-pre-migration-mind-games-key-highlights-of-the-21st-siege",
-    "https://news.google.com/rss/articles/CBMiU0FVX3lxTE10ZGVkMUpFbWZQZEE2S0RNNk5lVXpTX21Bdm1nVF95XzFiR3pSWkNVdHJzclRES3owTS0tRFZYZWxJOWJCV0ZTUVNzU1AxUzZ3UHhJ?oc=5",
     "https://www.hltv.org/news/45945/xertion-to-be-on-the-list-with-gla1ve-as-a-rifle-igl-mvp-is-an-honor-hes-such-a-role-model",
     "https://www.hltv.org/news/45944/eyeballers-bench-dex",
     "https://www.hltv.org/news/45941/iem-beijing-grand-final-as-it-happened",
@@ -7999,14 +7994,14 @@
     "https://insider-gaming.com/steam-cancels-next-fest-february-2027/",
     "https://insider-gaming.com/gta-6-game-awards-players-voice/",
     "https://insider-gaming.com/co-developer-of-dune-awakening-files-for-bankruptcy/",
-    "https://insider-gaming.com/genshin-impact-imaginarium-theater-7-2-guide-december-2026/"
+    "https://insider-gaming.com/genshin-impact-imaginarium-theater-7-2-guide-december-2026/",
+    "https://insider-gaming.com/golden-weapon-locations-gta-6/",
+    "https://insider-gaming.com/s-game-ceo-says-new-phantom-blade-zero-content-is-in-development/",
+    "https://insider-gaming.com/developers-of-star-wars-eclipse-reportedly-being-laid-off/",
+    "https://insider-gaming.com/blgs-bin-and-knight-set-to-rest-during-lpl-split-1-2027/",
+    "https://insider-gaming.com/fortnite-infinite-season-1-to-come-after-chapter-7/"
   ],
   "title_hashes": [
-    "b7fd5354635b3cf6fd13c2ce046570ea",
-    "6d2a485be340c744d56eb1652628dcb6",
-    "c706684230f55f984e82230f9a15269b",
-    "fdd5b075dde24455b5d7d7c85552b124",
-    "7c5f713904d2bc300d8e2842ef40c102",
     "00326e031fd728b5faf7afe99060cf43",
     "79d2dfa24bd8054475f4037ed733ed60",
     "2fe2885f975b6d010f8a47c7b742fa26",
@@ -16001,7 +15996,12 @@
     "0ac6b0cf12d5121abfd7588a61f9b494",
     "dad857a26aa4b7a47e63d232064d9f0b",
     "ab6c040066603ef2519d512b21dce9ab",
-    "9dfffdf3ed18618eda4f8075a9d68f2b"
+    "9dfffdf3ed18618eda4f8075a9d68f2b",
+    "f43b91cb787997a6c72553b39431fa4f",
+    "e38d6792574a6660861251a011e237c3",
+    "605825b21e5c7a483814f1e624c360d3",
+    "61b792a95732ce2dde71503be5ccb0bb",
+    "f2521ea544fa5e880a55db7ea7a0e807"
   ],
   "transfers": {
     "pages": {
@@ -21080,6 +21080,26 @@
     {
       "t": "2 2026 7 acts all arcanas best boss comprehensive covering cycle december genshin guide here imaginarium impact more post strategy teams theater version",
       "ts": 1796102086.356535
+    },
+    {
+      "t": "6 all but crispy every full gold golden gta gun guns locations plated post some there tracked weapon weapons world",
+      "ts": 1796102091.3811736
+    },
+    {
+      "t": "appeare appreciation blade ceo confirmed content development game new phantom post says seo that zero",
+      "ts": 1796102094.7671752
+    },
+    {
+      "t": "being chronicles developers discontinuation dream eclipse following happening impacted laid layoffs off post quanitc reportedly spellcaster star wars",
+      "ts": 1796102098.073298
+    },
+    {
+      "t": "1 2027 8217 believed bin blg both break champions during knight lol lpl players post rest season set split star start taking world",
+      "ts": 1796102101.4355183
+    },
+    {
+      "t": "1 7 after announced appeared chapter come during ends epic event firs fortnite games infinite out post season time upcoming",
+      "ts": 1796102104.8289878
     }
   ]
 }
