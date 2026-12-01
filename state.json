@@ -1,11 +1,5 @@
 {
   "urls": [
-    "https://www.dexerto.com/gaming/dragon-ball-fighterz-pros-pull-off-insane-mirror-match-intro-during-tournament-3354140/",
-    "https://www.dexerto.com/entertainment/esports-host-covers-herself-in-black-paint-after-criticism-over-revealing-outfit-3352677/",
-    "https://www.dexerto.com/twitch/ludwig-reveals-surprising-reason-hes-facing-tyler1-in-street-fighter-6-evo-exhibition-3351879/",
-    "https://gameriv.com/the-legend-of-zelda-ocarina-of-time-all-12-songs/",
-    "https://gameriv.com/the-legend-of-zelda-ocarina-of-time-remake-complete-walkthrough/",
-    "https://gameriv.com/fortnite-reveals-official-treasure-drop-rates-and-the-odds-are-insane/",
     "https://www.esports.net/news/gaming/gen-g-sweep-ig-3-0-to-reach-first-worlds-final-since-2017-as-samsung-galaxy/",
     "https://www.hotspawn.com/league-of-legends/news/blg-vs-t1-worlds-2026-preview",
     "https://www.talkesport.com/news/gaming/call-of-duty-warzone-nintendo-switch-2-free/",
@@ -7999,14 +7993,15 @@
     "https://www.invenglobal.com/articles/29297/soulframe-teases-december-winter-festival-update",
     "https://www.invenglobal.com/articles/29296/netmarble-and-kakao-group-partner-on-stablecoin-payments",
     "https://www.invenglobal.com/articles/29295/steelseries-runs-promotion-to-invite-fans-to-t1-fan-meeting",
-    "https://www.invenglobal.com/articles/29294/leviat%C3%A1n-signs-champions-shanghai-mvp-erde-and-lukxo-for-2027"
+    "https://www.invenglobal.com/articles/29294/leviat%C3%A1n-signs-champions-shanghai-mvp-erde-and-lukxo-for-2027",
+    "https://www.invenglobal.com/articles/29293/valve-cancels-february-2027-steam-next-fest",
+    "https://www.invenglobal.com/articles/29292/ion-hazzikostas-named-world-of-warcraft-executive-producer-as-holly-longdale-takes-new-blizzard-role",
+    "https://www.invenglobal.com/articles/29291/valve-cancels-february-2027-steam-next-fest",
+    "https://www.invenglobal.com/articles/29290/eve-online-developer-fenris-creations-cuts-jobs-in-reykjav%C3%ADk",
+    "https://www.invenglobal.com/articles/29288/official-hige-dandism-of-pretender-fame-sings-for-pok%C3%A9mons-30th-anniversary-in-mv-evergreen",
+    "https://www.invenglobal.com/articles/29289/the-game-awards-opens-voting-for-players-voice-category"
   ],
   "title_hashes": [
-    "4440e300c9e49cd9d456bdbe2fe4d2a2",
-    "3c7235ac077876c2b3e90f92a32976a5",
-    "079edbd8d191e30933bacafc1bd60ee4",
-    "0ab3a842f6ebd1c45614ed7b93672917",
-    "854be0bbf54c50bac5124c18a5d23385",
     "5553a275dd3565ecd555b32d13803211",
     "049a9c41ca27c6eb7b690a1502c755f5",
     "7e2e892a3c338e37879df0dfc0f75b9f",
@@ -16001,7 +15996,12 @@
     "79fbb632555cd3120dce4c173d1c3edf",
     "e63ff4707b0879bfac3570e8be0e1cf1",
     "a7ae4080d027784aaba1178fae92f811",
-    "4269527144b101714bff7688d0089735"
+    "4269527144b101714bff7688d0089735",
+    "da491f4c1686937b453a5b49f4fbe851",
+    "31e6f0ed2b520d5c7832834e905aa6e0",
+    "eed142ae1a9dd7752c84bb6b1c8cc558",
+    "69abcac5c56880956f75773e8be79d93",
+    "a7e2924f2375d10df01119738ef2e9b5"
   ],
   "transfers": {
     "pages": {
@@ -21040,6 +21040,26 @@
     {
       "t": "2027 announced champion champions erde has its joining leviatán loud lukxo mvp roster shanghai signs valorant world",
       "ts": 1796102049.4120293
+    },
+    {
+      "t": "1 2027 announced canceling cancels december february fest next originally scheduled steam that valve",
+      "ts": 1796102054.2610943
+    },
+    {
+      "t": "blizzard company entertainment executive games hazzikostas holly ion lead longdale moving named new older producer role she takes team warcraft where will world wow",
+      "ts": 1796102057.5798247
+    },
+    {
+      "t": "behind creations cut cuts developer eve fenris further has headquarters icelandic its jobs london online proposed reductions reykjavík studio",
+      "ts": 1796102060.9710226
+    },
+    {
+      "t": "30th anniversary been celebrating dandism evergreen fame has hige music official pokémon pretender released sings special titled video",
+      "ts": 1796102064.5017052
+    },
+    {
+      "t": "1 10 100 30 advanced awards begun can category fan game has have nominees opens players round select titles total voice vote voted voting",
+      "ts": 1796102067.9724822
     }
   ]
 }
