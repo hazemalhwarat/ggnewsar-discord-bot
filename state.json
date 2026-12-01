@@ -1,11 +1,5 @@
 {
   "urls": [
-    "https://www.esportswizard.com/news/mobile-esports/clash-royale-clan-wars-2-coming-with-duels-and-clan-boats/",
-    "https://www.esportswizard.com/news/csgo/csgo-wont-see-source-2-engine-port-any-time-soon/",
-    "https://www.esportswizard.com/news/industry/hyper-scape-releases-closed-beta-clocks-450k-viewers-in-first-hour/",
-    "https://www.esportswizard.com/news/dota2/tobiwan-makes-his-exit-from-esports-bids-community-farewell/",
-    "https://www.esportswizard.com/news/industry/discord-wishes-to-rebrand-as-a-more-inclusive-platform/",
-    "https://www.esportswizard.com/news/industry/ubisofts-f2p-battle-royale-hyper-scape-arrives-on-july-2/",
     "https://www.esportswizard.com/news/mobile-esports/brawl-stars-hits-17-5m-in-revenue-in-china-in-week-one/",
     "https://nesthq.ca/nest-academy-launches-davinci-resolve-foundations-on-august-8/?utm_source=rss&utm_medium=rss&utm_campaign=nest-academy-launches-davinci-resolve-foundations-on-august-8",
     "https://nesthq.ca/how-to-launch-an-esports-brand-people-actually-understand/?utm_source=rss&utm_medium=rss&utm_campaign=how-to-launch-an-esports-brand-people-actually-understand",
@@ -7999,15 +7993,15 @@
     "https://pley.gg/cs2/major-pickem-stage-3/",
     "https://pley.gg/cs2/100-thieves-take-device-to-his-first-major-top-16-since-2021/",
     "https://pley.gg/cs2/og-terminate-cs2-contracts-pause-division-hltv-reports/",
-    "https://pley.gg/cs2/how-fames-20-0-ct-half-on-cache-compares-at-majors/"
+    "https://pley.gg/cs2/how-fames-20-0-ct-half-on-cache-compares-at-majors/",
+    "https://pley.gg/cs2/siuhy-astralis-proved-everyone-wrong-stage-3/",
+    "https://pley.gg/cs2/m0nesy-sticker-earnings-have-fallen-sharply-nobody-hides-that/",
+    "https://pley.gg/cs2/nemiga-mibr-ancient-comeback-stage-3/",
+    "https://news.google.com/rss/articles/CBMimAFBVV95cUxQRVlEMDNzc0VUTFp6d1lLaUhjNlgyR1dtbllFRzVSOWtJbzhLVnd3RHlQVWpuR3JmZHF0M0pEU3VVQmhqX0pMMW9rVUdsOVVuN2QwaXlXNnhpNVpYVXlHbTRZTkpHdHJGODlRdFI5ZFJqTWg3QWg0ZnVWTm5qRTVFdjJCUmlsOFVmb2psb3JET0xXWWVYNkctUA?oc=5",
+    "https://news.google.com/rss/articles/CBMirAFBVV95cUxNQzdhMkFKZDhhcnNxUmNDcWg5UWVaem04R0t4XzZ1aVNlN3BfbF9QUThEcC04NlJWX08xOVpxSXAya0VERGxsdkJtWlZ4T2Zqd1dKSHpwU0lqMXc1TGxRdXVFdnBOOU5iSmlyZ3Z6RUhSSUF6b1I1d2lEaGVOazdianNmSWtjbjZ3bnlhalhnU0syeW1qZjVIckpoZUVDQjBXc0pZVy1QUjZhTmhV?oc=5",
+    "https://news.google.com/rss/articles/CBMipgFBVV95cUxQcVhTMVF3ejB4cDlzT0pFSUhfOUxLZ3JkakpVb3dRRGlhR0pFanhBOTBEZ0ktSnFBQ0lDTE9vcVBxV3ZkdTFXN2JIdDhxVkVqeEF2M0VqX1ZXa09xRDNVTk1fYzJKa1NBdlRXNUFZRXlBSjl5bWNHM1IxMGoxOG5td09ZWVQ5R282cktjM253U0Y5RXZOUy1oenhoT201RG1KcXFuZjJn?oc=5"
   ],
   "title_hashes": [
-    "4a9fc2c623e3f252ec64e8ccc19461b0",
-    "2bada87fdd9212012ef42090b4441da6",
-    "2c34772d755219d17d2c226a82e0f21a",
-    "13bd2bea3887fbc8cfd1ca3071135e82",
-    "3f8b0e7f234af76076017b61cb2588d9",
-    "f375e01d1a136e610bdd4142474ee176",
     "1041a54b06c744e79eda072fbc86b9af",
     "2a914c1f642b238308095876f8fbbf24",
     "bdc80b3399791e038b86d9e37c41e5b2",
@@ -16001,7 +15995,13 @@
     "cd2182b5f93b73a978e8b4b63e753265",
     "dcf965cd65202f52cf7e75de6084d986",
     "aa8c21ba3e3fc1fd4489b64641d15560",
-    "b5de5923a376e5de2d083169fb601e9c"
+    "b5de5923a376e5de2d083169fb601e9c",
+    "9bd22e41f931603d59e0590d92a45e80",
+    "bab07cecda5fd6af7373dbd5aefd570b",
+    "179d7108a276d0704c5a837bc84160f7",
+    "8b4cf5f442b7974328d01c3e127b969b",
+    "438df6fb010506964d0c091a27d88ee9",
+    "0ec7fa74a699b71e8570670897c61829"
   ],
   "transfers": {
     "pages": {
@@ -21128,6 +21128,26 @@
     {
       "t": "0 196 20 3 adr against cache compares fame half here how majors nemiga nicoodoz nine one past round went zywoo",
       "ts": 1796169447.0572908
+    },
+    {
+      "t": "0 3 after ancient astralis away but calmer ems everyone guess heads pick proved rounds says siuhy stage throwing wants wrong",
+      "ts": 1796169451.9555757
+    },
+    {
+      "t": "blames earnings falcons fallen has have hides income lynn m0nesy named nobody not owner raiza results sharply sticker stickers that told trusy vision whose",
+      "ts": 1796169455.303016
+    },
+    {
+      "t": "10 3 4 ancient back came claw led major make mibr nemiga out overtime own pick singapore stage swept timeout without won",
+      "ts": 1796169458.55313
+    },
+    {
+      "t": "esports gaming isles join lcs nbsp optic set sheep sources",
+      "ts": 1796169461.8967032
+    },
+    {
+      "t": "2027 cblol coach esports head join nbsp pain set sheep smiley sources",
+      "ts": 1796169465.2631445
     }
   ]
 }
