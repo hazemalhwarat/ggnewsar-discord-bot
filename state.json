@@ -1,10 +1,5 @@
 {
   "urls": [
-    "https://www.invenglobal.com/articles/28379/devsisters-returns-to-profitability-in-q3-with-72-billion-won-operating-profit",
-    "https://www.invenglobal.com/articles/28378/co-op-roguelite-fps-guns-dragons-begins-3rd-playtest",
-    "https://www.invenglobal.com/articles/28377/44th-golden-joystick-awards-to-announce-winners-at-3-am-kst-on-november-12",
-    "https://www.invenglobal.com/articles/28376/janatdae-26-roblox-main-event-begins-nov-12-with-3-day-multi-game-competition",
-    "https://www.invenglobal.com/articles/28375/daewon-cts-launches-hp-omen-g3-gaming-monitors-in-korea",
     "https://www.invenglobal.com/articles/28374/netmarbles-new-title-pearl-in-blue-to-attend-japans-comic-market",
     "https://www.invenglobal.com/articles/28373/hot-wheels-monster-trucks-animated-series-season-1-released",
     "https://www.invenglobal.com/articles/28372/atelier-karia-unveils-story-trailer-and-new-game-details",
@@ -7999,14 +7994,14 @@
     "https://www.talkesport.com/news/phasmophobia-december-8-update/",
     "https://www.talkesport.com/news/sony-rage-quit-patent/",
     "https://www.talkesport.com/news/valorant/valorant-13-11-patch-notes/",
-    "https://www.talkesport.com/news/cs2/pgl-singapore-major-2026-stage-3-pickem-predictions/"
+    "https://www.talkesport.com/news/cs2/pgl-singapore-major-2026-stage-3-pickem-predictions/",
+    "https://www.talkesport.com/news/december-2026-video-game-releases/",
+    "https://www.talkesport.com/mobile-gaming/bgmi/cegc-2026-grand-finals-online-lan-cancelled-report/",
+    "https://www.talkesport.com/business/colette-kress-fired-nvidia-cfo-rumour-fact-check/",
+    "https://www.talkesport.com/business/nvidia-chief-compliance-officer-security-intelligence-roles-congress/",
+    "https://www.talkesport.com/news/cs2/og-cs2-roster-released-pauses-operations/"
   ],
   "title_hashes": [
-    "f13a7c326b773eaf2f8522c8bb706046",
-    "6fed3d49e8cdd70a1080e034f2784bde",
-    "540f363f2cf3206e212557b5e3d711e7",
-    "0cc71e81025f610814ce1d39c99bdc51",
-    "2cc652b905ec6ec64261d7d6d22b1ffc",
     "61d7e67698ebf14da2ed2b815b851adb",
     "41311127517caf87cd67a853f392551a",
     "db3c4bdd608304b68ee39100872a01ba",
@@ -16001,7 +15996,12 @@
     "b81eb43426dd4c79dca60521033338ad",
     "ba561efeeec3c7f9524e8259a457a18b",
     "1b290f49cf147a46822533c9f16f18f7",
-    "80df52259b4582102b601fbaf0464118"
+    "80df52259b4582102b601fbaf0464118",
+    "869ef22b59f51badc6f4e7d4e1bbeb8f",
+    "1ef9bf349c8487ef056cbc273f16838a",
+    "ac7ced84ebb6fb5dc0353ff35c4f6b5f",
+    "ae98217b03d22b29388cf72abf398deb",
+    "7ce2b8803c90ff5afecc0f9e7ad8491f"
   ],
   "transfers": {
     "pages": {
@@ -21068,6 +21068,26 @@
     {
       "t": "2026 3 action all away best bracket coin cs2 day diamond ems final following guide high intense just major open pgl pick road singapore stage stages stakes swiss teams tomorrow two world",
       "ts": 1796169392.6269479
+    },
+    {
+      "t": "2 2026 6 8217 aaa amazing been best dates december domain easily ever every evil full game games gta has hits indie like list major masterpieces one queen release requiem resident slay spire video year",
+      "ts": 1796169397.49303
+    },
+    {
+      "t": "13 2026 9 bgmi called cegc change chennai confirmed dates december finals fully going grand has held lan moving not off online post reportedly skyesports will",
+      "ts": 1796169400.924266
+    },
+    {
+      "t": "back but chief claim claims colette filed filings financial fired has her its kress leadership newsroom nothing nvidia officer page post show still viral",
+      "ts": 1796169404.3074498
+    },
+    {
+      "t": "both chief committees compliance congress cre created creates faces global has house huang intelligence jensen national new nvidia officer post reporting roles security team this three week",
+      "ts": 1796169407.5823252
+    },
+    {
+      "t": "1 been came contracts counter cs2 december european have its members operations organization pauses pausing released report reportedly reports roster strike terminated that their told understood",
+      "ts": 1796169410.9229486
     }
   ]
 }
