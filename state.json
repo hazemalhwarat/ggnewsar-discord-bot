@@ -1,11 +1,5 @@
 {
   "urls": [
-    "https://www.invenglobal.com/articles/28320/t1-in-crisis-blg-reaches-match-point-with-game-3-victory",
-    "https://www.invenglobal.com/articles/28319/gojonpas-scatter-the-weak-swallows-blg-as-t1-equalizes-1-1",
-    "https://www.invenglobal.com/articles/28318/knights-orianna-extends-undefeated-streak-to-6-0-blg-takes-game-1-against-t1",
-    "https://www.dexerto.com/apex-legends/apex-legends-calls-anti-cheat-a-cat-and-mouse-game-after-security-incident-3303123/",
-    "https://www.dexerto.com/gaming/remembering-vince-zampella-a-video-game-titan-3297256/",
-    "https://www.dexerto.com/apex-legends/apex-legends-season-27-patch-notes-movement-updates-olympus-rework-legend-buffs-nerfs-3277061/",
     "https://www.dexerto.com/apex-legends/ea-responds-to-possibility-of-apex-legends-tv-show-or-movie-3233773/",
     "https://www.dexerto.com/apex-legends/apex-legends-season-26-patch-notes-new-wildcard-mode-legend-reworks-and-more-3231792/",
     "https://www.dexerto.com/apex-legends/apex-legends-dev-responds-to-request-to-buy-skins-without-coins-3192728/",
@@ -7999,15 +7993,15 @@
     "https://www.invenglobal.com/articles/29340/brokenblade-and-carzzy-join-movistar-koi-for-2027",
     "https://www.invenglobal.com/articles/29338/microsoft-nears-arkane-lyon-sale-as-marvels-blade-slips-to-2028-the-verge-reports",
     "https://www.invenglobal.com/articles/29337/kirby-and-the-world-beyond-launches-march-4th-2027-on-switch-2-with-pink-kirby-edition-joy-con-2",
-    "https://www.invenglobal.com/articles/29336/hellcard-ii-launches-on-pc-january-21st-2027-with-up-to-four-player-online-co-op"
+    "https://www.invenglobal.com/articles/29336/hellcard-ii-launches-on-pc-january-21st-2027-with-up-to-four-player-online-co-op",
+    "https://www.invenglobal.com/articles/29335/lufia-i-ii-the-sinistrals-saga-launches-april-22-on-pc-ps5-and-switch",
+    "https://www.invenglobal.com/articles/29334/video-game-history-foundation-launches-winter-fundraiser-with-nes-lottery-and-n64-robotech-reveals",
+    "https://www.invenglobal.com/articles/29333/projectmoon-ceo-ji-hoon-kim-i-apologize-to-fans-who-were-hurt",
+    "https://www.invenglobal.com/articles/29332/dune-awakenings-free-blood-and-ice-expansion-opens-the-frozen-polar-sink-map",
+    "https://www.invenglobal.com/articles/29331/wei%C3%9F-schwarz-online-opens-limited-time-steam-demo-and-reveals-first-bang-dream-dlc-packs",
+    "https://www.invenglobal.com/articles/29330/attack-on-titan-3-gets-free-demo-on-all-platforms-ahead-of-december-10th-launch"
   ],
   "title_hashes": [
-    "8db7b6bf275d034f9f5d12c8a65adb72",
-    "95d91403f7f048d4c0464e56c8620cb8",
-    "66c695901c80c1cdec5e5a9fdd20160c",
-    "e1c9129f16d2236c041b98eb7d2aa88a",
-    "caa4463e253a53646e964fb3bd249441",
-    "49deac9766ca1d83720fc2754ef4da58",
     "0d3cb40abead83e5ffaef5d9dc6fd46f",
     "50a3191a40756e14290334338274ec2f",
     "62b33aa2177072c298722bc8740d3e3a",
@@ -16001,7 +15995,13 @@
     "013eaebf3799503d2bdb10d6c95f7824",
     "d243035b4a556270a574ad90cc5af53d",
     "2766fbd4ae658d020d38ad7c4b621525",
-    "2a40d2cec7a6d2e1f27795538d34ba9a"
+    "2a40d2cec7a6d2e1f27795538d34ba9a",
+    "982802aae6d4b04b85ddf93259641100",
+    "6a6898f9ef584d0d691e8c2b7c77e5ec",
+    "3f6fb80d951d7937425517c87416519d",
+    "dd33984850da1f441f046b5f28f8dac7",
+    "f3447b3a7673ed501a602091b12ba7ad",
+    "26ec400c131c43e58e17027a8ba3cdad"
   ],
   "transfers": {
     "pages": {
@@ -20728,6 +20728,26 @@
     {
       "t": "2027 21st according announced deckbuilder four games have hellcard january launch launches made online paper player release roguelike set skystone steam that thing trunk via will world",
       "ts": 1796169074.3619883
+    },
+    {
+      "t": "2027 22 22nd amp april clear collection date entertainment games have launches lufia nintendo ps5 release river role saga set sinistrals snes super switch system taito two",
+      "ts": 1796169079.3782258
+    },
+    {
+      "t": "3 501 accessible annual dedicated foundation fundraiser game has history its kicked launches lottery making month n64 nes new nonprofit off preserving reveals robotech vghf vid video winter",
+      "ts": 1796169082.7603512
+    },
+    {
+      "t": "1 11 128226 14 2026 apologize apologizing apology broadcast ceo date december event fans held hoon hurt kim led live projectmoon speaker who",
+      "ts": 1796169086.114118
+    },
+    {
+      "t": "awakening blood dune expansion free frozen funcom game has ice its map massively mmo multiplayer new online open opens playstation polar released sink survival world xbox",
+      "ts": 1796169089.420583
+    },
+    {
+      "t": "10th 2 3 5 action ahead all america attack december demo developer force free game gets has koei launch nintendo omega platforms playstation ps5 released series switch tecmo titan xbox",
+      "ts": 1796169094.5060196
     }
   ]
 }
