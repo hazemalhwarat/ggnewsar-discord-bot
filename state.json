@@ -1,10 +1,5 @@
 {
   "urls": [
-    "https://www.dexerto.com/apex-legends/apex-legends-season-25-early-patch-notes-with-a-new-legend-and-arenas-return-3188039/",
-    "https://www.dexerto.com/apex-legends/apex-legends-developer-respawn-suddenly-cancels-2-games-lays-off-staff-3187253/",
-    "https://www.dexerto.com/apex-legends/ubisoft-is-working-on-battle-royale-heavily-inspired-by-apex-legends-report-3181395/",
-    "https://www.dexerto.com/gaming/new-titanfall-3-leak-claims-its-almost-complete-with-campaign-battle-pass-and-more-3178000/",
-    "https://www.dexerto.com/apex-legends/apex-legends-players-crown-season-24-1-update-as-one-of-the-best-of-all-time-3169709/",
     "https://www.dexerto.com/apex-legends/apex-legends-is-bringing-back-its-most-iconic-animation-after-removing-it-years-ago-3166495/",
     "https://www.dexerto.com/apex-legends/apex-legends-24-1-patch-notes-with-big-changes-to-legends-weapons-and-ranked-3165352/",
     "https://www.dexerto.com/gaming/respawns-secret-new-fps-game-has-been-canceled-before-even-being-announced-3157799/",
@@ -7999,14 +7994,14 @@
     "https://www.invenglobal.com/articles/29328/hela-of-mice-magic-is-out-now-on-pc-ps5-xbox-series-xs-and-switch-2-with-day-one-game-pass",
     "https://www.invenglobal.com/articles/29327/is-a-heroes-of-the-storm-revival-coming-blizzard-forms-dedicated-team-for-legacy-games",
     "https://www.invenglobal.com/articles/29326/pc-gamers-unable-to-play-gta-6-flock-to-red-dead-redemption-2",
-    "https://www.invenglobal.com/articles/29325/tt-vanguard-head-to-lol-park-side-by-side"
+    "https://www.invenglobal.com/articles/29325/tt-vanguard-head-to-lol-park-side-by-side",
+    "https://www.invenglobal.com/articles/29323/aion-2-chapter-1-2-new-returning-player-guide-%E2%91%A3-wings",
+    "https://www.invenglobal.com/articles/29324/aion-2-chapter-1-2-new-returning-player-guide-%E2%91%A2-amulet-belt",
+    "https://www.invenglobal.com/articles/29322/360-degree-laptop-meets-ai-lenovo-yoga-7i-aura-edition",
+    "https://www.invenglobal.com/articles/29321/reborn-through-awakening-how-should-you-use-pai",
+    "https://www.invenglobal.com/articles/29319/aion-2-chapter-1-2-new-returning-player-guide-%E2%91%A1-lord-stats-pantheon"
   ],
   "title_hashes": [
-    "33afd20f4241c1fdc8da1b47077ca019",
-    "4de1573ac25acb0d2a36f8d9d788e4b9",
-    "2049d139a2a9bd85a043975d4d4ad826",
-    "edf361e58d3ee66a6450d21f36681e79",
-    "f76a72ca2cd71fd9ff889a02f18d91af",
     "e06556281def56f886f17f338fc5976e",
     "31b26f388273d5893a4fae19d8386c31",
     "bda413d6fe83a888b9b740fe1c553085",
@@ -16001,7 +15996,12 @@
     "9630db00939dacb3c1c566cadd252908",
     "01d39bad611ada1e9dbcbfcf65a87349",
     "72e053f29a0accaf9749b3d34ee70baa",
-    "7eccec434caa058611d07fb6d3ae7702"
+    "7eccec434caa058611d07fb6d3ae7702",
+    "4f3445c1d93b6abae0570b245d75de04",
+    "f08e1ab6ce1d434916490480c99f6716",
+    "e7b24b112a44fdd9ee93bdf998c6ca0e",
+    "76afc9bc049962edbcabc8c728319339",
+    "da2ed2f3f9081eea3cbddb7d1d69c725"
   ],
   "transfers": {
     "pages": {
@@ -20768,6 +20768,26 @@
     {
       "t": "1 5 advance chzzk cup december early gaming head held initial lead lol online park play side stage successfully survived talk took trash vanguard winning",
       "ts": 1796169115.6990883
+    },
+    {
+      "t": "1 2 add aion attack boss both chapter collection effect effects enhancement equipped examine guide heavy hit need new not player power provides returning setting uncommon when whose wing wings you ④",
+      "ts": 1796169120.81859
+    },
+    {
+      "t": "1 2 aion amulet amulets belt belts chapter core damage equipment guide new player provide returning survival that ③",
+      "ts": 1796169124.1915624
+    },
+    {
+      "t": "360 7i aura choosing day degree device edition every how just laptop lenovo matters meant meets much performance same screen sit siz spot ultimately use what when where will yoga you",
+      "ts": 1796169127.568192
+    },
+    {
+      "t": "26 adjustments adjustmentsdoes awakening balance how implemented knight november old pai possess power reborn seven she should skill through thursday update updated use worthy you",
+      "ts": 1796169130.9201102
+    },
+    {
+      "t": "1 2 aion attributes chapter character crucial essential guide lord new pantheon player progression providing returning stats ②",
+      "ts": 1796169134.343563
     }
   ]
 }
