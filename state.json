@@ -1,10 +1,5 @@
 {
   "urls": [
-    "https://insider-gaming.com/when-is-spotify-wrapped-coming-out/",
-    "https://insider-gaming.com/zelda-ocarina-of-time-remake-best-seller-nintendo-eshop/",
-    "https://www.dexerto.com/apex-legends/apex-legends-players-want-horrible-ash-nerf-reverted-immediately-3144882/",
-    "https://www.dexerto.com/apex-legends/apex-legends-pro-claims-algs-is-shutting-down-in-2026-as-pro-scene-dries-up-3141279/",
-    "https://www.dexerto.com/apex-legends/underrated-apex-legends-character-is-s-tier-after-small-season-24-buffs-3133145/",
     "https://www.dexerto.com/apex-legends/apex-legends-finally-ends-downward-spiral-as-season-24-revives-player-count-3131134/",
     "https://www.dexerto.com/apex-legends/apex-legends-players-irate-over-new-legend-spotlight-passes-for-one-big-reason-3062529/",
     "https://www.dexerto.com/apex-legends/og-apex-legend-is-garbage-as-fans-demand-massive-buffs-3061123/",
@@ -7999,14 +7994,14 @@
     "https://www.dexerto.com/apex-legends/apex-legends-season-28-patch-notes-3313418/",
     "https://www.dexerto.com/apex-legends/hatsune-miku-makes-surprise-appearance-at-apex-legends-global-series-finals-3306259/",
     "https://gameriv.com/riot-disqualifies-bonk-for-cheating-in-vct-emea-2027-qualifier/",
-    "https://www.hotspawn.com/dota2/news/dota-2-dreamleague-season-30-underdog-teams-who-are-rise-froglings-and-cyberhero"
+    "https://www.hotspawn.com/dota2/news/dota-2-dreamleague-season-30-underdog-teams-who-are-rise-froglings-and-cyberhero",
+    "https://www.hotspawn.com/tft/news/tft-set-19-unlocks-guide",
+    "https://www.hotspawn.com/dota2/news/is-the-big-three-reign-over-dreamleague-season-30-power-rankings",
+    "https://www.hotspawn.com/valorant/news/xlg-zmjjkk-d4v41-zeus-vct-china",
+    "https://www.hotspawn.com/counter-strike/news/pgl-major-singapore-2026-stage-2-results-day-4",
+    "https://www.hotspawn.com/valorant/news/valorant-patch-notes-13-11"
   ],
   "title_hashes": [
-    "26ffb0a4d5716a0b5b9d7a60646ca635",
-    "b0858190f87d43f7b0ec3da3e30bfa7d",
-    "f191cb5f48b57bcd2be39c412a807039",
-    "77986e4a7b16523afc4e9202bbec3b60",
-    "b77779a05bccc5a1dcd614443ba25c73",
     "69a318644668f69aa25f966803b43bb2",
     "1f74d987abfa477c97682b60b0a1682a",
     "757f73dc43bfd5849d5add6241946014",
@@ -16001,7 +15996,12 @@
     "20f5e175d8e92f4d794df6eda6685aca",
     "23ca68dc49482c9b17f8e3b323006c12",
     "7636b031819de0083b5ee224f0f74fa8",
-    "a4b8f05ce319f643f0a008b75c51f44c"
+    "a4b8f05ce319f643f0a008b75c51f44c",
+    "1904849a4e92ea1cca313e98c91bafca",
+    "97ab859c33046d8c7eedb740c615558d",
+    "7ca24548fd8bec3a91592e2af0172ac6",
+    "2f0b840ef68ec7a735d9debe631d45d6",
+    "ecf923c5cd6a31bccb6145bd406c1bdb"
   ],
   "transfers": {
     "pages": {
@@ -20908,6 +20908,26 @@
     {
       "t": "2 24 30 around chance cyberhero dota dreamleague feature final froglings good heard many never participation rise season some teams there tournament underdog who will world year you",
       "ts": 1796169245.8840244
+    },
+    {
+      "t": "16 19 8217 back best champions finally first game get guide head here how into introduced mechanics new officially one out set start tft tips unlocks what work you",
+      "ts": 1796169250.6079383
+    },
+    {
+      "t": "13 16 2 2026 30 big december dota dreamleague feature has heading into last made most notable other over power rankings reign run season space teams that three tournament tournaments unlike will",
+      "ts": 1796169253.8558705
+    },
+    {
+      "t": "2024 2027 8220 8221 after announced champions china confirm d4v41 edward five gaming have joins khalish lai leaves led mvp roster rumored seasons signing their vct who yongkang zeus zheng zmjjkk",
+      "ts": 1796169257.1433902
+    },
+    {
+      "t": "100 16 2 2026 32 4 8217 bullet complete continue day eight even fray haven join just major miracle pgl qualified remaining results run shot singapore stage teams these thieves tomo while who yet",
+      "ts": 1796169260.4609313
+    },
+    {
+      "t": "11 13 2027 above again all announced ascendant boot buffed december early enabled expanded have last notes patch players required requirement requirements secure tpm valorant warden will year",
+      "ts": 1796169263.9332092
     }
   ]
 }
