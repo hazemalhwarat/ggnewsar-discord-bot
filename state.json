@@ -1,11 +1,5 @@
 {
   "urls": [
-    "https://www.dexerto.com/valorant/valorant-pro-player-sym-dies-aged-21-after-car-accident-3361442/",
-    "https://www.dexerto.com/twitch/xqc-claims-overwatch-league-was-viewbotted-to-hide-the-real-viewership-3359642/",
-    "https://www.dexerto.com/counter-strike-2/m0nesy-on-fixing-falcons-mistakes-switching-to-new-mouse-and-grinding-faceit-3355849/",
-    "https://www.dexerto.com/street-fighter/evo-japan-sets-record-with-biggest-street-fighter-tournament-ever-3357987/",
-    "https://www.dexerto.com/tekken/tekken-couple-goes-viral-after-facing-each-other-in-top-8-3357364/",
-    "https://www.dexerto.com/counter-strike-2/counter-strike-legend-pashabiceps-sells-his-iconic-knife-for-21k-and-donates-it-all-to-charity-3356953/",
     "https://www.dexerto.com/gaming/dragon-ball-fighterz-pros-pull-off-insane-mirror-match-intro-during-tournament-3354140/",
     "https://www.dexerto.com/entertainment/esports-host-covers-herself-in-black-paint-after-criticism-over-revealing-outfit-3352677/",
     "https://www.dexerto.com/twitch/ludwig-reveals-surprising-reason-hes-facing-tyler1-in-street-fighter-6-evo-exhibition-3351879/",
@@ -7999,15 +7993,15 @@
     "https://www.invenglobal.com/articles/29303/mega-squad-survivors-sets-february-3rd-2027-release-date-and-joins-steam-bullet-heaven-festival-40",
     "https://www.invenglobal.com/articles/29302/playwith-korea-unveils-rohan-one-title-and-bi",
     "https://www.invenglobal.com/articles/29301/ntmr-wins-the-finals-tgm26-for-second-consecutive-year",
-    "https://www.invenglobal.com/articles/29300/browndust-2-unveils-winter-event-pack-ahead-of-dec-3-update"
+    "https://www.invenglobal.com/articles/29300/browndust-2-unveils-winter-event-pack-ahead-of-dec-3-update",
+    "https://www.invenglobal.com/articles/29299/tencent-launches-3d-asset-generation-model-hy3d-36",
+    "https://www.invenglobal.com/articles/29298/blue-archive-launches-fourth-collaboration-with-moms-touch",
+    "https://www.invenglobal.com/articles/29297/soulframe-teases-december-winter-festival-update",
+    "https://www.invenglobal.com/articles/29296/netmarble-and-kakao-group-partner-on-stablecoin-payments",
+    "https://www.invenglobal.com/articles/29295/steelseries-runs-promotion-to-invite-fans-to-t1-fan-meeting",
+    "https://www.invenglobal.com/articles/29294/leviat%C3%A1n-signs-champions-shanghai-mvp-erde-and-lukxo-for-2027"
   ],
   "title_hashes": [
-    "6025024931ea5b528b1c6cb27abe46b1",
-    "2b3f0273c057b3985292499d85b2aab9",
-    "a5fae350680f639c0650a48a042f9c7e",
-    "58b6df88f3358517e0147c1c521af3fa",
-    "c333d17ec0b4842f1113258cd02f90bb",
-    "20767d3e90af1e9fe0890ba4adf799fa",
     "4440e300c9e49cd9d456bdbe2fe4d2a2",
     "3c7235ac077876c2b3e90f92a32976a5",
     "079edbd8d191e30933bacafc1bd60ee4",
@@ -16001,7 +15995,13 @@
     "8ee51b49cd0c733b5256431c87e0d4cf",
     "2b58a625bd27676ab2dc883afc208cca",
     "874c6804afcf95143da67f2e6f9e399a",
-    "3f8726683648c9cc257729ebf3606bdf"
+    "3f8726683648c9cc257729ebf3606bdf",
+    "3f2784135f5c30c2d38efd850e3bbf42",
+    "26b1e444d962c652d4c90e7e8996ccc2",
+    "79fbb632555cd3120dce4c173d1c3edf",
+    "e63ff4707b0879bfac3570e8be0e1cf1",
+    "a7ae4080d027784aaba1178fae92f811",
+    "4269527144b101714bff7688d0089735"
   ],
   "transfers": {
     "pages": {
@@ -21020,6 +21020,26 @@
     {
       "t": "2 3 ahead announced browndust christmas dec december developed event events gamfs introducing its mark mobile neowiz operation pack rpg seasonal serviced that two unveils update winter",
       "ts": 1796102031.1637044
+    },
+    {
+      "t": "1 2026 3 3d 6 asset december generation hy3d launches model professional released tencent",
+      "ts": 1796102036.1011603
+    },
+    {
+      "t": "1 27 archive between blue christmas collaboration december features fourth game launches mom new nexon running sets subculture this three touch",
+      "ts": 1796102039.404742
+    },
+    {
+      "t": "based building ecosystem game group kakao krw netmarble partner payment payments stablecoin",
+      "ts": 1796102042.8297572
+    },
+    {
+      "t": "22nd announced attending fan fans four invite lol meeting offline online place players promotion promotions running runs steelseries t1 take team that will",
+      "ts": 1796102046.1320937
+    },
+    {
+      "t": "2027 announced champion champions erde has its joining leviatán loud lukxo mvp roster shanghai signs valorant world",
+      "ts": 1796102049.4120293
     }
   ]
 }
