@@ -1,10 +1,5 @@
 {
   "urls": [
-    "https://pley.gg/cs2/how-xertion-took-mouz-from-11th-to-the-top-of-the-vrs/",
-    "https://pley.gg/cs2/mouz-beat-mongolz-3-0-to-win-iem-beijing-without-losing-a-map/",
-    "https://pley.gg/valorant/cloud9-finish-their-rebuild-with-alym-derrek-and-nightz/",
-    "https://pley.gg/valorant/tkzin-set-to-stay-at-loud-after-farewell-post-sheep-esports-reports/",
-    "https://pley.gg/cs2/9z-bench-meyern-and-bring-in-history-for-the-singapore-major/",
     "https://pley.gg/cs2/faceit-let-players-vote-on-scrapping-the-knife-round/",
     "https://news.google.com/rss/articles/CBMipwFBVV95cUxNUjhfdmdvV0NBcUl3T2RrQ0NKYk9SY1AyZGNkdVVob1c0NFF3c191Y0dOZmgyRkltemtXNXREcy14YTc0YWdSdTlJbFhjSmJGRERsWjZnelVaRi1QVVFCc3RZVjJfTzdDYlpQaXkzd3VSZjRnSHFaVzB1OUlud0ZXc0tVcXN1STlrSDhDRF9ybklxZFVGdWJFV04zMzhHT2hqRUVWNy1LYw?oc=5",
     "https://news.google.com/rss/articles/CBMitAFBVV95cUxQVTVTVmNURk9fQ096TGZVUFJhLUdScmYzVllQN2lTdzB5XzNtTFptM0YwU01zRllRM2JOaXFiY3ppcDV5a1VINks1MjVtQXh0andZZWlRQzhPS2doQy15M1YxY0pMd2U2TlJFY3pxZUxreThxX0hGQVZLYW5lLXh0azBHNDNDa3UyNzRKN1lnTTBFSVNGREVuUW1McjFqd01jSEdsRVkzd05GNHgxd3p4MWwwRkc?oc=5",
@@ -7999,14 +7994,14 @@
     "https://theloadout.com/nickeh30-gets-gta-6-worst-ending-after-12-days-played",
     "https://esportsadvocate.net/2026/11/yangpu-district-game-esports-subsidy-policy/",
     "https://esportsadvocate.net/2026/11/cellorb-varrel-regional-banks-funding/",
-    "https://www.hotspawn.com/valorant/news/vct-emea-kickoff-qualifier-playoffs"
+    "https://www.hotspawn.com/valorant/news/vct-emea-kickoff-qualifier-playoffs",
+    "https://www.hotspawn.com/world-of-warcraft/news/how-to-change-layers-in-wow-forever",
+    "https://www.hotspawn.com/fortnite/news/fortnite-infinite-leaks",
+    "https://www.hotspawn.com/valorant/news/g2-gozen-stay-in-game-changers",
+    "https://www.hotspawn.com/counter-strike/news/pgl-major-singapore-2026-stage-2-results-day-3",
+    "https://www.hotspawn.com/league-of-legends/news/cblol-2027-roster-tracker-rating"
   ],
   "title_hashes": [
-    "6a9f512234b65e42d69e99f14a991195",
-    "45caedb17b772fe9d035b5bafdd84210",
-    "9e6f1e874fe16b42dc463a381f128139",
-    "3f1d259548bf1137bdcaedad1b33b0d7",
-    "d34e328197b6edcc11f6eb27a5fd0315",
     "c126dc7e1ebe8497ca99fda6f2acc0ef",
     "039883675b0db4cd3960e9460c705ab3",
     "b8b9434c7ae6188f696c4a78ef725618",
@@ -16001,7 +15996,12 @@
     "dfc964b5a56817d5299df0de85db5eaf",
     "97029dbdb565b036ba46e707ceb02795",
     "a0e653b49ba86111d5aa1901025563bb",
-    "2c01e708d92d68796ad9e72bc2c57310"
+    "2c01e708d92d68796ad9e72bc2c57310",
+    "5f62dec953dfb544d5a8e8d05ea8b491",
+    "22662d460e5441f4e849e99e6feada11",
+    "045cd858818707182ebfee9cdadd9d5c",
+    "cfb3101c883848dade12ddf7ddf08b55",
+    "f86c47fd90f57de41fffe55e5650f878"
   ],
   "transfers": {
     "pages": {
@@ -21180,6 +21180,26 @@
     {
       "t": "each eight elimination emea end europe european fighting final first groups head kickoff nearing open qualifiers qualify region side single spots teams two vct which will",
       "ts": 1796102178.5387573
+    },
+    {
+      "t": "8217 across asked change ever forever how layers map mob not npc only place quest running then there this waiting wow you yourself",
+      "ts": 1796102183.3119876
+    },
+    {
+      "t": "7 8 about according after been chapter epic event everything far fortnite game has infinite know leaks live moving one out put teasers this weekend what will",
+      "ts": 1796102186.5879383
+    },
+    {
+      "t": "after announced cancel changers continuation continue continues disband esports g2 game gozen its lineup not organisation out project pull recent reports scene side that valorant will",
+      "ts": 1796102189.867607
+    },
+    {
+      "t": "2 2026 3 5 8 8217 astralis back day done dusted isn locked major matches now pgl progre quickly results rolling saw singapore stage teams those three today",
+      "ts": 1796102193.2552972
+    },
+    {
+      "t": "2026 2027 8217 big cblol changed changes coming end expect faces home know league look many names new now offseason roster rosters season their there this time tracker what year",
+      "ts": 1796102196.5658429
     }
   ]
 }
