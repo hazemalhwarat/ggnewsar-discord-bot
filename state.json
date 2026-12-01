@@ -1,10 +1,5 @@
 {
   "urls": [
-    "https://www.dbltap.com/guides/outer-worlds-2-companions?utm_source=RSS",
-    "https://www.dbltap.com/guides/outer-worlds-2-free-market-lever-puzzle?utm_source=RSS",
-    "https://www.dbltap.com/guides/outer-worlds-2-flaws?utm_source=RSS",
-    "https://www.dbltap.com/guides/hsr-memory-of-chaos-category-mistake-review-best-teams?utm_source=RSS",
-    "https://www.dbltap.com/news/pokemon-tcg-pocket-fix-deluxe-pack-ex-summer-2026?utm_source=RSS",
     "https://www.esports.net/news/gaming/blg-end-t1s-three-year-worlds-reign-3-1-and-set-up-a-gen-g-final-in-brooklyn/",
     "https://insider-gaming.com/gta-6-selfridges-insane-merch-lineup/",
     "https://estnn.com/bilibili-gaming-beat-t1-worlds-2026-final-gen-g/",
@@ -7999,14 +7994,14 @@
     "https://www.hltv.org/news/46131/b1ad3-nowadays-mentality-and-mindset-is-one-of-the-most-crucial-aspects-in-the-game-because-all-teams-are-equal-in-a-lot-of-stuff",
     "https://www.hltv.org/news/46119/visualized-every-team-at-pgl-major-singapore-stage-3",
     "https://www.hltv.org/news/46133/koi-sign-iberian-soul",
-    "https://www.hltv.org/news/46127/cct-announce-expanded-circuit-for-2027"
+    "https://www.hltv.org/news/46127/cct-announce-expanded-circuit-for-2027",
+    "https://www.hltv.org/news/46126/poiii-on-facing-top-teams-we-did-damage-in-the-beginning-with-one-week-of-practice-so-hopefully-we-can-do-even-more-this-time",
+    "https://www.hltv.org/news/46121/nqz-we-truly-hope-that-we-can-stick-together-because-we-have-such-a-special-group-here",
+    "https://www.hltv.org/news/46132/singapore-stage-3-fantasy-to-deliver-50-more-season-points",
+    "https://www.hltv.org/news/46110/13-singapore-major-teams-write-letter-to-valve-over-major-revenue-system-we-believe-the-current-model-is-not-sustainable",
+    "https://insider-gaming.com/gta-6-radio-ads-timed-content/"
   ],
   "title_hashes": [
-    "c2ee4b2688679b2518cc3abe971686d8",
-    "02c94a88531d4daaa05ef883d99e1067",
-    "e5c17cdbc835176b4740a9ca617984ed",
-    "e8698ad3456566b14f0784336fa40702",
-    "03dcf0ebf98b331668322b253dc0463f",
     "510d1086607c3201adde65db262cd715",
     "20f5e175d8e92f4d794df6eda6685aca",
     "23ca68dc49482c9b17f8e3b323006c12",
@@ -16001,7 +15996,12 @@
     "59d5a119e93deb386a0c5952a9163537",
     "fe4fd6061baaf0d44c3bb7d3115590c4",
     "c3aa150733eef1317e24c7a803fda8db",
-    "584897e92627657fbada02ae46e278ed"
+    "584897e92627657fbada02ae46e278ed",
+    "df70e4b5dfe5e98a89582e46a8dee79e",
+    "9fd575a00d800ecb9d6a2a4569bdc389",
+    "12a10b8bb12b99ae0ea9a40b3ac6561b",
+    "a0dec90136a2a450e64735aa9e9debca",
+    "eb1227e7721a3956c58d21d1cec4a45e"
   ],
   "transfers": {
     "pages": {
@@ -20848,6 +20848,26 @@
     {
       "t": "2027 74 across america announce cct circuit europe events expanded hold organizer south will",
       "ts": 1796169190.8436694
+    },
+    {
+      "t": "100 against beginning can damage did dogs even facing forward hopefully looking mettle more one poiii practice teams testing their thieves this time top week",
+      "ts": 1796169195.583062
+    },
+    {
+      "t": "around because but can continue future group growing have here hope hopes insani mibr nqz plague rumors special stick such team that together truly",
+      "ts": 1796169198.9464793
+    },
+    {
+      "t": "3 50 advantage big boost deliver fantasy get more points season singapore stage take teams your",
+      "ts": 1796169202.305715
+    },
+    {
+      "t": "13 believe could current dismantle done group itself letter major model not nothing one organization over revenue scene singapore sustainable system teams that time valve warned write",
+      "ts": 1796169205.679029
+    },
+    {
+      "t": "6 ads appearing around began can content expect forward game gta holiday instances life like may more moving point post radio real rockstar thanksgiving this timed",
+      "ts": 1796169209.0483837
     }
   ]
 }
