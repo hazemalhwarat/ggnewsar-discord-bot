@@ -1,11 +1,5 @@
 {
   "urls": [
-    "https://www.dbltap.com/guides/outer-worlds-2-mysterious-cave?utm_source=RSS",
-    "https://www.dbltap.com/news/two-point-museum-zooseum-dlc-announced?utm_source=RSS",
-    "https://www.dbltap.com/news/hsr-3-7-update-one-click-ability-level-up-easier-light-cone-leveling?utm_source=RSS",
-    "https://www.dbltap.com/news/hsr-players-flock-to-apologize-to-black-swan-after-latest-myriad-celestia-trailer?utm_source=RSS",
-    "https://www.dbltap.com/news/civilization-7-tides-of-power-release-date-free-to-claim?utm_source=RSS",
-    "https://www.dbltap.com/news/battlefield-redsec-release-time-bf6-battle-royale?utm_source=RSS",
     "https://www.dbltap.com/guides/outer-worlds-2-companions?utm_source=RSS",
     "https://www.dbltap.com/guides/outer-worlds-2-free-market-lever-puzzle?utm_source=RSS",
     "https://www.dbltap.com/guides/outer-worlds-2-flaws?utm_source=RSS",
@@ -7999,15 +7993,15 @@
     "https://gameriv.com/gta-6-clock-out-secret-lucia-mission/",
     "https://gameriv.com/gta-6-chapter-3-all-missables/",
     "https://esports-news.co.uk/2026/12/01/100-thieves-down-flyquest-in-three-maps-to-set-up-falcons-clash-at-pgl-major/",
-    "https://www.esports.net/news/gaming/team-liquid-beats-yandex-3-2-to-win-blast-slam-ix-after-last-chance-escape/"
+    "https://www.esports.net/news/gaming/team-liquid-beats-yandex-3-2-to-win-blast-slam-ix-after-last-chance-escape/",
+    "https://blog.grid.gg/three-major-events-in-chengdu-one-unified-data-powerhouse-behind-721bd9e431af?source=rss----1134b813b9b---4",
+    "https://www.hltv.org/news/46125/azr-the-talent-is-obviously-there-and-the-mentality-can-be-there-sometimes",
+    "https://www.hltv.org/news/46131/b1ad3-nowadays-mentality-and-mindset-is-one-of-the-most-crucial-aspects-in-the-game-because-all-teams-are-equal-in-a-lot-of-stuff",
+    "https://www.hltv.org/news/46119/visualized-every-team-at-pgl-major-singapore-stage-3",
+    "https://www.hltv.org/news/46133/koi-sign-iberian-soul",
+    "https://www.hltv.org/news/46127/cct-announce-expanded-circuit-for-2027"
   ],
   "title_hashes": [
-    "64843987ac0fe0fad2e94632e4c7236c",
-    "05c71f7831ace631c0da7e58e295756e",
-    "8ab9ff28731d9010f0504e0518142d85",
-    "d9bbd5b77503df292bc6edd44e9b0a04",
-    "7851c109f9c79643dcf309d2ac444c97",
-    "55a4269234e92e5ad84a3a4ca2a20a74",
     "c2ee4b2688679b2518cc3abe971686d8",
     "02c94a88531d4daaa05ef883d99e1067",
     "e5c17cdbc835176b4740a9ca617984ed",
@@ -16001,7 +15995,13 @@
     "ecfb689e1a8785fa2fab09be3247f988",
     "51c00cd7d4ae246ee8d92b025508ae70",
     "8515c492a7ef40c8ba149ca6b517ccc7",
-    "67f9e1a82148a5bf21b55d5325ca1b72"
+    "67f9e1a82148a5bf21b55d5325ca1b72",
+    "d9bbd5b77503df292bc6edd44e9b0a04",
+    "f0bfbe70bc4b5420c863e040fa7d222d",
+    "59d5a119e93deb386a0c5952a9163537",
+    "fe4fd6061baaf0d44c3bb7d3115590c4",
+    "c3aa150733eef1317e24c7a803fda8db",
+    "584897e92627657fbada02ae46e278ed"
   ],
   "transfers": {
     "pages": {
@@ -20828,6 +20828,26 @@
     {
       "t": "2 3 after beat beats blast came chance days ends escape had last liquid result run slam stage team through twice two vii viii which win won yandex",
       "ts": 1796169172.5314147
+    },
+    {
+      "t": "3 azr but can face fell flyquest good just mentality obviously short showed singapore sometimes stage talent there",
+      "ts": 1796169177.3273225
+    },
+    {
+      "t": "all aspects b1ad3 because biggest crucial enemy enter equal favorite feels game games lot mentality mindset most navi nowadays one particularly stuff teams their they when",
+      "ts": 1796169180.6959856
+    },
+    {
+      "t": "3 all arrive best every facts fun got major pgl singapore stage team teams them visualized world",
+      "ts": 1796169184.0449731
+    },
+    {
+      "t": "counter esports has iberian koi organization returned sign significant soul",
+      "ts": 1796169187.4352236
+    },
+    {
+      "t": "2027 74 across america announce cct circuit europe events expanded hold organizer south will",
+      "ts": 1796169190.8436694
     }
   ]
 }
