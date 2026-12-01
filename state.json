@@ -1,11 +1,5 @@
 {
   "urls": [
-    "https://www.esports.net/news/gaming/blg-end-t1s-three-year-worlds-reign-3-1-and-set-up-a-gen-g-final-in-brooklyn/",
-    "https://insider-gaming.com/gta-6-selfridges-insane-merch-lineup/",
-    "https://estnn.com/bilibili-gaming-beat-t1-worlds-2026-final-gen-g/",
-    "https://estnn.com/overwatch-2-6v6-returns-in-season-14/",
-    "https://estnn.com/overwatch-2-maps-guide-the-best-heroes-for-every-map/",
-    "https://estnn.com/overwatch-2-world-of-warcraft-skins-revealed/",
     "https://estnn.com/overwatch-2-midseason-patch-armor-nerfs-balance-changes-competitive-drives/",
     "https://estnn.com/overwatch-2-best-crosshair-settings-for-every-hero/",
     "https://estnn.com/owcs-2024-world-finals-tickets-details/",
@@ -7999,15 +7993,15 @@
     "https://www.hltv.org/news/46121/nqz-we-truly-hope-that-we-can-stick-together-because-we-have-such-a-special-group-here",
     "https://www.hltv.org/news/46132/singapore-stage-3-fantasy-to-deliver-50-more-season-points",
     "https://www.hltv.org/news/46110/13-singapore-major-teams-write-letter-to-valve-over-major-revenue-system-we-believe-the-current-model-is-not-sustainable",
-    "https://insider-gaming.com/gta-6-radio-ads-timed-content/"
+    "https://insider-gaming.com/gta-6-radio-ads-timed-content/",
+    "https://insider-gaming.com/should-you-trust-halifax-in-gta-6/",
+    "https://insider-gaming.com/gta-6-nonlethal-run-confirmed/",
+    "https://insider-gaming.com/does-jason-die-in-gta-6/",
+    "https://insider-gaming.com/does-lucia-die-in-gta-6/",
+    "https://insider-gaming.com/leviatan-sign-valorant-world-champions-lukxo-erde/",
+    "https://insider-gaming.com/ohana-holidays-update-coming-to-disney-dreamlight-valley/"
   ],
   "title_hashes": [
-    "510d1086607c3201adde65db262cd715",
-    "20f5e175d8e92f4d794df6eda6685aca",
-    "23ca68dc49482c9b17f8e3b323006c12",
-    "248e17e74de8ec3baebce51002957a8d",
-    "b58c153d468102ea5edb46c3c18892f5",
-    "6ce51c33ce9f54f142886e4ec7d8027f",
     "c584fe7150b7103181a632c12fedf2d3",
     "5afab753e8874d53a91dcf8debcbf17c",
     "88b8be41fb483df644cbd9add1ab27b7",
@@ -16001,7 +15995,13 @@
     "9fd575a00d800ecb9d6a2a4569bdc389",
     "12a10b8bb12b99ae0ea9a40b3ac6561b",
     "a0dec90136a2a450e64735aa9e9debca",
-    "eb1227e7721a3956c58d21d1cec4a45e"
+    "eb1227e7721a3956c58d21d1cec4a45e",
+    "ef552fb8399b8cb8b689f6e17656aaab",
+    "20295377afb2f329c3091361b5e82f4c",
+    "ae7e5c73a3148e7662d0f65e1a62408c",
+    "b8132b55d480475e65c3ef2dd517656e",
+    "6457fc3bbd7385ba55b047d3fa73b4c8",
+    "be86ff663599898059999c7cd3ccd3dd"
   ],
   "transfers": {
     "pages": {
@@ -20868,6 +20868,26 @@
     {
       "t": "6 ads appearing around began can content expect forward game gta holiday instances life like may more moving point post radio real rockstar thanksgiving this timed",
       "ts": 1796169209.0483837
+    },
+    {
+      "t": "6 answer dubious gta halifax loot mission more not post provanance provenance should simple trust want you",
+      "ts": 1796169214.057474
+    },
+    {
+      "t": "6 action along appeared but can completely confirmed everything finish first gta has insid just nonlethal player plenty possible post proved run violent way you",
+      "ts": 1796169217.4087036
+    },
+    {
+      "t": "6 appeared die does first gaming gta how insider jason post",
+      "ts": 1796169220.8518152
+    },
+    {
+      "t": "2027 americas appeared champions erde firs have leviatán loud lukxo post roster shanghai sign signed their two valorant vct winners world",
+      "ts": 1796169224.253756
+    },
+    {
+      "t": "along appe bringing coming disney dreamlight ever first holidays into lilo ohana post stitch stitchmas update valley village your",
+      "ts": 1796169227.6350107
     }
   ]
 }
