@@ -1,10 +1,5 @@
 {
   "urls": [
-    "https://pley.gg/cs2/eight-major-teams-get-one-last-test-at-blast-rivals-in-hong-kong/",
-    "https://pley.gg/valorant/aspas-set-to-join-fut-for-2027-after-turning-down-china-offer/",
-    "https://pley.gg/apex-legends/apex-legends-legend-bans-explained-how-ranked-voting-works/",
-    "https://pley.gg/cloud9-ventures-into-deadlock-by-purchasing-melee-creeps/",
-    "https://pley.gg/cs2/ulaanbaatar-gets-a-second-2027-event-as-pgl-drop-china/",
     "https://pley.gg/cs2/quiz-can-you-name-all-major-mvps-in-cs-history/",
     "https://pley.gg/cs2/esl-release-140-minute-falcons-film-with-b1ad3s-navi-timeout/",
     "https://pley.gg/cs2/keydrop-review/",
@@ -7999,14 +7994,14 @@
     "https://www.gamesindustry.biz/xbox-announces-raft-of-dev-features-including-faster-approvals-ai-ready-workflows-and-easier-distribution-to-playtesters-and-reviewers",
     "https://www.gamesindustry.biz/microsofts-latest-developer-update-makes-changes-to-xbox-achievements",
     "https://www.gamesindustry.biz/drop-duchy-publisher-the-arcade-crew-folds-into-parent-dotemu-to-benefit-from-the-large-audience-dotemu-has-grown",
-    "https://www.gamesindustry.biz/69-of-steam-users-purchase-games-off-platform-nearly-half-are-buying-fewer-full-price-titles"
+    "https://www.gamesindustry.biz/69-of-steam-users-purchase-games-off-platform-nearly-half-are-buying-fewer-full-price-titles",
+    "https://www.gamesindustry.biz/the-people-that-work-in-the-industry-are-far-more-valuable-than-a-ceo-former-id-software-staff-explain-why-their-new-studio-hidden-horses-is-employee-owned",
+    "https://www.gamesindustry.biz/itchio-launches-debut-festival-for-new-games-and-demos-following-cancellation-of-steam-next-fest",
+    "https://www.gamesindustry.biz/publishers-should-create-charity-bundles-to-raise-money-for-laid-off-game-developers-opinion",
+    "https://www.gamesindustry.biz/dan-housers-absurd-ventures-developing-another-aaa-game-with-south-korean-developer-smilegate",
+    "https://www.gamesindustry.biz/xbox-reportedly-finds-buyer-for-arkane-studios-following-consultation-period"
   ],
   "title_hashes": [
-    "12780a3332d79c04152ba3c9e5a54b87",
-    "740e593d2d01e8ecee5928b47c11f138",
-    "5a284c895e03f835856a1f801a8bf210",
-    "2882ec40b2cd0d53be4041a691e31b8e",
-    "674ef8e19edabcde1d7e61a36283b1b1",
     "e74c7d8ad265b086441a63c6667facb6",
     "79b1cb72607f9fbd0b5f91b8eb2513d5",
     "4a0c5f25384c49bdf9c48b21d2587003",
@@ -16001,7 +15996,12 @@
     "64005ecb679ed37076756e554129abf1",
     "e8e4d28ae9bd79b4ef43c20f9f73bcb7",
     "dfe55ffae5576ffe6216fc838ea7658f",
-    "a63846c60ba8198c4c6e63111fe2f656"
+    "a63846c60ba8198c4c6e63111fe2f656",
+    "dd1178895cb8a0e4848ab8f29e959ca3",
+    "9223cd3c7fb4b31ab06f49977701191d",
+    "2c2ec37e860309de4ec47031244f8f98",
+    "ccc776ad8b0c7af63713de208ff5386d",
+    "679b55c628abfe99ebef14372844cbae"
   ],
   "transfers": {
     "pages": {
@@ -20968,6 +20968,26 @@
     {
       "t": "69 buying fewer full games half money nearly off outside over platform price purchase save steam storefront thirds titles two users valve",
       "ts": 1796239933.781462
+    },
+    {
+      "t": "20 andrew around ceo created cto developers dustin employee engineer executive explain far former hidden horses industry johnmichael laid land last month more new now off owned people producer quinlan software staff studio than that their valuable why willis work",
+      "ts": 1796239939.210502
+    },
+    {
+      "t": "cancellation debut demos digital distribution february fest festival following games itch launches launching more new next platform read steam",
+      "ts": 1796239942.7316062
+    },
+    {
+      "t": "20 adult bundles call charity create developers doing enough found franchises game gaming genuinely helping laid largest life loved lucky money much myself off one opinion over publishers raise should something spent world years",
+      "ts": 1796239946.296792
+    },
+    {
+      "t": "aaa absurd absurdaverse another based comedy dan developer developing game houser its korean more open read smilegate south ventures world",
+      "ts": 1796239949.8863165
+    },
+    {
+      "t": "2026 after arkane beginning broader buyer consultation finds following found has july more part period read reportedly restructuring studios xbox",
+      "ts": 1796239953.5369892
     }
   ]
 }
