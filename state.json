@@ -1,10 +1,5 @@
 {
   "urls": [
-    "https://news.google.com/rss/articles/CBMipAFBVV95cUxPTnlBYnlXWnJpcUhtX2RQaF9rNldBMG1wSk9BZTE3dUJBeDhib1YzalFyRjhOQUlTVHBUOTZXYWZSOWdyWGc1dEh3RURjR3h3NHY3dlp2ZWNkNmlKS1NiYzdwQ0JyYU5aUDdzNW1FOEszYlRYby1WWTZZUkVlVllFX1JETEFTeHBYdThfdldtNmd5Q0xOU25uSk9ncTJKNWpSWWh2ag?oc=5",
-    "http://www.surrenderat20.net/2022/11/winter-skin-splash-preview.html",
-    "http://www.surrenderat20.net/2022/11/red-post-collection-patch-notes-making.html",
-    "http://www.surrenderat20.net/2022/11/113-pbe-update-loot-assets-icon-tweaks.html",
-    "http://www.surrenderat20.net/2022/11/worlds-2022-event-empyrean-skins.html",
     "http://www.surrenderat20.net/2022/11/ksante-pride-of-nazumah-now-available.html",
     "http://www.surrenderat20.net/2022/11/112-pbe-update-splash-arts-assets.html",
     "https://www.invenglobal.com/articles/28420/playstation-cancels-fairgame-after-mixed-playtest-results",
@@ -7999,14 +7994,14 @@
     "https://www.talkesport.com/news/valorant/vct-2027-kickoff-draw-red-bull-home-ground/",
     "https://www.talkesport.com/streaming/twitch-ceo-dan-clancy-steps-down/",
     "https://www.talkesport.com/news/valorant/valorant-appear-offline-feature/",
-    "https://www.talkesport.com/news/cs2/cs2-player-count-drop/"
+    "https://www.talkesport.com/news/cs2/cs2-player-count-drop/",
+    "https://www.talkesport.com/news/fortnite/fortnite-linux-proton-beta-easy-anti-cheat-v2/",
+    "https://www.talkesport.com/news/cs2/ence-sold-swedish-investors-walle-counter-strike-return/",
+    "https://www.talkesport.com/news/cs2/pgl-singapore-major-2026-stage-3-results/",
+    "https://www.talkesport.com/news/cs2/esl-pro-tour-2029-cs2-calendar-dates/",
+    "https://www.talkesport.com/news/gaming/roblox/roblox-web-play-public-beta-chrome-browser/"
   ],
   "title_hashes": [
-    "b80d0637258c4afe62d306c578ce1f6c",
-    "4b56fd3c2e3d1202219332560728a8dc",
-    "07b324be13353d95013d9008d4dcf349",
-    "b03e0db2a54780335e84cdeb07e3e256",
-    "c6a12f487fd1c085e489d1702d3dfef7",
     "adc57d66d8849fb060f484789592fe1d",
     "4000a1a1ba471573150436bb6ef3ea20",
     "8f583692f6dab9a2d0af83e372739b2d",
@@ -16001,7 +15996,12 @@
     "3a2b9c57f78ea75d08bf683e4ed0b681",
     "4f9a2d29cd3795368d08fcb2249fe20b",
     "9d61bf9557257d5727bdc00c9efba3b5",
-    "525e5cb0cedd290aa06194172195a41f"
+    "525e5cb0cedd290aa06194172195a41f",
+    "1393eebcd0f651f921cbfac1b84a92d8",
+    "85ba2b52e9879b8ad1a0f46779829cd7",
+    "7763b99e1eabc38f4894e08a31671976",
+    "250220294cc3ec1b2773ac47fb96bfbb",
+    "4b7be6a7b7b47d75b76a3b96becd3163"
   ],
   "transfers": {
     "pages": {
@@ -21008,6 +21008,26 @@
     {
       "t": "2 9 average bad been but community concurrent counter cs2 decline fears gam has leading losing might months nine not numbers panic past player players renewed steady straight strike that thing widespread within witnessing",
       "ts": 1796239973.4775717
+    },
+    {
+      "t": "anti beta but cheat deck easy epic finally fortnite lau launches left linux machine not now out playable post powered proton runs steam supported through v2",
+      "ts": 1796239978.7925212
+    },
+    {
+      "t": "000 100 bankruptcy been bought brand counter ence group has inves investors likely more out over post return says strike swedish than very walle",
+      "ts": 1796239982.2641323
+    },
+    {
+      "t": "1 2 2026 3 all beat began day fut g2 here major mouz pgl post resul results schedule singapore stage standings stun swept vitality",
+      "ts": 1796239985.8047721
+    },
+    {
+      "t": "1 2029 24 4 all but calendar caveat change could counter cs2 dates esl events has its january locks major november plan post revealed says seven strike tier",
+      "ts": 1796239989.5355344
+    },
+    {
+      "t": "android app beta chrome download games has installing lets macos now out play players post public roblox rolling rolls run runs started web which windows without",
+      "ts": 1796239993.184055
     }
   ]
 }
