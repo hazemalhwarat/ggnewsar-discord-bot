@@ -1,10 +1,5 @@
 {
   "urls": [
-    "https://www.invenglobal.com/articles/28363/nhn-posts-q3-revenue-of-7583-billion-won-operating-profit-up-113",
-    "https://www.invenglobal.com/articles/28362/skydance-games-confirms-layoffs-after-warner-bros-paramount-merger-scales-down-some-projects",
-    "https://www.invenglobal.com/articles/28361/epic-says-unreal-engine-59-preview-was-built-mostly-by-ai-agents",
-    "https://esports-news.co.uk/2026/11/10/g2-esports-sweep-geekay-esports-to-reverse-october-loss-at-blast-r6-major-osaka/",
-    "https://www.hltv.org/news/45959/pgl-moves-2027-event-from-china-to-mongolia",
     "https://www.hltv.org/news/45958/pgl-cluj-napoca-invites-revealed",
     "https://www.hltv.org/news/45957/virtuspro-sign-patsi",
     "https://www.dexerto.com/esports/rioters-vandalize-team-vitality-hq-and-steal-esports-trophy-during-paris-protests-3419723/",
@@ -7999,14 +7994,14 @@
     "https://www.hltv.org/news/46139/niko-the-season-was-a-complete-waste-so-we-just-want-to-give-it-our-all-for-this-major",
     "https://www.hltv.org/news/46150/ence-brand-sold-to-swedish-ownership",
     "https://www.hltv.org/news/46144/matys-on-g2s-struggles-it-was-really-tough-mentally-you-start-to-question-yourself-question-everything",
-    "https://www.hltv.org/news/46147/furia-to-face-navi-as-round-2-matches-are-set"
+    "https://www.hltv.org/news/46147/furia-to-face-navi-as-round-2-matches-are-set",
+    "https://www.hltv.org/news/46148/furia-start-major-run-with-2-0-victory-over-nip",
+    "https://www.hltv.org/news/46146/aurora-off-to-losing-start-in-singapore-after-loss-to-1win",
+    "https://www.hltv.org/news/46145/esl-announces-2029-circuit-dates",
+    "https://www.hltv.org/news/46143/g2-stun-vitality-in-opening-round-of-stage-3",
+    "https://esportsinsider.com/2026/12/nongshim-redforce-fight-back-to-edge-not-outdone-anywhere-in-vct-korea-qualifier"
   ],
   "title_hashes": [
-    "3f2973f0362e8181ac5fdd7a38843733",
-    "d27ba20770256e876d80ba60e70e9ca1",
-    "175766a3f05d90b2bcb32ad8cffe9ca3",
-    "98e543d74b63901fad46b5d7e809e076",
-    "9d096dd3bf93cbdcf1381b07c2785d4a",
     "d53fa15168da86ac60b398dbe6d173a5",
     "374a9e66f6d0ac975e5cf9840b14443b",
     "533b293ba62303315c16823fa60e1f91",
@@ -16001,7 +15996,12 @@
     "81482f0eebe739b96f734a0220b4cb0a",
     "99d54acb4894d877ccff9ab8c4bb5e1f",
     "daff303beee759e27187403ce799a541",
-    "69514a7ed064658c5328d6d52835f440"
+    "69514a7ed064658c5328d6d52835f440",
+    "a5083d33244181b7f6962b4046014c6b",
+    "6ed0ca99e4577a796862db3543040a10",
+    "933f60fe9af9ac9db9ba66ce141e5117",
+    "aa9945be67b5ccb0d835d38585022279",
+    "2290d3f1e134be1c16296dbdbba00c0f"
   ],
   "transfers": {
     "pages": {
@@ -20808,6 +20808,26 @@
     {
       "t": "1 10 2 another awaits between face furia match matches navi nemiga round set sides spirit top two",
       "ts": 1796239774.021548
+    },
+    {
+      "t": "0 2 american distance european furia major maps nip over played run series start taken team two victory",
+      "ts": 1796239779.682078
+    },
+    {
+      "t": "12 1win after aurora awakening convert failing had losing loss major off rude singapore start",
+      "ts": 1796239783.2627323
+    },
+    {
+      "t": "2029 announces circuit continue dates esl host per seven tournaments will year",
+      "ts": 1796239786.7448118
+    },
+    {
+      "t": "3 g2 one opening round stage stun two vitality",
+      "ts": 1796239790.3067768
+    },
+    {
+      "t": "1 2 anywhere beat before bracket dropped first korea loss map nongshim not open opening outdone qualifier recover redforce semi side upper winning",
+      "ts": 1796239794.04129
     }
   ]
 }
