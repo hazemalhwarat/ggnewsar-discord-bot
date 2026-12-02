@@ -1,11 +1,5 @@
 {
   "urls": [
-    "https://esportsradar.gg/pgl-partners-with-revolut-for-cs2-major-singapore-2026/",
-    "https://esportsradar.gg/pgl-launches-its-first-ever-cs2-tournament-in-mongolia-with-1-million-prize-pool/",
-    "https://www.talkesport.com/news/valorant/vitality-valorant-scutt-head-coach-2027-pal-slk-szed/",
-    "https://www.talkesport.com/news/gaming/cyberpunk-2077-battle-net-release-price-edgerunners-2-update/",
-    "https://www.talkesport.com/business/alice-huang-shanghai-century-litong-nvidia-chips-china-report/",
-    "https://www.talkesport.com/news/lol/sjokz-laure-valee-harassment-perkz-vitality-statement/",
     "https://www.talkesport.com/entertainment/marvel-binary-code-message-visionquest-finale-decoded/",
     "https://www.talkesport.com/mobile-gaming/bgmi/bgmi-air-everything-we-know-so-far/",
     "https://www.talkesport.com/gta-6/gta-6-most-pre-ordered-game-9-69-million-sensor-tower-cyberpunk-2077/",
@@ -7999,15 +7993,15 @@
     "https://esportsradar.gg/team-falcons-launches-dedicated-content-studios-and-partners-with-honor/",
     "https://esportsradar.gg/nasty-c-and-ivyson-gaming-named-brand-partners-of-kasi-flare/",
     "https://esportsradar.gg/esl-faceit-group-unveils-seven-event-2029-counter-strike-2-calendar/",
-    "https://esportsradar.gg/ence-esports-reportedly-sold-to-swedish-investors-for-over-e100000/"
+    "https://esportsradar.gg/ence-esports-reportedly-sold-to-swedish-investors-for-over-e100000/",
+    "https://esportsradar.gg/scottish-esports-partners-with-hp-to-launch-national-tournament-platform/",
+    "https://esportsradar.gg/movistar-and-koi-extend-title-sponsorship-deal-until-2029/",
+    "https://esportsradar.gg/uk-parliament-forms-all-party-parliamentary-group-for-esports-and-sim-sports/",
+    "https://esportsradar.gg/mouz-inks-partnership-deal-with-betting-platform-vavada/",
+    "https://esportsradar.gg/serpro-and-fluxo-w7m-announce-partnership-for-valorant-esports-program-in-brazil/",
+    "https://esportsradar.gg/malaysias-esports-team-gets-full-government-funding-for-wec26/"
   ],
   "title_hashes": [
-    "3a8e51ffa74bc777f461017cea68a9fb",
-    "d74995cf936eebed76298d320f438a6b",
-    "a4cfcec6876d25175baf185c86de28aa",
-    "74e2a0bedfa74bf5a93992520031f4bc",
-    "9e6313353bc359cc2d2b019c7374edd6",
-    "8d16922c6dd38fa67ca6a2b60760a323",
     "b69e23fdaee341cf4c0fe1b5c626c338",
     "e074831cf4fce8386c830730134c99a7",
     "5925bb6fbe25b27c540d8ec1038c2323",
@@ -16001,7 +15995,13 @@
     "4cafb0efb4bf2e3ca166cbc46e22e25e",
     "ea2f8e6e87ecc04f5f5d11411a29b6e4",
     "ee1ab712fd158260fc2c83840e49739b",
-    "706d7a86a9eefc895ed47b4076369b8c"
+    "706d7a86a9eefc895ed47b4076369b8c",
+    "c53779dfe1ada693d77bd71e660ef2c0",
+    "8e7787cbc6491491b962ad934397581b",
+    "337d64088c3e07cf65f99e1352c365a9",
+    "37d9595d62bbd03cb2d077900c821e5f",
+    "a134b2c5142ffcdab5ada96b8446e44a",
+    "0da6886d21ce848b79f1e3d353fcdd12"
   ],
   "transfers": {
     "pages": {
@@ -20928,6 +20928,26 @@
     {
       "t": "000 100 been buyers counter deal ence esports finnish first has ilta investors its known more organisation outlet over reported reportedly sold strike swedish team than well",
       "ts": 1796239893.313085
+    },
+    {
+      "t": "all body competitions esports has home its launch national new officially online partnered partners platform scotland scottish tournament tournaments",
+      "ts": 1796239898.8483038
+    },
+    {
+      "t": "2029 announced another based been company deal entertainment esports extend extended gaming has its koi media movistar organisation overactive owned partnership sponsorship that three title toronto until yea",
+      "ts": 1796239902.741475
+    },
+    {
+      "t": "2 2026 ahead announced betting casino counter cs2 deal esports first german has inks its major match mouz online organisation partnership pgl platform singapore sponsorship sportsbook strike vavada",
+      "ts": 1796239906.4833083
+    },
+    {
+      "t": "8216 announce announced brazil brazilian company competitive develo digital esports first fluxo have hub launch organisation owned partnership program serpro state technology valorant w7m",
+      "ts": 1796239910.046633
+    },
+    {
+      "t": "2026 8217 announced championships esports full fully fund funding gets government has iesf kbs known malaysia ministry national sports team that trip wec26 which will world youth",
+      "ts": 1796239913.7949321
     }
   ]
 }
