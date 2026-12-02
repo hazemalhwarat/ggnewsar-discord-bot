@@ -1,10 +1,5 @@
 {
   "urls": [
-    "https://news.google.com/rss/articles/CBMieEFVX3lxTE55bmdDV09zWF9DVVMyUkNWU3RGUFRaRFJUV0lGODVSb1kwQkNsRlpYMDJYM1RKZ2RKTFR2M3I4cTVwNjIxZFJmVmRkME9zUWowZGVFbzhaT2MxM3VibUZES1FVS2VhSDRsX011OHVHa0drUlZ3UXJtZQ?oc=5",
-    "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5tZC15NGw1bmp4cDRpdVMxdEQtMUE0bWNhNmtseVpqeWJZUlZmS3loaXVqQXYxU1hldGZuUHFGWkd3VlhVSlNhNzZkV2Fya0x2bzFsOW1sUVo?oc=5",
-    "https://news.google.com/rss/articles/CBMiakFVX3lxTE5WdDlQNU03Z25fV1cyM3RhRnVwS2JiLThPUTBvMEhVWS0yZGR2Z0I3Q2VQVDF2eXJfV1F6RUJFaElmZjVaNUpOVm1DRGRSb1BvUjhYN3lCY2JBSGdNRXI5TUpYUkJLT0FQYlE?oc=5",
-    "https://www.invenglobal.com/articles/28401/warhammer-survivors-launches-on-pc-consoles-and-mobile-with-day-one-game-pass",
-    "https://www.invenglobal.com/articles/28400/ravenswatch-launches-on-nintendo-switch-2-on-december-10th-and-18th",
     "https://www.invenglobal.com/articles/28399/maplestory-drives-nexons-q3-revenue-surpasses-12-trillion-won",
     "https://www.invenglobal.com/articles/28398/shift-up-adjusts-reveal-schedule-for-next-title-project-spirit",
     "https://www.invenglobal.com/articles/28397/krafton-preparing-largest-ever-content-for-pubg-10th-anniversary-in-2027",
@@ -7999,14 +7994,14 @@
     "https://www.invenglobal.com/articles/29407/accessorized-pikachu-is-super-cute",
     "https://www.invenglobal.com/articles/29406/freestyle-football-2-earns-90-very-positive-rating-in-early-access",
     "https://www.invenglobal.com/articles/29405/robbery-calls-cut-in-half-after-gta-6-launch-us-police-all-smiles",
-    "https://www.invenglobal.com/articles/29404/epic-seven-reveals-december-update-featuring-new-element-aether-after-8-years"
+    "https://www.invenglobal.com/articles/29404/epic-seven-reveals-december-update-featuring-new-element-aether-after-8-years",
+    "https://www.invenglobal.com/articles/29403/everything-to-infinity-hands-on-report-right-after-the-launch-of-the-infinity-server",
+    "https://www.invenglobal.com/articles/29402/from-growth-support-to-nine-specialized-systems-a-look-at-the-infinity-server",
+    "https://www.invenglobal.com/articles/29401/new-acquisition-routes-open-crystal-dagger-and-8-mithril-dagger-crafting-recipes-added",
+    "https://www.invenglobal.com/articles/29400/all-small-non-undead-top-tier-hunting-ground-tria-underground-temple",
+    "https://www.invenglobal.com/articles/29399/level-20s-by-day-level-50s-by-night-wharf-of-the-dead"
   ],
   "title_hashes": [
-    "cd70dbd4160ff8f8a44638c287319d8a",
-    "3ed125e2a8f889c5a9f71869d140dacf",
-    "de5a97b6bdbf993123f66fdfed4fca92",
-    "ff5d92d1922ee83d0ee596370088ccce",
-    "cf79e3c4456da1187093b77b004c3c7b",
     "3901c4a3a54e82bf02e97a3c63a64946",
     "45b1a41f75ebd04980216bd2e5c18118",
     "50ec130d433a2a3de8c73c952db7170f",
@@ -16001,7 +15996,12 @@
     "25a1f691e054a1509eb0b2a94b2585e7",
     "68b846fc43cfecb222e767a3abfc7f8d",
     "b22b538a650903ec75d183bb5e061562",
-    "872f21164ce06ff7127039d645ed8397"
+    "872f21164ce06ff7127039d645ed8397",
+    "1dee01cc38b7494be861e6be9234dbda",
+    "72884ba530d5e06d39a8d8fb8d2f2057",
+    "2bb96db8c9179a4c969e27d068e3789c",
+    "79cc2d715cd99bc5691335c550940453",
+    "fd5ca02afdb25b79e73d5ad8c0a434f3"
   ],
   "transfers": {
     "pages": {
@@ -20748,6 +20748,26 @@
     {
       "t": "128226 8 aether after cast december developer element epic event express featuring live new notice reveals seven update years",
       "ts": 1796239711.4124165
+    },
+    {
+      "t": "00 2 8 after december enchant everything hands hearing infinity launch myself new news opened report right rushed server sol world",
+      "ts": 1796239716.7623026
+    },
+    {
+      "t": "00 2 8 compositions crafting december disti doors enchant exclusive features first game growth infinity its look new nine opened recipes server shop sol specialized support systems that wednesday world",
+      "ts": 1796239720.3094594
+    },
+    {
+      "t": "2 8 acquisition added allow arrival been craftable crafting crystal dagger existing gear have into introduced mithril new newly open players recipes routes season that upgrade weapons",
+      "ts": 1796239724.030026
+    },
+    {
+      "t": "1 2 added aggressive all consisting density difficulty features floor ground high highest hunting monsters non region season small temple tier top tria undead underground",
+      "ts": 1796239727.717965
+    },
+    {
+      "t": "20s 50s added been classic completely day dead defining depending feature ground has hunting its itself level lineage new night region that transforms tria wharf",
+      "ts": 1796239731.3340995
     }
   ]
 }
