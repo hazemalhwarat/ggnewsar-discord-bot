@@ -1,11 +1,5 @@
 {
   "urls": [
-    "https://www.invenglobal.com/articles/28399/maplestory-drives-nexons-q3-revenue-surpasses-12-trillion-won",
-    "https://www.invenglobal.com/articles/28398/shift-up-adjusts-reveal-schedule-for-next-title-project-spirit",
-    "https://www.invenglobal.com/articles/28397/krafton-preparing-largest-ever-content-for-pubg-10th-anniversary-in-2027",
-    "https://www.invenglobal.com/articles/28396/blockbusters-are-out-and-gpus-are-pricey-how-about-geforce-now",
-    "https://www.invenglobal.com/articles/28395/nexon-q3-revenue-up-17-to-12-trillion-won",
-    "https://www.invenglobal.com/articles/28394/komodo-to-attend-g-star-host-steam-deck-demo-zone-featuring-18-games",
     "https://www.invenglobal.com/articles/28393/sesisoft-officially-launches-wild-girls-rebirth",
     "https://www.invenglobal.com/articles/28392/bhaptics-wins-ces-2027-innovation-award-in-ai-category",
     "https://www.invenglobal.com/articles/28391/peeling-potatoes-in-potato-please-75",
@@ -7999,15 +7993,15 @@
     "https://www.invenglobal.com/articles/29402/from-growth-support-to-nine-specialized-systems-a-look-at-the-infinity-server",
     "https://www.invenglobal.com/articles/29401/new-acquisition-routes-open-crystal-dagger-and-8-mithril-dagger-crafting-recipes-added",
     "https://www.invenglobal.com/articles/29400/all-small-non-undead-top-tier-hunting-ground-tria-underground-temple",
-    "https://www.invenglobal.com/articles/29399/level-20s-by-day-level-50s-by-night-wharf-of-the-dead"
+    "https://www.invenglobal.com/articles/29399/level-20s-by-day-level-50s-by-night-wharf-of-the-dead",
+    "https://www.invenglobal.com/articles/29398/reactive-set-lizardman-gear-drop-targon-wetland",
+    "https://www.invenglobal.com/articles/29397/chaos-zero-nightmare-unveils-beta-for-2-player-co-op-mode-core-break",
+    "https://www.invenglobal.com/articles/29396/korea-il-2-series-korean-version-launching-in-2027",
+    "https://www.invenglobal.com/articles/29395/teach-my-little-sister-how-to-drive-launches-january-19-2027",
+    "https://www.invenglobal.com/articles/29394/equippable-with-two-handed-weapons-complete-guide-to-guarders",
+    "https://www.invenglobal.com/articles/29391/lost-ark-to-hold-2026-winter-showcase-on-dec-19"
   ],
   "title_hashes": [
-    "3901c4a3a54e82bf02e97a3c63a64946",
-    "45b1a41f75ebd04980216bd2e5c18118",
-    "50ec130d433a2a3de8c73c952db7170f",
-    "195aac0692d0d96bc7e1fdafc0635c23",
-    "a172aa2e6ed56f631f488109a304e688",
-    "e83fef00a7c08cdca6d3b5f7ea10875e",
     "30f9524904d3204cf4319a73ca18907e",
     "5590fc34fea918125440d01e6666398c",
     "f3160a2553ce956e9ab886ae5f346b89",
@@ -16001,7 +15995,13 @@
     "72884ba530d5e06d39a8d8fb8d2f2057",
     "2bb96db8c9179a4c969e27d068e3789c",
     "79cc2d715cd99bc5691335c550940453",
-    "fd5ca02afdb25b79e73d5ad8c0a434f3"
+    "fd5ca02afdb25b79e73d5ad8c0a434f3",
+    "73ea31019b7cb30baad09bbb782ce013",
+    "27dbada79be3ea26d86e0960eb2793f5",
+    "02f502f40dfb0dc9375a940e8e6eb3f8",
+    "27e93f55f895bda6a30a31183b7b4ca1",
+    "6ec822c6eb0ff73758f530c33a2c55fa",
+    "82268a429d73790b73bc21fb17677fea"
   ],
   "transfers": {
     "pages": {
@@ -20768,6 +20768,26 @@
     {
       "t": "20s 50s added been classic completely day dead defining depending feature ground has hunting its itself level lineage new night region that transforms tria wharf",
       "ts": 1796239731.3340995
+    },
+    {
+      "t": "area can classic drop equipm gear ground has hunting inhabit lineage lizardman lizardmen new obtain opened part players reactive region set southern targon this tria wetland",
+      "ts": 1796239736.6347685
+    },
+    {
+      "t": "2 5 along beta break chaos combatant content core czn dahlia december disaster galactic introduces its mode new nightmare out player rolled season third titled unveils update version zero",
+      "ts": 1796239740.276954
+    },
+    {
+      "t": "2 2027 also announced distribute exclusively flight game h2 interactive korea korean launch launching officially post publisher series simulation that version will",
+      "ts": 1796239743.7180228
+    },
+    {
+      "t": "added ancient archer been classic complete confirmed currently equippable equips fighter four guarde guarder guarders guide handed has have item lineage new shield slot two type weapons which",
+      "ts": 1796239750.318848
+    },
+    {
+      "t": "000 19 2026 3 adventurers alongside announced ark dec hold host ilsan kintex lost showcase smilegate that will winter",
+      "ts": 1796239753.8754406
     }
   ]
 }
