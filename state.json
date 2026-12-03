@@ -1,15 +1,5 @@
 {
   "urls": [
-    "https://www.invenglobal.com/articles/28443/permanent-pumpkin-gear-can-be-enhanced-with-regular-scrolls",
-    "https://www.invenglobal.com/articles/28442/lineage-classic-to-update-season-2-tria-on-december-2",
-    "https://www.invenglobal.com/articles/28441/devolver-digital-unveils-new-auto-battler-all-army-attack",
-    "https://www.invenglobal.com/articles/28440/sword-x-staff-officially-launches-collaboration-with-webtoon-return-of-the-blossoming-blade",
-    "https://www.invenglobal.com/articles/28439/two-new-pc-titles-from-line-games-reach-100000-wishlists",
-    "https://www.invenglobal.com/articles/28438/eclipse-the-awakening-conducts-first-server-transfer-since-launch",
-    "https://www.invenglobal.com/articles/28437/ncsofts-aion-holds-event-celebrating-day-of-the-daeva",
-    "https://www.invenglobal.com/articles/28436/black-desert-holds-november-is-shakatus-month-event",
-    "https://www.invenglobal.com/articles/28435/marvel-rivals-season-11-doomsday-begins-november-13",
-    "https://www.invenglobal.com/articles/28434/neowiz-posts-1105-billion-won-in-q3-revenue",
     "https://www.invenglobal.com/articles/28433/team42-to-unveil-new-title-project-mecha-doge-for-the-first-time-at-g-star",
     "https://www.invenglobal.com/articles/28423/euro-truck-simulator-2-releases-iceland-dlc",
     "https://www.hltv.org/news/45965/molodoy-we-can-see-now-the-problems-we-have-before-the-major",
@@ -7999,14 +7989,19 @@
     "https://www.invenglobal.com/articles/29495/pearl-abyss-director-jo-yong-hyun-preparing-34-new-titles-alongside-dokev",
     "https://www.invenglobal.com/articles/29494/level-3580-skill-rebalancing-dfo-dec-3-update-summary",
     "https://www.invenglobal.com/articles/29493/crown-level-commander-guide-how-to-use-bready-santa-stollen",
-    "https://www.invenglobal.com/articles/29492/warhammer-40k-dawn-of-war-4-bursts-out-of-the-coffin-85"
+    "https://www.invenglobal.com/articles/29492/warhammer-40k-dawn-of-war-4-bursts-out-of-the-coffin-85",
+    "https://www.invenglobal.com/articles/29491/aion-2-chapter-1-2-new-returning-player-guide-%E2%91%A5-%E2%91%A8-equipment-soul-tuning-brawler",
+    "https://www.invenglobal.com/articles/29490/aion-2-chapter-1-2-new-returning-player-guide-%E2%91%A5-%E2%91%A7-equipment-soul-tuning-chanter",
+    "https://www.invenglobal.com/articles/29485/aion-2-chapter-1-2-new-returning-player-guide-%E2%91%A5-%E2%91%A4-equipment-soul-tuning-sorcerer",
+    "https://www.invenglobal.com/articles/29482/aion-2-chapter-1-2-new-returning-player-guide-%E2%91%A5-%E2%91%A3-gear-soul-tuning-ranger",
+    "https://www.invenglobal.com/articles/29479/aion-2-chapter-1-2-new-returning-player-guide-%E2%91%A5-%E2%91%A2-gear-soul-tuning-assassin",
+    "https://www.hltv.org/news/46161/ropz-to-close-out-the-season-with-a-major-win-would-make-everything-else-kind-of-meaningless-even-if-we-had-these-bad-results-now",
+    "https://www.hltv.org/news/46158/latto-on-ksloks-we-are-trying-to-put-him-in-more-fights-so-he-gets-more-confidence-in-his-style",
+    "https://www.hltv.org/news/46154/xertion-yesterday-wasnt-a-good-showcase-of-how-we-want-to-play-today-was-a-step-forward",
+    "https://www.hltv.org/news/46165/nip-send-aurora-to-0-2-pool",
+    "https://www.hltv.org/news/46164/g2-discontinues-ares-academy-project"
   ],
   "title_hashes": [
-    "5e6e8bf997e8c2adc8f32e7902041a07",
-    "70199b2c4ee5135eaa5a336e87e639e4",
-    "b5369af2df0cf790c54e882e6262029d",
-    "0175d2ecdeb44db4157544a8a2ad943e",
-    "9d211d48147a8435c22e9fc47162a9dd",
     "8ba64a919a9d342e4788463f56ba59e5",
     "04077f8b897b9103ecd215b22787f2c1",
     "b5369af2df0cf790c54e882e6262029d",
@@ -16001,7 +15996,12 @@
     "5acc3601b471c7436d38e62e35185926",
     "333dc4a528b0074434220771d72e92bb",
     "b254dc170438b3afb844e7638b4d922c",
-    "376a2ba16dae4446e4965db45159c138"
+    "376a2ba16dae4446e4965db45159c138",
+    "adead89f9a4b58e7ddb76249f8766453",
+    "3ffeddf7ed33bbd4e42a86d17746c207",
+    "11bd2684c6a9ec299b1b90c541d2c45c",
+    "64b5331815d7908475c16f904ad20bc3",
+    "567302872c30ddad3756c22081641a17"
   ],
   "transfers": {
     "pages": {
@@ -20788,6 +20788,26 @@
     {
       "t": "4 40k 5 8 announcement bursts coffin dawn earlier hereafter its major mentioned our out preview reasons right there this three title uneasy war warhammer",
       "ts": 1796329038.1866698
+    },
+    {
+      "t": "added all bad but close else even everything had insane kind major make maybe meaningless most not now out peak playing results ropz season teams that these this trophies two usual win won would",
+      "ts": 1796329043.4863253
+    },
+    {
+      "t": "addition brazilian confidence far fights gets happy him his impact ksloks latto legacy more newest put rifler style trying",
+      "ts": 1796329046.9149055
+    },
+    {
+      "t": "better captain day forward game good happy his how major mouz play showcase showed step team today two want wasn xertion yesterday",
+      "ts": 1796329050.3964434
+    },
+    {
+      "t": "0 2 aurora crumbled nip nuke pool send side soared victory",
+      "ts": 1796329054.09847
+    },
+    {
+      "t": "academy ares buyout cited discontinues g2 issues market organization project resulting struggling sustainability tier",
+      "ts": 1796329057.6451256
     }
   ]
 }
