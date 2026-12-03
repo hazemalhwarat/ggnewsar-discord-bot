@@ -1,10 +1,5 @@
 {
   "urls": [
-    "https://www.invenglobal.com/articles/28427/lineage-classic-opens-pre-registration-for-season-2-episode-tria",
-    "https://www.invenglobal.com/articles/28426/eve-online-launches-winter-expansion-fractured-sky",
-    "https://www.invenglobal.com/articles/28425/nc-signs-global-publishing-deal-for-new-title-from-survivorio-developer",
-    "https://www.invenglobal.com/articles/28424/national-gugak-center-to-unveil-new-tracks-for-tarae-the-unbound-and-goodbye-seoul-itaewon",
-    "https://www.invenglobal.com/articles/28422/nexon-ceo-lee-jung-hun-outlines-three-key-tasks-for-employees",
     "https://www.invenglobal.com/articles/28421/google-deepminds-gemini-4-carbon-rebuilt-demis-hassabis-theme-park-from-its-original-code",
     "https://thegamehaus.com/indianapolis-colts/colts-trade-josh-downs-to-chiefs/2026/11/10/",
     "https://thegamehaus.com/nfl/kirk-cousins-traded-to-the-minnesota-vikings/2026/11/10/",
@@ -7999,14 +7994,14 @@
     "https://esportsradar.gg/academy-teams-retreat-deepens-as-cs2-economy-risks-hard-reset/",
     "https://esportsradar.gg/twitch-ceo-dan-clancy-steps-down/",
     "https://esportsradar.gg/pakistan-prime-ministers-youth-programme-meets-with-tencent-to-explore-esports-collaborations/",
-    "https://esportsradar.gg/riot-games-opens-second-sao-paulo-stage-as-brazils-esports-audience-grows/"
+    "https://esportsradar.gg/riot-games-opens-second-sao-paulo-stage-as-brazils-esports-audience-grows/",
+    "https://esportsradar.gg/envy-acquires-g2-minnesotas-cdl-spot-and-relaunches-team-as-houston-empire/",
+    "https://esportsradar.gg/blast-partners-with-mywhoosh-to-produce-2026-uci-cycling-esports-championship/",
+    "https://esportsradar.gg/mobiuz-signs-partnership-with-uzbekistan-cybersport-association/",
+    "https://esportsradar.gg/pro-gamers-group-ceo-philipp-rossner-steps-down-after-nearly-four-years/",
+    "https://esportsradar.gg/former-gen-g-vp-steve-lee-appointed-ceo-of-esports-trading-card-publisher-bault/"
   ],
   "title_hashes": [
-    "6ad58f42ae30ccac3848687c8a90d95d",
-    "b46b4944030408d2261d3b3967d1a103",
-    "7c1eb3f28a5fe76f3fc292ef1d321ed6",
-    "772b2c72db793003d86101c384f64355",
-    "63d189b7b36e0a2d78c76535954e2083",
     "89d501eb47d942690f674ac75750fe83",
     "b1e67b4ddd3633234285c222ee296fe3",
     "5143b069e52fd4bbdeb3e8cd2b352fb9",
@@ -16001,7 +15996,12 @@
     "484ff38b93ce1ccdfaef7e7c6d87cfe4",
     "9dbb15491e25d953f535966cfd061006",
     "89effada5e0752c4c2863d46afcae9c1",
-    "77cd72017c09c63788df50e8d87f2785"
+    "77cd72017c09c63788df50e8d87f2785",
+    "d4912549c252a20daf3edf5e2ce6c53f",
+    "fe1badc0847a565b91ce3a238369f464",
+    "6c7f4e7430030d82c568a5042f8cf2e7",
+    "2f856d263d624d6d9271f11a66f8b2ea",
+    "b14f889455a012eee644a7b508e1d9dd"
   ],
   "transfers": {
     "pages": {
@@ -20968,6 +20968,26 @@
     {
       "t": "2027 adding arena attendance called can company complex esports events fans games giving host its live new opens paulo riot same sao second stage stages são that time two",
       "ts": 1796329217.4721797
+    },
+    {
+      "t": "38 821 acquires back bought bring call cdl compete duty empire entertainment envy esports g2 has houston league minnesota name relaunches spot team use will",
+      "ts": 1796329222.8806772
+    },
+    {
+      "t": "2026 blast championship championships company cycling cycliste esports has internationale mywhoosh official partnered partners platform produce production uci union virtual worl world",
+      "ts": 1796329226.4560044
+    },
+    {
+      "t": "association competitive cybersport develop gaming have infrastruct memorandum mobile mobiuz mou operator partnership signed signs strategic telecommunications uca understanding uzbekistan",
+      "ts": 1796329230.1471329
+    },
+    {
+      "t": "2023 after announced began ceo chief company decision down ending executive four gamers group hardware has linkedin may nearly pgg philipp post pro retail rossner say stepped steps tenure that years",
+      "ts": 1796329233.6691062
+    },
+    {
+      "t": "annou appointed based bault been business card ceo chief development esports executive former gen global has lee officer president publisher seoul steve strategy trading vice",
+      "ts": 1796329237.2207084
     }
   ]
 }
