@@ -1,10 +1,5 @@
 {
   "urls": [
-    "https://www.invenglobal.com/articles/28433/team42-to-unveil-new-title-project-mecha-doge-for-the-first-time-at-g-star",
-    "https://www.invenglobal.com/articles/28423/euro-truck-simulator-2-releases-iceland-dlc",
-    "https://www.hltv.org/news/45965/molodoy-we-can-see-now-the-problems-we-have-before-the-major",
-    "https://www.hltv.org/news/45964/furia-beat-legacy-in-blast-rivals-opener",
-    "https://www.dexerto.com/counter-strike-2/cs2-pro-aleksib-facing-suspended-prison-sentence-over-alleged-tax-fraud-3419952/",
     "https://insider-gaming.com/finding-richard-zelda-ocarina-of-time-remake/",
     "https://www.vlr.gg/788401/sentinels-release-cortezia-and-reduxx",
     "https://www.vlr.gg/788394/funplus-phoenix-parts-ways-with-head-coach-legija",
@@ -7999,14 +7994,14 @@
     "https://www.hltv.org/news/46158/latto-on-ksloks-we-are-trying-to-put-him-in-more-fights-so-he-gets-more-confidence-in-his-style",
     "https://www.hltv.org/news/46154/xertion-yesterday-wasnt-a-good-showcase-of-how-we-want-to-play-today-was-a-step-forward",
     "https://www.hltv.org/news/46165/nip-send-aurora-to-0-2-pool",
-    "https://www.hltv.org/news/46164/g2-discontinues-ares-academy-project"
+    "https://www.hltv.org/news/46164/g2-discontinues-ares-academy-project",
+    "https://www.hltv.org/news/46163/fr3nd-leaves-wildcard-as-loan-expires",
+    "https://www.hltv.org/news/46162/furia-beat-navi-after-21-2-run-to-enter-2-0-pool-in-singapore",
+    "https://www.hltv.org/news/46160/vitality-win-ot-twice-in-2-0-victory-over-astralis-to-reach-1-1-pool",
+    "https://esportsinsider.com/2026/12/g2-recover-from-map-down-to-beat-vitality-as-mouz-also-start-singapore-major-stage-3-at-0-1",
+    "https://esportsinsider.com/2026/12/eternal-fire-sweep-pcific-esports-to-set-up-galatasaray-clash-in-turkiye-qualifier"
   ],
   "title_hashes": [
-    "8ba64a919a9d342e4788463f56ba59e5",
-    "04077f8b897b9103ecd215b22787f2c1",
-    "b5369af2df0cf790c54e882e6262029d",
-    "aac59ab1db22ba843ff2cb4a250ea46e",
-    "65a5ab26050250ca481b80f07cd5d0cc",
     "8f937d3b33315e6396d6b2183d4468d5",
     "7f0bce5a66f2440794fab3339717470e",
     "240b8cb38c87f8ae393b4b8c86580afe",
@@ -16001,7 +15996,12 @@
     "3ffeddf7ed33bbd4e42a86d17746c207",
     "11bd2684c6a9ec299b1b90c541d2c45c",
     "64b5331815d7908475c16f904ad20bc3",
-    "567302872c30ddad3756c22081641a17"
+    "567302872c30ddad3756c22081641a17",
+    "519478997ecf3f566930aacf1561dab4",
+    "312e46fb9cc61708a5b8cad33d369c4f",
+    "1ca263b2b2b165c8d57933d866c45a4a",
+    "1b995b3c6c31ad0e00ddc4bba34587b5",
+    "c2300c47ed445283fe12a3aec4df3966"
   ],
   "transfers": {
     "pages": {
@@ -20808,6 +20808,26 @@
     {
       "t": "academy ares buyout cited discontinues g2 issues market organization project resulting struggling sustainability tier",
       "ts": 1796329057.6451256
+    },
+    {
+      "t": "awper back bench expires following fr3nd leaves loan major polish pure wildcard",
+      "ts": 1796329063.1214743
+    },
+    {
+      "t": "0 2 21 after beat colors enter fallen flying furia major navi passed pool run second singapore test their troops",
+      "ts": 1796329066.6937041
+    },
+    {
+      "t": "0 1 2 apex astralis both but extra had just led maps needed over pool reach rounds secure squad twice two victory vitality win",
+      "ts": 1796329070.139016
+    },
+    {
+      "t": "0 1 3 4 also beat beaten came decider down dust2 g2 inferno major map mouz opening own pgl pick recover round seed singapore stage start top vitality winning world",
+      "ts": 1796329073.6236584
+    },
+    {
+      "t": "beat bracket clash dropping emea esports eternal final fire first galatasara galatasaray kickoff map pcific post qualifier semi set sweep türkiye upper vct without",
+      "ts": 1796329077.052967
     }
   ]
 }
