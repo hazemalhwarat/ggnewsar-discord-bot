@@ -1,15 +1,5 @@
 {
   "urls": [
-    "https://news.google.com/rss/articles/CBMiswFBVV95cUxNWElUWDhXYmNSYU01MDFjRnBnZTNWX0ZoYmFhZDF0YVJiM3FiejJxTW1Va0V0RmtxeWxpcmJjMGY0UnMybEl0cHpaakszUUhSRjZVZEdJdDlBY1B0U29lQS1oUTNUR3RYMTQtYTFMcDVYLVFVQ2hsOVpmTFBVX0g2Y2lkY2JQS19zcU9JekRoSVg2S1BrQ0JaZjBzYjZHUkQ3TnZza0s0Q2x6dmdVVHJjeHBEYw?oc=5",
-    "https://news.google.com/rss/articles/CBMinwFBVV95cUxQVEtfZU93NW5tU1NSYzdaUzEzS3FFZXdDRXJHeHNZb3hpN1VZZWRrLVZ4STZTZy1WRTRFNFV5a3JILVdTM1I2OUNzYnJ0Yzg3eUp2aTR2Y0lndUNRYmplTXRFVGlDV0ZYc0RjeUp0dzNZMFZHajlzM2JyWGdGNFBBaHVWX3hlNFo5Q2JSVFVQSE1vZnJ3cWZ1TXBUc1ZYU3c?oc=5",
-    "https://news.google.com/rss/articles/CBMimgFBVV95cUxPQWFuTnVIbmg0dlFGN2l6RVA2MUJNYXZmcUVqMmdNaU5FUV9jYW1BZ3kxb2Zsbm0xeVhTNTNla0RkdmQwRTNpRTNtUTJoYXpCdzdVVHFGVG1mYlgyRUlLYWNvQkxNSlZUdUdaT2FsenBoMFRCXzFDQ0RFRkdHYkxfZUxXUDJUWmlmdW9VNU9yVDh0MGJwQk5pMlRR?oc=5",
-    "https://news.google.com/rss/articles/CBMilAFBVV95cUxNbjd1QVZiNWJpdnRRR0NDMnZrMjBnN003R282cHVMSGdpaXg3ZDlnb2oxMjZZaHdmOG9IUmotZFNReFJLQ0xRTkpCQ3VVTFNhZTR2Wk5YRGpBU1JjM0Q1RnpiTzRuSWtUby1JeWZKaTR5ei1McWdwaXhkM0tDWWxqTnRyTk1iczA4c1BvMHI0YUszWkVQ?oc=5",
-    "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNS1FEMTVENFNhbHFGUFAzeDNzalFZR1NJS0pCZl96TlJkNm9POG9CZ1M5cC1zMUFhRFczV0pCb2N1d1daSGZNaDlienZHVHFvanloeEMzZG83aHlkbW9STEVhQWZyY0Z1cUU0ME9ERWRscllQNWRWRXNOVWFGTV9YS3JUUXhXbFZwUTRYYWZvRzA0WnR4ejlFU0VzT3RsTHZ2TUR0NWJmMVYwOEhCTG5sd3ZtLTBLaUpuQUdZNVpjZWFKZHdNOEpycg?oc=5",
-    "https://news.google.com/rss/articles/CBMiogFBVV95cUxOQmsteWJiclp6dVg5RE9YdTBFdnpXNG5LNVVqeEJQbTZsNTlCbjNDMlJlRWNuMFRkdjBPZkVPOUU2YkNjZXl2OVJqVHRieVBldlR3WWk5ZWM4TUlfWlUzZmhINjdPdXNzRHhFUi1nLTNYUjl3UFpMWWdnazhINlpCcER2OV9hZkRaQ1lCbVZ0Wk0tV2xnUTVlYjFiNXRmOWF5clE?oc=5",
-    "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNcFZ5UFJPb2FTZHhQY0VZMWlrMmJMa0RLMlZ2MVlnN1JmQ2FRUDJVMTB0S0FXMEN0LWVUcXFaNVo3SlFnSUtzSzhuaDJPUWhpUEVZUV9BOWJRaUdhTjVVc19idlpLUWxJR2dwbGo3RUM4c2t5RWlsWG5ib2hLMUpxeElBSUdudXEzU0h4cHF0MkV2Z2E5Y3czMmdDRW90QlJVdHdTMWJ4emc4N25IdU5aRUV6R2h1cTlCenN1dW9JSUJsSHc?oc=5",
-    "https://news.google.com/rss/articles/CBMiugFBVV95cUxOUjMyWVh5VjhHVkFfTWJLSlN2MGxWamtGQVpmSl9IWkl2S29PWWFvdDRHMkVSeWZ6NmhERWJSRlFITml0NzJTcEtLUlBDazdrSjBUYnYwd3dXQVI5SUtmMHhYNU5ZX2NUUFVxclBRRUZQelpER3RVMTd0bURpZnFESy1jYnFKOUF1NUNqUGFRcEZmQWV4aTNZUGRNZHFGOFFtc3JFM3Vhc3pkb09WcjhMYzY0MGtMdWV5Wmc?oc=5",
-    "https://news.google.com/rss/articles/CBMihwFBVV95cUxQaHVuMnVuU2FoZ1h5OWhBTVN2MU9EUWxacGdpXzNyOEktTmNOMkhjendXWmlveVNfRjFacE01TzljS2hPZ2NDM2xBRHhKclJ5U1dhTXZKZUJERUN1TVl0U0ZTSGJCdEwtSVJEOENuaHUyRnpWWmR4eEhHVDZWbUFmRkJWM1d3QlU?oc=5",
-    "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQakZGM0hXcFdhaFRhZkl2UExEQnNURVNsYjd4cy1vYS1EbFh5UUVJM3d2bVNvWU9rWl82UHZuU3p6UzZJRzlaeXBfUW9zR3NyQnVORE4zRmhLMkZrRHNrVmdVR3VHUE16R2VHZm0yOVlkY0VtZF91LUEyWHpSVjQ4MG5jZGRuakdUdko0cDVvUTl3OUVXS1U1b28wczZzSUVEU0ZuekQxX1J2UzFJSTRFNnJEeHpmTXZjbXh4M2M4ZU11cUJhVE53TA?oc=5",
     "https://news.google.com/rss/articles/CBMiZkFVX3lxTE42c1IwbEhQU21IVEMtOXM5LXZBeTM2WW5GTE9JUEZ0Y2NsQUtoV2xLRnJRbjVjX0NRQTRoVHhoTzZURWYzcGlIWXNTdXdUZTVCNi1UX2RaS0JYd3V4VXMzWHZoaWYzQQ?oc=5",
     "https://news.google.com/rss/articles/CBMijgFBVV95cUxPRWNXY2U5bmY0bkhOXzJzVWhSX05TcHhBaDlxWDJWS1hjR1NLXzlndHZWME1zSHhVZmxIX25hV21zMkdSZy1BcWxBazF0eXlwckh3SWs2TGxZbExvV1FiRHBPVmQ5aHdlRzV5VHh4Y255VHBJbFJscDQxeGhBS2psTjREaGFHcHZ3ak5RbUR3?oc=5",
     "https://news.google.com/rss/articles/CBMikwFBVV95cUxNTWR2S2NXcGg1SFlNYW1VNVJ6OE9QRUtoU1kwbThLTG80cDA2QW1fcjNLT3ZiWEltTnM2MkZ4WlNVSDRBRTUzOVpEOGJFUVVNVk5wcWNNM3U1ck41QWtFb3VQVVdpQWVYTWxPdHdlRDBPQU9PVndkU0UzaERwLURSc0RGOFZfYTVlcHlVWGRkd3dwQTQ?oc=5",
@@ -7999,19 +7989,19 @@
     "https://insider-gaming.com/nyt-connections-hints-solutions-december-4-1272/",
     "https://insider-gaming.com/former-lol-worlds-lck-winner-ghost-retires/",
     "https://insider-gaming.com/pgl-singapore-major-stage-3-day-2-roundup/",
-    "https://insider-gaming.com/iron-man-gameplay-showcase-announced-for-next-year/"
+    "https://insider-gaming.com/iron-man-gameplay-showcase-announced-for-next-year/",
+    "https://esports-news.co.uk/2026/12/03/mouz-bounce-back-from-fut-defeat-to-beat-100-thieves-at-pgl-major-singapore/",
+    "https://gameriv.com/valorant-patch-notes-13-10/",
+    "https://gameriv.com/valorant-snowfall-2-0-bundle/",
+    "https://gameriv.com/sony-ps5-ps4-security-updates-jailbreak-warnings/",
+    "https://gameriv.com/gta-6-permanent-stat-upgrades/",
+    "https://gameriv.com/xbox-game-development-publishing-changes/",
+    "https://gameriv.com/league-of-legends-patch-26-24-preview/",
+    "https://www.esports.net/news/gaming/leviatan-adds-louds-erde-and-lukxo-to-masters-london-core-debuts-lineup-in-xiamen/",
+    "https://www.hotspawn.com/fortnite/news/fortnite-infinite-release-date",
+    "https://www.hotspawn.com/counter-strike/news/pgl-major-singapore-2026-stage-3-results-day-2"
   ],
   "title_hashes": [
-    "fa49aac77d4ea944f471b1ac19b032cd",
-    "43b24e38f21f7624903539c9eb126fef",
-    "2b8d96835371a18b41b2772dfc846cb7",
-    "e283f7bb3d15c732eb9df6282068e9bd",
-    "d82414d179c12d4f5c01348347aa2719",
-    "15a205a4e61bd76eed95810390989ec4",
-    "b8825370afca33cb5f0b3b83eac20258",
-    "0f1f97bc37a007114dd1e3bd873b9cdb",
-    "acac1aa0a20e933be2ba40d74174a045",
-    "e1aeaedc0b127398a03a71bf58e69827",
     "4316b7feda8fdd1fdaaec66d024a4ef6",
     "4402197c864b50cd166887702f092810",
     "7d230fd1002119a55b11b098003906f3",
@@ -16001,7 +15991,17 @@
     "025a5f771d9c1a75398076be62abdd2b",
     "9b69a1e68df6979b902bdf44457daa32",
     "36040c4f19fcae4658836c795210dcec",
-    "d32ba175857274934448287512a84624"
+    "d32ba175857274934448287512a84624",
+    "cc1eb377009be5b3454995acf2fa6853",
+    "8218cd426534ad26e18475be7730ebda",
+    "beb5ce5ea422e9eaa75355378df85ea9",
+    "1bdd320a7ea58a7db803f43eff6afb32",
+    "c2f10076545acc56213ee164542a31ff",
+    "ed1362ae8157aa6905487805468ebb7a",
+    "213a2a5e505aed47883ca3329ae279a9",
+    "d3cf889cc451c62169acc28630b9017e",
+    "971335d970ef3a3204946c916fe063be",
+    "1bf404d5d02c21a5360f8d6383d84a53"
   ],
   "transfers": {
     "pages": {
@@ -20908,6 +20908,26 @@
     {
       "t": "announced appeared been first gameplay has ins iron january man marvel motive next place post revealed set showcase studios take year",
       "ts": 1796329159.8074353
+    },
+    {
+      "t": "1 100 2 2026 3 back beat bounce continue defeat fut major mouz pgl reading round singapore stage thieves thursday",
+      "ts": 1796329165.2749982
+    },
+    {
+      "t": "4 5 amid another arrived concerns console continuing efforts firmware growing has its jailbreak latest playstation ps5 recent released releases round security software sony strengthen system update updates",
+      "ts": 1796329168.816245
+    },
+    {
+      "t": "6 8 8217 activities behind best biza focus gta gym health hidden however improve jason lucia need offers out participating permanent plenty recreational some stamina stats unlock upgrades ways working you",
+      "ts": 1796329172.2604933
+    },
+    {
+      "t": "2027 adds after americas campaign champions club complete core debuts erde five has leviatán lineup london loud lukxo man masters pair roster signed title two valorant weeks won world xiamen",
+      "ts": 1796329175.7736757
+    },
+    {
+      "t": "2 2026 3 8217 away day delivering falcons far finding first flounder g2 group heading huge just major one out pgl playoffs results singapore some stage swiss teams underway upsets well",
+      "ts": 1796329179.2182534
     }
   ]
 }
