@@ -1,11 +1,5 @@
 {
   "urls": [
-    "https://www.invenglobal.com/articles/28449/marvel-cosmic-invasion-releases-new-dlc-the-siege-of-castle-doom",
-    "https://www.invenglobal.com/articles/28447/invitation-to-aden-lineage-festival-to-be-held-november-25",
-    "https://www.invenglobal.com/articles/28450/sharna-polymorph-scroll-receives-2nd-buff-36-speed-boost-for-one-handed-swords",
-    "https://www.invenglobal.com/articles/28446/crimson-desert-charting-the-unknown-review-85",
-    "https://www.invenglobal.com/articles/28445/tower-of-god-new-world-adds-new-teammate-albelda",
-    "https://www.invenglobal.com/articles/28444/record-pre-orders-on-ps-and-ms-gta-6-pre-downloads-begin",
     "https://www.invenglobal.com/articles/28443/permanent-pumpkin-gear-can-be-enhanced-with-regular-scrolls",
     "https://www.invenglobal.com/articles/28442/lineage-classic-to-update-season-2-tria-on-december-2",
     "https://www.invenglobal.com/articles/28441/devolver-digital-unveils-new-auto-battler-all-army-attack",
@@ -7999,15 +7993,15 @@
     "https://www.invenglobal.com/articles/29501/capcom-devs-requiem-dlc-will-plunge-players-into-an-even-deeper-abyss-of-horror",
     "https://www.invenglobal.com/articles/29500/arc-raiders-wins-grand-award-at-playstation-partner-awards-2026",
     "https://www.invenglobal.com/articles/29499/83-of-new-steam-releases-fail-to-exceed-10-concurrent-players-highlighting-discoverability-crisis",
-    "https://www.invenglobal.com/articles/29498/lineage-m-q4-episode-special-crafting-info"
+    "https://www.invenglobal.com/articles/29498/lineage-m-q4-episode-special-crafting-info",
+    "https://www.invenglobal.com/articles/29497/edge-of-memories-launches-in-korean-on-pc-and-ps5",
+    "https://www.invenglobal.com/articles/29496/crimson-desert-arc-raiders-resident-evil-requiem-win-grand-award-at-ps-partner-awards",
+    "https://www.invenglobal.com/articles/29495/pearl-abyss-director-jo-yong-hyun-preparing-34-new-titles-alongside-dokev",
+    "https://www.invenglobal.com/articles/29494/level-3580-skill-rebalancing-dfo-dec-3-update-summary",
+    "https://www.invenglobal.com/articles/29493/crown-level-commander-guide-how-to-use-bready-santa-stollen",
+    "https://www.invenglobal.com/articles/29492/warhammer-40k-dawn-of-war-4-bursts-out-of-the-coffin-85"
   ],
   "title_hashes": [
-    "9cf7ea2378860ef3f5146362a907a33e",
-    "e82b295840565fc624fdd841148806bb",
-    "01a1af564574ecd0717460f0e7efc4b8",
-    "6f2be3525254adaf508d014ffcdc48a9",
-    "9045360905e6e74bb4bc3d347979f63a",
-    "b9b9b158081a954e10855b335df7ddab",
     "5e6e8bf997e8c2adc8f32e7902041a07",
     "70199b2c4ee5135eaa5a336e87e639e4",
     "b5369af2df0cf790c54e882e6262029d",
@@ -16001,7 +15995,13 @@
     "a53c06351ea8c4391752643b66c3c395",
     "c62b64cba4ed1dd705f2228fd7be060e",
     "8e7c60bf97f3fa88508aeba832c7ae34",
-    "689c9c7700e10045ac21590ad05e0185"
+    "689c9c7700e10045ac21590ad05e0185",
+    "31101f39923174d4ce487bdacf5056bf",
+    "8dc26f46043d8e6717a70a4d76138408",
+    "5acc3601b471c7436d38e62e35185926",
+    "333dc4a528b0074434220771d72e92bb",
+    "b254dc170438b3afb844e7638b4d922c",
+    "376a2ba16dae4446e4965db45159c138"
   ],
   "transfers": {
     "pages": {
@@ -20768,6 +20768,26 @@
     {
       "t": "00 1 12 13 2 30 4 crafting december episode first formerly info legacy limited lineage q4 server speci special wed week weekend world",
       "ts": 1796329018.519647
+    },
+    {
+      "t": "3 announced december developed edge edition fantasy h2 interactive jrpg korean launched launches memories midgar officially ps5 studio that",
+      "ts": 1796329023.7484307
+    },
+    {
+      "t": "2026 3 announci arc asia award awards ceremony crimson december desert entertainment evil grand held hereafter interactive japan officially partner playstation raiders requiem resident sie sony today win",
+      "ts": 1796329027.302767
+    },
+    {
+      "t": "2026 3 4 abyss alongside award awards crimson desert director dokev grand held honored hyun japan new partner pearl playstation preparing titles tokyo yong",
+      "ts": 1796329030.939257
+    },
+    {
+      "t": "accumulated arrives bready burst commander comple crown delivering empowering final goddess guide how level limited nikke santa simple stacks stollen teams use victory wind winter",
+      "ts": 1796329034.5273008
+    },
+    {
+      "t": "4 40k 5 8 announcement bursts coffin dawn earlier hereafter its major mentioned our out preview reasons right there this three title uneasy war warhammer",
+      "ts": 1796329038.1866698
     }
   ]
 }
