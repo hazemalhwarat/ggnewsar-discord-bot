@@ -1,10 +1,5 @@
 {
   "urls": [
-    "https://gameriv.com/playstation-cancels-another-live-service-game-fairgame-after-3-years-of-developement/",
-    "https://gameriv.com/lanterns-reportedly-canceled-as-dc-studios-shake-up-puts-season-2-in-jeopardy/",
-    "https://www.hotspawn.com/league-of-legends/news/worlds-2026-players-never-won-worlds",
-    "https://traxion.gg/simracing-expo-frankfurt-returns-in-september-2027/",
-    "https://traxion.gg/simracing-expo-frankfurt-2026-attracts-record-visitors/",
     "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBFT3hpa25VSy1UcHc3aVpGTWRMYlFtVWRXZEcyejh5a0YxSGY3U1VrRUJJaW5MU1lpM21nQ29QOFAybUJlSUMwa0M3T1BnSnhYWERkNHFxNkpfUQ?oc=5",
     "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9RNW5RaGdBS0VGeVBqNVZFZXBZVE8wMFRDaC14RkNiVEdxaHdoTlFoQ01LNnlwT2Uwa0NKOFBnODZMamVjRDRFaVl3X1lKa0FuNUJfOC15TVhGb2RsOTdacWhlZEhxQ1U?oc=5",
     "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOZlp2VTNVRkVrbS05TkswVEhBVDJtV1hlWUVxMUhKZmdiOUZicXpxOGVjODdlVFFVMXpuOHVnTWtxbjViR3I4QnVSYWozRnBSTmt3WGlWZDZYREVRMGVaaW1IeG1KYU9XQkdlQ0VfVTF0T1J4Wjl0OGY1QlBQRjZDN3JSSnB3X081Vmd3U3hqQWp2aXhqcndHUVVLUk5YMjZ4d1dpTkRzQThHVm9tR25aRUs1U0x3WUtETkhj?oc=5",
@@ -7999,14 +7994,14 @@
     "https://www.vlr.gg/797165/crazy-raccoon-returns-unveiling-roster-led-by-meiy",
     "https://www.vlr.gg/797161/dfm-announces-post-partnership-roster-welcoming-back-three",
     "https://www.vlr.gg/797154/weibo-parts-ways-with-acme-adds-lysoar-and-erv",
-    "https://www.vlr.gg/797148/fayde-named-head-coach-of-all-gamers-in-big-offseason"
+    "https://www.vlr.gg/797148/fayde-named-head-coach-of-all-gamers-in-big-offseason",
+    "https://www.vlr.gg/797146/billyo-leaves-tyloos-coaching-staff-after-two-seasons",
+    "https://thegamehaus.com/nba/suns-trade-jalen-green-for-dejounte-murray/2026/12/03/",
+    "https://thegamehaus.com/denver-broncos/broncos-to-release-rb-j-k-dobbins/2026/12/02/",
+    "https://thegamehaus.com/pokemon-pokopia-delibird-event/2026/12/02/",
+    "https://thegamehaus.com/new-york-giants/giants-claim-von-miller-off-waivers/2026/12/02/"
   ],
   "title_hashes": [
-    "e46978886221bb5aecaefea867452cbc",
-    "d7a4564c7854537598afb43a100c9ce0",
-    "1b2ba306a16bc0b8e87145629522c1bd",
-    "b5369af2df0cf790c54e882e6262029d",
-    "d628703957d947bf33009692b1a76094",
     "55c35ae1261e44124458d886dd80bd11",
     "aaec0754775aa9d218d114e68e5f2dd2",
     "53fc7dc69e499b3659941afd8efc8a36",
@@ -16001,7 +15996,12 @@
     "a3f966a70f635646f529e59115306f5f",
     "12391f5eaaadd102c215e1c3de35e0fe",
     "e63ecfeca13d2f2312b2b559417ffe1d",
-    "0c9dea08d1d8b8a13ce70b2163d8bb54"
+    "0c9dea08d1d8b8a13ce70b2163d8bb54",
+    "0c39c0768715c835d985f86ab352db2e",
+    "206350bab76f56662bb4b4bb7210d45a",
+    "8661729b25fb2c7c93cf9bb9bf7d3d27",
+    "51d223211e6fee6d96f6536296bc5b87",
+    "a94c7471cc34b14858ca78bb96e214a8"
   ],
   "transfers": {
     "pages": {
@@ -20848,6 +20848,26 @@
     {
       "t": "2027 all big coach complete fayde gamers head named offseason rebuild",
       "ts": 1796329101.3859346
+    },
+    {
+      "t": "after behind billyo coaching leaves seasons staff two tyloo",
+      "ts": 1796329106.7252684
+    },
+    {
+      "t": "8217 according charania dejounte espn exchange green have jalen murray new orleans pelicans phoenix pick round second shams suns swap trade traded",
+      "ts": 1796329110.214889
+    },
+    {
+      "t": "after back broncos comes denver desire dobbins elsewhere expressing fresh his news parting release running set start suspende veteran waived ways",
+      "ts": 1796329113.9244514
+    },
+    {
+      "t": "8217 after based begin bird claus dates delibird event everyone favorite featuring getting gift holiday how new part pokopia pokémon rewards santa season shortly start swap that two will",
+      "ts": 1796329117.5402284
+    },
+    {
+      "t": "37 after claim claimed cowboys dallas day deal giants miller new off offseason one pass rusher signed this von waived waivers wednesday worth year york",
+      "ts": 1796329121.0428112
     }
   ]
 }
