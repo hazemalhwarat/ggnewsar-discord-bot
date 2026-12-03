@@ -1,12 +1,5 @@
 {
   "urls": [
-    "https://www.invenglobal.com/articles/28456/mongil-star-dive-adds-new-5-star-character-in-version-15-update",
-    "https://www.invenglobal.com/articles/28455/new-battlefield-and-character-added-ncs-time-takers-2nd-test-begins-nov-13",
-    "https://www.invenglobal.com/articles/28454/boss-gear-outfits-added-black-desert-nov-11-patch-summary",
-    "https://www.invenglobal.com/articles/28453/lineage-w-improves-dancer-class-adds-new-relic-system",
-    "https://www.invenglobal.com/articles/28452/2026-international-game-culture-symposium-featuring-6-nations-to-be-held-in-busan-on-nov-19",
-    "https://www.invenglobal.com/articles/28451/nov-11-patch-summary-infinite-re-synthesis-ticket-conditions-revealed",
-    "https://www.invenglobal.com/articles/28448/kakao-games-earns-overall-grade-a-in-esg-assessment-for-4-consecutive-years",
     "https://www.invenglobal.com/articles/28449/marvel-cosmic-invasion-releases-new-dlc-the-siege-of-castle-doom",
     "https://www.invenglobal.com/articles/28447/invitation-to-aden-lineage-festival-to-be-held-november-25",
     "https://www.invenglobal.com/articles/28450/sharna-polymorph-scroll-receives-2nd-buff-36-speed-boost-for-one-handed-swords",
@@ -7999,16 +7992,16 @@
     "https://www.invenglobal.com/articles/29508/come-to-my-party-visual-novel-launches-january-29th-on-steam-epic-and-stove",
     "https://www.invenglobal.com/articles/29507/killing-floor-3-gets-free-cold-rage-update-with-berserker-perk-and-boston-map",
     "https://www.invenglobal.com/articles/29506/google-play-becomes-official-partner-of-the-2026-pubg-mobile-global-championship",
-    "https://www.invenglobal.com/articles/29505/raccoon-co-op-sandbox-dumpster-gang-launches-december-3rd-on-steam-and-pc-game-pass"
+    "https://www.invenglobal.com/articles/29505/raccoon-co-op-sandbox-dumpster-gang-launches-december-3rd-on-steam-and-pc-game-pass",
+    "https://www.invenglobal.com/articles/29504/broken-sword-the-smoking-mirror-reforged-launches-january-21st-on-pc-and-consoles",
+    "https://www.invenglobal.com/articles/29503/nacon-launches-french-jrpg-edge-of-memories-on-pc-ps5-and-xbox-series-xs",
+    "https://www.invenglobal.com/articles/29502/raw-fury-opens-bye-bye-bonnie-public-playtest-on-steam-through-december-9th",
+    "https://www.invenglobal.com/articles/29501/capcom-devs-requiem-dlc-will-plunge-players-into-an-even-deeper-abyss-of-horror",
+    "https://www.invenglobal.com/articles/29500/arc-raiders-wins-grand-award-at-playstation-partner-awards-2026",
+    "https://www.invenglobal.com/articles/29499/83-of-new-steam-releases-fail-to-exceed-10-concurrent-players-highlighting-discoverability-crisis",
+    "https://www.invenglobal.com/articles/29498/lineage-m-q4-episode-special-crafting-info"
   ],
   "title_hashes": [
-    "5d031b36830e56ef40d6501847db31d0",
-    "7d941c91a45f27556b624579099f05b7",
-    "38bb1d0793bd753d944158596d76cfe5",
-    "5b1c9511305d489457abdd04a443acbe",
-    "6485278391269776543aba77df94856b",
-    "9d293c0d48fc85baf7783bf5519f6f4a",
-    "6733dc6c8d741cfc1ea51dbac9a58150",
     "9cf7ea2378860ef3f5146362a907a33e",
     "e82b295840565fc624fdd841148806bb",
     "01a1af564574ecd0717460f0e7efc4b8",
@@ -16001,7 +15994,14 @@
     "76983a046049077e904ead3016bd27e3",
     "1e6f11297399c93e038e1e0af27fba00",
     "3cbe23e8e12f628f0a59b90c672b477d",
-    "94013dc667a40472567fbf66f5235647"
+    "94013dc667a40472567fbf66f5235647",
+    "f2cfd69dd68037056aae4e25d8c406cd",
+    "8945515bf39ddc59637561ed375b7c77",
+    "dbf5cbf94e290849c75a3f60734153b6",
+    "a53c06351ea8c4391752643b66c3c395",
+    "c62b64cba4ed1dd705f2228fd7be060e",
+    "8e7c60bf97f3fa88508aeba832c7ae34",
+    "689c9c7700e10045ac21590ad05e0185"
   ],
   "transfers": {
     "pages": {
@@ -20748,6 +20748,26 @@
     {
       "t": "3rd also coyote curve december dumpster four gam game games gang have house launched launches one pass play players raccoon raccoons sandbox steam they via which xbox",
       "ts": 1796328999.107989
+    },
+    {
+      "t": "1997 2027 21st 5 adventure broken click consoles its january launches mirror one playstation point ps5 reforged release remake revolution series smoking software sword will xbox",
+      "ts": 1796329004.236325
+    },
+    {
+      "t": "2026 abyss award awards capcom deeper devs dlc even evil grand held home horror into japan partner players playstation plunge requiem resident tokyo took will",
+      "ts": 1796329007.7687476
+    },
+    {
+      "t": "2026 arc award awards grand held honors japan nexon partner playstation raiders tokyo took top winning wins",
+      "ts": 1796329011.2861624
+    },
+    {
+      "t": "10 83 concurrent crisis discoverability exceed fail failed highlighting new november players releases steam surpass",
+      "ts": 1796329014.7742295
+    },
+    {
+      "t": "00 1 12 13 2 30 4 crafting december episode first formerly info legacy limited lineage q4 server speci special wed week weekend world",
+      "ts": 1796329018.519647
     }
   ]
 }
