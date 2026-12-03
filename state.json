@@ -1,10 +1,5 @@
 {
   "urls": [
-    "https://www.invenglobal.com/articles/28421/google-deepminds-gemini-4-carbon-rebuilt-demis-hassabis-theme-park-from-its-original-code",
-    "https://thegamehaus.com/indianapolis-colts/colts-trade-josh-downs-to-chiefs/2026/11/10/",
-    "https://thegamehaus.com/nfl/kirk-cousins-traded-to-the-minnesota-vikings/2026/11/10/",
-    "https://thegamehaus.com/nfl/buffalo-bills-acquire-amani-hooker-from-titans/2026/11/10/",
-    "https://thegamehaus.com/nfl/keenan-allen-traded-to-the-san-francisco-49ers/2026/11/10/",
     "https://thegamehaus.com/nfl/5-potential-trade-destinations-for-tariq-woolen/2026/11/10/",
     "https://thegamehaus.com/nfl/nfl-week-10-picks-against-the-spread/2026/11/10/",
     "https://thegamehaus.com/nfl/nfl-week-10-picks/2026/11/10/",
@@ -7999,14 +7994,14 @@
     "https://esportsradar.gg/blast-partners-with-mywhoosh-to-produce-2026-uci-cycling-esports-championship/",
     "https://esportsradar.gg/mobiuz-signs-partnership-with-uzbekistan-cybersport-association/",
     "https://esportsradar.gg/pro-gamers-group-ceo-philipp-rossner-steps-down-after-nearly-four-years/",
-    "https://esportsradar.gg/former-gen-g-vp-steve-lee-appointed-ceo-of-esports-trading-card-publisher-bault/"
+    "https://esportsradar.gg/former-gen-g-vp-steve-lee-appointed-ceo-of-esports-trading-card-publisher-bault/",
+    "https://esportsradar.gg/esports-foundation-launches-2027-club-program-for-up-to-100-esports-clubs/",
+    "https://www.talkesport.com/news/the-witcher-4-game-awards-2026/",
+    "https://www.talkesport.com/news/pubgm/pubg-mobile-google-play-partnership-pmgc-2026-play-points/",
+    "https://www.talkesport.com/news/ewc-club-program-2027-100-clubs-esports-foundation/",
+    "https://www.talkesport.com/news/arc-raiders-xbox-game-pass/"
   ],
   "title_hashes": [
-    "89d501eb47d942690f674ac75750fe83",
-    "b1e67b4ddd3633234285c222ee296fe3",
-    "5143b069e52fd4bbdeb3e8cd2b352fb9",
-    "9b61296400343656ed7e331f4490681a",
-    "fc28387695ff399a12e87e670eafe994",
     "a13db91acebd679a1c380f7415a28676",
     "c763c7b4e3a6dfeb3d78230e69d49603",
     "7395d6328884050d5a0f2a7d5e2ead93",
@@ -16001,7 +15996,12 @@
     "fe1badc0847a565b91ce3a238369f464",
     "6c7f4e7430030d82c568a5042f8cf2e7",
     "2f856d263d624d6d9271f11a66f8b2ea",
-    "b14f889455a012eee644a7b508e1d9dd"
+    "b14f889455a012eee644a7b508e1d9dd",
+    "07aae2494b377af65021eab726b07909",
+    "85d3d0858da34c444fb36d35c4f75c45",
+    "0e00d0470aed145cedc35296a24cbd0c",
+    "ed23c7cb01c306016feecbf99d87cae6",
+    "431f19810c3de2e6df7274a8a121d807"
   ],
   "transfers": {
     "pages": {
@@ -20988,6 +20988,26 @@
     {
       "t": "annou appointed based bault been business card ceo chief development esports executive former gen global has lee officer president publisher seoul steve strategy trading vice",
       "ts": 1796329237.2207084
+    },
+    {
+      "t": "100 2027 announced around bring club clubs esports foundation funding has into its launches network officially plan program support that tied tourname will world",
+      "ts": 1796329242.5967505
+    },
+    {
+      "t": "2026 3rd 4 ago awards big december finally game geoff hinted host hour its just keighley might more next off over post projekt ready red rpg said show teased that witcher",
+      "ts": 1796329246.1405056
+    },
+    {
+      "t": "1 2026 bec becomes ecosystem google have makes million mobile official partner partnership play players pmgc points post pubg puts signed that",
+      "ts": 1796329249.5755868
+    },
+    {
+      "t": "000 1 100 2027 32 but can club clubs cup each earn esports expanded foundation get grows has its members million only partners post progra program world",
+      "ts": 1796329253.3911865
+    },
+    {
+      "t": "2026 3 access announced arc available december embark extraction game joins live more now pass platforms premium raiders shooter studios subscribers that tiers ultim went xbox",
+      "ts": 1796329257.231163
     }
   ]
 }
