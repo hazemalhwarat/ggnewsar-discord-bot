@@ -1,10 +1,5 @@
 {
   "urls": [
-    "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQR0puT1pDYWxsaVhHVmR1R3dvYnlnRWZTX1pBTjc0ODNjOEhZOXEyalJJM2tTdV9QcVIxOXc2VUJjMjcxZnRJd0ZmN3lIRi1jcXpIRE9rWHhqWldGVXF2b0ZLWVpja3o1SkFDNms1ekg0QUJxNlpteGh6TE5yaERzZmNXT1hzZU12OVFJeHI0QkNCUlN6VmRNZXpvLWdfN3B4ejR6RTlwSlpVT2tkYmc2dFVCOWdBX01k?oc=5",
-    "https://www.invenglobal.com/articles/28525/maplestory-winter-showcase-set-for-saturday-dec-12-along-with-blue-archive-collaboration",
-    "https://www.invenglobal.com/articles/28524/priston-tale-unveils-24th-anniversary-events-and-new-field",
-    "https://www.invenglobal.com/articles/28523/vindictus-updates-forsaken-isle-of-the-war-god-for-up-to-8-players",
-    "https://www.invenglobal.com/articles/28522/romancing-saga-3-destinies-united-to-launch-12-days-earlier",
     "https://www.invenglobal.com/articles/28521/counter-strike-online-adds-new-transcendence-class-airi",
     "https://www.invenglobal.com/articles/28520/pearl-abyss-q3-operating-profit-drops-70-qoq-to-207b-won-as-new-title-boost-fades",
     "https://www.invenglobal.com/articles/28519/com2us-holdings-swings-to-profit-in-q3-with-operating-profit-of-48-billion-won",
@@ -7999,14 +7994,14 @@
     "https://www.invenglobal.com/articles/29573/good-job-director-why-the-fareidolia-developers-built-a-home-to-return-to",
     "https://www.invenglobal.com/articles/29572/positive-reactions-to-rapid-growth-in-infinity-tower-of-infinity-challenges-begin",
     "https://www.invenglobal.com/articles/29569/merge-puzzle-game-momokoo-merge-officially-releases-on-steam",
-    "https://www.invenglobal.com/articles/29571/turning-collisions-into-melody-star-rush-neon-launches-on-mobile"
+    "https://www.invenglobal.com/articles/29571/turning-collisions-into-melody-star-rush-neon-launches-on-mobile",
+    "https://www.invenglobal.com/articles/29570/silver-palace-to-host-special-preview-stream-on-dec-5",
+    "https://www.invenglobal.com/articles/29566/cfs-2026-grand-finals-enters-semifinals",
+    "https://www.invenglobal.com/articles/29567/world-of-tanks-kicks-off-holiday-ops-2027",
+    "https://www.invenglobal.com/articles/29568/smilegate-opens-recruitment-for-miresi-invisible-future-global-1st-cbt",
+    "https://www.invenglobal.com/articles/29565/twitch-appoints-discord-board-chairman-as-next-ceo"
   ],
   "title_hashes": [
-    "71eaf282b42654ae655635cad886d5fd",
-    "9b69233591ed46d6a59c73e0a44d0a5c",
-    "1d805444664f636d248e778aa5cf46f0",
-    "850d1d695ede7a8ff8904a779f7082ca",
-    "850d1d695ede7a8ff8904a779f7082ca",
     "aaec0754775aa9d218d114e68e5f2dd2",
     "8cf30833630d5cb30dcfa09685d643e3",
     "c865a83b68b46efae0bfabaf3b22aa42",
@@ -16001,7 +15996,12 @@
     "bca5da064f03bfa186ef9ceb16fd983a",
     "6f1851c52429074854f3ce8acec08808",
     "5a4e206b5a2894e3548f99fefd35dd0b",
-    "6209185c38f990072af42158977cf1bf"
+    "6209185c38f990072af42158977cf1bf",
+    "b1b28ee56d351e56e55516769080cb13",
+    "71fa55a53567b3a6737d1d63cca8a846",
+    "da78e0ad08d38549a8f8b7d9be9fdb39",
+    "edd4e62d58de73790cd77b77c7376d99",
+    "d477ee7d44ab97d57dbb1d2c7d91433a"
   ],
   "transfers": {
     "pages": {
@@ -21152,6 +21152,26 @@
     {
       "t": "152 app apple based collision collisions form game google has intervals into labs launches melodies melody mobile neon play puzzle released rush short sounds star stars store timing turning where",
       "ts": 1796379450.3380988
+    },
+    {
+      "t": "14 20 4 5 ahead announced broadcast dec elementa game global has host its launch million palace pre preview silver special stream surpassed that will",
+      "ts": 1796379455.2570848
+    },
+    {
+      "t": "2026 4 6 announced been cfs championship crossfire december determined enters finals four grand have place semifinalists semifinals smilegate stage stars taking that",
+      "ts": 1796379458.6346922
+    },
+    {
+      "t": "00 2 2027 4 56 7 announced battle challenge december event features holiday kicks launch missions off ops over players random tanks that total undertake wargaming where will world",
+      "ts": 1796379461.9863348
+    },
+    {
+      "t": "1st 4 application based beta cbt closed collectible control9 december developed first future global hereafter invisible miresi opened opens page real recruitment rpg smilegate test time turn",
+      "ts": 1796379465.2925742
+    },
+    {
+      "t": "3rd announced appointed appoints board ceo chairman chief clancy dan discord executive gillett has its lead next officer starting stephen succeed that twitch will",
+      "ts": 1796379468.660737
     }
   ]
 }
