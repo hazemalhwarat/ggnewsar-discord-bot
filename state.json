@@ -1,14 +1,5 @@
 {
   "urls": [
-    "https://www.invenglobal.com/articles/28511/nc-reveals-astrae-oratio-booth-layout-render-for-agf",
-    "https://www.invenglobal.com/articles/28510/end-game-cals-seal-of-survival-appears-exchange-market-price-overview",
-    "https://www.invenglobal.com/articles/28509/girls-frontline-2-celebrates-2nd-anniversary-with-koleda-asteria-and-djmax-collaboration",
-    "https://www.invenglobal.com/articles/28508/nexon-to-hold-steam-test-for-new-mmorpg-embers-of-the-uncrowned",
-    "https://www.invenglobal.com/articles/28507/continuing-the-witchspring-universe-first-trailer-released-for-new-rpg-shade-of-the-marionette",
-    "https://www.invenglobal.com/articles/28483/lineage-m-2nd-week-of-november-limited-weekend-special-crafting-info",
-    "https://www.invenglobal.com/articles/28481/eikichi-iwai-bassist-of-final-fantasy-xiv-band-the-primals-has-died",
-    "https://www.invenglobal.com/articles/28480/crashies-rejoins-t1-for-the-2027-valorant-season",
-    "https://www.hltv.org/news/45975/furia-hand-vitality-first-ever-13-0-defeat-to-make-rivals-semi-finals",
     "https://www.hltv.org/news/45974/falcons-crush-legacy-to-make-rivals-playoffs",
     "https://www.esports.net/news/gaming/dota-2-confirmed-for-a-fourth-straight-esports-world-cup-with-2027-format-and-prize-pool-unannounced/",
     "https://esportsinsider.com/2026/11/t1-brings-tenz-out-of-retirement-a-day-after-re-signing-crashies-from-fnatic",
@@ -7999,18 +7990,18 @@
     "https://www.invenglobal.com/articles/29558/ncsoft-discloses-1375-billion-won-china-publishing-deal-signed-with-tencent",
     "https://www.invenglobal.com/articles/29557/reach-your-impossible-lenovo-legion-at-agf-2026",
     "https://www.invenglobal.com/articles/29556/burn-nor-blaze-kuro-games-action-evolves-further-with-multiplayer",
-    "https://www.invenglobal.com/articles/29555/guilty-gear-strive-to-introduce-nexus-control-scheme-on-december-11"
+    "https://www.invenglobal.com/articles/29555/guilty-gear-strive-to-introduce-nexus-control-scheme-on-december-11",
+    "https://www.invenglobal.com/articles/29553/superiot-launches-steam-store-page-and-begins-playtest",
+    "https://www.invenglobal.com/articles/29542/azur-promilia-hosts-booth-at-agf-2026",
+    "https://www.invenglobal.com/articles/29526/the-talos-principle-3-launches-march-11-2027",
+    "https://www.dexerto.com/counter-strike-2/cs2-pro-aleksib-facing-suspended-prison-sentence-over-alleged-tax-fraud-3419952/",
+    "https://www.hltv.org/news/46169/nip-annihilate-falcons-for-second-win-in-stage-3",
+    "https://www.hltv.org/news/46167/g2-outlast-legacy-to-go-within-a-win-from-playoffs",
+    "https://www.hltv.org/news/46168/mouz-edge-past-nemiga-to-reach-2-1-pool",
+    "https://www.hltv.org/news/46166/pain-complete-roster-with-ksceratos-bold-prediction-gtw",
+    "https://www.hltv.org/news/46159/nafany-when-it-was-2021-or-2022-making-the-major-was-like-a-happy-new-year-but-now-its-like-regular-holidays"
   ],
   "title_hashes": [
-    "8ba8b5acf001f1b027b06f8468d1f538",
-    "f344ac7ddb79a22ae2105128c8314eb1",
-    "1e6d5fc7854d0aa365166e4c2e638cde",
-    "cc03b945fe264731282929f4268396f5",
-    "ac57d31fa72040550757b0ebd96a6089",
-    "557cd9bbd8122d2f9b7b26241b95211c",
-    "8969480a67bbb7867ab1d265536521e5",
-    "2936faeb04b389cb60e0446b2f4fc4ba",
-    "df4e17bf96f742782e910bd284142bd5",
     "431d87383d63db12e1b28d90549a7469",
     "f11c027fc09995411020297c41d298b3",
     "c1baf0dc04c6660f46d0cabdae518071",
@@ -16001,7 +15992,16 @@
     "f3e43e8b12cd9c5fd6321608172a3fa9",
     "42f32f8620c54fb63dde351a2ef47cf0",
     "9073171f24ec9b06095c745d19c40d7f",
-    "7259803b61fc5ad44a845f4bab5a9115"
+    "7259803b61fc5ad44a845f4bab5a9115",
+    "9d7b4560a6c71a5f1eb886b79ebb56fd",
+    "4aa08dc82a0ebca3ad80bc804a8a657f",
+    "0691ea9509fa3fc1c06e6cf9cb6bd30f",
+    "a8f25ce4018138199f894d753e2b9b98",
+    "76461f06033f9d131c33700c7cefaacd",
+    "252eafb7e0de03f179ec5d86017b5462",
+    "7cef724a387f65e4aa94cd7426f572a8",
+    "df533b455a2c70198d50acdfdd9a7110",
+    "025e5a0cab93a74bda665d412ea4d2a8"
   ],
   "transfers": {
     "pages": {
@@ -21212,6 +21212,26 @@
     {
       "t": "11 able added between control december following gear guilty introduce new nexus players scheme select strive two type types update will",
       "ts": 1796379505.754111
+    },
+    {
+      "t": "1 3 annihilate away falcons just nip one playoffs reality run second stage win",
+      "ts": 1796379510.6951997
+    },
+    {
+      "t": "g2 legacy made missing move nertz one outlast playoffs win within",
+      "ts": 1796379514.011964
+    },
+    {
+      "t": "1 2 edge lives mouz nemiga past play pool reach saturday their tournament will",
+      "ts": 1796379517.586241
+    },
+    {
+      "t": "16 academy against bold canids complete debut former gtw his kscerato making old pain prediction red roster team year",
+      "ts": 1796379521.1470213
+    },
+    {
+      "t": "2021 2022 adds because but different eyes feels game grew happy holidays igl like major making nafany new now regular russian watching when year",
+      "ts": 1796379524.516817
     }
   ]
 }
