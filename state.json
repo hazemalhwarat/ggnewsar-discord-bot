@@ -1,10 +1,5 @@
 {
   "urls": [
-    "https://www.invenglobal.com/articles/28521/counter-strike-online-adds-new-transcendence-class-airi",
-    "https://www.invenglobal.com/articles/28520/pearl-abyss-q3-operating-profit-drops-70-qoq-to-207b-won-as-new-title-boost-fades",
-    "https://www.invenglobal.com/articles/28519/com2us-holdings-swings-to-profit-in-q3-with-operating-profit-of-48-billion-won",
-    "https://www.invenglobal.com/articles/28518/eve-added-judas-adjusted-plus-summon-and-growth-support-events",
-    "https://www.invenglobal.com/articles/28517/gta-6-came-close-to-rating-refusal-in-south-korea",
     "https://www.invenglobal.com/articles/28516/winter-events-grant-epic-to-primeval-gear-cutscene-skips-added-to-engraved-nightmare",
     "https://www.invenglobal.com/articles/28515/g-star-2026-to-hold-online-showcase-on-the-eve-of-opening",
     "https://www.invenglobal.com/articles/28514/mystery-adventure-killa-to-participate-in-g-star-2026-indie-showcase",
@@ -7999,14 +7994,14 @@
     "https://www.invenglobal.com/articles/29566/cfs-2026-grand-finals-enters-semifinals",
     "https://www.invenglobal.com/articles/29567/world-of-tanks-kicks-off-holiday-ops-2027",
     "https://www.invenglobal.com/articles/29568/smilegate-opens-recruitment-for-miresi-invisible-future-global-1st-cbt",
-    "https://www.invenglobal.com/articles/29565/twitch-appoints-discord-board-chairman-as-next-ceo"
+    "https://www.invenglobal.com/articles/29565/twitch-appoints-discord-board-chairman-as-next-ceo",
+    "https://www.invenglobal.com/articles/29564/fategrand-order-hosts-9th-anniversary-booth-at-agf-2026",
+    "https://www.invenglobal.com/articles/29563/lineage-2-revolution-releases-10th-anniversary-infographic",
+    "https://www.invenglobal.com/articles/29560/drake-to-perform-at-fortnite-chapter-7-finale",
+    "https://www.invenglobal.com/articles/29562/stove-begins-pre-orders-for-love-delivery-joohees-after-story",
+    "https://www.invenglobal.com/articles/29561/two-new-line-games-titles-hit-top-ranks-on-epic-demo-chart"
   ],
   "title_hashes": [
-    "aaec0754775aa9d218d114e68e5f2dd2",
-    "8cf30833630d5cb30dcfa09685d643e3",
-    "c865a83b68b46efae0bfabaf3b22aa42",
-    "cf6022bc8707ce5cca0fe4d887d239e9",
-    "4b194d7522edcda6afb0571771e599be",
     "2f5c34dd1e3e0e1d1812231658a67686",
     "a4265032c222555a7e292523bdd047fa",
     "7c3c82a28014cdf0ae2f5007d3bba40a",
@@ -16001,7 +15996,12 @@
     "71fa55a53567b3a6737d1d63cca8a846",
     "da78e0ad08d38549a8f8b7d9be9fdb39",
     "edd4e62d58de73790cd77b77c7376d99",
-    "d477ee7d44ab97d57dbb1d2c7d91433a"
+    "d477ee7d44ab97d57dbb1d2c7d91433a",
+    "e2ecf52c4e2950f075dce62fc3276729",
+    "ac405d52c36d1d056e332416378ebe24",
+    "84bec3e72526edd95e5ead7cb937891d",
+    "6657d22063b90dac6b76efd25316772b",
+    "6dc6d1e8970d0d51c55bab330eb24e9c"
   ],
   "transfers": {
     "pages": {
@@ -21172,6 +21172,26 @@
     {
       "t": "3rd announced appointed appoints board ceo chairman chief clancy dan discord executive gillett has its lead next officer starting stephen succeed that twitch will",
       "ts": 1796379468.660737
+    },
+    {
+      "t": "2026 4 6 9th agf anniversary booth celebrating december fate grand held hosts ilsan kintex korean marks mobile netmarble operating order rpg service this",
+      "ts": 1796379473.575133
+    },
+    {
+      "t": "10th 2 4th anniversary announced celebrating has infographic lineage netmarble releases revealed revolution that",
+      "ts": 1796379476.9286094
+    },
+    {
+      "t": "4 6 7 cap chapter concert december drake during end event finale fortnite musical off out perform performance place scheduled take time will",
+      "ts": 1796379480.407484
+    },
+    {
+      "t": "4th after announced begins cometsoft delivery gaming global has hereinafter joohee launched love novel orders platform pre smilegate story stove that visual",
+      "ts": 1796379483.7200124
+    },
+    {
+      "t": "4 5th 7th announced blade chart corporation december demo demos developed ember epic games hit its line new quiet ranked ranks respectively self store that titles top two",
+      "ts": 1796379487.0559676
     }
   ]
 }
