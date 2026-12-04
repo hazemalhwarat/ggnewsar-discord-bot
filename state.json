@@ -1,10 +1,5 @@
 {
   "urls": [
-    "https://www.hotspawn.com/fortnite/news/fortnite-patch-notes-buggy",
-    "https://www.hotspawn.com/counter-strike/news/latto-blast-rivals-hong-kong-2026-interview",
-    "https://news.google.com/rss/articles/CBMihwFBVV95cUxOb2NoWEpkOXhBbF9TM0daZTZqNFNMcDNHdTNYX3lISndzb3drTkVUT1hSdTJfcGktMmFNTjgtUjdpdE5ITVowTW1IRFNuOXdwVmdYLXlsQXhta1d6SFAtbWxmdzdhSE8yVHJWNnIxelR0dnNBd2RKajQ1R01qbWI1Y0txN3FsTjg?oc=5",
-    "https://esportsradar.gg/fennel-expands-b2b-push-with-toyohashi-sekkei-corporate-esports-club/",
-    "https://esportsradar.gg/wotc-reports-1550-exodus-wishlist-surge-in-china-via-g2-activation/",
     "https://esportsradar.gg/raleigh-to-host-erns-flagship-esports-academic-conference-in-2027/",
     "https://esportsradar.gg/seoul-sets-aside-1-million-to-host-2027-league-of-legends-worlds-finals/",
     "https://mp1st.com/title-updates-and-patches/cod-warzone-black-ops-7-update-2-06-1-108-released-september-25",
@@ -7999,14 +7994,14 @@
     "https://insider-gaming.com/genshin-impact-7-3-livestream/",
     "https://insider-gaming.com/all-confirmed-rumored-games-for-the-game-awards-2026/",
     "https://esportsinsider.com/2026/12/movistar-koi-sign-brokenblade-and-carzzy-as-movistar-extends-title-deal-to-2029",
-    "https://www.hltv.org/news/46170/krimbo-theres-definitely-some-exhaustion-but-this-tournament-is-the-dream-of-every-cs-player"
+    "https://www.hltv.org/news/46170/krimbo-theres-definitely-some-exhaustion-but-this-tournament-is-the-dream-of-every-cs-player",
+    "https://www.hltv.org/news/46177/gla1ve-theres-no-doubt-that-everyone-on-this-team-wants-more-than-stage-3",
+    "https://www.hltv.org/news/46173/staehr-on-his-future-i-have-made-a-decision-people-have-to-wait-and-see",
+    "https://www.hltv.org/news/46179/falcons-vs-aurora-headlines-major-stage-3-day-4",
+    "https://www.hltv.org/news/46178/furia-cruise-past-1win-into-singapore-playoffs",
+    "https://www.hltv.org/news/46134/best-highlights-from-pgl-major-singapore-stage-3"
   ],
   "title_hashes": [
-    "61b51e718fb8bbddf30140ac0c619bd8",
-    "f2ab5fb218da8b84623f45579aa4ba11",
-    "f2ab5fb218da8b84623f45579aa4ba11",
-    "57606b2bd39b8c02f46c60620b08cfea",
-    "96276f1a0ac775feb218d77d693984fa",
     "6d3edfc27c88b5a18db9e9b386fa5de8",
     "d370bb2ee1e12f03bb6a45538fb9f9fb",
     "12feacb52eaaa15a89efc2c3609c5ee0",
@@ -16001,7 +15996,12 @@
     "c4b2b500197717d59e5be1ec9eabb4b5",
     "39ed9d89b147ac88d43d6b27cf73630c",
     "c5972485154cec03c8c8ebb7861a5ec1",
-    "a9ff779e2b6a1a034123a2e678cc0703"
+    "a9ff779e2b6a1a034123a2e678cc0703",
+    "492ac1f5b937e6771f86d01eb65a33ef",
+    "3ffb9673d23de2cd2936224d733dbaa8",
+    "c34b2f1a2872b73ed30e6020fd967e2c",
+    "f14f9d5ad124dc79144ff580b48797e5",
+    "cccbf0112fb4d2ef7b48c3b71680021c"
   ],
   "transfers": {
     "pages": {
@@ -21052,6 +21052,26 @@
     {
       "t": "1 adrenaline after began but definitely dream every exhaustion going keeping krimbo major nip player says some stage that them there this tired tournament while",
       "ts": 1796412101.142209
+    },
+    {
+      "t": "100t 2027 3 but coach danish doubt everyone gla1ve insists more satisfied showing singapore stage team than that there this wants",
+      "ts": 1796412106.226585
+    },
+    {
+      "t": "danish decision future have his made people remained rifler see staehr tight wait",
+      "ts": 1796412109.7327023
+    },
+    {
+      "t": "3 4 aurora battle champions day face falcons headlines major reigning singapore stage survival tough",
+      "ts": 1796412113.4518743
+    },
+    {
+      "t": "1win claim credentials cruise demolition favorites furia into major one past playoffs singapore their trophy underlined",
+      "ts": 1796412116.9499738
+    },
+    {
+      "t": "3 best catch clips highlights major next pgl singapore stage",
+      "ts": 1796412120.4331882
     }
   ]
 }
