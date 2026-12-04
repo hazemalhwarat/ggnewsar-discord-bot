@@ -1,10 +1,5 @@
 {
   "urls": [
-    "https://esportsradar.gg/raleigh-to-host-erns-flagship-esports-academic-conference-in-2027/",
-    "https://esportsradar.gg/seoul-sets-aside-1-million-to-host-2027-league-of-legends-worlds-finals/",
-    "https://mp1st.com/title-updates-and-patches/cod-warzone-black-ops-7-update-2-06-1-108-released-september-25",
-    "https://www.talkesport.com/mobile-gaming/bgmi/jonathan-responds-kronten-allegations-completely-wrong-godlike/",
-    "https://www.talkesport.com/news/valorant/rntx-revenant-xspark-valorant-roster-hoax-hellff-dcrulz-venka-lightningfast/",
     "https://www.talkesport.com/news/valorant/valorant-bunker-mumbai-2026-ballard-pier-november-22/",
     "https://www.talkesport.com/news/gta-6-holiday-palworld-developer-five-days/",
     "https://www.talkesport.com/business/who-is-colette-kress-nvidia-interim-ceo/",
@@ -7999,14 +7994,14 @@
     "https://www.hltv.org/news/46173/staehr-on-his-future-i-have-made-a-decision-people-have-to-wait-and-see",
     "https://www.hltv.org/news/46179/falcons-vs-aurora-headlines-major-stage-3-day-4",
     "https://www.hltv.org/news/46178/furia-cruise-past-1win-into-singapore-playoffs",
-    "https://www.hltv.org/news/46134/best-highlights-from-pgl-major-singapore-stage-3"
+    "https://www.hltv.org/news/46134/best-highlights-from-pgl-major-singapore-stage-3",
+    "https://www.hltv.org/news/46176/aurora-end-100-thieves-run-in-singapore",
+    "https://www.hltv.org/news/46174/fut-battle-past-spirit-into-the-major-playoffs",
+    "https://www.hltv.org/news/46172/betboom-come-back-from-1-9-on-decider-against-astralis-to-stay-alive-in-singapore",
+    "https://esports-news.co.uk/2026/12/04/vitality-edge-natus-vincere-in-three-maps-for-second-stage-3-win-at-pgl-major-singapore/",
+    "https://thegamehaus.com/fantasy-football/fantasy-football-week-13-quarterback-rankings-and-updates/2026/12/03/"
   ],
   "title_hashes": [
-    "6d3edfc27c88b5a18db9e9b386fa5de8",
-    "d370bb2ee1e12f03bb6a45538fb9f9fb",
-    "12feacb52eaaa15a89efc2c3609c5ee0",
-    "9e0cad9002cecbfe3b819f151b0803a4",
-    "2eb9b4e7352baa68455cbac7d76c4ecf",
     "64abdd94d35209059f9d971d1686cb1b",
     "7b75e630786301ac6561d39cfa201f70",
     "ec09febf34f8a041a336a78837768244",
@@ -16001,7 +15996,12 @@
     "3ffb9673d23de2cd2936224d733dbaa8",
     "c34b2f1a2872b73ed30e6020fd967e2c",
     "f14f9d5ad124dc79144ff580b48797e5",
-    "cccbf0112fb4d2ef7b48c3b71680021c"
+    "cccbf0112fb4d2ef7b48c3b71680021c",
+    "e465b344f0ea051efb24a4586c22dd01",
+    "3093e4eeaf9ffd10e411eceb2351797d",
+    "150317a129e41f3eb79110ef256ab7e8",
+    "320e243b8acaa63c7603d24367947075",
+    "0437fb6c36346f22d141fe4953d5846f"
   ],
   "transfers": {
     "pages": {
@@ -21072,6 +21072,26 @@
     {
       "t": "3 best catch clips highlights major next pgl singapore stage",
       "ts": 1796412120.4331882
+    },
+    {
+      "t": "0 100 11 2 after aurora consecutive days down dust2 end out play run side singapore struggling their thieves tournament trusty went",
+      "ts": 1796412125.50826
+    },
+    {
+      "t": "battle calling dem0n fantastic fut incredible individual into krabeni major paired past performances playoffs spirit xfl0ud",
+      "ts": 1796412128.9345202
+    },
+    {
+      "t": "1 9 against alive astralis back betboom come decider run singapore stand stay",
+      "ts": 1796412132.7424212
+    },
+    {
+      "t": "3 beat british continue deciding edge major map maps mezii natus pgl player reading roster round second singapore stage three vincere vitality win",
+      "ts": 1796412136.2251513
+    },
+    {
+      "t": "12 13 2026 best books continued fantasy football full has landscape nfl officially options quarterback rankings season shap swing take team updates week weeks your",
+      "ts": 1796412139.708314
     }
   ]
 }
