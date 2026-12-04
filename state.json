@@ -1,14 +1,5 @@
 {
   "urls": [
-    "https://traxion.gg/toth-takes-enascar-truck-laurels-at-simracing-expo-frankfurt/",
-    "https://news.google.com/rss/articles/CBMijwFBVV95cUxNS0FJWHdXakd6d0dPOU1QYkc5VjJGaG5kV05mOUZzemJtY1ZNT285N0YzQ2FSOVA5RkpLOW8wNW5xSGhQOWU3ZWtFd0dBeEQ0aHpSeVFSc0pWWlZyalFkN0xhdWRtUkVZWDZmNFlpdlNZTFZRdEpiRmgxb1dKNlZKaFRlOFZ2aUEtSmN3VjdhZw?oc=5",
-    "https://news.google.com/rss/articles/CBMijAFBVV95cUxPVTFpNHQyR1BxSlVMRGM4X2U0VzRTV3E3TnRHZTAyajYzanlPMTVveHpESlE3VFdnbEFSY0pQYTNNZGx6NHN2RXZjTGcxTmRNeHJVMmgyLU5faUF0cFVIVmZaYkpza0JueXlqbXdUSFhoblV6UU16UTZqYXJfT3BOTEdNYkRxVVhJZWkycA?oc=5",
-    "https://gameriv.com/the-finals-update-12-3-0-patch-notes/",
-    "https://g2g.news/esports/booyah-premier-league-returns-for-season-2-with-90-creators-and-an-expanded-format-for-garenas-annual-cricket-league/",
-    "https://esportsadvocate.net/2026/11/seoul-worlds-2027-final-budget/",
-    "https://theloadout.com/tenz-is-back-valorant-legend-joins-t1-after-2-years-away",
-    "https://theloadout.com/gta-6-gameplay-clip-is-so-real-fans-think-its-miami",
-    "https://www.hotspawn.com/counter-strike/news/blast-rivals-hong-kong-2026-quarter-finals-preview",
     "https://www.hotspawn.com/other/news/esports-awards-2026-pickems",
     "https://www.hotspawn.com/fortnite/news/rarest-sprite-in-fortnite",
     "https://www.hotspawn.com/league-of-legends/news/karmine-corp-kyeahoo",
@@ -7999,18 +7990,18 @@
     "https://www.invenglobal.com/articles/29581/executive-producer-kim-yong-ha-joins-pareidolia-booth-at-agf-2026",
     "https://www.invenglobal.com/articles/29580/snappy-tag-battles-feel-even-better-on-keyboard-astraea-oratio-hands-on",
     "https://www.invenglobal.com/articles/29579/major-game-publishers-join-the-fray-a-bigger-flashier-agf",
-    "https://www.invenglobal.com/articles/29578/complete-agf-2026-blue-archive-merch-guide-which-booths-should-sensei-visit"
+    "https://www.invenglobal.com/articles/29578/complete-agf-2026-blue-archive-merch-guide-which-booths-should-sensei-visit",
+    "https://www.invenglobal.com/articles/29573/good-job-director-why-the-pareidolia-developers-created-a-home-to-return-to",
+    "https://blog.counter-strike.net/2022/12/40703/",
+    "https://insider-gaming.com/fortnite-reload-confirmed-esports-world-cup-2027/",
+    "https://insider-gaming.com/nyt-connections-hints-solutions-december-5-1273/",
+    "https://insider-gaming.com/twitch-recap-2026/",
+    "https://insider-gaming.com/iron-man-trailer-was-originally-planned-for-the-game-awards/",
+    "https://insider-gaming.com/drx-lck-roster-2027-scout-viper/",
+    "https://insider-gaming.com/gta-6-permanent-stat-boost/",
+    "https://insider-gaming.com/gta-6-watson-bay-safehouse-all-key-valuables/"
   ],
   "title_hashes": [
-    "e89a8d77fdec4c45c253370488a8e090",
-    "1adaa363349644cd9c0ab0e6536fc1b6",
-    "8394a53690d06d748a72ccd5867e7da5",
-    "b4616bb2c3d795e01a4c3e028d370ff8",
-    "415a18f08dd564224d4748ee0d48814f",
-    "0aeb81a3a7cdd3de3cbc092bb3d074fc",
-    "4a27b109971498412242b43feae8a53f",
-    "80c9eb813b323be66f28f12ae1ef9c71",
-    "74ff656c657e6d68b4e3c63afba5afec",
     "02c39a7fd5130ea55575b17a831ded92",
     "35a57796756e00dd92591de0502f2069",
     "7ccb76a4a57bcecc623064334e93d89d",
@@ -16001,7 +15992,16 @@
     "0d1e37ba09f09b89ff9635778dd9914a",
     "73e3db7c5f6245887ac93850f9006c5a",
     "85b589b31ee9f6f878e5e8a6974cdd5a",
-    "839cc43c5b087df7bcb2aa0e184e665b"
+    "839cc43c5b087df7bcb2aa0e184e665b",
+    "79e649cac6b1f3d2e2fe6ce17dac3715",
+    "7bf8ab086443a4525638e830363ccb37",
+    "9deafac415a896c61ebb9eca902a5696",
+    "a1ed4442678ae15bff40b7e06db9f521",
+    "cad20bb5c42b02f9fefe9623cec55c75",
+    "243a9579f5f92f740bc0fe46cf557d80",
+    "ee22eac16ea420d52e04a86f8c494915",
+    "f2cafc6c339f895c669e4bb116189356",
+    "2fa655f55a7d64b1f70f0a79fb7a539a"
   ],
   "transfers": {
     "pages": {
@@ -21012,6 +21012,26 @@
     {
       "t": "1 2026 4 5 6 agf amp aniplus archive arenac03 b02 blue booths center complete datesdecember exhibition guide haksan halls locationkintex merch nivel publishing sensei shopb03 should touragf visit which",
       "ts": 1796412061.937386
+    },
+    {
+      "t": "2027 another appeared championship competing confirmed cup duos esports first fortnite gaming host insider post reload version will world",
+      "ts": 1796412067.154204
+    },
+    {
+      "t": "3 air august awards blame but december game iron leak man marvel may originally planned post released supposed trailer",
+      "ts": 1796412070.8041341
+    },
+    {
+      "t": "2021 2026 2027 drx duro final full has his its kiwoom lck opponent post revealed reveals roster scout starring teammate vip viper well winning worlds",
+      "ts": 1796412074.4271734
+    },
+    {
+      "t": "6 all amp boost boosts can every focus gta health jason let location lucia methods missions permanent permanently post secret show some stamina stat stats them you",
+      "ts": 1796412078.332446
+    },
+    {
+      "t": "6 all bay complete find finding grabbing gta guide here how illegal its key operation post safehouse valuables watson",
+      "ts": 1796412081.8301623
     }
   ]
 }
