@@ -1,10 +1,5 @@
 {
   "urls": [
-    "https://www.hotspawn.com/other/news/esports-awards-2026-pickems",
-    "https://www.hotspawn.com/fortnite/news/rarest-sprite-in-fortnite",
-    "https://www.hotspawn.com/league-of-legends/news/karmine-corp-kyeahoo",
-    "https://www.hotspawn.com/world-of-warcraft/news/world-of-warcraft-guide-wow-forever-mount",
-    "https://www.hotspawn.com/counter-strike/news/blast-rivals-hong-kong-2026-groups-come-to-an-end-as-fut-and-legacy-crash-out",
     "https://www.hotspawn.com/fortnite/news/fortnite-patch-notes-buggy",
     "https://www.hotspawn.com/counter-strike/news/latto-blast-rivals-hong-kong-2026-interview",
     "https://news.google.com/rss/articles/CBMihwFBVV95cUxOb2NoWEpkOXhBbF9TM0daZTZqNFNMcDNHdTNYX3lISndzb3drTkVUT1hSdTJfcGktMmFNTjgtUjdpdE5ITVowTW1IRFNuOXdwVmdYLXlsQXhta1d6SFAtbWxmdzdhSE8yVHJWNnIxelR0dnNBd2RKajQ1R01qbWI1Y0txN3FsTjg?oc=5",
@@ -7999,14 +7994,14 @@
     "https://insider-gaming.com/iron-man-trailer-was-originally-planned-for-the-game-awards/",
     "https://insider-gaming.com/drx-lck-roster-2027-scout-viper/",
     "https://insider-gaming.com/gta-6-permanent-stat-boost/",
-    "https://insider-gaming.com/gta-6-watson-bay-safehouse-all-key-valuables/"
+    "https://insider-gaming.com/gta-6-watson-bay-safehouse-all-key-valuables/",
+    "https://insider-gaming.com/playerunknown-productions-has-filed-for-bankruptcy/",
+    "https://insider-gaming.com/genshin-impact-7-3-livestream/",
+    "https://insider-gaming.com/all-confirmed-rumored-games-for-the-game-awards-2026/",
+    "https://esportsinsider.com/2026/12/movistar-koi-sign-brokenblade-and-carzzy-as-movistar-extends-title-deal-to-2029",
+    "https://www.hltv.org/news/46170/krimbo-theres-definitely-some-exhaustion-but-this-tournament-is-the-dream-of-every-cs-player"
   ],
   "title_hashes": [
-    "02c39a7fd5130ea55575b17a831ded92",
-    "35a57796756e00dd92591de0502f2069",
-    "7ccb76a4a57bcecc623064334e93d89d",
-    "ca06a355f1914472efd1740b7bd9d773",
-    "d36f41f06a714316e0663b1ef3867c02",
     "61b51e718fb8bbddf30140ac0c619bd8",
     "f2ab5fb218da8b84623f45579aa4ba11",
     "f2ab5fb218da8b84623f45579aa4ba11",
@@ -16001,7 +15996,12 @@
     "243a9579f5f92f740bc0fe46cf557d80",
     "ee22eac16ea420d52e04a86f8c494915",
     "f2cafc6c339f895c669e4bb116189356",
-    "2fa655f55a7d64b1f70f0a79fb7a539a"
+    "2fa655f55a7d64b1f70f0a79fb7a539a",
+    "56c1ac8c24cccb133d5706636c72be28",
+    "c4b2b500197717d59e5be1ec9eabb4b5",
+    "39ed9d89b147ac88d43d6b27cf73630c",
+    "c5972485154cec03c8c8ebb7861a5ec1",
+    "a9ff779e2b6a1a034123a2e678cc0703"
   ],
   "transfers": {
     "pages": {
@@ -21032,6 +21032,26 @@
     {
       "t": "6 all bay complete find finding grabbing gta guide here how illegal its key operation post safehouse valuables watson",
       "ts": 1796412081.8301623
+    },
+    {
+      "t": "appeared bankruptcy details filed first gamin has here insider more new playerunknown post productions report reveals summer that this",
+      "ts": 1796412086.9660752
+    },
+    {
+      "t": "3 7 announced banners codes events everything genshin has here hoyoverse impact livestream more post quick summary version",
+      "ts": 1796412090.4703126
+    },
+    {
+      "t": "2026 all amp appe appear awards based bit confirmed every game games here little post rumored rumors set speculation",
+      "ts": 1796412094.1010575
+    },
+    {
+      "t": "2027 2029 add adding before bot brokenblade carzzy completed core deal experience extends g2 have koi laner lec long moves movistar returning roster serving settled sign split their title top winter",
+      "ts": 1796412097.538023
+    },
+    {
+      "t": "1 adrenaline after began but definitely dream every exhaustion going keeping krimbo major nip player says some stage that them there this tired tournament while",
+      "ts": 1796412101.142209
     }
   ]
 }
