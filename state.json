@@ -1,10 +1,5 @@
 {
   "urls": [
-    "https://insider-gaming.com/the-game-awards-2026-disney-plus/",
-    "https://insider-gaming.com/halo-campaign-evolved-firefight-update-adds-4-player-pve-mode/",
-    "https://insider-gaming.com/hunger-game-both-pve-and-pvp-players-entertained/",
-    "https://insider-gaming.com/shiny-xerneas-yveltal-pokemon-legends-z-a/",
-    "https://insider-gaming.com/final-fantasy-7-revelation-age-rating-t/",
     "https://insider-gaming.com/gta-6-youtube-collaborate-for-big-24-hour-livestream/",
     "https://insider-gaming.com/xbox-playback-announced/",
     "https://insider-gaming.com/gta-6-full-map-leak-online-from-collectors-box/",
@@ -7999,14 +7994,14 @@
     "https://www.invenglobal.com/articles/29592/final-fantasy-xiv-evercold-benchmark-launches-december-7th-with-expanded-character-creation",
     "https://www.invenglobal.com/articles/29591/jrpg-forge-of-the-fae-gets-new-steam-demo-ahead-of-its-march-2027-launch",
     "https://www.invenglobal.com/articles/29590/conan-the-black-pyramid-opens-first-closed-playtest-on-steam",
-    "https://www.invenglobal.com/articles/29589/sanitarium-enhanced-remaster-of-the-1998-psychological-horror-classic-launches-december-15th-on-pc-and-consoles"
+    "https://www.invenglobal.com/articles/29589/sanitarium-enhanced-remaster-of-the-1998-psychological-horror-classic-launches-december-15th-on-pc-and-consoles",
+    "https://www.invenglobal.com/articles/29588/guilty-gear-strive-adds-simplified-nexus-controls-on-december-11th-teases-game-awards-guest-character",
+    "https://www.invenglobal.com/articles/29587/stalker-2-marks-second-anniversary-with-player-stats-new-trailer-and-40-discount",
+    "https://www.invenglobal.com/articles/29586/team17-and-sonka-set-summer-2027-release-window-for-survival-horror-holstin",
+    "https://www.invenglobal.com/articles/29585/wuthering-waves-lore-trailer-introduces-the-old-federation-ahead-of-version-40",
+    "https://www.invenglobal.com/articles/29584/overcooked-studio-ghost-town-games-reveals-new-trailer-for-co-op-adventure-stage-fright"
   ],
   "title_hashes": [
-    "ac1ed212a0c3aab7045f5490cb31cdff",
-    "efd3ed29fee16f2397398fda7a0a861a",
-    "886e4ca050e564f75e412280d88b39da",
-    "efc97283bea8a2481f59599cdaa7f77f",
-    "5a963631bcbb3faaa0251a98198bb2b6",
     "5011d4486274bb16bb4d268e75c66090",
     "efd3ed29fee16f2397398fda7a0a861a",
     "c3cd2c5b06f21ce6939722fc82a5cf63",
@@ -16001,7 +15996,12 @@
     "f87c1d832c92be2982e5045f4acf15ac",
     "bbe044304b6d73244a0789fb64b3a024",
     "ce7dbba074d9c94e043c36e489d878a8",
-    "ee2021a628fa2f6c9c0fa51396a36c80"
+    "ee2021a628fa2f6c9c0fa51396a36c80",
+    "af0971af26c7d45d47085eb78d2dcbe6",
+    "8c5ae67173c9ebcf277a0cdc7442234c",
+    "c3c9c1bc513597162946c539fbc3a08b",
+    "137c53286e65693bbabe021798100228",
+    "0ae8304df6de675e52be658a5fb51cd3"
   ],
   "transfers": {
     "pages": {
@@ -20972,6 +20972,26 @@
     {
       "t": "15th 1998 according announced classic click consoles december enhanced game has horror interactive launch launches point psychological remaster restored sanitarium that version will ziggurat",
       "ts": 1796412022.9116802
+    },
+    {
+      "t": "11th adding adds also arc awa awards built character control controls december easier game gear guest guilty make new nexus pick playable reveal simplified strive studio style system teases will works",
+      "ts": 1796412028.2203484
+    },
+    {
+      "t": "2 40 anniversary celebrating chornobyl community discount game gsc heart its marks new open play player second set shooter statistics stats survival trailer world",
+      "ts": 1796412031.8082976
+    },
+    {
+      "t": "2 2027 5 confirmed developer game have holstin horror launch nintendo playstation ps5 psychological release set sonka summer survival switch team17 that will window xbox",
+      "ts": 1796412035.343765
+    },
+    {
+      "t": "0 4 ahead behind december embers everbright federation games has introduces kuro launches lore new old released setting society that trailer version waves which wuthering",
+      "ts": 1796412039.0046515
+    },
+    {
+      "t": "adventure bafta developer fright game games ghost has new nintendo overcooked player revealed reveals series set stage studio switch town trailer two winning",
+      "ts": 1796412042.658872
     }
   ]
 }
