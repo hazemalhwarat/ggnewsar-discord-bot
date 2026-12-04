@@ -1,10 +1,5 @@
 {
   "urls": [
-    "https://www.hltv.org/news/45974/falcons-crush-legacy-to-make-rivals-playoffs",
-    "https://www.esports.net/news/gaming/dota-2-confirmed-for-a-fourth-straight-esports-world-cup-with-2027-format-and-prize-pool-unannounced/",
-    "https://esportsinsider.com/2026/11/t1-brings-tenz-out-of-retirement-a-day-after-re-signing-crashies-from-fnatic",
-    "https://insider-gaming.com/t1-tenz-officially-confirmed/",
-    "https://insider-gaming.com/tomb-raider-catalyst-switch-2/",
     "https://gameriv.com/steams-latest-update-brings-major-changes-to-linux-faster-startup-and-new-features/",
     "https://gameriv.com/the-legend-of-zelda-ocarina-of-time-water-temple-walkthrough/",
     "https://gameriv.com/apex-legends-winter-express-may-finally-return-with-a-new-format/",
@@ -7999,14 +7994,14 @@
     "https://www.hltv.org/news/46167/g2-outlast-legacy-to-go-within-a-win-from-playoffs",
     "https://www.hltv.org/news/46168/mouz-edge-past-nemiga-to-reach-2-1-pool",
     "https://www.hltv.org/news/46166/pain-complete-roster-with-ksceratos-bold-prediction-gtw",
-    "https://www.hltv.org/news/46159/nafany-when-it-was-2021-or-2022-making-the-major-was-like-a-happy-new-year-but-now-its-like-regular-holidays"
+    "https://www.hltv.org/news/46159/nafany-when-it-was-2021-or-2022-making-the-major-was-like-a-happy-new-year-but-now-its-like-regular-holidays",
+    "https://www.esports.net/news/gaming/six-unbeaten-teams-collide-in-dreamleague-season-30-round-3-after-liquids-lgd-comeback/",
+    "https://gameriv.com/marathon-symbiosis-update-preview-patch-notes/",
+    "https://gameriv.com/battlefield-6-conquest-ticket-bleed-pacing-update/",
+    "https://gameriv.com/activision-methodical-games-next-halo-game/",
+    "https://gameriv.com/riot-free-kda-firestarter-bundle-worlds-2026-attendees/"
   ],
   "title_hashes": [
-    "431d87383d63db12e1b28d90549a7469",
-    "f11c027fc09995411020297c41d298b3",
-    "c1baf0dc04c6660f46d0cabdae518071",
-    "93a75719b9018339ba5673543bc68c82",
-    "57a534696c72a6c174968a265833ba58",
     "719aab2c63d2596341fbbdcd0a7b2d56",
     "f28801b4bdca0064cec2bb3613a63fc9",
     "acdebb6a49d317781b3a8118de02b091",
@@ -16001,7 +15996,12 @@
     "252eafb7e0de03f179ec5d86017b5462",
     "7cef724a387f65e4aa94cd7426f572a8",
     "df533b455a2c70198d50acdfdd9a7110",
-    "025e5a0cab93a74bda665d412ea4d2a8"
+    "025e5a0cab93a74bda665d412ea4d2a8",
+    "83a0602ffcf38e9376012ef47d89d6fe",
+    "472fdd9025118a62908a20513070a883",
+    "f8cf0be9e8bfa15036a134cb57b8bf29",
+    "f37717eae54b665fa63b6f52b15a2a40",
+    "0485d95e352e5158982e4c9cf2dbdc1e"
   ],
   "transfers": {
     "pages": {
@@ -21232,6 +21232,26 @@
     {
       "t": "2021 2022 adds because but different eyes feels game grew happy holidays igl like major making nafany new now regular russian watching when year",
       "ts": 1796379524.516817
+    },
+    {
+      "t": "3 30 after against collide comeback dreamleague each friday game gaming got lgd liquid opened other pits round season second sets six stage swiss teams them there third turnaround unbeaten which",
+      "ts": 1796379529.9827302
+    },
+    {
+      "t": "8217 all alongside around brings buffs bungie changes content corner early game gameplay has its just look major marathon massive modes nerfs new notes patch preview released runner shell some symbiosis upcoming update weapon",
+      "ts": 1796379533.2725668
+    },
+    {
+      "t": "6 about after battlefield bleed changes complaints complete conquest developers into making many matches one overhauling planning receiving reduce sided significant some steamrolls studios ticket too turning",
+      "ts": 1796379536.5169947
+    },
+    {
+      "t": "acquired activision announced based bringing call carolina development duty entering era franchise game games halo has helm its lead methodical new newly next north officially raleigh studio takes that titanfall together veterans will",
+      "ts": 1796379539.776973
+    },
+    {
+      "t": "2026 about after akali attended attendees away collection comes compensates complained entire fans final firestarter free games gesture giving grand including league legends mythic numerous riot skins their who worlds",
+      "ts": 1796379543.1115227
     }
   ]
 }
