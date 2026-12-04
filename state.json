@@ -1,11 +1,5 @@
 {
   "urls": [
-    "https://thegamehaus.com/teamfight-tactics/tft-set-19-prismatic-tour-pbe/2026/11/11/",
-    "https://thegamehaus.com/college-football/college-football-week-11-news-and-notes/2026/11/11/",
-    "https://www.hltv.org/news/45976/yekindar-today-we-were-better-but-also-luckier-to-some-degree",
-    "https://www.hltv.org/news/45978/spirit-through-to-hong-kong-semis-as-blast-rivals-bracket-is-set",
-    "https://www.hltv.org/news/45977/mouz-narrowly-escape-last-place-elimination-at-blast-against-fut",
-    "https://insider-gaming.com/kicks-gta-6-promotion-is-giving-away-thousands-of-free-copies/",
     "https://insider-gaming.com/the-game-awards-2026-disney-plus/",
     "https://insider-gaming.com/halo-campaign-evolved-firefight-update-adds-4-player-pve-mode/",
     "https://insider-gaming.com/hunger-game-both-pve-and-pvp-players-entertained/",
@@ -7999,15 +7993,15 @@
     "https://www.invenglobal.com/articles/29598/adhoc-studio-confirms-dispatch-season-2-with-aaron-paul-returning",
     "https://www.invenglobal.com/articles/29597/pubg-creator-brendan-greenes-studio-playerunknown-productions-declared-bankrupt",
     "https://www.invenglobal.com/articles/29596/take-twos-gta-vi-dmca-push-takes-down-xbox-compatibility-layer-xcl-and-1200-forks",
-    "https://www.invenglobal.com/articles/29595/w4-games-donates-console-porting-tech-to-godot-foundation-making-console-exports-free"
+    "https://www.invenglobal.com/articles/29595/w4-games-donates-console-porting-tech-to-godot-foundation-making-console-exports-free",
+    "https://www.invenglobal.com/articles/29594/uk-government-tells-games-industry-to-strengthen-loot-box-protections",
+    "https://www.invenglobal.com/articles/29593/line-games-launches-action-roguelike-amazing-slot-survivor-worldwide-on-steam-epic-and-stove",
+    "https://www.invenglobal.com/articles/29592/final-fantasy-xiv-evercold-benchmark-launches-december-7th-with-expanded-character-creation",
+    "https://www.invenglobal.com/articles/29591/jrpg-forge-of-the-fae-gets-new-steam-demo-ahead-of-its-march-2027-launch",
+    "https://www.invenglobal.com/articles/29590/conan-the-black-pyramid-opens-first-closed-playtest-on-steam",
+    "https://www.invenglobal.com/articles/29589/sanitarium-enhanced-remaster-of-the-1998-psychological-horror-classic-launches-december-15th-on-pc-and-consoles"
   ],
   "title_hashes": [
-    "c4a4a25bf15fb9856173143b3e880644",
-    "5e47ef65b0409f004f7d46e53e6b4f9b",
-    "9f782728fd10d664bcbce5622b5d5b59",
-    "8b93c47e7b80378a0004b7085c6fc1a2",
-    "b2169f383ebd5b22d07bb06251c0dc95",
-    "c151309bad248ae0e8cff8c32cde656d",
     "ac1ed212a0c3aab7045f5490cb31cdff",
     "efd3ed29fee16f2397398fda7a0a861a",
     "886e4ca050e564f75e412280d88b39da",
@@ -16001,7 +15995,13 @@
     "55d9b77a4e504d475602cdf0f62e33ad",
     "ab1f3c2badc6368bfc18b0c6f6c2b64f",
     "5601bde62591528da71fc454bdda8893",
-    "6656805a2ce703d6d30ba267b00aae52"
+    "6656805a2ce703d6d30ba267b00aae52",
+    "bc81b68d3f7539f1035cd8f76e0f1c91",
+    "f97309f3de39f30987d66b315d02bb0d",
+    "f87c1d832c92be2982e5045f4acf15ac",
+    "bbe044304b6d73244a0789fb64b3a024",
+    "ce7dbba074d9c94e043c36e489d878a8",
+    "ee2021a628fa2f6c9c0fa51396a36c80"
   ],
   "transfers": {
     "pages": {
@@ -20952,6 +20952,26 @@
     {
       "t": "authorised charge commercial console developers donated donates exports foundation free games godot has its making offer plans porting tech technology tools w4 which",
       "ts": 1796412002.1838999
+    },
+    {
+      "t": "after around been box boxes commissioned current effective found fully games government has have industry its loot measures not paid protecti protections research strengthen tells that told",
+      "ts": 1796412007.447848
+    },
+    {
+      "t": "20 3d action amazing december developer discount epic games have launch launched launches line roguelike runs slot steam store stove survivor twomengames until worldwide",
+      "ts": 1796412011.175783
+    },
+    {
+      "t": "7th benchmark can character creation december due enix evercold expanded fantasy final game has how launches monday out program revealed run square standalone tests that well which windows xiv",
+      "ts": 1796412015.0895193
+    },
+    {
+      "t": "2027 according ahead cancelled datadyne debut deck13 demo developer edition fae february fest forge gets have its jrpg launch march new next planned release released spotlight steam valve",
+      "ts": 1796412018.6287193
+    },
+    {
+      "t": "15th 1998 according announced classic click consoles december enhanced game has horror interactive launch launches point psychological remaster restored sanitarium that version will ziggurat",
+      "ts": 1796412022.9116802
     }
   ]
 }
