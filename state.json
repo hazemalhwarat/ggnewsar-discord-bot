@@ -1,10 +1,5 @@
 {
   "urls": [
-    "https://www.hltv.org/news/45982/apex-probably-my-worst-calling-in-a-long-time",
-    "https://www.hltv.org/news/45981/mouz-sweep-vitality-as-zywoo-confirms-career-worst-lan-event",
-    "https://www.hltv.org/news/45979/live-updates-from-the-blast-rivals-quarter-finals",
-    "https://esports-news.co.uk/2026/11/13/state-sweep-saw-to-avenge-september-loss-in-pgl-cluj-napoca-open-qualifier-2/",
-    "https://insider-gaming.com/all-marvel-rivals-season-11-twitch-drops-how-to-get-them/",
     "https://insider-gaming.com/microsoft-xbox-outage-global/",
     "https://insider-gaming.com/contexto-hints-answer-for-november-13-2026/",
     "https://insider-gaming.com/honkai-star-rail-not-xbox-or-switch-soon/",
@@ -7999,14 +7994,14 @@
     "https://www.invenglobal.com/articles/29613/persona-4-revivals-first-korean-hands-on-demo-at-the-atlus-agf-2026-booth",
     "https://www.invenglobal.com/articles/29612/kt-raptor-dreams-of-becoming-the-best-jungler-in-the-world",
     "https://www.invenglobal.com/articles/29610/reigning-valorant-world-champions-loud-unveil-rebuilt-2027-roster",
-    "https://www.invenglobal.com/articles/29609/fever-time-once-again-bang-dream-our-notes-makes-first-official-appearance-at-agf"
+    "https://www.invenglobal.com/articles/29609/fever-time-once-again-bang-dream-our-notes-makes-first-official-appearance-at-agf",
+    "https://www.invenglobal.com/articles/29608/zekken-joins-nrg-for-2027-valorant-season",
+    "https://www.invenglobal.com/articles/29603/lost-ark-opens-teaser-site-for-the-gods-collide-update",
+    "https://www.invenglobal.com/articles/29602/g2-esports-reveals-new-valorant-roster-for-2027-vct-americas-season",
+    "https://www.invenglobal.com/articles/29601/gta-6s-taiwan-flag-sparks-backlash-in-china-with-state-media-calling-for-a-fix",
+    "https://www.invenglobal.com/articles/29600/nvidia-likely-to-miss-quarterly-filing-deadline-shares-drop-85"
   ],
   "title_hashes": [
-    "015d6357e4a0d5ef449ba49a6dd1dfbd",
-    "47a38dc7e476a1b6fef52db2c67e2afc",
-    "6a3b4e95311dc7202e1cbeebfcf33a16",
-    "bf9bcf6119b87c8138a86bd385d86a93",
-    "94448c29110b7d379f856d3353ad2270",
     "b5c341787e09a166d3388de6a8b721c8",
     "54584b6eb44619af91fb9a2c6ff0a4e5",
     "59a5674338387b08e32704e687f3cefc",
@@ -16001,7 +15996,12 @@
     "3e9b45f867b0e97b9866627d8441ef9e",
     "eb59f4e00cd098df1321666a4eb5260d",
     "8b28d959df4b59687823b5c96a8f39a3",
-    "a93a08b091a47abe0e9016695b071f69"
+    "a93a08b091a47abe0e9016695b071f69",
+    "e94b3ba6da6300afb6063b11361e8b7d",
+    "18a13f8a31630c5af1bfa3a7868aaf7a",
+    "dd49de9abc4c8db90143a5f20db7b070",
+    "3a72e3a9d37bf91aa14f53a583d3cda9",
+    "1be705f2d19ab8b88ed76ac1b0e99866"
   ],
   "transfers": {
     "pages": {
@@ -21280,6 +21280,26 @@
     {
       "t": "1 2026 4 6 again agf appearance bang center datesdecember december dream eventsmerchandise exhibition fever first following global its locationkintex makes notes notesagf official once our photo release simultaneous site time zoneon",
       "ts": 1796435965.1965554
+    },
+    {
+      "t": "2027 after american brazil has joins left mibr nrg player season signed valorant weeks zekken",
+      "ts": 1796435970.1110725
+    },
+    {
+      "t": "2027 20th ark collide continents gods january lost main major new opens out phases roll said site smilegate teaser update waters will",
+      "ts": 1796435973.407955
+    },
+    {
+      "t": "2027 americas announced bull competitive debut esports g2 has home hyun hyunmin its korean led make min new player red reveals roster season set song south team valorant vct",
+      "ts": 1796435976.6976588
+    },
+    {
+      "t": "6 alongside auto backlash calling china countries drawn fix flag flags game grand gta has media national other over scene shows sparks state taiwan that theft",
+      "ts": 1796435980.0153272
+    },
+    {
+      "t": "10 5 8 according deadline delay down drop exclusive filing its likely miss nvidia quarterly report sec semafor sending shares",
+      "ts": 1796435983.3662798
     }
   ]
 }
