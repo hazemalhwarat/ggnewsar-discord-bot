@@ -1,11 +1,5 @@
 {
   "urls": [
-    "https://news.google.com/rss/articles/CBMimgFBVV95cUxQM0drUDAwZHZhWDVydFpiSV85NGphMHVCN3ExdEVmQ0JuZXh4cjBIdkFNamNrdl9yUzBiZGNKa2FaZjUzOHlWRGhoVDNvOVZQb1NMVndkdTExSXJONTJ3WVV3YU9QQ01Pd05takN0QWFPZWcwSnBDcmlWT2p1S0JVekdJNUpvV0J5cE9qMEdtTEc0X2czREFuZWhR?oc=5",
-    "https://www.talkesport.com/gta-6/gta-6-twitch-drops/",
-    "https://www.talkesport.com/news/india/red-bull-wings-cup-india-national-final-bengaluru-ea-fc-27/",
-    "https://www.talkesport.com/business/nvidia-shareholders-letter-jensen-huang-return-altimeter-atreides/",
-    "https://www.talkesport.com/hardware/amd-radeon-gpu-supply-china-cut-50-percent-shortage-2027/",
-    "https://www.talkesport.com/editorials/zupee-shutdown-real-money-gaming-ai-pivot/",
     "https://www.talkesport.com/news/india/baranagar-anjali-shaw-death-pubg-accused-arrested-delhi/",
     "https://www.talkesport.com/news/pubgm/pubg-mobile-flash-launch-download-size-requirements/",
     "https://gamerstyle.com.mx/2025/06/06/pokemon-international-championship/",
@@ -7999,15 +7993,15 @@
     "https://www.hltv.org/news/46184/navi-end-betbooms-singapore-major-run",
     "https://www.vlr.gg/797837/d4v41-swaps-regions-joins-xi-lai-gaming",
     "https://www.vlr.gg/797828/cloud9-exits-valorant",
-    "https://www.vlr.gg/797803/bilibili-gaming-goes-global-signing-itopata-as-head-coach"
+    "https://www.vlr.gg/797803/bilibili-gaming-goes-global-signing-itopata-as-head-coach",
+    "https://www.vlr.gg/797779/loud-completes-its-post-champs-rebuild-with-cortezia-artzin-basic",
+    "https://www.vlr.gg/797798/fnatic-adds-ange1-as-head-coach-and-shadow-as-assistant-coach",
+    "https://insider-gaming.com/fortnite-infinite-trailer-released-match-invasion-mechanic/",
+    "https://insider-gaming.com/riot-games-soccer-football-game-leak-project-flx/",
+    "https://insider-gaming.com/arc-raiders-dev-zombie-extraction-nexon/",
+    "https://insider-gaming.com/gta-6-walking-dead-actor-role-reveal/"
   ],
   "title_hashes": [
-    "e7df789592d31e1f3eb8668b20e31938",
-    "bfdf75dab4999ca5fcc0f29e3af4ec18",
-    "f04b379dddc083f035e8abb01ec312f0",
-    "56aee3cf68944d6a7efa5e233c253587",
-    "dd2263c4d9fd1d59e97a6fa45775b441",
-    "6adcb1bb8f624eb06d9b4447b1f0252c",
     "001347066190fad2bf49e5842b0f6489",
     "dbf3820f526e8b0b44f512e2bcb59054",
     "73d08ce01e0c02cbadd97b71ffa099fd",
@@ -16001,7 +15995,13 @@
     "4b81c5c1f588559ace65f290714b3665",
     "c1a93b357a4003878de81efe76895d51",
     "b2e331e089edfc005ac56ae0325276d4",
-    "74ac5093c1f0fdcb1e5027a999ab97a5"
+    "74ac5093c1f0fdcb1e5027a999ab97a5",
+    "681e6ffc0148cdc6add650a034e51c81",
+    "bdb4e78577754915b1b009113aac0194",
+    "6fa6f06c52e22f83b530aef8d2dc4d53",
+    "3ec7cbd439679923f7a599dc563fdace",
+    "2da1bf6e5c6cc0e67808fbc0810d5fd3",
+    "f97255aa515cbe6dd1100d3574aa07e4"
   ],
   "transfers": {
     "pages": {
@@ -21024,6 +21024,26 @@
     {
       "t": "bilibili coach continent gaming global goes head his itopata job signing takes third",
       "ts": 1796496526.6816797
+    },
+    {
+      "t": "artzin basic champs complete completes cortezia its loud post rebuild",
+      "ts": 1796496532.441606
+    },
+    {
+      "t": "adds ange1 assistant booth coach coaching emea fill fnatic head out shadow two veterans",
+      "ts": 1796496535.7761867
+    },
+    {
+      "t": "8216 8217 being claimed clip flx game gameplay games has leaked leaks media one post posted project reportedly riot soccer social upcoming user",
+      "ts": 1796496542.7697682
+    },
+    {
+      "t": "appe arc behind dev development embark extraction game has into last nakwon nexon paradise post raiders role shooter stepped studios team turns zombie",
+      "ts": 1796496546.0697334
+    },
+    {
+      "t": "6 actors appeared beloved confirmed days dead first gaming gta has insider most one post provided reveals role star they voice walking work",
+      "ts": 1796496549.4174955
     }
   ]
 }
