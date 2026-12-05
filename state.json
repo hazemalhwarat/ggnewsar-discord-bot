@@ -1,10 +1,5 @@
 {
   "urls": [
-    "https://estnn.com/blast-rivals-semifinals-spirit-mouz-furia-falcons-preview/",
-    "https://gameriv.com/marathon-vault-breaker-speed-challenge-results-revealed-fastest-crew-finishes-in-just-12-minutes/",
-    "https://news.google.com/rss/articles/CBMie0FVX3lxTE43bkNvQXVtSGl1aWNlZFp5eWowSXh6OURJNHlybmZabnU4eGlVekVSclhmTlNlVm9TVzBvUWR0Z0haV2pfemVCWU5KZUFsZndvSEhLWFJSdm1zV0VwSTF6SXZIQVVFQmtHeXJTYUtXYnY0UVVySU9Wckk3TQ?oc=5",
-    "https://www.hotspawn.com/league-of-legends/news/lol-esports-2027",
-    "https://www.hotspawn.com/fortnite/news/fortnite-treasure-hour",
     "https://www.hotspawn.com/dota2/news/saberlight-and-rincyq-spotted-in-astra-invicta-for-blast-slam-9-upgrades-or-downgrades",
     "https://www.hotspawn.com/counter-strike/news/blast-rivals-hong-kong-2026-semi-finals-preview",
     "https://news.google.com/rss/articles/CBMijgFBVV95cUxONE1PbTV0RlBNUTY3NzZ2SVZEUnlCTXBzcnQwcUhRZFBUbzVTTHN6U3JJNmJ3bVo1N3Y3TG1UODIxbUpmZEx5SVpWalBWM2NEWmwySmlfMTJVQUJ0X0t6R0piZjJXRDFJWGc4VTFRYlpCLUNHYmw0aG1aVFB4aVBRYmdCbDlxNzJRTGMwR1hn?oc=5",
@@ -7999,14 +7994,14 @@
     "https://www.vlr.gg/797777/g2-esports-revamps-roster-with-sato-kingg-and-hyunmin",
     "https://www.vlr.gg/797727/hiroronn-calls-it-a-day-retires-after-six-years-of-competing",
     "https://www.vlr.gg/797723/nrg-signs-zekken-to-round-out-five-man-roster",
-    "https://www.hltv.org/news/46182/legacy-eliminate-nemiga-to-keep-their-major-hopes-alive"
+    "https://www.hltv.org/news/46182/legacy-eliminate-nemiga-to-keep-their-major-hopes-alive",
+    "https://www.hltv.org/news/46181/vitality-secure-playoffs-after-dominating-nip",
+    "https://gameriv.com/cloud9-leaves-competitive-valorant/",
+    "https://insider-gaming.com/cdl-2027-awful-start-technical-issues-dan-tsay/",
+    "https://www.esports.net/news/gaming/kiwoom-drx-replaces-all-five-starters-signs-world-champion-viper-alongside-scout-and-duro/",
+    "https://www.hotspawn.com/valorant/news/cloud9-exits-valorant"
   ],
   "title_hashes": [
-    "b212666cc4ffb7c4fb596833c941eb51",
-    "3730d0767ad70394c7c3bacdb0b40325",
-    "d42bfad92c82baa958709654f3962648",
-    "477b556ad3a753f5516231bd5affff5f",
-    "112d9fe1cc3351b0338531f40e486486",
     "4062af46771db1731fcec89f7674b28c",
     "ee1ecd8b76ebb701bf9775e55e41ac1a",
     "0012ed8b952a196946cbdd7b5e996adb",
@@ -16001,7 +15996,12 @@
     "514e17dcfc4f071478fce5a6dc3a3d8b",
     "7af06f2b6d1e06b1a22352d09ab265e8",
     "d4185ae0a1993268f0b3d13d45590479",
-    "7c908ab0a6a66d67cb7dbf442fac66f3"
+    "7c908ab0a6a66d67cb7dbf442fac66f3",
+    "386b373eee5430b9f2547402d0496c54",
+    "a33e4466b8042653664a7bfce4ccbf15",
+    "3a513dbc902057b67cc1343ad438bfb0",
+    "1c015106ff221e981ba4294ff2fd84cf",
+    "f20472c17408f2bf0e0904a6c24e0702"
   ],
   "transfers": {
     "pages": {
@@ -21188,6 +21188,26 @@
     {
       "t": "2 after alive ancient brazilian eliminate hopes keep late legacy major move nemiga pool scare side surviving their",
       "ts": 1796465569.5007463
+    },
+    {
+      "t": "1 10 3 53 after campaign dominating ends finish group maps nip nuke over playoffs rating secure stage superb swiss vitality zywoo",
+      "ts": 1796465574.8107452
+    },
+    {
+      "t": "8217 announced away bringing challenges citing cloud9 competitive decembe departure end financial games has involvement its more officially released riot shooter six statement stepping tactical than valorant years",
+      "ts": 1796465578.2931478
+    },
+    {
+      "t": "2027 8217 after call cdl depart departure duty has issues launches league left mere miserable post scene season serious start suffered tech weeks",
+      "ts": 1796465581.5864875
+    },
+    {
+      "t": "2027 again ahead all alongside around built carry champion cup drx duro first five has its kiwoom korea laner lck league legends lines mid reigning replaces returns scout signs sta starters team viper world",
+      "ts": 1796465584.9045908
+    },
+    {
+      "t": "addressed after announced bringing cloud9 competitive days departure earliest end exits fans has helped its letter organization run scene shape six valorant year years",
+      "ts": 1796465588.1586308
     }
   ]
 }
