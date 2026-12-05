@@ -1,12 +1,5 @@
 {
   "urls": [
-    "https://insider-gaming.com/microsoft-xbox-outage-global/",
-    "https://insider-gaming.com/contexto-hints-answer-for-november-13-2026/",
-    "https://insider-gaming.com/honkai-star-rail-not-xbox-or-switch-soon/",
-    "https://insider-gaming.com/genshin-ties-2-tool-maps-every-character-in-game-map/",
-    "https://insider-gaming.com/when-will-marvel-rivals-servers-be-back-up-marvel-rivals-season-11-november-13-downtime/",
-    "https://www.vlr.gg/790068/gen-g-completes-roster-with-ray",
-    "https://www.vlr.gg/790063/t1-goes-all-in-on-fusion-roster-welcoming-sacy-as-head-coach",
     "https://www.vlr.gg/790052/kingg-tips-his-crown-says-farewell-to-leviat-n",
     "https://www.vlr.gg/789983/fut-continues-rebuild-adding-batujnax-and-hezacoil",
     "https://www.vlr.gg/789977/murash-finalizes-roster-with-caedye-seoldam-xdll-and-mltdwn",
@@ -7999,15 +7992,16 @@
     "https://www.invenglobal.com/articles/29603/lost-ark-opens-teaser-site-for-the-gods-collide-update",
     "https://www.invenglobal.com/articles/29602/g2-esports-reveals-new-valorant-roster-for-2027-vct-americas-season",
     "https://www.invenglobal.com/articles/29601/gta-6s-taiwan-flag-sparks-backlash-in-china-with-state-media-calling-for-a-fix",
-    "https://www.invenglobal.com/articles/29600/nvidia-likely-to-miss-quarterly-filing-deadline-shares-drop-85"
+    "https://www.invenglobal.com/articles/29600/nvidia-likely-to-miss-quarterly-filing-deadline-shares-drop-85",
+    "https://www.invenglobal.com/articles/29579/major-game-publishers-join-the-fray-a-bigger-and-flashier-agf",
+    "https://www.invenglobal.com/articles/29577/agf-organizing-committee-leaping-into-a-comprehensive-festival-beyond-games-and-anime-expanding-to-vtubers-and-webtoons",
+    "https://www.invenglobal.com/articles/29576/kiwoom-drx-announces-signing-of-five-players-including-viper-and-scout",
+    "https://www.invenglobal.com/articles/29575/boundless-scale-astrae-oratio-at-agf-2026",
+    "https://www.dotabuff.com/blog/2026-11-12-unshackling-dota",
+    "https://www.hltv.org/news/46180/molodoy-on-fallens-u-turn-he-told-us-on-the-first-day-of-the-major-everybody-was-shocked",
+    "https://www.hltv.org/news/46175/dem0n-last-major-we-were-missing-the-balls-in-important-games-now-we-could-show-our-balls"
   ],
   "title_hashes": [
-    "b5c341787e09a166d3388de6a8b721c8",
-    "54584b6eb44619af91fb9a2c6ff0a4e5",
-    "59a5674338387b08e32704e687f3cefc",
-    "4d9ee6ae7cbfb5d767b987e3a815b337",
-    "0b3d13d6377b7c93505a80c83879b318",
-    "6a43874e0fb888e3f5fb73c270466acb",
     "ad1b2953937db42a60136e7e3ce2e04a",
     "56fffc62ed456ae73a005a6ac92309fa",
     "db74bbcf1d2f7d377064bec3cca8f8b7",
@@ -16001,7 +15995,13 @@
     "18a13f8a31630c5af1bfa3a7868aaf7a",
     "dd49de9abc4c8db90143a5f20db7b070",
     "3a72e3a9d37bf91aa14f53a583d3cda9",
-    "1be705f2d19ab8b88ed76ac1b0e99866"
+    "1be705f2d19ab8b88ed76ac1b0e99866",
+    "37345d85cc84e44d921f6d62cb65e07e",
+    "9df2477c8b63224e18fe858713214b89",
+    "f83af30b0e574c8d27af5436696d46c4",
+    "3b8a49623266b48bea54206cf20aa9dd",
+    "db094403819d5250dca4e01e5eea763f",
+    "cf5a411ea966f32a56eddb36ed999c10"
   ],
   "transfers": {
     "pages": {
@@ -21300,6 +21300,26 @@
     {
       "t": "10 5 8 according deadline delay down drop exclusive filing its likely miss nvidia quarterly report sec semafor sending shares",
       "ts": 1796435983.3662798
+    },
+    {
+      "t": "2018 agf anime beyond celebrates committee comprehensive days dec edition established expanding festival games having held inception into its itself korea leading leaping organizing seventh since subculture this three today vtubers webtoons year",
+      "ts": 1796435988.1111228
+    },
+    {
+      "t": "2027 4 announced announces coaching december drx first five including its kiwoom league legends lineup officia officially players revealed roster scout season signing staff team via viper",
+      "ts": 1796435991.3796265
+    },
+    {
+      "t": "1 2026 4 6 agf astrae boothagf boundless center demostagescenario exhibition locationkintex main oratio published rallymerchandise scale scheduledecember screeningquizstamp set sponsor",
+      "ts": 1796435994.6378565
+    },
+    {
+      "t": "awper day everybody fallen first kazakhstani knew major molodoy nobody postpone professor retirement said shocked that told turn would",
+      "ts": 1796435997.9168632
+    },
+    {
+      "t": "balls cologne could dem0n games has his how important improved last major missing now our proud short show since team time",
+      "ts": 1796436001.1915848
     }
   ]
 }
