@@ -1,12 +1,5 @@
 {
   "urls": [
-    "https://news.google.com/rss/articles/CBMickFVX3lxTE5FcjJoQkNYbURGakx2NHp5dG5yaVprdENvREJBT1I4Q19mdzRxc1pJOTFIMTFVSVR6ZVVBbl90UE9IaWhYQTNId1RZb0JNUGZaNzFYZkowQk41TXRMd1hhcG9HQVdDdlpWWnRvRm04U3pBUQ?oc=5",
-    "https://news.google.com/rss/articles/CBMiggFBVV95cUxNUXU3c2gxdGRzQVdNTE1BMTVIVG1WcmF0QmR6U0dNcHByZDJ3SFRFemhlZFVVZ3VpVkFHWWtzd3hSR3FtR3ZvVHJvSzN0anRxWkc4VC1XeU9udjlfZTltM3pEV3kxSkhPUUVvOVhCNmJuc1VRaTlaNWFxT2VEQTBJZ09R?oc=5",
-    "https://esportsradar.gg/sunderland-invests-1-million-in-school-esports-programme-delivered-by-british-esports/",
-    "https://news.google.com/rss/articles/CBMiZkFVX3lxTE00YUF0NGR5Yy1NWHZFSzhuR3ZlLW10TEk1M2RQS1gwVnhYV1dyTXlBWEw5WjV1R0Q0eXVULTV1TlQ2X2tGcGU0Sy1hZUstdmJ2VE5qRUtNMndhbVJqbFA1NmxRRTRKQQ?oc=5",
-    "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBCd0hDbURXWlVmUExnSjdSdjlaMm5QLVpXSklXX2dBd0JHUEFBOFZvN0FNeVJxRktVUHhOVWdlR2xNSS0xZEtzZ205V2Y?oc=5",
-    "https://news.google.com/rss/articles/CBMiekFVX3lxTE9QM01EWm1RLVRPVDV0cXNUSEx6ZWlmYXlRSmExcGZLWmFUZUZkcFpyd3JPZ3Z3cHN5aEYtczAxUExnNXFTWVNwcktZc0lDS1ZhRlBWY2dVSW1WYzBBdXk1eDlCQnEzRWgyUTNKVjNtbG5ucC1uQUhUNEhB?oc=5",
-    "https://europeangaming.eu/portal/press-releases/2026/11/13/217954/betby-esic-cpu-gold-standard/",
     "https://europeangaming.eu/portal/latest-news/2026/11/13/217930/bulgaria-gambling-ad-ban-bill/",
     "https://europeangaming.eu/portal/press-releases/2026/11/13/217922/boyle-casino-thrillpots-jackpot/",
     "https://europeangaming.eu/portal/latest-news/2026/11/13/217917/codere-online-q3-2026-results/",
@@ -7999,16 +7992,16 @@
     "https://insider-gaming.com/music-of-gta-6-live-game-awards/",
     "https://insider-gaming.com/geoff-keighley-game-awards-new-technology-premiere/",
     "https://insider-gaming.com/light-no-fire-most-ambitious-game-yet/",
-    "https://insider-gaming.com/cloud9-leaves-valorant-six-weeks-after-claiming-itd-stay/"
+    "https://insider-gaming.com/cloud9-leaves-valorant-six-weeks-after-claiming-itd-stay/",
+    "https://insider-gaming.com/champion-releases-rekkles-esports-clothing-line/",
+    "https://insider-gaming.com/interview-jafonso-man-city-pro-ea-fc-27/",
+    "https://insider-gaming.com/should-you-kill-or-spare-felipe-in-gta-6-bad-driver-side-mission-explained/",
+    "https://gameriv.com/guild-wars-afterlife-first-expansion-in-20-years/",
+    "https://gameriv.com/gta-6-making-gainz-accept-decline-steroids/",
+    "https://gameriv.com/the-division-2-spearfall-dev-notes-balance-update/",
+    "https://gameriv.com/call-of-duty-expands-ricochet-anti-cheat-teams/"
   ],
   "title_hashes": [
-    "10ea86996ca38b41cb539bdecff5e22b",
-    "850d1d695ede7a8ff8904a779f7082ca",
-    "850d1d695ede7a8ff8904a779f7082ca",
-    "850d1d695ede7a8ff8904a779f7082ca",
-    "4ea0ea9bf010270dd368928332ff178f",
-    "5695fd47c728de55b28c1e049207638a",
-    "6e9aa71b9a32c1fa269dad297069275f",
     "46abd923c25c427712579bf75c0b14c6",
     "48b783c8b1f86024033c79eef5a7c1f9",
     "b8e4856df31d8f16c26236f1904fa91d",
@@ -16001,7 +15994,14 @@
     "a195423d36b7569bd98b1b9f7a77f62e",
     "c54612954827bcefdf99917a099f9d81",
     "15ced7ab6f487cb6daad25754c1f56e2",
-    "5fd1ef2c7c1a6e1f274c5cac4782bacc"
+    "5fd1ef2c7c1a6e1f274c5cac4782bacc",
+    "c2e4926c71a6b71e52b5ddf15bde909f",
+    "1389885728d95dade00b98709c2aef14",
+    "2c23834c2884d62ad3c8cf48c3b7ae15",
+    "5937603d97f53b01711eedf003ef28cb",
+    "25d166cc4e5f54528aef4ccbd80dca0e",
+    "8fbfb3f4e64aa657479352a914d3eac1",
+    "462dd2c6a8837cb2c85869eeb4fdc8f3"
   ],
   "transfers": {
     "pages": {
@@ -21340,6 +21340,26 @@
     {
       "t": "after announced but claiming cloud9 competitive financially has isn leaves missing out partner post remain scene since six status stay that valorant vct viable vowed weeks",
       "ts": 1796436019.6014218
+    },
+    {
+      "t": "american appeared brand champion clothing drop esports fnatic former has league legends line los merch new partnered post ratones rekkles releases sportswear star t1",
+      "ts": 1796436025.052926
+    },
+    {
+      "t": "27 city competitive early game gives his impressions initial interview jafonso man manchester matches new post pro reveals sports thoughts",
+      "ts": 1796436028.5640583
+    },
+    {
+      "t": "6 auto bad decision driver explained felipe further grand gta kill make met might mission need post second should side spare split story that theft through you",
+      "ts": 1796436031.8179045
+    },
+    {
+      "t": "4 6 8217 accept ajax chapter closer crew decline during gainz get goes gta gym kordell leaving lucia making mission nate offer offers partway should steroid steroids through undercover you",
+      "ts": 1796436035.098439
+    },
+    {
+      "t": "2026 activision against anti been call cheat cheaters cheating combat detection duty expanding fight has its latest publisher ramping revealed ricochet security strengthening systems teams that throughout update whil",
+      "ts": 1796436038.4161367
     }
   ]
 }
