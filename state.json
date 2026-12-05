@@ -1,10 +1,5 @@
 {
   "urls": [
-    "https://esportsinsider.com/2026/11/msi-2027-heads-to-valencia-as-riot-reshapes-split-1-with-first-stand-all-in-in-china",
-    "https://www.hltv.org/news/45989/spirit-defeat-mouz-to-make-blast-rivals-final",
-    "https://www.hltv.org/news/45988/live-updates-from-blast-rivals-semi-finals",
-    "https://gameriv.com/valorant-all-agents-relationships/",
-    "https://gameriv.com/valorant-could-get-agent-themed-skin-bundles-in-the-future-riot-confirms/",
     "https://gameriv.com/valorant-devs-admit-hush-may-be-overpowered-ultimate-nerf-could-be-coming/",
     "https://esports-news.co.uk/2026/11/14/faze-clan-sweep-yuzus-falcons-to-reach-blast-r6-major-osaka-final-against-darkzero/",
     "https://www.esports.net/news/gaming/worlds-2027-heads-to-japan-and-korea-msi-goes-to-spain-and-first-stand-moves-to-china/",
@@ -7999,14 +7994,14 @@
     "https://news.google.com/rss/articles/CBMiowFBVV95cUxOdWtWVF9SRW5DNi1jUFNUWDlLM0x5M0xCUHZjOHZUWi02UGlqb2RWQ2Y4d2JiSG9QLUEzZjdLVC1pTElYTTl2b1VIQjNQenBNSHNwaU53MFgzZnk0OUR5aTVZYWs1eW1INGtNdHpRekNWOVo1QjdrYW1DNFQtMnZoTUphT2lmd0dQbXVweUNXWWJFajVQWnJUcnhXeDNPRnRFTklZ?oc=5",
     "https://news.google.com/rss/articles/CBMioAFBVV95cUxPeFdTR2d0T3g5dGNLVzZYQl9OXzJlNExfR2JZN3R4WWZKWld2bXMyOF9UU2JWcWtCQlJ2SEhHUHVXN2o5ekdIVmJTX0V3OUV6YlpWRDZ4di1mcmhjbjRBTVA1bWNrOU02NlFHUkdaZURCajZyTWZsWXI1MHpJYjBrWHhiZGw3bkRlZ1dSeW5OYmlsRy1lYk9za0ozU0l3dEJa?oc=5",
     "https://pley.gg/valorant/xlg-bring-in-d4v41-for-vct-china-2027/",
-    "https://pley.gg/apex-legends/winter-express-train-mode-returns-to-apex-legends-on-8-december/"
+    "https://pley.gg/apex-legends/winter-express-train-mode-returns-to-apex-legends-on-8-december/",
+    "https://pley.gg/valorant/nrg-sign-zekken-to-complete-their-2027-lineup/",
+    "https://pley.gg/cs2/legacy-nemiga-2-0-ancient-stage-3/",
+    "https://pley.gg/valorant/cloud9-quit-valorant-non-partnered-team-just-isnt-financially-viable/",
+    "https://pley.gg/valorant/g2-complete-vct-americas-2027-roster/",
+    "https://pley.gg/cs2/vitality-nip-2-0-zywoo-nuke-stage-3/"
   ],
   "title_hashes": [
-    "5d9ae470e2ea3a154dc9eace116dbfe6",
-    "c16ca68432b5ad62836f48bcfaa93d9f",
-    "8e04c99f865e524124bd22e3f6a842a9",
-    "e91a838bcb85c329c06f14c277c9e0ff",
-    "9df8ec02ae97ef3132ae177d1314ce15",
     "bc5c3c9648d85435583492b897739ea0",
     "b024355dab5f1e1bebe37813b26e7d71",
     "c50170c8e13ab4dd870a8eec5d35f42c",
@@ -16001,7 +15996,12 @@
     "638c29b3f2f0ba90040cfdc1b326c5ce",
     "05710bc0977515fa09a2129402ae9168",
     "7c5fd893567587db85651a8a7245542a",
-    "eb782c2b7224e76fd46c052d5d08ba1b"
+    "eb782c2b7224e76fd46c052d5d08ba1b",
+    "14df0029ce675b712fb5c7b8f2ec179c",
+    "700656170de936aaed3853d63de8e2b6",
+    "06579fa8f9e67d3ca98e25289eb78d97",
+    "73a428d3bae847dbec931b59c218975e",
+    "48a49fc0b73843ff410da026655d730d"
   ],
   "transfers": {
     "pages": {
@@ -21268,6 +21268,26 @@
     {
       "t": "2027 31 5 8 apex bash day december express fits heist holo how into january legends mode returns rules season store train winter",
       "ts": 1796465643.2374222
+    },
+    {
+      "t": "2027 brawk complete fifth keiko lineup madrid masters nrg player replaces season sign their vct winner zekken",
+      "ts": 1796465647.9195468
+    },
+    {
+      "t": "0 2 ancient avenge bucharest finalists knock legacy major mirage nemiga out own pick put singapore then took win",
+      "ts": 1796465651.238548
+    },
+    {
+      "t": "agents cloud9 coach financially free isn just leaving non not now october partnered quit roster said team valorant viable",
+      "ts": 1796465654.566896
+    },
+    {
+      "t": "2027 americas complete confirm five g2 hyunmin join kingg leaf roster sato season their trent vct",
+      "ts": 1796465657.7940285
+    },
+    {
+      "t": "0 2 23 6 advance book drop major nip nuke own pick place playoff riot runs singapore vitality went won zywoo",
+      "ts": 1796465660.9810731
     }
   ]
 }
