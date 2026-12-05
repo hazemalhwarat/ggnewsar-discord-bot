@@ -1,17 +1,5 @@
 {
   "urls": [
-    "https://www.hotspawn.com/dota2/news/saberlight-and-rincyq-spotted-in-astra-invicta-for-blast-slam-9-upgrades-or-downgrades",
-    "https://www.hotspawn.com/counter-strike/news/blast-rivals-hong-kong-2026-semi-finals-preview",
-    "https://news.google.com/rss/articles/CBMijgFBVV95cUxONE1PbTV0RlBNUTY3NzZ2SVZEUnlCTXBzcnQwcUhRZFBUbzVTTHN6U3JJNmJ3bVo1N3Y3TG1UODIxbUpmZEx5SVpWalBWM2NEWmwySmlfMTJVQUJ0X0t6R0piZjJXRDFJWGc4VTFRYlpCLUNHYmw0aG1aVFB4aVBRYmdCbDlxNzJRTGMwR1hn?oc=5",
-    "https://news.google.com/rss/articles/CBMilgFBVV95cUxQM3Y5S3lVSGU2Q0FqeWw0TnZPV0NPQnpDcHFQRTd0MDBXNlAyMU4tZnpmcGZqNi1rb0FJLWF3QWVpVnIybHVON2hpUzRYR3lsRVNqY0pYdEQ4NUJESmpKRi1jUHQ0NjNFWEhjVV9VLUdNSHZKWXJqdzhicEFVLXF0YzdwQVpNVWdKUHQyRnRRWER2bUxBNUE?oc=5",
-    "https://news.google.com/rss/articles/CBMieEFVX3lxTFBxNkptU1VCWGd0SEZvWkRrRGItdmVWWnpBTVNlQTk0MlhSdExDZjF2cEdSVWJfS21QaFNtakdMWExCYkRwZkxMeUVsaTZuOEpwMFd0R1gyaTQtQ05lYUMtU2dwamtmMHFSUXdNbzJ5VW1FY0lLcGdFUw?oc=5",
-    "https://news.google.com/rss/articles/CBMijwFBVV95cUxObmU3UW9KZFltTTZTNzBTdTR0djFrWFdZa1UwTjlGZ1VET1F4a3JrSGhGUlVsd0tERXUwMjNtNUpGMTdERUhzbGl3SVBaTTlra0FXNjZsZTJKdEl5cUhLS2lNUE5ycF96ak9ZeDFUbjlBeWpHYnJJZUFxWFZVbXZLRkpzSzZnYkJFWHhGb2tiNA?oc=5",
-    "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBLNjgwV3l1UnZvNHE4MFpQNnFEQzhGbG9pc3N5cUlHa3czLVVfSnhLaVNleTd6TnktVmlpcGhDd2xrdGhsN0FET21rcTd2WHNCMTBB?oc=5",
-    "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9XVkRyN1VzVG90dmdsdzVvYS1LS2l1Zk1kbndzVENfZDNfMTdZMnVmc1RZRXNYT19oV1lLem1uMjl2bTZ1RVgtcVY3czRKZkVIUkE?oc=5",
-    "https://news.google.com/rss/articles/CBMiakFVX3lxTE9oY2ZpSGVyaVNNOFUwWFRyOEhfUGtwRVFuYlZ5c2psY1RFM3VlR1J1aUcxdWtPNGVRcTI1RlNtWjA0M2VUWjB6eE4yTnhNUnRkR2xWM19nTTVEQUJBMDJqOS1ZWkxDNjBSaVE?oc=5",
-    "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOd2wwaFVMN2laanlvdGxYTnJvMFVrcjJJbDMtel91cGVENXREMVgzUDQxcDdoZDY0SS1TbkJ3VTZDX1hnOHFldVpHT3NkbTN5SEExcE5IQUI0aHZBRElsbG9BTTczOURzaVEzODAzLXIxZndtN1RVcjlJQk1PelRCRjBJOWhWa0UtWVE4?oc=5",
-    "https://news.google.com/rss/articles/CBMihAFBVV95cUxPWVhDd1FxX2F2T1ZaMkE3SlNXUEw3ZkRFU2w5Q2RTdHU3ZEVyd0dKV3FISDlBMG9fN3RkX1p5RklLaFRVTzBEaFhzQnNNNkdZSk5qTVcxY0F3RC1HYTBONVB5ZDRCNG5yNFB5TTVCT3A3b1JwcHV1OGk3OUM1UWlvcDF2YUU?oc=5",
-    "https://news.google.com/rss/articles/CBMibkFVX3lxTFBTNzE3UlNWWm5ya1Axck96REVvVHJueHFWTkp2UEczSDFXM1FzRmV5ck9OaFVpLWlFOHdtY2NFN0RTc3FLLXp4b3NVdmlyREc4dngydmlQSU9pbFJOSDJ0cXgtWVpfRjQtSzJwcnNB?oc=5",
     "https://news.google.com/rss/articles/CBMiswFBVV95cUxQUzd1eEkwTk1aSU9EWUpjcHJPcjFEMk16Qy1EOFJIeFpDV1M0aVR5RkRGUzQ2UnZ4LWVGU3BnNHM2VFhvSEhPTVJkSVltaE9HN05TZUxPeVZYUVBTdUNicEpWS3pKMjNvWno2ZkVkN3FzR0xDYUdHcTV5cndVSDFlSFdKTnZVdXloVkhBdmdpQ2YteEJfcWllRHU4VEdsVWY0czVackp0TENuRnB2RXpTaEZQcw?oc=5",
     "https://www.talkesport.com/news/razer-soma-pro-soma-sensa-hd-haptics-gaming-chairs-price-features/",
     "https://www.talkesport.com/news/the-game-awards-2026-nominees-date-time/",
@@ -7999,21 +7987,21 @@
     "https://gameriv.com/cloud9-leaves-competitive-valorant/",
     "https://insider-gaming.com/cdl-2027-awful-start-technical-issues-dan-tsay/",
     "https://www.esports.net/news/gaming/kiwoom-drx-replaces-all-five-starters-signs-world-champion-viper-alongside-scout-and-duro/",
-    "https://www.hotspawn.com/valorant/news/cloud9-exits-valorant"
+    "https://www.hotspawn.com/valorant/news/cloud9-exits-valorant",
+    "https://www.hotspawn.com/dota2/news/navi-upset-spirit-while-south-american-dota-is-back-dreamleague-season-30-day-3-recap",
+    "https://news.google.com/rss/articles/CBMigwFBVV95cUxQVFlXa2RNLU52OU93THJGVG13MnFuSnA4NUVIbTA3eDV3c1p0cWtNSFpZMC14b3EyR2tENE5tREFuOTdVcFk2SmNSVGJxQmc5bkpLNFQxUTZNZ1VKLV9ValJpOEFDVWhaOURIeW14a280Rkx5QUpUc1ZmUTRPaFJmdHFYSQ?oc=5",
+    "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5QZld5eEp6QUh1YjAzTVJRTVFsX3JyRE01OGlWTkY1dUdBRktiR1BfODd0aHZuamdqNFRQbnJSZnNmRFVDTmJHcHRBa3BCNVZLaDJJ?oc=5",
+    "https://news.google.com/rss/articles/CBMinAFBVV95cUxOZ2JXV3hzNTljNjd1NG5LMHdMWkQ0ekVMOWF0ZWFKazVJeVhkaHJoNW03X1cyZ1otcFpSTlBvSXZuMlh5RFlVQTZQMVptMEE3TEhPQTNQV0w3amlmN0JPRWVGMkhHMnZSQTNzLWk5WGlPVnVLUkdCNUkzVDRhN3BFSFA3RVRmbGpSLXdrTjlidVk5UTloSXpNTkswdEY?oc=5",
+    "https://news.google.com/rss/articles/CBMijgFBVV95cUxOSTlBNHBTbjdUWVVNZDhfelNqeHk2MkxfQnNlVHFjd3JqaGJPcUJVM1RGZzUzMndoSFkwb21STi1SenNJVng2WTJhaG1wVmJzQVN5a3Q0THIzRGVtYTZZaWdlZ1BNalh3b2Y1SHhBc1UtZ0NNNmFSQ2pEMkp2eGxXVWRpRTBwQ244YW91OFBR?oc=5",
+    "https://news.google.com/rss/articles/CBMiekFVX3lxTE9QM01EWm1RLVRPVDV0cXNUSEx6ZWlmYXlRSmExcGZLWmFUZUZkcFpyd3JPZ3Z3cHN5aEYtczAxUExnNXFTWVNwcktZc0lDS1ZhRlBWY2dVSW1WYzBBdXk1eDlCQnEzRWgyUTNKVjNtbG5ucC1uQUhUNEhB?oc=5",
+    "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5yeXlUcHZyd1dPNUFHMjlDNDBkcWhrSUtIUERZbFphX05fT1IySDJFRXJOV0NqVE9PYTFvR0Q5cy1iRXNlbERTaGxJMnFIY3daWmI2emtqTHp4Mml0dHlzVw?oc=5",
+    "https://news.google.com/rss/articles/CBMiSkFVX3lxTE92TUJwWGJYVnVSc0pZRXRNWjBEYV9qNVR5aFRPOTZIM0tqSXVQRlFXRU9xWEtUcnVsUWxjNE54ODNnYi1BRmExTzBR?oc=5",
+    "https://www.talkesport.com/business/playerunknown-productions-bankrupt-brendan-greene/",
+    "https://www.talkesport.com/news/dan-houser-satirical-open-world-game-absurdaverse-smilegate/",
+    "https://www.talkesport.com/gta-6/gta-6-revenue-5-billion-alinea-ps5-xbox/",
+    "https://www.talkesport.com/gta-6/gta-6-steam-page-fake-app-2869070/"
   ],
   "title_hashes": [
-    "4062af46771db1731fcec89f7674b28c",
-    "ee1ecd8b76ebb701bf9775e55e41ac1a",
-    "0012ed8b952a196946cbdd7b5e996adb",
-    "6f42c4ff54c43566ac21a14736fe5469",
-    "ef296a4c5b1d103b82448843e6d58f24",
-    "e324b2b9c6d27ee0747270b9450ee515",
-    "b22cd5ec2b8230bc791384619c00c31c",
-    "abf5138288e80826a3bd9cf6298bb259",
-    "807f86b8769b0ab58d19003a15377f40",
-    "5c283aeb1102a756051c081e43ed8671",
-    "244dd31cf0f4a4b6569d33ca65d205df",
-    "49a5ac8229c8c4efc6e1ecb810473a16",
     "15fb9683774774f09cd5bc685af6d8ce",
     "57d23a120d82d0bca38827dce567bb4a",
     "9dbfff54608f9c8f7fd1851f5a44dde4",
@@ -16001,7 +15989,19 @@
     "a33e4466b8042653664a7bfce4ccbf15",
     "3a513dbc902057b67cc1343ad438bfb0",
     "1c015106ff221e981ba4294ff2fd84cf",
-    "f20472c17408f2bf0e0904a6c24e0702"
+    "f20472c17408f2bf0e0904a6c24e0702",
+    "c370e008520ec45a46db7f36b8d64750",
+    "4fb73ec55fb3e834ff61e64f79c13150",
+    "658d00f4deb6caaa77882eec79de385c",
+    "f9329740445e20ad974c806c6deaffcc",
+    "430fe858738558b396dee3a3e5ac0bca",
+    "3534dc55c8112472927d5776af2a16ed",
+    "79061a9cdf119abd3aa95cd10b96f709",
+    "aba8cc5476d7bb5063e623377fb13c54",
+    "63ab0105df0c7dfc6a8e1845b04eab62",
+    "2b69aae2651bc63a1f6529c44ede11cb",
+    "ff1d7ab3f30ad13aef2884caaa634466",
+    "ab10226be387d07fc894fd9cb2b2c90a"
   ],
   "transfers": {
     "pages": {
@@ -21208,6 +21208,26 @@
     {
       "t": "addressed after announced bringing cloud9 competitive days departure earliest end exits fans has helped its letter organization run scene shape six valorant year years",
       "ts": 1796465588.1586308
+    },
+    {
+      "t": "12 2 3 30 american another back between clash day dota dreamleague drill group know legendar matches means might navi played recap saw season several south spirit stage there throughout two upset upsets while you",
+      "ts": 1796465592.9107237
+    },
+    {
+      "t": "8217 about august ban bankrupt brendan buy collapsed could creator greene its melba other owned post pubg report reveals says studio technology trustee went what who why",
+      "ts": 1796465596.239051
+    },
+    {
+      "t": "about absurd absurdaverse backing building dan founder game has houser know making open post project revealed rockstar satirical second smilegate ventures what who why world",
+      "ts": 1796465599.5265458
+    },
+    {
+      "t": "3 5 6 79 8217 alinea billion climbed continues day dominates estimates gta has how its launch leaves out passed post ps5 share show shrink split total two weeks what why xbox",
+      "ts": 1796465602.9621117
+    },
+    {
+      "t": "2 2024 3 6 alongside auto created dota elden fake grand gta made march morning not page pages post records ring rockstar rust same show steam steamdb that theft",
+      "ts": 1796465606.280459
     }
   ]
 }
