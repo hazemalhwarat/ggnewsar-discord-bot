@@ -1,10 +1,5 @@
 {
   "urls": [
-    "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBDd2syS1JUVkVwMURCU2RlbEQ0YnVKcDhvTVlleXNCVDV2TmdsdkhoTkRYdkhUTktxQ2Z1MktuTzctOGlEZTRaOEV5VTU?oc=5",
-    "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9zdk5QWlRzODJBNWxIbVVKdXZXRWFtZDcyRFgxZTdHaFUzc3duLVhqdVpURWgzZWhFR29jLS1pdV9VNVFiTXZ4SlBBYnE?oc=5",
-    "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5wYlhDS1BIU1VjWURxemhqM1hOUXJ0N0NPeVB0LU9GWThqYmFJU0RyRXdOVXpMbkotR2JfdmNWRVlacl9XQTluTUxvMFI?oc=5",
-    "https://news.google.com/rss/articles/CBMipwFBVV95cUxQNTh4OVA0OU1kYXREYXAzby1LRUdBeHg1VG5Gek93d29PVmM1Z0Zpd2hYQ081eUI4STB3dkxEU0dMYVhUUnR6UWRkdVdiSER5UThESnE3WXI3RHhSeUx6a3NST2dYTVM1NWhaZkNUNWVodzdMVmlBbTRrTk9ySHRBYmFYcF9ESlI5cnlxWTUyRHpVbmN5NFJEZVJfRjY5bGRndnFEaW1Obw?oc=5",
-    "https://news.google.com/rss/articles/CBMivgFBVV95cUxPeEFybWpHUDBhNmNQOWdoWlNReTQ1RFhMMGlzRWlxSE5Ld2NmLWFWVWxxM0pLWjROY2c2ZlplRmhYUUdJWGRrSk1lQm1vWDZ5bkRnUS0yZ2ZJYTFmN1IzcEh0ZVZNVVcyX0dZWnFCVnlPYXNiX1RIcmR2VUk1UzB1RmxLUDdwTUpGUzFScUlqcnBlOUFfRGZvb0xTd0JFSFRfOUpXaWlTU2ZTM3c0STZqd0EyN2JvV3BzSExueHhB?oc=5",
     "https://news.google.com/rss/articles/CBMimgFBVV95cUxQM0drUDAwZHZhWDVydFpiSV85NGphMHVCN3ExdEVmQ0JuZXh4cjBIdkFNamNrdl9yUzBiZGNKa2FaZjUzOHlWRGhoVDNvOVZQb1NMVndkdTExSXJONTJ3WVV3YU9QQ01Pd05takN0QWFPZWcwSnBDcmlWT2p1S0JVekdJNUpvV0J5cE9qMEdtTEc0X2czREFuZWhR?oc=5",
     "https://www.talkesport.com/gta-6/gta-6-twitch-drops/",
     "https://www.talkesport.com/news/india/red-bull-wings-cup-india-national-final-bengaluru-ea-fc-27/",
@@ -7999,14 +7994,14 @@
     "https://www.hltv.org/news/46183/mezii-we-want-to-win-trophies-if-we-mess-up-before-its-going-to-be-a-big-disappointment",
     "https://www.hltv.org/news/46188/spirit-to-face-mouz-navi-to-face-aurora-with-elimination-on-the-line-on-final-day-of-stage-3",
     "https://www.hltv.org/news/46189/aurora-send-falcons-packing-in-singapore",
-    "https://www.hltv.org/news/46187/g2-inch-past-spirit-into-singapore-playoffs"
+    "https://www.hltv.org/news/46187/g2-inch-past-spirit-into-singapore-playoffs",
+    "https://www.hltv.org/news/46185/1win-recover-from-map-one-drubbing-against-mouz-to-secure-singapore-playoffs",
+    "https://www.hltv.org/news/46184/navi-end-betbooms-singapore-major-run",
+    "https://www.vlr.gg/797837/d4v41-swaps-regions-joins-xi-lai-gaming",
+    "https://www.vlr.gg/797828/cloud9-exits-valorant",
+    "https://www.vlr.gg/797803/bilibili-gaming-goes-global-signing-itopata-as-head-coach"
   ],
   "title_hashes": [
-    "06ca9b97d2cd508c9a8555d98cdbc02d",
-    "4386685b8f954547d3eefe89018f940d",
-    "1a34a1c0484c1c6b98d53eea871f51cd",
-    "98f1d88b5fcd35c212eeaefd30f6ee0f",
-    "4e7cc0eacc0fa6dda7b6ed912672b7e5",
     "e7df789592d31e1f3eb8668b20e31938",
     "bfdf75dab4999ca5fcc0f29e3af4ec18",
     "f04b379dddc083f035e8abb01ec312f0",
@@ -16001,7 +15996,12 @@
     "0ce7a6eb4228eb1d003f8e8b531a74c0",
     "f31217ae913eb3e573a990454ca0940d",
     "41fed58b1cd21395d19e33135945ca82",
-    "e7ac3cdae765afe682b3146e143317f2"
+    "e7ac3cdae765afe682b3146e143317f2",
+    "457fd969e149f79bb3f8b883419c4678",
+    "4b81c5c1f588559ace65f290714b3665",
+    "c1a93b357a4003878de81efe76895d51",
+    "b2e331e089edfc005ac56ae0325276d4",
+    "74ac5093c1f0fdcb1e5027a999ab97a5"
   ],
   "transfers": {
     "pages": {
@@ -21004,6 +21004,26 @@
     {
       "t": "deep dramatic form g2 has inch into major make past pgl playoffs resurgence run seen singapore spirit unlikely",
       "ts": 1796496507.9958003
+    },
+    {
+      "t": "1win against biting complete decider drubbing dust2 finish impressive map mouz nail one playoffs recover run secure sees singapore",
+      "ts": 1796496513.0572934
+    },
+    {
+      "t": "9 after ancient betboom end letting major navi overtime run singapore swept",
+      "ts": 1796496516.373521
+    },
+    {
+      "t": "brewing china d4v41 gaming joins lai regions super swaps team",
+      "ts": 1796496519.696415
+    },
+    {
+      "t": "cloud9 exits valorant",
+      "ts": 1796496523.0412626
+    },
+    {
+      "t": "bilibili coach continent gaming global goes head his itopata job signing takes third",
+      "ts": 1796496526.6816797
     }
   ]
 }
