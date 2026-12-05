@@ -1,10 +1,5 @@
 {
   "urls": [
-    "https://www.hltv.org/news/45988/blast-rivals-semi-finals-as-they-happened",
-    "https://www.hltv.org/news/45990/furia-sweep-falcons-to-reach-hong-kong-final",
-    "https://thegamehaus.com/fantasy-football/underrated-and-risky-fantasy-qbs-going-into-week-10/2026/11/13/",
-    "https://thegamehaus.com/fantasy-football/fantasy-football-week-10-tight-end-rankings-and-updates/2026/11/13/",
-    "https://thegamehaus.com/mlb/jake-bauers-signs-4-year-deal-with-red-sox/2026/11/13/",
     "https://thegamehaus.com/college-basketball/college-basketball-head-coaching-changes/2026/11/13/",
     "https://thegamehaus.com/fantasy-football/fantasy-football-week-10-wide-receiver-rankings-and-updates/2026/11/13/",
     "https://thegamehaus.com/nfl/nfl-week-9-overreactions/2026/11/12/",
@@ -7999,14 +7994,14 @@
     "https://news.google.com/rss/articles/CBMiY0FVX3lxTE11TExDaHVuRkFJSE9NSHpoMDF0TV9hb3hLa09yeFJWTFdUd1JhdUMtLVNDV2wzQ2t4RWZ2WURZTnNjX3h2RzRidkdBTkZfRjhHdHpLRFRYcklNU0FPWGFMSHZYOA?oc=5",
     "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBNeXNYMHlNdWtkbS1lYjZQU0FHQkhDTTlfV3JWMldQVFMtaThTNnNYUHR5WFBJUmJDNzA4cE12QWlmU1ZQMlI2Z1pTaEpqZTRiZ3RRM05wZWdZanBmNk9FSUJFM1RlZw?oc=5",
     "https://news.google.com/rss/articles/CBMibkFVX3lxTE1FOHlwUGFvUXh1M0VPZ2owNnhOWHVVOVZyTE9WVEgxNVp3WGZsRERLMXVsYk81Y3FOc242OTEtYXEyNl9Nd2VQWlVJTzBqNW9DTkJRc0t6ZG9ReEVsT2xRSjlkNHoyMDRCb3JWdjFR?oc=5",
-    "https://pley.gg/cs2/singapore-major-stage-3-day-five-matches/"
+    "https://pley.gg/cs2/singapore-major-stage-3-day-five-matches/",
+    "https://pley.gg/cs2/aurora-falcons-2-1-cache-stage-3/",
+    "https://pley.gg/cs2/apex-the-plan-is-to-play-two-more-years/",
+    "https://pley.gg/cs2/g2-spirit-2-0-playoffs-stage-3/",
+    "https://pley.gg/valorant/loud-finish-post-champions-rebuild-with-cortezia-artzin-and-basic/",
+    "https://pley.gg/cs2/the-one-mouz-2-1-dust2-playoffs-stage-3/"
   ],
   "title_hashes": [
-    "bbf5b446c55832da0f16a0f19b5da8dc",
-    "4d0bd6403ae46a3434fd2ab4ed2e9400",
-    "7d0eb5bfa1aa1bbb50b4dcb282f88fac",
-    "99784c1dfa3977d5dbe34b27ef62daa1",
-    "21e08d51eb30794a81a8e7ee5d0cc86c",
     "c872b487e531c0cec4b4401802183b74",
     "51cdd27279927140b7f08456f8d285a6",
     "586b8ea4f8b5b996c826dc49a28efee9",
@@ -16001,7 +15996,12 @@
     "ee00f3c16c07b337a4efe9ac88faf303",
     "b4d871db65d61c1ed4a2570a9852bbf0",
     "bcc656b28ec9e00e76c204247cbe04e3",
-    "a6a57c79aa9e76a57cbdadef2503461f"
+    "a6a57c79aa9e76a57cbdadef2503461f",
+    "737e04032c8707bf6a526817a6c9984c",
+    "15f9976d7df15fca7a3b8409cd6fd195",
+    "8e767136d32c87dfc8bf7a8bf136fd2a",
+    "0fdbb05ed815ef40df291b6a72e0656e",
+    "d998c1f98606c579180932e745eb4df4"
   ],
   "transfers": {
     "pages": {
@@ -21084,6 +21084,26 @@
     {
       "t": "00 07 3 6 aurora bo3s cet december five last legacy major mouz navi nip pgl places played playoff playoffs round singapore spirit stage sunday three",
       "ts": 1796496586.6028752
+    },
+    {
+      "t": "1 2 aurora beat but cache champions defending dethrone end falcons inferno last lost major map out points rounds run singapore six two won",
+      "ts": 1796496591.6536822
+    },
+    {
+      "t": "2028 apex club contract december his more plan plans play running skin told two until vitality years",
+      "ts": 1796496595.0490732
+    },
+    {
+      "t": "11 13 14 16 2 2026 7 ancient arena back beat beating came drop finally first g2 head major nuke overtime playoffs reaching singapore spirit time win won",
+      "ts": 1796496598.2643735
+    },
+    {
+      "t": "2027 add americas artzin basic champions cortezia davih defence finish loud post rebuild their title tkzin vct",
+      "ts": 1796496601.8355386
+    },
+    {
+      "t": "1 11 13 2 3 5 beat but cache drop dust2 first inferno lost major mousetrap mouz one playoff playoffs reach seat singapore spring take their took",
+      "ts": 1796496605.1969504
     }
   ]
 }
