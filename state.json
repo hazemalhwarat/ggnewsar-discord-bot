@@ -1,10 +1,5 @@
 {
   "urls": [
-    "https://www.invenglobal.com/articles/28626/nexon-hosts-fc-mobile-commercial-contest-ad-lib",
-    "https://www.invenglobal.com/articles/28625/dplus-kia-ceases-fc-online-team-operations-what-about-lol",
-    "https://www.invenglobal.com/articles/28624/gravity-officially-launches-casual-title-ro-lite-match-based-on-ragnarok-ip",
-    "https://www.invenglobal.com/articles/28623/ascend-to-zero-releases-first-skin-dlc-sweet-kiss",
-    "https://www.invenglobal.com/articles/28622/emtek-releases-new-rtx-5060-white-graphics-card",
     "https://www.invenglobal.com/articles/28620/webzen-unveils-cosplay-photoshoot-for-g-star-2026-lineup",
     "https://www.invenglobal.com/articles/28621/g-star-2026-unveils-birds-eye-showcase-renderings-for-exhibition-center-2",
     "https://www.invenglobal.com/articles/28619/krafton-hosts-better-ground-university-outcome-sharing-event",
@@ -7999,14 +7994,14 @@
     "https://estnn.com/marvel-rivals-december-3-patch-notes-combo-deal-throwback-event-fixes/",
     "https://estnn.com/phasmophobia-december-update-edgefield-rework-winters-jest-dates/",
     "https://gameriv.com/riot-phreak-returns-league-of-legends-live-design/",
-    "https://gameriv.com/source-1-rce-exploit-tf2-gmod-csgo/"
+    "https://gameriv.com/source-1-rce-exploit-tf2-gmod-csgo/",
+    "https://gameriv.com/rocksteady-new-batman-arkham-game-2028/",
+    "https://insider-gaming.com/all-petit-planet-food-recipes-explained-how-to-make/",
+    "https://insider-gaming.com/gta-6-still-gta-higher-stakes/",
+    "https://insider-gaming.com/power-rangers-battle-for-the-grid-delisted/",
+    "https://esportsadvocate.net/2026/12/china-esports-revenue-2026/"
   ],
   "title_hashes": [
-    "bd3f4063c1e4b1859a97a10b79efcf32",
-    "4e1d16939e66397e187add68ccc67293",
-    "ffcadc9c772d9fd4db5800980a0c056a",
-    "58941e20e68c909c34e39be1dc75a7a1",
-    "e2cdf5a795cfb48f8de5e8ca4813530f",
     "c3da2ae68e58a24d3d2f0794a040afbb",
     "80d5d9ba8265d1432d4f61f3d9058d52",
     "8df358eebbbb64bf19235a902db73505",
@@ -16001,7 +15996,12 @@
     "4a42117c0ef5476f35e02d2ca9c879b9",
     "fd076d391bad087eee73b16f0f295f8b",
     "befc445b5427dbaef1cd2532347b9be6",
-    "da37e30a19e3b8dc0fcbf3c9dd36f8e4"
+    "da37e30a19e3b8dc0fcbf3c9dd36f8e4",
+    "7b31b8e18ff33efb68c30ae685088743",
+    "a8b82b25e8445737b436e2853706be91",
+    "cdfd6370880caf95436860459221b805",
+    "86c8fdeb23ab194c351e976f3aa5ddcc",
+    "2a4fe497a0b41c63f6b774a4d71c9732"
   ],
   "transfers": {
     "pages": {
@@ -20948,6 +20948,26 @@
     {
       "t": "1 2 8217 affects allow code could engine exec execution exploit facing following games garry hackers mod more original popular portal potential rce remote reportedly reports running security several source tf2 that threat valve",
       "ts": 1796599246.2416246
+    },
+    {
+      "t": "2028 according another arkham batman could development entered finally franchise game gameplay knight leak map new put release reportedly returning rocksteady studio studios style targets that working",
+      "ts": 1796599251.48242
+    },
+    {
+      "t": "about all cooking covered everything explained find food guide has how know make need out petit planet post recipes skill them this ultimate you",
+      "ts": 1796599254.8748887
+    },
+    {
+      "t": "6 appeared around built but elizabeth first gaming gauvey gta higher insider kern much persistent post rockstar says stakes still very writer",
+      "ts": 1796599258.2450833
+    },
+    {
+      "t": "2026 31 4 7 after battle december delisted end grid modes offline online playable post power rangers services stay will years",
+      "ts": 1796599261.6233404
+    },
+    {
+      "t": "06 2 2026 30 4 49 5 51 8217 according association audio billion china cny costs digital earlier esports generated grows industry online partly publishing push revenue tournaments usd video year",
+      "ts": 1796599264.9771523
     }
   ]
 }
