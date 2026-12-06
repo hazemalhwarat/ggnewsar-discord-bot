@@ -1,15 +1,5 @@
 {
   "urls": [
-    "https://news.google.com/rss/articles/CBMikgFBVV95cUxPTWY5bVhkZGg0X2QzSWdWVkhzY3Rxd0YtQTFzVmFPMncyN0MxQ1VqVkVwVXZpbUVoM19Pa2JjY2h0MzlIRzBXSnpDaWp2RDgxX0JZbmsxMEFBU1JWNVRqbDJ5bFQtU09JZHpBaVNHQmlITWxqVUVxaVp2NmhCN1MtM1pMR3RwTWRzVzgyNy0wTjIwQQ?oc=5",
-    "https://www.hotspawn.com/league-of-legends/news/karmine-corp-documentary",
-    "https://news.google.com/rss/articles/CBMimAFBVV95cUxQbWM5dG1IcGQ5YVFKTmY5a0c3RnhVZHE0X1FiaVh5Q2dtWGVFTGlHOGQ4azM1U1R0N3ZybGNLZUJFZnZHMURSaWNlTEtPM3dQWUpTaTZWYlprNldqVG1qVzFrMEhpZmlpeTZyR0toMXZaWmFwTFhCbTVodHc0Q0ZaYWFfWlJqZ3VxM1hiUnRRXzAxT1l3RXVGeQ?oc=5",
-    "https://news.google.com/rss/articles/CBMidkFVX3lxTE5nMXRkVFBXcVZaOTBNNXF5dGYzd2JLX1pwM0pLRkhCZ3NUTjlDQlNYUTlKeVFMQ0RjQzZDSVNPc3hFS25NcXRTY3FUTGUxQUpnS1kxZnF4LTBXeU1HN1lPa2F6elYyMmwtNWo2dktJTmZtbDU0UUE?oc=5",
-    "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9qMkdfUjQ0V1YzZFJDeGE3TThHcUhZVVNOOVZ1cWhmUzdac29Hd3k0VGpMNG8xYTlzYXZHWEFFaUpvcTBjcnVWSW11a25Kc0h1ejZqbFJCTlJUSXc?oc=5",
-    "https://news.google.com/rss/articles/CBMidkFVX3lxTE40b0k5VnFyTEp6VE10MmJWcDA2b1BXXzRpZjNRU2lGVGRFdWp6M0NvY2RPSGR1RUptVzJaLUhhRFp5OVUwR05RM3ZpRUtKZWFYZFF6ZzRkOFNaT3NodWhncGlOYlpaQXhTM3cwQlppRzRvU25SU1E?oc=5",
-    "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5wdXdBWDRncmY0S1FOS1pfNVdiQUhsNmpFTnJHOHFCbWFPM1o4ZE1XQmUzRE00b08zQVVOOVkzZUpJamtiRVpXNG9xUmJCTkFQV0o0?oc=5",
-    "https://news.google.com/rss/articles/CBMif0FVX3lxTE5TRHM3Qkw3dWMxYkY1dWV6WS0tUDBWMTRDenNNUGRRR0ZDV2I5dVNCU3pOU3czV3FPTDR5elJNamZueU9mTkEzdndFZWF5X1Q4eEVxSHR5X0hnZ1BUNkY1NGFXSXBIWlRGME1SYnk4MHRmaHFObGNocEs4Ujd0WUE?oc=5",
-    "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNWi1Ya2tFNTQ3dHFEZEZaNjJmTEQxOXhReExtRUFiVDFuLTd0WGRhcVJRMmhrOTZuTDlOUm81WlRRdFFSRjY2U3kyNjZ6bGVkeEZ5SFd5LUUzR296R1ljekFhc3EzTGpzMFlwWUEzY2ZfMnlpd3Vac3BaWXQ1QkZ3QzhNQ3l1V3V4Mk5vXzhHTEZXLVJpZDBoUUQ5QlpXbGJucy1nU09Cd0kxQQ?oc=5",
-    "https://www.invenglobal.com/articles/28607/rainbow-six-tactics-envisions-a-new-battlefield",
     "https://www.invenglobal.com/articles/28606/from-shooter-to-turn-based-strategy-rainbow-six-tactics-preview",
     "https://www.invenglobal.com/articles/28604/rainbow-six-siege-x-how-does-the-feedback-process-work",
     "https://www.invenglobal.com/articles/28605/how-rainbow-six-siege-creates-an-operator",
@@ -7999,18 +7989,19 @@
     "https://news.google.com/rss/articles/CBMirwFBVV95cUxQT1F0VW1ZcllIbHNNWlJseDB5Z0Q2SEg1OUhXdnk5QllIb2Z4ZmVLUjJXcVVqdUs0dHM2OGR5bGhReEVZUmxyRWZpV1hiaUM0cXB5R0NJS3dEbXcwNTlCdFJtNjJ0Z1BGcXhiMVRxU2ZBR2xWTEo0ekZrXzkxM3FjNS1sYWNUQ0xfdHdQTEM1MlFsX3BFODY5TWZiZWFTSEctVVgydF9jOGJldkJqR093?oc=5",
     "https://news.google.com/rss/articles/CBMiswFBVV95cUxNdXJTQWVXM3hvQjJSTG9EQl9OcHlMT0pBUmFvcGt4TTdhUHFwcUNpMFpFQXJaY2V3WWg3M0ZJMzZlb1EwQlF0U2xPV1p2VEc0enBnbWpmNHVjM25nR0E0LVhVN3ByLXJkSW1qcHJNR18yb0N3aG1TZjg1WklVR25wZVJ5bGFPUWs0dnNhTEdReFFFak1CR1FTUThEdXBLZlpVM3VQYXhYcENoQkJ6dFdBMkQ2OA?oc=5",
     "https://news.google.com/rss/articles/CBMisgFBVV95cUxQZUFJYVdCMXZwVlN5T1NQMjk5TnZBcHl1YWtGZnVPdUFBZi1CWDUzeUZ1cmE2eTUzaUFxTmZqRFhldDFRVHB0Tk1xdF9hNG50UkM2SEJnZGhSVUd4Mmh1WmJrdnFSWkViMk9TNkVnUXNEVzVSNnVxOVdqUWdWamw4NUZtNFhkT3M0Z2ZfZ0hmZC1YdWNZU3JqNTZCVGVsOTNBX3ZhVEZTQzgxRmZnR0JoOHpn?oc=5",
-    "https://news.google.com/rss/articles/CBMipAFBVV95cUxQWnJsNWhnREp4cUM3TXhPR2RrU1YtdFhXLUkxdGVESXV2NGRINlIwS3NNWFI5ZlpRUnV3MFVCQUtQLTkzcXkwRFh3cWVGMjN6VkxWZnVzUV9rc04xWVhqcDdNTVhlaXIzX0NsdHVOVHBHemdLRE4yT04yQXhqV0pCTUtQWmNFaWNsTGlUUW9hV1ZQeFlFTHBlekpTSUs1bllNQlVIWA?oc=5"
+    "https://news.google.com/rss/articles/CBMipAFBVV95cUxQWnJsNWhnREp4cUM3TXhPR2RrU1YtdFhXLUkxdGVESXV2NGRINlIwS3NNWFI5ZlpRUnV3MFVCQUtQLTkzcXkwRFh3cWVGMjN6VkxWZnVzUV9rc04xWVhqcDdNTVhlaXIzX0NsdHVOVHBHemdLRE4yT04yQXhqV0pCTUtQWmNFaWNsTGlUUW9hV1ZQeFlFTHBlekpTSUs1bllNQlVIWA?oc=5",
+    "https://www.invenglobal.com/articles/29622/show-your-cards-and-play-mind-games-lunar-pulse-hands-on",
+    "https://www.invenglobal.com/articles/29620/beginner-friendly-hands-on-impressions-of-wei%C3%9F-schwarz-online",
+    "https://www.invenglobal.com/articles/29618/main-stage-1st-place-pocheon-high-school-takes-final-championship-in-finals",
+    "https://www.dexerto.com/tekken/13-year-old-tekken-player-beats-pro-pinya-at-tekken-world-tour-event-3428240/",
+    "https://gameriv.com/overwatch-hudson-abilities-perks-release-date/",
+    "https://gameriv.com/bethesda-elder-scrolls-6-cancer-fan-early-playtest/",
+    "https://gameriv.com/fortnite-2027-competitive-roadmap/",
+    "https://gameriv.com/apex-legends-snip3down-controller-softwar/",
+    "https://www.vlr.gg/797977/vct-pacific-kickoff-heads-to-centralworld-live-in-bangkok",
+    "https://www.esports.net/news/gaming/nrg-signs-zekken-to-complete-2027-valorant-roster-after-keiko-and-brawk-exit-to-sentinels/"
   ],
   "title_hashes": [
-    "fc65744c23235345161909746a7c2bcb",
-    "025f84ef3b3c2a1b2b52e4728c8d5ebe",
-    "a4293995cfbfa9ce60ce71ade2ff75f7",
-    "9a6a3101fcf52be03585dade61d6d0cc",
-    "6d9bff00f9a69a2a284ef8591fe7a03a",
-    "eed00a57b100e26c724e4deecf052397",
-    "b22b4eff456cdfbb8265cdf3cadb27e9",
-    "29e7a2cdb0aee59faa9b70f365084590",
-    "9c2a34730399ba4cb754b2674f19bdd5",
     "51031cce4d8cf30d7272466bb644cbed",
     "a5b88942132788388d776e27f50bec89",
     "517b08dafd8aa7559790bf0715de47c6",
@@ -16001,7 +15992,16 @@
     "71f2b2dea6161f0583845103d7b40f27",
     "f934b32562d548f177303062f1f2845b",
     "6e2ad6acaa174abc8a739de6ac29cfef",
-    "2fa25076ce4806c645b9baccda83ba9c"
+    "2fa25076ce4806c645b9baccda83ba9c",
+    "87aaa795cbfd4eeabc3b49482ad7bff3",
+    "515c90f992a93dd0b2a36273c593eb13",
+    "4a35c3efbd35817fd90917e0c2968627",
+    "82ca0f8363ad7e2bbd554d7361b016ef",
+    "272fc912764e45740e4dc8e95fde5b59",
+    "35166deb456d92f9bd506f793ae318ec",
+    "49301a1eedd01905675f73358d7681b9",
+    "b2e85721604694a2500a975865e7a241",
+    "d38f49bd941a057302be62a455443d30"
   ],
   "transfers": {
     "pages": {
@@ -20710,130 +20710,6 @@
   ],
   "recent_fingerprints": [
     {
-      "t": "2026 5 after arena battlegrounds busan championship december esports event finals graduation hard high jae keep lee middle min mvp national place preparing pro pubg school took will working",
-      "ts": 1796465556.225798
-    },
-    {
-      "t": "2027 esports g2 hyunmin kingg leaf new over revamps roster sato turns",
-      "ts": 1796465559.5670698
-    },
-    {
-      "t": "after boots calls competing day fennel former hangs hiroronn his player reject retires six years zeta",
-      "ts": 1796465562.9528458
-    },
-    {
-      "t": "agent beating big buzzer five free last man name nrg out pool roster round signing signs zekken",
-      "ts": 1796465566.241776
-    },
-    {
-      "t": "2 after alive ancient brazilian eliminate hopes keep late legacy major move nemiga pool scare side surviving their",
-      "ts": 1796465569.5007463
-    },
-    {
-      "t": "1 10 3 53 after campaign dominating ends finish group maps nip nuke over playoffs rating secure stage superb swiss vitality zywoo",
-      "ts": 1796465574.8107452
-    },
-    {
-      "t": "8217 announced away bringing challenges citing cloud9 competitive decembe departure end financial games has involvement its more officially released riot shooter six statement stepping tactical than valorant years",
-      "ts": 1796465578.2931478
-    },
-    {
-      "t": "2027 8217 after call cdl depart departure duty has issues launches league left mere miserable post scene season serious start suffered tech weeks",
-      "ts": 1796465581.5864875
-    },
-    {
-      "t": "2027 again ahead all alongside around built carry champion cup drx duro first five has its kiwoom korea laner lck league legends lines mid reigning replaces returns scout signs sta starters team viper world",
-      "ts": 1796465584.9045908
-    },
-    {
-      "t": "addressed after announced bringing cloud9 competitive days departure earliest end exits fans has helped its letter organization run scene shape six valorant year years",
-      "ts": 1796465588.1586308
-    },
-    {
-      "t": "12 2 3 30 american another back between clash day dota dreamleague drill group know legendar matches means might navi played recap saw season several south spirit stage there throughout two upset upsets while you",
-      "ts": 1796465592.9107237
-    },
-    {
-      "t": "8217 about august ban bankrupt brendan buy collapsed could creator greene its melba other owned post pubg report reveals says studio technology trustee went what who why",
-      "ts": 1796465596.239051
-    },
-    {
-      "t": "about absurd absurdaverse backing building dan founder game has houser know making open post project revealed rockstar satirical second smilegate ventures what who why world",
-      "ts": 1796465599.5265458
-    },
-    {
-      "t": "3 5 6 79 8217 alinea billion climbed continues day dominates estimates gta has how its launch leaves out passed post ps5 share show shrink split total two weeks what why xbox",
-      "ts": 1796465602.9621117
-    },
-    {
-      "t": "2 2024 3 6 alongside auto created dota elden fake grand gta made march morning not page pages post records ring rockstar rust same show steam steamdb that theft",
-      "ts": 1796465606.280459
-    },
-    {
-      "t": "10 417k ahead alpha7 carrilho earning events full global here highest leads mafioso mobile players post pubg revo teammates top world",
-      "ts": 1796465611.0849247
-    },
-    {
-      "t": "about before bug disappearing epic final fortnite gizmos has hours inventories investigating means missing out post said they time today treasure what",
-      "ts": 1796465614.4413192
-    },
-    {
-      "t": "3v3 abilities about behind board claims confirm football game hard history insider job leak make making post project recent reportedly riot says studio what which why",
-      "ts": 1796465617.7499065
-    },
-    {
-      "t": "actually amazon ask asks card cards coleman company fits gift how into kentucky lawsuit letters post pull response retailers roblox say says target walmart what",
-      "ts": 1796465621.0763767
-    },
-    {
-      "t": "2025 2026 212 37 all already approves china compares count full games has how interactive last netease november passed post running titles total ustwo year",
-      "ts": 1796465624.3674543
-    },
-    {
-      "t": "17 2bn 30 beats claim december decide defined every found hearing how lawsuit margin market playstation post rejected security sony store tribunal what why will",
-      "ts": 1796465629.2368217
-    },
-    {
-      "t": "a7md esports nbsp sheep",
-      "ts": 1796465632.6033113
-    },
-    {
-      "t": "3v3 esports football game games nbsp reportedly riot sheep working",
-      "ts": 1796465635.874103
-    },
-    {
-      "t": "2027 after bring china confirmed d4v41 gaming have lai masters paper rex second signed signing their toronto vct winner xlg zmjjkk",
-      "ts": 1796465639.3075097
-    },
-    {
-      "t": "2027 31 5 8 apex bash day december express fits heist holo how into january legends mode returns rules season store train winter",
-      "ts": 1796465643.2374222
-    },
-    {
-      "t": "2027 brawk complete fifth keiko lineup madrid masters nrg player replaces season sign their vct winner zekken",
-      "ts": 1796465647.9195468
-    },
-    {
-      "t": "0 2 ancient avenge bucharest finalists knock legacy major mirage nemiga out own pick put singapore then took win",
-      "ts": 1796465651.238548
-    },
-    {
-      "t": "agents cloud9 coach financially free isn just leaving non not now october partnered quit roster said team valorant viable",
-      "ts": 1796465654.566896
-    },
-    {
-      "t": "2027 americas complete confirm five g2 hyunmin join kingg leaf roster sato season their trent vct",
-      "ts": 1796465657.7940285
-    },
-    {
-      "t": "0 2 23 6 advance book drop major nip nuke own pick place playoff riot runs singapore vitality went won zywoo",
-      "ts": 1796465660.9810731
-    },
-    {
-      "t": "00 07 2026 3 bo3s brings cet elimination four g2 live major matches mouz nip one pgl playoff playoffs round singapore six spirit spots stage three vitality",
-      "ts": 1796465665.6050541
-    },
-    {
       "t": "1 2026 4 a22 agf center datesdecember engage exhibition games hall hand hands ilsan japan jetro locationkintex lunar mind onagf pavilion pulse show your",
       "ts": 1796496475.1580012
     },
@@ -21068,6 +20944,26 @@
     {
       "t": "2027 assistant coach esports fnatic gotoone join lec nbsp set sheep sources",
       "ts": 1796517858.5475364
+    },
+    {
+      "t": "1st 2026 5 arena battlegrounds busan championship december esports event final finals high main middle national place pocheon pubg school stage takes took tournament",
+      "ts": 1796544828.6339908
+    },
+    {
+      "t": "8217 battling bethesda build cancer come dream early elder fan game got has him howard invites inviting its longtime made maryland met play scro scrolls studio studios todd true where",
+      "ts": 1796544832.1062124
+    },
+    {
+      "t": "2026 2027 build cash championship competitive cups early epic fortnite games giving has infinite look more officially players reload revealed reveals roadmap season starting store thi weekly what world zero",
+      "ts": 1796544835.6087322
+    },
+    {
+      "t": "apex built calls career closer comes competitive concern controller developers eric former his legends look now out pro recoil scripts snip3down software some take that them wants wrona",
+      "ts": 1796544839.1591449
+    },
+    {
+      "t": "2027 added after ahead american angeles brawk complete exit finish first five gets has its joined keiko lineup los man new next nrg player players replacing roster sentinels signs test two valorant week who zekken",
+      "ts": 1796544842.7117336
     }
   ]
 }
