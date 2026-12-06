@@ -1,10 +1,5 @@
 {
   "urls": [
-    "https://www.vlr.gg/790759/chichoo-and-nobody-exit-edward-gaming-after-five-years",
-    "https://www.nerfplz.com/2026/11/lol-consumables-guide-potions-elixirs.html",
-    "https://gameriv.com/ps5-sales-officially-cross-100-million-units-worldwide-sony-confirms/",
-    "https://gameriv.com/h3-podcast-crew-reunites-with-hila-klein-teases-possible-return-without-ethan/",
-    "https://gameriv.com/apex-legends-season-31-split-2-battle-pass-skins/",
     "https://news.google.com/rss/articles/CBMijAFBVV95cUxQLXkwY18yT0w2eVNyaHZJSnBlMlNqM2NaWkFzdzI1MmRrT215dndhY29vMkJSdlFxS0QzdzYxV0NXMW5peDd4c2pnV3VLMXJpM2VIbThJU3dPZXR1ODFyNGxZWkdGdUNmNnVHZzMtc0xGQ0tlblRVQ1BaRTk4QmNBNG1zZk55elFxVDJjTw?oc=5",
     "https://news.google.com/rss/articles/CBMigwFBVV95cUxNc05XOU9XSnYzalk2c3ptXzZ3ajlURFJUb3BjUjkzRFotSmVRWHRmZDlyUUNic0pDbkJqTko3VmNmNmZqdEV5TTJrWWtrLUNsYi1PcEVPZ0l1QW5PNjdIVTFCdlhpODhHcVdCNGNKTGp6bTJ4VS1vV01jcmw2cEJfS1JrWQ?oc=5",
     "https://estnn.com/fortnite-kasane-teto-music-mini-pass-price-rewards-jam-tracks/",
@@ -7999,14 +7994,14 @@
     "https://www.invenglobal.com/articles/29633/korea-game-science-high-school-a-choice-you-wont-regret-if-you-want-to-balance-academics-and-gaming",
     "https://www.invenglobal.com/articles/29632/hands-on-muse-dash-2-arcade-cabinet-impressions-from-a-beginner-with-a-252ms-reaction-time",
     "https://www.invenglobal.com/articles/29631/riot-games-3v3-soccer-game-footage-of-unannounced-title-leaks",
-    "https://www.invenglobal.com/articles/29630/35-years-of-speeding-ahead-sonic-celebrates-birthday-with-korean-fans"
+    "https://www.invenglobal.com/articles/29630/35-years-of-speeding-ahead-sonic-celebrates-birthday-with-korean-fans",
+    "https://www.invenglobal.com/articles/29629/from-nero-to-the-original-saber-all-in-one-place-arc-system-works-asia-booth",
+    "https://www.invenglobal.com/articles/29628/korea-game-science-high-school-wins-valorant-title",
+    "https://www.invenglobal.com/articles/29627/lol-champions-eunpyeong-meditech-high-school-we-hope-more-students-participate",
+    "https://www.invenglobal.com/articles/29626/eunpyeong-meditech-high-school-crowned-best-middle-and-high-school-lol-team",
+    "https://www.invenglobal.com/articles/29625/what-makes-sonic-truly-sonic"
   ],
   "title_hashes": [
-    "f1fd10d3ee20c206adaa038bc4d44752",
-    "b3beddb314fb6a1f54594d7b126b6d47",
-    "e3fc58caf3fa348d24a03e1312df5d2f",
-    "69d7f547a6aef176d6bd131aca0329e9",
-    "ab51dc9b52f0b668ba801f0e60166a71",
     "972332098ecab2aa7c8b1e2ba35f494b",
     "84571f28cf06731f2a806f31fa6d34f3",
     "ef8aa0711cf4bb1c0b81ee52dd846100",
@@ -16001,7 +15996,12 @@
     "9f17cbea2501ecf4e874921c409d21e4",
     "ea1f1b1b2bf5bf5cdb7241c27c79b625",
     "6da57cabcb9860f3f78723b8fcba75a3",
-    "268c5f62589b4e57ede18a6274c3d326"
+    "268c5f62589b4e57ede18a6274c3d326",
+    "fdf128471e214a8637ed306ae4b30e4c",
+    "5becdba5b25428a4992a43a4fa5147c8",
+    "2a112550dadcf9bd8df922306e7f9743",
+    "2d97aa6056a2007e3e9b802b981f6c48",
+    "882a26f9458a1a27e811e841b71f8a38"
   ],
   "transfers": {
     "pages": {
@@ -20828,6 +20828,26 @@
     {
       "t": "2026 35 35th 6 ahead anniversary anniversaryfan birthday celebrates datedecember fan fans guestskazuyuki hall hoshino korean meeting meetingdev ohtani seoul sonic speeding talkbehi tomoya tourin venueyes24 wonderlock years",
       "ts": 1796576851.8154023
+    },
+    {
+      "t": "1 2 2026 4 6 a07 agf all arc asia booth boothagf demotype exhibition first hall korean locationkintex nero one original place saber scheduledecember system version works",
+      "ts": 1796576857.5297585
+    },
+    {
+      "t": "2026 6 busan championship december emerged esports event game held high korea middle national school science title valorant victorious wins",
+      "ts": 1796576860.9573178
+    },
+    {
+      "t": "2026 6 ahyeon amp champions december defeated espor eunpyeong finals high hope industrial information league legends lol meditech middle more national participate school students",
+      "ts": 1796576864.2945974
+    },
+    {
+      "t": "2026 6 arena best busan championship claimed crowned december esports eunpyeong event held high league legends lol meditech middle national school team victory",
+      "ts": 1796576867.7206373
+    },
+    {
+      "t": "1991 35th alongside anniversary back blue celebrates console debuted drive era hedgehog its makes mario mega rivalry sonic symbolized this truly what who year",
+      "ts": 1796576871.6184397
     }
   ]
 }
