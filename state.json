@@ -1,10 +1,5 @@
 {
   "urls": [
-    "https://www.invenglobal.com/articles/28620/webzen-unveils-cosplay-photoshoot-for-g-star-2026-lineup",
-    "https://www.invenglobal.com/articles/28621/g-star-2026-unveils-birds-eye-showcase-renderings-for-exhibition-center-2",
-    "https://www.invenglobal.com/articles/28619/krafton-hosts-better-ground-university-outcome-sharing-event",
-    "https://www.invenglobal.com/articles/28618/century-games-to-operate-booth-featuring-3-titles-at-g-star-2026",
-    "https://www.invenglobal.com/articles/28615/zotac-launches-promotion-on-three-rtx-5080-cooler-bundles",
     "https://www.invenglobal.com/articles/28617/targeting-q2-2027-global-launch-archeage-s-releases-developer-qa-video",
     "https://www.invenglobal.com/articles/28614/pearl-abyss-releases-second-official-ost-album-for-crimson-desert",
     "https://www.invenglobal.com/articles/28616/maplestory-m-releases-collaboration-update-with-talesweaver",
@@ -7999,14 +7994,14 @@
     "https://insider-gaming.com/all-petit-planet-food-recipes-explained-how-to-make/",
     "https://insider-gaming.com/gta-6-still-gta-higher-stakes/",
     "https://insider-gaming.com/power-rangers-battle-for-the-grid-delisted/",
-    "https://esportsadvocate.net/2026/12/china-esports-revenue-2026/"
+    "https://esportsadvocate.net/2026/12/china-esports-revenue-2026/",
+    "https://www.talkesport.com/news/esports/pmgc-2026-grand-finals-teams-schedule-where-to-watch/",
+    "https://www.talkesport.com/news/gaming/poppy-playtime-chapter-6-leak-euphoric-brothers-garten-of-banban/",
+    "https://www.talkesport.com/news/gaming/source-engine-rce-exploit-tf2-csgo-css-servers-warning/",
+    "https://www.talkesport.com/news/cs2/cs2-viewership-records-2026-player-count-decline/",
+    "https://www.talkesport.com/news/fortnite/unreal-canvas-uefn-api-key-bug-model-connectors/"
   ],
   "title_hashes": [
-    "c3da2ae68e58a24d3d2f0794a040afbb",
-    "80d5d9ba8265d1432d4f61f3d9058d52",
-    "8df358eebbbb64bf19235a902db73505",
-    "8df358eebbbb64bf19235a902db73505",
-    "45612a9e0958b72e70ff3a308c78241e",
     "4c58e540fe266aabc00abc64462e180e",
     "e9bb84c38c3209e208b394e2830d60ec",
     "7907fc9cbaebc477b0e5ee0464d25828",
@@ -16001,7 +15996,12 @@
     "a8b82b25e8445737b436e2853706be91",
     "cdfd6370880caf95436860459221b805",
     "86c8fdeb23ab194c351e976f3aa5ddcc",
-    "2a4fe497a0b41c63f6b774a4d71c9732"
+    "2a4fe497a0b41c63f6b774a4d71c9732",
+    "5df81fe21698349a8ee466f07c73fcb2",
+    "eb0bdb2740e52877db5cd0c86dac53c6",
+    "4b953a272183809bffece091d8f3a965",
+    "ddcbfc1f99eabf43b5f550d594bc4c31",
+    "547c0a4fe24f0a380a7657777d56264b"
   ],
   "transfers": {
     "pages": {
@@ -20968,6 +20968,26 @@
     {
       "t": "06 2 2026 30 4 49 5 51 8217 according association audio billion china cny costs digital earlier esports generated grows industry online partly publishing push revenue tournaments usd video year",
       "ts": 1796599264.9771523
+    },
+    {
+      "t": "11 13 16 2026 all dates december finals grand here ist istanbul match pmgc post qualified rule run schedule smash teams timings watch where",
+      "ts": 1796599269.8847516
+    },
+    {
+      "t": "6 8217 after backed backs banban brothers chapter claimed entertainment euphoric garten has leak maker makers mob playtime poppy post studio",
+      "ts": 1796599273.2769303
+    },
+    {
+      "t": "avoid code community engine exploit lets malicious pcs players post rce run says servers source tf2 told warning",
+      "ts": 1796599276.7194278
+    },
+    {
+      "t": "2026 30 758 821 all averaged biggest cologne count counter counts cs2 down falling february iem its kraków major months nine november player players post record records set still strike time viewership yet",
+      "ts": 1796599280.191535
+    },
+    {
+      "t": "after api bug canvas creat creators days epic investigating keys launched own post stops that their tool uefn unreal using",
+      "ts": 1796599283.625356
     }
   ]
 }
