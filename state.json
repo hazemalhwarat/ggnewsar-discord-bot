@@ -1,10 +1,5 @@
 {
   "urls": [
-    "https://www.invenglobal.com/articles/28617/targeting-q2-2027-global-launch-archeage-s-releases-developer-qa-video",
-    "https://www.invenglobal.com/articles/28614/pearl-abyss-releases-second-official-ost-album-for-crimson-desert",
-    "https://www.invenglobal.com/articles/28616/maplestory-m-releases-collaboration-update-with-talesweaver",
-    "https://www.invenglobal.com/articles/28613/playstation-launches-black-friday-promotion",
-    "https://www.invenglobal.com/articles/28612/bnk-fearx-promotes-rather-shin-hyeong-seop-to-head-coach-edo-park-jun-seok-named-head-director",
     "https://www.invenglobal.com/articles/28611/t1-re-signs-entire-fc-online-roster",
     "https://www.hotspawn.com/dota2/news/team-spirit-vs-parivision-who-wins-this-time-1win-essence-playoffs-day-2-predictions",
     "https://www.dotabuff.com/blog/2026-10-22-is-it-time-to-change-buyback",
@@ -7999,14 +7994,14 @@
     "https://www.talkesport.com/news/gaming/poppy-playtime-chapter-6-leak-euphoric-brothers-garten-of-banban/",
     "https://www.talkesport.com/news/gaming/source-engine-rce-exploit-tf2-csgo-css-servers-warning/",
     "https://www.talkesport.com/news/cs2/cs2-viewership-records-2026-player-count-decline/",
-    "https://www.talkesport.com/news/fortnite/unreal-canvas-uefn-api-key-bug-model-connectors/"
+    "https://www.talkesport.com/news/fortnite/unreal-canvas-uefn-api-key-bug-model-connectors/",
+    "https://www.talkesport.com/editorials/sourav-joshi-grandfather-pool-video-apology-editorial/",
+    "https://www.talkesport.com/news/cs2/navi-singapore-major-playoffs-insani-im-rumours/",
+    "https://www.talkesport.com/news/cs2/falcons-bench-kyousuke-2027-roster-changes-krl/",
+    "https://www.talkesport.com/pokemon/s8ul-pokemon-unite-aeos-crown-2027-india-qualifier-winner/",
+    "https://esportsafricanews.com/african-games-took-the-stage-in-cologne-the-next-move-is-africas/"
   ],
   "title_hashes": [
-    "4c58e540fe266aabc00abc64462e180e",
-    "e9bb84c38c3209e208b394e2830d60ec",
-    "7907fc9cbaebc477b0e5ee0464d25828",
-    "ac5d008a42cf502c4c5c5f031f0b8992",
-    "3f13cc7aa707e34eef123cbc1d650ac0",
     "31d2df0c1bc8b44ac4cf3a8dfa4e6cdf",
     "91471ce620c5fc382013b35aa003d8fd",
     "8e0d327264975810be45072ba57843db",
@@ -16001,7 +15996,12 @@
     "eb0bdb2740e52877db5cd0c86dac53c6",
     "4b953a272183809bffece091d8f3a965",
     "ddcbfc1f99eabf43b5f550d594bc4c31",
-    "547c0a4fe24f0a380a7657777d56264b"
+    "547c0a4fe24f0a380a7657777d56264b",
+    "8b656670fae6389fab62e07d98ff1a7e",
+    "3cabe152c0907602819a0aa905d33632",
+    "bdbc7b70c152db78f5ee6822c3cbc08e",
+    "bb8082bda5f605b4c096a7c05aaf79b5",
+    "6708c2ecbe0cbc2372a58cc8499b0945"
   ],
   "transfers": {
     "pages": {
@@ -20988,6 +20988,26 @@
     {
       "t": "after api bug canvas creat creators days epic investigating keys launched own post stops that their tool uefn unreal using",
       "ts": 1796599283.625356
+    },
+    {
+      "t": "8217 about apology being grandfather himself his into joshi made mostly pool post pushed showed sourav then vlog",
+      "ts": 1796599291.1505144
+    },
+    {
+      "t": "about acqu acquisition aurora claims exit grew insani linked major navi playoffs post reach reports singapore swept talks them",
+      "ts": 1796599294.7083757
+    },
+    {
+      "t": "2027 after alongside bench change exit expected falcons karrigan krl kyousuke major post reportedly reports second set signed singapore spirit star teen their they",
+      "ts": 1796599298.074199
+    },
+    {
+      "t": "2 2027 3 aeos beat crown event final finals game head india last official only pokémon post qual qualifier revenant s8ul slot take tokyo unite win xspark",
+      "ts": 1796599301.526045
+    },
+    {
+      "t": "2026 africa african cologne could game games gamescom ghana karmzah leti move next stage superhero took try visitors",
+      "ts": 1796599305.0371068
     }
   ]
 }
