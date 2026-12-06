@@ -1,7 +1,5 @@
 {
   "urls": [
-    "https://www.hotspawn.com/dota2/news/rcy-puts-on-a-show-on-invoker-but-eastern-europe-stays-on-top-at-1win-essence-iii",
-    "https://news.google.com/rss/articles/CBMif0FVX3lxTE1vTWtEMHBydmdYeC1RdC1qUDNDYWN2RTBUXzlTTzhLc2Z1MmtWeHNqdEo4X0R1NlpyX1Z0T2VqU0JtajNnb0xtT0VxRjgtRi1TZGR5SVJzZDZiNHlzMFZhOHFLUGNzUVVFR3hpZk05OVo5aVozY2d1OGVGSUJqN0U?oc=5",
     "https://news.google.com/rss/articles/CBMif0FVX3lxTE5CTEZ1UC02aWxHenJDZUNWQ3BiSjM2dk05MHRjTm1EV2JBY1B4bGZRYTVOMXFHS19TRTNoWHFKdC1KMTFlUXhrRTBVN2JIbnVNcjVNcEQza0hWQkt3bTFsLV96anFVamhFRE5reEVpcS1GdzJBd3dLMkFEYTAtZVk?oc=5",
     "https://news.google.com/rss/articles/CBMibkFVX3lxTE9wZklnWVFJUEZwdDdaNENSTEYzNmJ6RnlpZkZiX1kzMk1xdGhmZG82ZUNFTHZLbXEzd1lFWmpPM05yQVU5RFN4YjBxbGJfTlBhRVR1ZFlQZ3gzX0ZkaExraG5XeWtaaXlQT2pKdjBB?oc=5",
     "https://news.google.com/rss/articles/CBMicEFVX3lxTFBkQnVZWEZ6M2l5YXVJTm1CRUFrVndfZE5NZXR5OWRhS0x6RWFUR0t6SVdmVzlrSUtseDI1dmVISnRIWVg4MC02ZGFZNkRyT0ozX0dYRzVXYVQ5Y0Z4cjZrRzdhNU1pa19UaGd1aFBJd08?oc=5",
@@ -7999,11 +7997,11 @@
     "https://pley.gg/cs2/navi-legacy-chase-insani-as-mibr-deal-ends-draft5-reports/",
     "https://pley.gg/cs2/major-pickem-playoffs/",
     "https://pley.gg/cs2/spirit-mouz-2-1-dust2-stage-3-playoffs/",
-    "https://pley.gg/valorant/leviatans-rebuilt-lineup-goes-3-0-on-radiant-invitational-debut/"
+    "https://pley.gg/valorant/leviatans-rebuilt-lineup-goes-3-0-on-radiant-invitational-debut/",
+    "https://pley.gg/cs2/navi-aurora-2-0-mirage-stage-3-playoffs/",
+    "https://pley.gg/cs2/nip-legacy-2-1-mirage-triple-overtime-stage-3/"
   ],
   "title_hashes": [
-    "4b65bcd7dd1788ab245459b0ceee5e83",
-    "26c560ceb0de80a53680096a797b473b",
     "12114a7834fc2b7eab8b7fa57dc3a89a",
     "2f806f21da43bf37ed10eb36b37599a9",
     "725ee8d9645d665a2e6c4909d5d11d31",
@@ -16001,7 +15999,9 @@
     "33ddb46ec1f74dacc4979131475dd642",
     "2d2502348df78d5bd599a79d3de241e0",
     "d716f9bcdcdbbdc882c18f71723588bb",
-    "0b6a2308784576f22d96a080e365a2c5"
+    "0b6a2308784576f22d96a080e365a2c5",
+    "5dddb5436470fee0e95bc615d721eb70",
+    "faebefaff56af637bf2ae30af146ec35"
   ],
   "transfers": {
     "pages": {
@@ -20968,6 +20968,14 @@
     {
       "t": "0 3 5 all beat debut gamers goes invitational leviatán lineup new radiant rebuilt squad trace vitality won xiamen",
       "ts": 1796576989.1732388
+    },
+    {
+      "t": "13 15 16 2 3 5 8 9 after aurora beat dust2 half knock major mirage navi out playoffs reach rounds second singapore trailing win winning",
+      "ts": 1796576994.7165117
+    },
+    {
+      "t": "1 18 2 22 3 after back beat came edge final legacy major mirage nip overtime overtimes playoffs quarter reach singapore three triple win",
+      "ts": 1796576998.0866609
     }
   ]
 }
