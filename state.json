@@ -1,11 +1,5 @@
 {
   "urls": [
-    "https://www.hotspawn.com/counter-strike/news/fallen-blast-rivals-2026-interview",
-    "https://www.hotspawn.com/rainbow-six/news/faze-clan-win-blast-r6-major-osaka",
-    "https://www.hotspawn.com/rainbow-six/news/rainbow-six-siege-y11s4-release-date",
-    "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA5czJ5a1liSWlIYnhnVnZmc3BKckhicXhUd2E5V2R2c3JUajEtb0VMT1RwNGxHVlBzbUNxN2ZaNWFhRVdIMGZaSEZja0RQQ0VDVFFBcWwxNDhidVVsUGRqRUZGZWJ6RmFX?oc=5",
-    "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBSclltM3dpX01HQTMxdW9XMW16bTg5WG94eDkwZ3d4Z25CRnB2X3JVa3FCZ2k2MVBZZzZwU0E1NnpJLXRSWVgyNkUxTEl5aU8zNEEw?oc=5",
-    "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9oeEtUOEZ2RVlwYjZKbklOdnZwWEJCTUx5TFFrM2dqX0tSM1FxMThodXhNY3loSThudENJX3BLQ01KY2FnX0hobkNuOXp5MHYwRUE?oc=5",
     "https://www.talkesport.com/business/nvidia-director-mark-stevens-sold-946-million-shares-before-jensen-huang-exit/",
     "https://www.talkesport.com/business/megaspeed-12-billion-chips-china-congress-ai-chip-export-bills/",
     "https://www.talkesport.com/business/jensen-huang-misled-nvidia-general-counsel-alice-huang-reuters-photos/",
@@ -7999,15 +7993,15 @@
     "https://www.hltv.org/news/46196/pgl-major-singapore-playoff-bracket-set",
     "https://www.hltv.org/news/46198/spirit-eliminate-mouz-as-major-stage-3-wraps-up",
     "https://www.hltv.org/news/46195/navi-reach-playoffs-in-singapore-with-2-0-victory-over-aurora",
-    "https://www.hltv.org/news/46192/nip-beat-legacy-in-triple-ot-to-complete-run-from-stage-1-to-the-pgl-major-singapore-playoffs"
+    "https://www.hltv.org/news/46192/nip-beat-legacy-in-triple-ot-to-complete-run-from-stage-1-to-the-pgl-major-singapore-playoffs",
+    "https://esports-news.co.uk/2026/12/06/1w-team-upset-parivision-in-three-games-at-dreamleague-season-30/",
+    "https://esportswales.org/esports-wales-statement-on-national-representation-and-the-future-of-uk-esports-governance/?utm_source=rss&utm_medium=rss&utm_campaign=esports-wales-statement-on-national-representation-and-the-future-of-uk-esports-governance",
+    "https://esportswales.org/18-years-of-uniting-the-world-through-esports-iesf-celebrates-its-legacy-and-looks-ahead/?utm_source=rss&utm_medium=rss&utm_campaign=18-years-of-uniting-the-world-through-esports-iesf-celebrates-its-legacy-and-looks-ahead",
+    "https://www.vlr.gg/798340/mikes-to-step-away-from-esports-to-pursue-education",
+    "https://insider-gaming.com/can-you-kill-andy-in-gta-6-cellerica-mission-explained/",
+    "https://insider-gaming.com/lucia-steroids-gta-6-gym-missions-explained/"
   ],
   "title_hashes": [
-    "eabf4b3faf612bc0c241e3007dab0dad",
-    "2a9973b84d9192d6fed9767f3e62ef09",
-    "f52c83fc0e6838a1579a307e4dedc86a",
-    "3267c9cf29bf8ff4b572a594acfe9874",
-    "e700ba82763765111119391331613e33",
-    "fcf51b16c128d605c7d1a95082cb2168",
     "368e926b2f6a91d312982956b19b4d96",
     "e99ccd9888120df0e8ceb1e6720bf6f9",
     "76baa4e1b4c24bab7861cae34c25a616",
@@ -16001,7 +15995,13 @@
     "58b6d7f87a4f3ffbb242d50e6d7e071f",
     "e8ba8ca1c17eddb8d69827554fb741dc",
     "1be03298f02ac493b1461bcbe5637831",
-    "09c11165ecf43ff9407f58cc1cafae58"
+    "09c11165ecf43ff9407f58cc1cafae58",
+    "3a0e8b8ad4e84cc141496dfc78c3326a",
+    "76e653b97704e593629ca1a06c5acd3f",
+    "f800ff573fb6a5c815f601da8a19d89b",
+    "bdae40e6258d9181151401b5c27da87d",
+    "06ad4b74dc964dbfc31f3203105431f4",
+    "f629c52cb41fd89cd7bc9d82c2df3f44"
   ],
   "transfers": {
     "pages": {
@@ -20868,6 +20868,26 @@
     {
       "t": "1 all beat complete despite eight fielding gone have igl legacy major new nip pgl playoffs relatively rookie roster run singapore stage top triple way",
       "ts": 1796576890.9416258
+    },
+    {
+      "t": "1 1w 2 30 4 beat continue dreamleague games group parivision ranked reading round season second stage team three upset",
+      "ts": 1796576896.6614902
+    },
+    {
+      "t": "british commitment esports federation future governance home intern national nations representation statement wales welcomes working",
+      "ts": 1796576900.8107748
+    },
+    {
+      "t": "away but coming down education esports flyquest goodbye mikes not pursue season step stepping this yet",
+      "ts": 1796576904.6933677
+    },
+    {
+      "t": "6 andy asked but can cecilia cellerica cellerichain climb ending eventually explained find gta here kill mission out post should you",
+      "ts": 1796576908.067004
+    },
+    {
+      "t": "6 both but chapter explained four gta gym here lucia missions offered outcomes post she should steroids take them vcia",
+      "ts": 1796576911.4790225
     }
   ]
 }
