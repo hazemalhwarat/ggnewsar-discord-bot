@@ -1,12 +1,5 @@
 {
   "urls": [
-    "https://news.google.com/rss/articles/CBMijAFBVV95cUxQLXkwY18yT0w2eVNyaHZJSnBlMlNqM2NaWkFzdzI1MmRrT215dndhY29vMkJSdlFxS0QzdzYxV0NXMW5peDd4c2pnV3VLMXJpM2VIbThJU3dPZXR1ODFyNGxZWkdGdUNmNnVHZzMtc0xGQ0tlblRVQ1BaRTk4QmNBNG1zZk55elFxVDJjTw?oc=5",
-    "https://news.google.com/rss/articles/CBMigwFBVV95cUxNc05XOU9XSnYzalk2c3ptXzZ3ajlURFJUb3BjUjkzRFotSmVRWHRmZDlyUUNic0pDbkJqTko3VmNmNmZqdEV5TTJrWWtrLUNsYi1PcEVPZ0l1QW5PNjdIVTFCdlhpODhHcVdCNGNKTGp6bTJ4VS1vV01jcmw2cEJfS1JrWQ?oc=5",
-    "https://estnn.com/fortnite-kasane-teto-music-mini-pass-price-rewards-jam-tracks/",
-    "https://estnn.com/overwatch-season-6-6v6-role-queue-test-new-hero/",
-    "https://news.google.com/rss/articles/CBMilAFBVV95cUxNSUxvbEJuNUdoaV9Rbjg4NkRobGVhWlV3cEpkZVp1Uk5CTlpaaHAwdkc0dG54dU5hblJvQ05pOHVNSkszb2RmZC0xUXZzQk4xZzAwYnpmZDd3SXpaN0xXS3UxdW55OUxvbjZuX2FrWkNQdEFSM2NqNEMzbS01d3Q5V1BRVlhsR09ZZ21BSWpFb0wtQVRL?oc=5",
-    "https://www.hotspawn.com/counter-strike/news/banks-blast-rivals-hong-kong-2026-interview",
-    "https://www.hotspawn.com/counter-strike/news/furia-clean-sweep-spirit-to-win-blast-rivals-hong-kong-2026",
     "https://www.hotspawn.com/counter-strike/news/fallen-blast-rivals-2026-interview",
     "https://www.hotspawn.com/rainbow-six/news/faze-clan-win-blast-r6-major-osaka",
     "https://www.hotspawn.com/rainbow-six/news/rainbow-six-siege-y11s4-release-date",
@@ -7999,14 +7992,16 @@
     "https://www.invenglobal.com/articles/29628/korea-game-science-high-school-wins-valorant-title",
     "https://www.invenglobal.com/articles/29627/lol-champions-eunpyeong-meditech-high-school-we-hope-more-students-participate",
     "https://www.invenglobal.com/articles/29626/eunpyeong-meditech-high-school-crowned-best-middle-and-high-school-lol-team",
-    "https://www.invenglobal.com/articles/29625/what-makes-sonic-truly-sonic"
+    "https://www.invenglobal.com/articles/29625/what-makes-sonic-truly-sonic",
+    "https://esportsinsider.com/2026/12/aurora-end-falcons-major-defence-as-meziis-vitality-reach-singapore-playoffs",
+    "https://www.hltv.org/news/46199/media-kyousuke-to-be-benched-by-falcons",
+    "https://www.hltv.org/news/46200/media-legacy-and-navi-target-insani",
+    "https://www.hltv.org/news/46196/pgl-major-singapore-playoff-bracket-set",
+    "https://www.hltv.org/news/46198/spirit-eliminate-mouz-as-major-stage-3-wraps-up",
+    "https://www.hltv.org/news/46195/navi-reach-playoffs-in-singapore-with-2-0-victory-over-aurora",
+    "https://www.hltv.org/news/46192/nip-beat-legacy-in-triple-ot-to-complete-run-from-stage-1-to-the-pgl-major-singapore-playoffs"
   ],
   "title_hashes": [
-    "972332098ecab2aa7c8b1e2ba35f494b",
-    "84571f28cf06731f2a806f31fa6d34f3",
-    "ef8aa0711cf4bb1c0b81ee52dd846100",
-    "8ad49789aed02c82b4b8f9ef87415fe3",
-    "45f2c70c1bda37b9e12ca35f10464c5f",
     "eabf4b3faf612bc0c241e3007dab0dad",
     "2a9973b84d9192d6fed9767f3e62ef09",
     "f52c83fc0e6838a1579a307e4dedc86a",
@@ -16001,7 +15996,12 @@
     "5becdba5b25428a4992a43a4fa5147c8",
     "2a112550dadcf9bd8df922306e7f9743",
     "2d97aa6056a2007e3e9b802b981f6c48",
-    "882a26f9458a1a27e811e841b71f8a38"
+    "882a26f9458a1a27e811e841b71f8a38",
+    "4fb127e79327065d9d11cd0b33670a40",
+    "58b6d7f87a4f3ffbb242d50e6d7e071f",
+    "e8ba8ca1c17eddb8d69827554fb741dc",
+    "1be03298f02ac493b1461bcbe5637831",
+    "09c11165ecf43ff9407f58cc1cafae58"
   ],
   "transfers": {
     "pages": {
@@ -20848,6 +20848,26 @@
     {
       "t": "1991 35th alongside anniversary back blue celebrates console debuted drive era hedgehog its makes mario mega rivalry sonic symbolized this truly what who year",
       "ts": 1796576871.6184397
+    },
+    {
+      "t": "1 2 3 aurora britain champion champions day defence end falcons guaranteeing helped knocked major merriman mezii new out pgl playoffs reach reigning same singapore stage vita vitality william win",
+      "ts": 1796576877.3218317
+    },
+    {
+      "t": "bracket furia major one pgl playoff set share side singapore spirit vitality",
+      "ts": 1796576880.7208133
+    },
+    {
+      "t": "3 appearance cs2 eliminate going its keeps major mouz playoff russian spirit stage streak team wraps",
+      "ts": 1796576884.0902464
+    },
+    {
+      "t": "0 2 aurora decider have made navi over playoffs reach second singapore swiss their through top victory",
+      "ts": 1796576887.4540856
+    },
+    {
+      "t": "1 all beat complete despite eight fielding gone have igl legacy major new nip pgl playoffs relatively rookie roster run singapore stage top triple way",
+      "ts": 1796576890.9416258
     }
   ]
 }
