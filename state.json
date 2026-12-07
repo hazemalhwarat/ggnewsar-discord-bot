@@ -1,10 +1,5 @@
 {
   "urls": [
-    "https://insider-gaming.com/los-ratones-documentary-lec-red-bull/",
-    "https://insider-gaming.com/star-wars-galactic-racer-splitscreen/",
-    "https://insider-gaming.com/new-gta-6-screenshots-showcase-intense-weather-systems/",
-    "https://insider-gaming.com/league-of-legends-returns-esports-world-cup-2027/",
-    "https://insider-gaming.com/nyt-connections-hints-solutions-november-17-1255/",
     "https://insider-gaming.com/optic-gaming-replaces-dignitas-lcs-2027/",
     "https://insider-gaming.com/riot-meddler-confirms-lol-new-dawn-will-have-runes/",
     "https://insider-gaming.com/nba-2k-season-3-brings-in-vice-city/",
@@ -7999,14 +7994,14 @@
     "https://www.talkesport.com/news/fortnite/wall-walkers-in-fortnite/",
     "https://www.talkesport.com/news/valorant/valorant-night-market-december-2026-leaked-skins-list/",
     "https://www.talkesport.com/news/gaming/ps-plus-extra-december-2026-first-game-confirmed/",
-    "https://www.talkesport.com/news/dota2/dota-2-1-million-concurrent-players-2026/"
+    "https://www.talkesport.com/news/dota2/dota-2-1-million-concurrent-players-2026/",
+    "https://www.talkesport.com/news/free-fire-daybreak-anime-free-youtube-april-2027/",
+    "https://www.gamesindustry.biz/more-than-200-studios-have-closed-in-the-past-four-years-with-89-in-north-america-and-europe",
+    "https://www.gamesindustry.biz/epic-says-drakes-fortnite-concert-attracted-over-19m-concurrent-users-becoming-largest-event-in-games-history",
+    "https://www.gamesindustry.biz/rockstar-donates-unique-body-of-gta-6-development-documents-to-national-library-of-france",
+    "https://www.gamesindustry.biz/uk-employment-rights-act-2025-unfair-dismissal-reform-is-almost-here-and-it-will-change-how-games-companies-hire-manage-and-part-ways-with-staff"
   ],
   "title_hashes": [
-    "3bf434027b13f9a133b2cf0d54311b3d",
-    "6a743b7209e672667c61324c0f0b106f",
-    "3bd817332807520513a162845a5c14de",
-    "860ac54171b03c9a681f8b882fa2b533",
-    "74c1994c3a8518ca8464b0ed2a257261",
     "7e5be96faf4d513275b6f0327f953fb1",
     "9e0394ef4c5dd482cafe870dba60bea6",
     "aa7c6cf2069bcd26c4f36238a4e4903c",
@@ -16001,7 +15996,12 @@
     "127de59b5b6c1351c98c47a485a8d023",
     "21ba5c6dd4cc3d3a6ac2b859d12c8aec",
     "e1dc848212976b9d0f6b929e7b6a2e0e",
-    "6470c06690d7018aa6dc96ace808f71f"
+    "6470c06690d7018aa6dc96ace808f71f",
+    "aea795c49ea2c3b7155461dc304971c2",
+    "7d35869037c700c79f57e749e8503c51",
+    "0f03f6ca35fd6f9acbde9435ab073801",
+    "46fb8ad7a1b43dc50ca54f69a03e2c33",
+    "21ef20e06d46d02ad598fbab16cc6779"
   ],
   "transfers": {
     "pages": {
@@ -21076,6 +21076,26 @@
     {
       "t": "1 10 2 2016 active after biggest charts comes concurrent data dota first game has hit june million over peak per players shortly since steam surpasses ten time valve years",
       "ts": 1796659223.528405
+    },
+    {
+      "t": "1 2027 after anime april ccxp26 daybreak episode fire free ichinose kana kelly languages more paulo post premiered stream são ten than voices watch will worldwide youtube",
+      "ts": 1796659228.746986
+    },
+    {
+      "t": "200 2017 2021 58 89 america between closed comparison europe four game have located more north only past read shuttered studios than those years",
+      "ts": 1796659232.0404315
+    },
+    {
+      "t": "19 19m attracted becoming concert concluded concurrent digital drake drawing epic event fortnite game history its largest million more new out over read records says set than time users weekend which",
+      "ts": 1796659235.4634132
+    },
+    {
+      "t": "6 archive auto body collection development documents donated donates france grand gta has library materials more music national read related rockstar sketches theft unique",
+      "ts": 1796659238.8042023
+    },
+    {
+      "t": "2025 act almost analysing article businesses change companies dismissal employment era final games here hire how impact manage more operating our part read reform rights series staff third this unfair ways will within",
+      "ts": 1796659242.238503
     }
   ]
 }
