@@ -1,10 +1,5 @@
 {
   "urls": [
-    "https://news.google.com/rss/articles/CBMiekFVX3lxTE1LRjZ0RkFhNEpRU1RwUGN3dTNVN1FTTHFITHBKNkxTcmJIc1gwcERvX1ZIOUMzRGR4NGtrcGJqcDV1X2FuV2cxbUd3d2RxMW5TTWdJTnlJdmtXc3ltdjNUaERmaFFtTHBlSUxXX3VSSFcwakhJb29QTE1B?oc=5",
-    "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1xOHIxbkhGN3BOVWphSG95TWJ3bm5NSkNEcV9PeVkzUXVkRURqV3JsTmxaQWE3Ykx1SVpzVHgtOHJteWNRcXhsMTl0M2ZwcnBBdWRvakVncEVyMUt3?oc=5",
-    "https://europeangaming.eu/portal/latest-news/2026/11/16/218070/lithuania-player-card-progressive-gambling-tax/",
-    "https://europeangaming.eu/portal/press-release/2026/11/16/218052/pragmatic-play-big-bass-christmas-blast-1000/",
-    "https://europeangaming.eu/portal/gambling-in-france/",
     "https://europeangaming.eu/portal/latest-news/2026/11/16/218029/gambling-stocks-weekly-9-to-13-november/",
     "https://europeangaming.eu/portal/press-release/2026/11/16/218022/beter-allwyn-cesko-fast-betting-content/",
     "https://europeangaming.eu/portal/latest-news/2026/11/16/218018/egba-sustainability-report-2026-tax-ret/",
@@ -7999,14 +7994,14 @@
     "https://www.invenglobal.com/articles/29652/13-level-70-players-across-streamer-servers-infinity-already-hits-level-60",
     "https://www.invenglobal.com/articles/29651/grac-hosts-first-loot-box-probability-seminar-for-overseas-game-companies",
     "https://www.invenglobal.com/articles/29650/epic-games-shares-unreal-engine-6-direction-in-pangyo",
-    "https://www.invenglobal.com/articles/29649/park-chan-wins-inaugural-riftbound-korea-major"
+    "https://www.invenglobal.com/articles/29649/park-chan-wins-inaugural-riftbound-korea-major",
+    "https://www.invenglobal.com/articles/29648/odin-opens-pre-registration-for-new-advanced-class-dual-shooter",
+    "https://www.invenglobal.com/articles/29647/silver-palace-unveils-launch-rewards-and-collabs-in-preview-broadcast",
+    "https://esportsinsider.com/2026/12/varrel-overturn-upper-bracket-defeat-to-beat-nongshim-redforce-3-1-in-korea-qualifier-final",
+    "https://www.hltv.org/news/46202/sycrone-on-mouzs-season-i-give-it-a-75-10",
+    "https://www.hltv.org/news/46203/perfect-world-announce-november-2028-event"
   ],
   "title_hashes": [
-    "a0795802821a3f1a7ca902e5718e9507",
-    "97282b278e5d51866f8e57204e4820e5",
-    "1c006c63ffb7a2cd5e524c959e57a3bc",
-    "d83dfa053375046b7cdd2b7348c5c1ad",
-    "f301a5124b7de42f45705f2d0983c3d9",
     "8d2fd3932652fec93ef6f90f47f4975d",
     "39d766178c576b215a2a0d3f91af87ac",
     "34765495deda8b1c8b6ef56f8461ed81",
@@ -16001,7 +15996,12 @@
     "174666f12e4b51ab3f96eb0394a9e0a0",
     "4506300072d7b043f580a15c1afc1325",
     "994c8cecf09efd0e297aeac5c0bc855b",
-    "d77a20fcd6e996e6f53b06af58feaca0"
+    "d77a20fcd6e996e6f53b06af58feaca0",
+    "e6a80ad0263f65f2bf56e5d1f76ff58b",
+    "f599f0b47ed3a137b8fda89644a11132",
+    "52b831979a54501ed6b4ac8e189b17e4",
+    "381693360125dcc87770088272646972",
+    "96dd400637fed1b7df16d4aa0aa9f075"
   ],
   "transfers": {
     "pages": {
@@ -20916,6 +20916,26 @@
     {
       "t": "518 announced became champion chan event games inaugural korea korean main major norancoconut park participated players riftbound riot that total wins",
       "ts": 1796659068.7275233
+    },
+    {
+      "t": "7th advanced class corp dual games kakao new odin opened opens pre registration shooter",
+      "ts": 1796659073.998563
+    },
+    {
+      "t": "5 7 announced broadcast collaboration collabs december detailing elementa launch palace plans preview released rewards silver special that unveils",
+      "ts": 1796659077.4006455
+    },
+    {
+      "t": "1 2026 2027 3 beat bracket cham defeat final its kickoff korea loss masters nongshim outcome pacific place qualifier recovered redforce reverse santiago setback spot take upper varrel vct win",
+      "ts": 1796659080.7071903
+    },
+    {
+      "t": "10 5 7 before dane give his mouz not pleased same saw saying season some sycrone team that trophies won you",
+      "ts": 1796659083.985168
+    },
+    {
+      "t": "2028 announce chinese chosen event has november perfect pre world",
+      "ts": 1796659087.36074
     }
   ]
 }
