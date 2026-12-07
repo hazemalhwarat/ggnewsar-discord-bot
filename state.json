@@ -1,11 +1,5 @@
 {
   "urls": [
-    "https://www.invenglobal.com/articles/28666/jensen-huang-discusses-return-as-nvidia-ceo-ft-reports",
-    "https://www.invenglobal.com/articles/28665/grammys-2027-007-first-light-ghost-of-y%C5%8Dtei-and-marvels-wolverine-up-for-best-video-game-score",
-    "https://www.invenglobal.com/articles/28664/netease-to-shut-down-harry-potter-magic-awakened-in-march-2027-as-licence-expires",
-    "https://www.invenglobal.com/articles/28675/league-of-legends-2027-season-to-start-all-players-in-iron-iv",
-    "https://www.invenglobal.com/articles/28663/red-bull-holds-wings-cup-india-national-final-in-bengaluru",
-    "https://www.invenglobal.com/articles/28662/shigeru-miyamoto-to-receive-inaugural-dice-legend-award",
     "https://www.invenglobal.com/articles/28673/hltv-hall-of-fame-adds-ksharp-solo-neo-and-dupreeh-in-class-of-2026",
     "https://www.invenglobal.com/articles/28672/everything-is-crab-gets-free-tide-turner-update-with-reworked-water-biome-and-new-enemies",
     "https://www.invenglobal.com/articles/28671/nba-2k27-season-3-brings-rockstars-vice-city-to-the-game-on-november-27",
@@ -7999,15 +7993,15 @@
     "https://www.esports.net/news/gaming/g2-rebuilds-valorant-roster-around-masters-london-champion-kingg-as-in-game-leader/",
     "https://theloadout.com/1w-team-beat-parivision-again-at-dreamleague-season-30",
     "https://theloadout.com/fortnite-infinite-season-1-endless-runs-barrier-bay",
-    "https://theloadout.com/varrel-beat-nongshim-redforce-3-1-for-a-vct-pacific-kickoff-spot"
+    "https://theloadout.com/varrel-beat-nongshim-redforce-3-1-for-a-vct-pacific-kickoff-spot",
+    "https://esportsradar.gg/riot-games-appoints-gozulting-as-new-lfl-operator-for-2027/",
+    "https://esportsradar.gg/chinas-esports-industry-generates-4-5-billion-in-revenue-in-2026-report-reveals/",
+    "https://esportsradar.gg/bmw-m-and-honda-racing-join-gran-turismo-world-series-as-official-partners-for-2027/",
+    "https://esportsradar.gg/cloud9-exits-competitive-valorant-over-financial-concerns/",
+    "https://esportsradar.gg/tencents-morefun-unveils-315k-esports-circuit-for-the-hidden-ones-in-2027/",
+    "https://esportsradar.gg/pgl-to-bring-1-million-cs2-tournament-back-to-singapore-in-october-2027/"
   ],
   "title_hashes": [
-    "2b7dac6e33213c3cedd32f9f52fdf2a5",
-    "13149ad530028779fcfc765f2d76f200",
-    "a0fa06205790235d5559723e95509f85",
-    "0c06d02dfeedac0289d7f7896edc54d2",
-    "83fbaf5a58164f1f44926e343c985599",
-    "1e2e010e051879cfce28b784b25c611d",
     "cd33d60a4502bc52058584aaa50d34ff",
     "6cadd5315f8de3d096b50e1dd093ff59",
     "f466d6a4362b0bd8e1112f9db77f62aa",
@@ -16001,7 +15995,13 @@
     "72dc32c67dce42a4ca2e67dc997d8881",
     "87b1b34bc1f4c958af6b6751501a0caf",
     "333122e04c6797336f7539f377cf0f10",
-    "07a090f41e03b8d6ecc76dc0b6317b0c"
+    "07a090f41e03b8d6ecc76dc0b6317b0c",
+    "7a4b76cdd74973e4c19cc0fbd0476509",
+    "b6ea8bea045ed233d32991366fd2c824",
+    "928255949b0c9660490ea00d4f79fa18",
+    "f0737ec29acd0784f118c95f276f7e2f",
+    "b3f3311edf2b75ad8f6fa6aca168b3bb",
+    "1f4ad2a1fca2f81055bc49a880dce88e"
   ],
   "transfers": {
     "pages": {
@@ -21016,6 +21016,26 @@
     {
       "t": "1 2027 3 back beat because big bracket came final grand kickoff korea loss non nongshim open pacific place qualifier redforce spot take upper upset varrel vct",
       "ts": 1796659161.9445717
+    },
+    {
+      "t": "061 2 2026 30 4 49 5 51 8217 according billion brought china esports figure generates has industry previous report reveals revenue roughly usd yuan",
+      "ts": 1796659167.0662527
+    },
+    {
+      "t": "2027 bmw brands car championship esports gran high honda international join joining major official partners racing season series sim starting turismo two world",
+      "ts": 1796659170.3405347
+    },
+    {
+      "t": "8217 american announced c9 cloud9 competitive concerns ending esports exits financial game has its leaving officially organisation over run scene that valorant",
+      "ts": 1796659173.6992633
+    },
+    {
+      "t": "2027 315k 3d 8217 announced around arts built china circuit esports fighting game has hidden its known martial morefun official one ones person studios tencent under unveils 异人之下",
+      "ts": 1796659177.1371734
+    },
+    {
+      "t": "1 2 2027 7 announced announcement back bring carrying counter cs2 dece esports event has made million october organiser payout pgl return singapore strike that tier top tournament will",
+      "ts": 1796659180.6079895
     }
   ]
 }
