@@ -1,11 +1,5 @@
 {
   "urls": [
-    "https://www.invenglobal.com/articles/28658/riot-games-reveals-league-of-legends-new-dawn-a-2027-overhaul-of-the-game",
-    "https://www.invenglobal.com/articles/28657/pubg-mobile-reveals-2026-global-championship-format-for-3m-istanbul-finals",
-    "https://www.invenglobal.com/articles/28656/red-bull-releases-trailer-for-los-ratones-documentary-chasing-impossible-premiering-december-5th",
-    "https://www.invenglobal.com/articles/28655/archeage-s-strait-of-freedom-developer-qa-details-naval-combat-and-trading",
-    "https://www.invenglobal.com/articles/28649/korean-indie-game-inari-reveals-new-features-for-december-playtest",
-    "https://insider-gaming.com/black-friday-2026-best-gaming-deals-walmart/",
     "https://insider-gaming.com/los-ratones-documentary-lec-red-bull/",
     "https://insider-gaming.com/star-wars-galactic-racer-splitscreen/",
     "https://insider-gaming.com/new-gta-6-screenshots-showcase-intense-weather-systems/",
@@ -7999,15 +7993,15 @@
     "https://www.nerfplz.com/2026/12/formerly-op-26-old-cassiopeia.html",
     "https://www.talkesport.com/news/esports/pmgc-2026-tdm-tiebreaker-controversy-awm-brx-msm-row/",
     "https://www.talkesport.com/news/valorant/valorant-short-film-fortiche-january-2027/",
-    "https://www.talkesport.com/business/keyd-stars-vivo-end-12-year-partnership/"
+    "https://www.talkesport.com/business/keyd-stars-vivo-end-12-year-partnership/",
+    "https://www.talkesport.com/news/valorant/ns-redforce-miss-vct-pacific-kickoff-2027-varrel-korea-qualifier/",
+    "https://www.talkesport.com/news/fortnite/fortnite-competitive-roadmap-2027-dates-events/",
+    "https://www.talkesport.com/news/fortnite/wall-walkers-in-fortnite/",
+    "https://www.talkesport.com/news/valorant/valorant-night-market-december-2026-leaked-skins-list/",
+    "https://www.talkesport.com/news/gaming/ps-plus-extra-december-2026-first-game-confirmed/",
+    "https://www.talkesport.com/news/dota2/dota-2-1-million-concurrent-players-2026/"
   ],
   "title_hashes": [
-    "0dfe225dd2a75c93e61fef0e897c8663",
-    "fa889cff8a4c1773cc7823459a901d07",
-    "7db7af938bdaf1c542f40e358eaa47bb",
-    "397fbfdd7a21d2d343cea81e7252412e",
-    "dc0aea36d9f74df65d43af87d042b30b",
-    "5adbabde4b0525e61f5aeb154f4c9694",
     "3bf434027b13f9a133b2cf0d54311b3d",
     "6a743b7209e672667c61324c0f0b106f",
     "3bd817332807520513a162845a5c14de",
@@ -16001,7 +15995,13 @@
     "3d698b8d27cac4de429358352ffa33be",
     "36dde906b5c1b441582c650b841345e4",
     "d6907a9b9b9f89974d960a7798a6455e",
-    "fa7988ddea367302899f8c11a1cdacb7"
+    "fa7988ddea367302899f8c11a1cdacb7",
+    "321de4dde282f23d91581c8956df8d5d",
+    "709f8a0dacb1bf2080cad5a697af0bae",
+    "127de59b5b6c1351c98c47a485a8d023",
+    "21ba5c6dd4cc3d3a6ac2b859d12c8aec",
+    "e1dc848212976b9d0f6b929e7b6a2e0e",
+    "6470c06690d7018aa6dc96ace808f71f"
   ],
   "transfers": {
     "pages": {
@@ -21056,6 +21056,26 @@
     {
       "t": "12 brand brazilian club drops end ended have keyd name partnership post returns stars telecom their vivo year",
       "ts": 1796659199.3848314
+    },
+    {
+      "t": "1 2027 3 after beat champions kickoff korea leaving masters miss out pac pacific post qualifier redforce santiago varrel vct will win",
+      "ts": 1796659204.9182518
+    },
+    {
+      "t": "2027 build champi championship competitive dates epic events fncs fortnite games has its lans mobile new qualifiers reload renaming revealed reveals roadmap september set setting studio two world zero",
+      "ts": 1796659208.3109438
+    },
+    {
+      "t": "10 28 350 4 97 all collections december excluded including leaked list magepunk market melees night oni over pool post prime reaver shows skin valo valorant",
+      "ts": 1796659211.9208734
+    },
+    {
+      "t": "15 2026 9 catalog confirmed confirms december dynasty extra first full game has likely lineup origins plus post premium release reveal sony warriors",
+      "ts": 1796659220.0836549
+    },
+    {
+      "t": "1 10 2 2016 active after biggest charts comes concurrent data dota first game has hit june million over peak per players shortly since steam surpasses ten time valve years",
+      "ts": 1796659223.528405
     }
   ]
 }
