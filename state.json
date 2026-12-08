@@ -1,11 +1,5 @@
 {
   "urls": [
-    "https://news.google.com/rss/articles/CBMiakFVX3lxTFBwUjE0YTd5dWk0eF9HVmR4YVN6MFo1b0dfTk9MOVVnVG5Cc0RHX1pDS3d6X3VlcW9jd2J5ZzJRMzlGbGlZRHdjM1VBS05ISjEtZEdiN04xTFZrSk8xMWdzWXRJQ19zamYtU1E?oc=5",
-    "https://news.google.com/rss/articles/CBMihgFBVV95cUxPZkcxdDRSc2VvTVc2U2RKRnBPYkJkR0dGLWZ0WjkwLTY4MEk3dTdKS19Pb1lEX1IzVnNoekNrZE43b0JCSjdzdnZ2V1ZyenNFLUNsZncwTm9qUUV4ZTJMbTdTMDl6TzF3aS1hbGg1N2lXcjVHdklqSVVwd0J3TC1tWi04R0FkZw?oc=5",
-    "https://news.google.com/rss/articles/CBMigwFBVV95cUxPS1UyQmRXal9wQmlqMDJZTWtQWkN4WURnb1N3WHU3dnFQeG1wT0xGWnVUaEF1ekU1WG5QUXNCOU85c1IyU0FGR3UzY3ptQzV5akd4ZFhuSEZ3eTNiZXRLcnRNSEx2NlZfanNnTVpvN2JOX3Z0MDl2Tm1pUm9QVXUtOExjZw?oc=5",
-    "https://news.google.com/rss/articles/CBMilgFBVV95cUxNZWRzZnhTWEF4NnktYVQ2T3hCWVdkWXJBVTBvSXhzZ0JUWFdUdVlRMkVEeWZFdWhjRFUyZTd6VG54QnFycEVwMkRPZFlHZWdiRkY5eWd6dk5TdGpaTVNoU3BCUE9MRG5WWU55cklRdnJpNEhRbTFieGZUTHljOW9OMVBhVThYOWF1Y1lrMUI2blViek5oaFE?oc=5",
-    "https://news.google.com/rss/articles/CBMia0FVX3lxTE81Tmhoalh5QjVxdXN0LW1Qbmx0STJCNjBpN3Z3Si1NeTdsVDVJZWZBeXJUdFFQUFo2bnhYLUl3NFg3SGdveTVpaDB4LWxzdkFYRDRobXRjZFREQzZRcC1tdWo5Njk1bFNfOFVN?oc=5",
-    "https://news.google.com/rss/articles/CBMiVEFVX3lxTFAxUk84QTkxR1JNV2YwXzJoNDhxaERjbFgtMzU5aW9RX29hVmN0WHNveTg2TVFDYzMyanREVk94ZmNxdFBHZHdpTE52RTI2T1hCdW12Tw?oc=5",
     "https://news.google.com/rss/articles/CBMiSEFVX3lxTE40cFAwb2U1a3RWdVVoNmRVcFFaaTdrOHVKa1dxUm9zVWluM0J4WmJTRTVTb0FVM015RmhpXzdyVFVva3ZrUWRfYQ?oc=5",
     "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5zcjIzd1ZEZWhsdTlLNktneV9RMEV2bXFyXzVmSjJ0YjlvbmREYlRmdThfZ0ZNaWExVDR0Q2FCMkoxbmFSVzl6dmRTNWdJNkdIdWlGWF9VanI?oc=5",
     "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5tckxxNDAzeVZpYlY3bE1PWVMxUE02V2dFZ0xNeDdiSWk2dWY3dk10UXprcnZJcGMzX2NHcnFIRmoxckRlTmx6alM5cjNJNG1JbG1RZGNvSUk?oc=5",
@@ -7999,15 +7993,15 @@
     "https://news.google.com/rss/articles/CBMioAFBVV95cUxNNnNBNUFORWVSUFB1dG9XenVaaW1ycEhaeGNrdTZvamJaT2tCS09GODNxaHo2dHdaZFRoX1J0dFZsS1AwOEZtSERLZXRvNkJ0akE5NDVhV1dFUW1ZcFlBSjFjMXFQcHRkZTUzamhyOFJNSEpBMnBnVjYtWE5Sd2gxV3JXR2FUNXVNR3lET0k2dnFHV2dnWUNxNmtkOFB4N1Zu?oc=5",
     "https://news.google.com/rss/articles/CBMiugFBVV95cUxOT3JEVzVUWVFTb2ZxRG1Cd19oeExEd3QzS09QcmpZeVVHV00yWFBFSmtNa3dVa3lRLUdsNnU0Y2xnQkE0dmZ1cTFpMkotQVd2ZDhFbE8ySHdJamJaak41Y0I5dllmMDlrbF9MWTdHNnZoajNRUWQzckpTUFlsOFBYOFVZQ2QzQk00Z1ZWOWpTRFI4Yy13NmNQbV9VVVllbjZ0SnRpZVZhbWJGclJKQXFXTlBXQjNodENGaXc?oc=5",
     "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNVTB1dkc5empEbmFMQU1nNHBzQ3hya3BHUFoyM1VuaExHakpGeUNBT2l4YlVMWTZ5VGVra1VacHl4bjJnOGxLYnl1czI1RDQtRDI1SG5nMHg5dUZCbFZ6dXhCVVN3czZfczh1bUFwRmc2LWVjMThwUDB4emt3NHF3eEdJS29XX2ZFLUFITFJBWUhReVd3V1R5bXNRdUpNcjFoal9IamtTUEZ4ZE51aDlaSTBteVBYOVVnMlVJ?oc=5",
-    "https://news.google.com/rss/articles/CBMiTEFVX3lxTE82dC10S0R4d0tibVRnQnY0Y19fM2VvbWNvLTlFd1hxOTdTZVdEVlR6WVdHbmVSVGkyUERwdWkyOGtSVEFqRlBEYnN3QzE?oc=5"
+    "https://news.google.com/rss/articles/CBMiTEFVX3lxTE82dC10S0R4d0tibVRnQnY0Y19fM2VvbWNvLTlFd1hxOTdTZVdEVlR6WVdHbmVSVGkyUERwdWkyOGtSVEFqRlBEYnN3QzE?oc=5",
+    "https://news.google.com/rss/articles/CBMilgFBVV95cUxPcjJVZmNUQVc3NUVoQ0JHUW5wWHl6WmttOWR2ZEkyWktKU0NhTUdFMDJSZV96elFzSEYtZXZ0dHpPNjAxSkxiZjJmMHVTNmpKVVR4YThGc0x0Qjc1N3RlUjhkZ1UyV1pZQ1BWUzF6eXVOZ1J6NnVUaUV0THRCSGQyaEIwX1hZSFFjOFd3djNmZWpFa0tGOXc?oc=5",
+    "https://pley.gg/cs2/everything-depends-on-their-major-run-banks-on-navi-changes/",
+    "https://pley.gg/cs2/kane-on-the-major-whose-first-two-stages-you-just-want-to-skip/",
+    "https://pley.gg/cs2/sycrone-after-the-major-exit-its-not-the-same-mouz-that-you-saw-before/",
+    "https://pley.gg/cs2/its-like-were-not-playing-together-donk-on-spirits-comms/",
+    "https://pley.gg/cs2/gabe-newell-wanted-valve-to-sell-an-actual-knife-for-counter-strike/"
   ],
   "title_hashes": [
-    "4574c9bd6e55abc5538889cfc9dff6c6",
-    "3447f2d385d9a77b8161d35a2d76734d",
-    "c43106a28f930897bd165963541c4f65",
-    "3c8026b860ed7d21ef69cfb1c588d675",
-    "da6f326d85171193bfea8243bb80d24a",
-    "73beb644dfba90eab5f53ce5b46a3ed4",
     "4a4e96a5dd7406baf5fdad49f574cc99",
     "3d71abbf86b778c65461520ce23bb4ab",
     "a42fbdf525c780ddcda2ceb9be755413",
@@ -16001,7 +15995,13 @@
     "37f9acc6e395084f0352e1827f093609",
     "18f53155e4d847109e17df2ac41ccbc1",
     "d1fcf0bcda69304298933a01d7f7b1f2",
-    "c2b1971a4763c8bc95aa4e05ab503614"
+    "c2b1971a4763c8bc95aa4e05ab503614",
+    "b0ec05b9a32ee309f8bdf19c79de7d9f",
+    "c2e06bc50f56261acf25731460a3a65d",
+    "ffa80325c409c16ef0d53f3b1de51c06",
+    "fa4e9c4f6105c0dc2ddd35f39e8c68a7",
+    "7836ea29595bd2600e524907ce768d4e",
+    "20f63be1dd76c0f32557529f6a01488b"
   ],
   "transfers": {
     "pages": {
@@ -21220,6 +21220,26 @@
     {
       "t": "bring championship culture esports everyday games global ink into life m8 moonton nbsp partnership todak world",
       "ts": 1796745873.2333424
+    },
+    {
+      "t": "after banks changes day depends everything guaranteed have james major navi replacements reports roster run says that their two yet",
+      "ts": 1796745878.6507297
+    },
+    {
+      "t": "1 16 coach current first format former groups just kane major navi nip only playoff playoffs reach rebuilt skip stage stages team third two want wants whose you",
+      "ts": 1796745881.9049072
+    },
+    {
+      "t": "10 5 7 after before coach exit fut gives major mouz names nerves not one out same saw season still sycrone team that their you",
+      "ts": 1796745885.3328538
+    },
+    {
+      "t": "2 calling comms did donk during like major not only played playing says second spirit team together vlog when",
+      "ts": 1796745888.6084971
+    },
+    {
+      "t": "actual alfred counter engineer forges gabe him his knife knives newell out own real reynolds says sell strike talked team until valve wanted who",
+      "ts": 1796745891.8647282
     }
   ]
 }
