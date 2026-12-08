@@ -1,11 +1,5 @@
 {
   "urls": [
-    "https://www.invenglobal.com/articles/28685/high-roller-penny-to-launch-on-january-12-2027",
-    "https://www.invenglobal.com/articles/28679/geng-parts-ways-with-kiin-and-canyon-ending-three-year-journey",
-    "https://insider-gaming.com/wardogs-ceo-slams-content-creators-loop-ea/",
-    "https://www.hotspawn.com/dota2/news/another-grand-final-appearance-for-team-spirit-1win-essence-iii-playoffs-day-3-predictions",
-    "https://www.global-esports.news/call-of-duty/cod-modern-warfare-4-can-i-level-up-my-multiplayer-weapons-in-dmz-heres-how-progression-works-between-the-two-modes/",
-    "https://www.gamesindustry.biz/newzoo-gta-6-pre-orders-are-archetypal-console-players-but-overwhelmingly-male-game-will-grow-the-market-rather-than-simply-redistribute-it",
     "https://www.gamesindustry.biz/sensor-tower-gta-6-pre-orders-exceed-14bn-with-87-for-the-ultimate-edition",
     "https://news.google.com/rss/articles/CBMilwFBVV95cUxQbzg1NjBna1kzdGI4U1ZFRjZjZ285V2FjNFNWUHNDckNaeEozM1Nub0FQNmpWVE5wSFpwN1Y2ZWQ0azJ0eFZUXzVSMlhFbjVYck9xb05RUV90UzFhcUx3cHVlTk9DbWRsbWwxYldaZE0wV1lfZWphbGpRVW10cHNkTmo3b09xX2hacnJXLThVTUxqajZlSVlz?oc=5",
     "https://www.talkesport.com/news/valorant/paper-rex-something-pacific-resident-vct-2027-import/",
@@ -7999,15 +7993,15 @@
     "https://www.invenglobal.com/articles/29689/fallout-crossover-arrives-in-overwatch-season-6-launching-december-9",
     "https://www.invenglobal.com/articles/29688/gta-and-ocarina-of-time-battle-at-99-score-on-metacritic",
     "https://www.invenglobal.com/articles/29687/ananta-reveals-new-8-minute-trailer-launches-playstation-5-pre-orders",
-    "https://www.invenglobal.com/articles/29686/fareidolia-demo-reservations-fully-booked-within-1-hour-at-agf-2026"
+    "https://www.invenglobal.com/articles/29686/fareidolia-demo-reservations-fully-booked-within-1-hour-at-agf-2026",
+    "https://www.invenglobal.com/articles/29685/fortnite-launches-infinite-season-featuring-win-streak-challenge",
+    "https://www.invenglobal.com/articles/29684/where-winds-meet-nominated-for-best-mobile-game-at-tga-2026",
+    "https://www.invenglobal.com/articles/29683/lol-and-tft-heading-to-roblox-riot-games-to-release-two-new-titles-on-dec-9",
+    "https://www.invenglobal.com/articles/29682/pok%C3%A9mon-card-game-korean-league-season-2-held-in-busan",
+    "https://www.invenglobal.com/articles/29681/gca-shares-achievements-of-18-companies-in-gyeonggi-game-production-support-program",
+    "https://www.invenglobal.com/articles/29680/path-of-exile-2-releases-collaboration-track-with-heavy-metal-band-diablo"
   ],
   "title_hashes": [
-    "996cbbae9dd398f1c41b3a1e936274ce",
-    "2608418a8fdf14825517fbdbab246595",
-    "d4f8218b841340df00cf0482816ee2c0",
-    "6ff634621d77f59526116adf37d657ce",
-    "eefde368051e0dccb9bf46567bdc8a97",
-    "4909a12c4fdb5c547a9848a3943d0fe5",
     "a8c85e6873e28d865eca8abc74457bff",
     "63ce89c18f3c1673b1281e61824454de",
     "d26cdfaea696dd366ded886321c5cfdc",
@@ -16001,7 +15995,13 @@
     "c4bbef8d69dd87e2c4adb7f3ecbd9b01",
     "0bbfec40be6714d01f8e4af981f8ec66",
     "aa986e0d668b48f22bac4588a7e3d3cd",
-    "5c1e994101afd374ad276938cd331a4f"
+    "5c1e994101afd374ad276938cd331a4f",
+    "b56d22804e256954691e8834812ab253",
+    "ff495bff754e7673f7743d281eb14726",
+    "66d74c20fac93c66eb349d9f3099e291",
+    "b836f6a442ccd2dce23861945361cf89",
+    "ea178a54228326a60c83c7ca1b02de8a",
+    "68bf376099d1a70aa050d8c51270046a"
   ],
   "transfers": {
     "pages": {
@@ -21044,6 +21044,26 @@
     {
       "t": "1 2026 8 agf anime announced booked december demo fareidolia festival fully game hour its new nexon participation reservations results within",
       "ts": 1796705185.0924416
+    },
+    {
+      "t": "100 2026 announced awards been best category cumulative game games global has have meet milli mobile netease nominated players surpassed tga that where winds",
+      "ts": 1796705190.5260372
+    },
+    {
+      "t": "9 battles composition created dec develo games heading league legends lol new partnership release revealed riot roblox tactics teamfight teamfights tft titles two",
+      "ts": 1796705193.9552703
+    },
+    {
+      "t": "19 2 20 2027 8th announced bexco busan card center december exhibition game held host korea korean league pokémon season that will",
+      "ts": 1796705197.3957934
+    },
+    {
+      "t": "18 2026 achievements agency companies content game gca gyeonggi production program projects province shares support supported through",
+      "ts": 1796705200.8338962
+    },
+    {
+      "t": "0 1 12 2 8 ahead announced band campaign collaboration corp december diablo exile games group heavy kakao korean launch metal official path releases running that track",
+      "ts": 1796705204.212728
     }
   ]
 }
