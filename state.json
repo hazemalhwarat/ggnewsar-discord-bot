@@ -1,10 +1,5 @@
 {
   "urls": [
-    "https://news.google.com/rss/articles/CBMifEFVX3lxTE5Mc29JRzRFQW54UHNOS1R1U3RIaGp4V29pRDRhc2xaLTJrTzVkZDJ5T2FIUDR5ZXpDVFpsTkhrT1IySGQtYno2ZHp5TVJ6aUkteWg2U2ZfaXZSdFNnT2NlOFFyazRFejY2YllvSWJ1MVVEYUxMQk5PRW9qM08?oc=5",
-    "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5hanRSRE12WEtsM1ZEQXJlTU9zT2xqWDhreXlnVUdHbDFQekljVmxBSFUzOUNwbXJGMnhaYkR5WXVDV2htWThWQTZmQU1BUQ?oc=5",
-    "https://news.google.com/rss/articles/CBMiTkFVX3lxTE44TEY4WWVjbVNLdjdBZjhaRjdlb2NRZDJoOUZZUG9vQ3F0eXkwNTVGc3NuR3pZOWY1eGEzZmR2V28wU0taVkplYUhHRWFYQQ?oc=5",
-    "https://news.google.com/rss/articles/CBMidkFVX3lxTE1HYXFwX3otazFPVHVkQ3d5RGdEOUphNEFjS2YwWXMtUHEwZVB3b3dQSFZlYnJFeEE3LTdnc2d0OEZGVzdaUmM4Z1RIam9kMnJqT1V0RWZEMTVzVHVXa0lLZVdpcklneEdqdFoyRHg5UGxnakZHRnc?oc=5",
-    "https://www.talkesport.com/editorials/tenz-gamble-t1-2027-roster-could-struggle/",
     "https://www.talkesport.com/gta-6/travis-scott-gta-6-air-force-1-low-price-release-date/",
     "https://www.talkesport.com/gta-6/gta-6-weather-channel-leonida-forecast-new-screenshots/",
     "https://www.talkesport.com/news/valorant/jioblast-vct-south-asia-qualifier-schedule-bracket-change/",
@@ -7999,14 +7994,14 @@
     "https://www.invenglobal.com/articles/29665/star-wars-galactic-racer-adds-two-podracers-in-free-speed-legends-update",
     "https://www.invenglobal.com/articles/29664/red-bulls-los-ratones-documentary-chasing-impossible-is-out-now-on-youtube",
     "https://www.invenglobal.com/articles/29663/crimson-desert-surpasses-7-million-base-game-copies-sold",
-    "https://www.vlr.gg/798963/aurora-gaming-benches-b1sk-and-chiwa"
+    "https://www.vlr.gg/798963/aurora-gaming-benches-b1sk-and-chiwa",
+    "https://www.vlr.gg/798959/brace-yourselves-kiwoom-drx-signs-winter",
+    "https://www.vlr.gg/798949/mibr-gc-parts-ways-with-head-coach-pleets",
+    "https://esportsinsider.com/2026/12/oasis-gaming-extend-winning-run-to-six-by-sweeping-godx-in-sea-kickoff-qualifier",
+    "https://www.hltv.org/news/46190/hunter-the-last-couple-of-months-were-one-of-the-toughest-periods-in-my-career-but-we-just-kept-believing",
+    "https://www.hltv.org/news/46207/mithr-leaves-jijiehao"
   ],
   "title_hashes": [
-    "3dbd87a9cb4537b3fc99e35758884a15",
-    "5d61571a0bf510a875c8f83aad463b34",
-    "8c80fcb5f4f7abafb83b0442d052e8e4",
-    "138775de60a67e870a04a4468e3dc455",
-    "901a81063067905f1c7fecb2fa84f984",
     "3c967c87cc5a7bf773c652e400b90bfe",
     "1958ff250da59ace354d556df327e498",
     "7e09fc1f9a391c8c951d649043d99a44",
@@ -16001,7 +15996,12 @@
     "4e9e1d5e79766dd4033f2a9f706ab49b",
     "487ec64bc9fa93f578ca4cd7de06c464",
     "b394f4cacdac5429d22359442e31a378",
-    "e90b545a63110599b18527d74550286e"
+    "e90b545a63110599b18527d74550286e",
+    "4ed8834abc4be1a1840715618448af4d",
+    "44493d5364af11666f0d5c8aff050dc3",
+    "b73276215040d316c0c956c91142bc67",
+    "8c18fad16d3b068b014641825d1a2d03",
+    "042b3790a04be4ddebf222f2adf06056"
   ],
   "transfers": {
     "pages": {
@@ -21020,6 +21020,26 @@
     {
       "t": "aurora b1sk back benches bounce changes chiwa early elimination gaming looks stage swiss two",
       "ts": 1796745683.91369
+    },
+    {
+      "t": "brace drx his kiwoom long make prospect set signs winter yourselves",
+      "ts": 1796745689.6444492
+    },
+    {
+      "t": "after coach departed has head just mibr over parts pleets ways year",
+      "ts": 1796745692.941782
+    },
+    {
+      "t": "0 2 asia beat closed esports gaming godx kickoff meet next oasis philippine playoffs qualifier run sea series side six sixth southeast straight stretch sweep thailand their win winners winning xipto",
+      "ts": 1796745696.2410626
+    },
+    {
+      "t": "about believing but career caring couple emphasises happens hunter inside just kept last months noise one only out periods practice room shutting toughest what",
+      "ts": 1796745699.5398633
+    },
+    {
+      "t": "activity after break coach danish hectic jijiehao leaves mithr taking year",
+      "ts": 1796745702.9118009
     }
   ]
 }
