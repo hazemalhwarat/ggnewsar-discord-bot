@@ -1,10 +1,5 @@
 {
   "urls": [
-    "https://news.google.com/rss/articles/CBMiugFBVV95cUxNeVV3QWRXY1VmYkV1MVdIRGxJUThLY2YwMklxNmZjNTNKcVl6aGRFN3FMcUloMTNpbzE1QjVGU3liNHBzbF9oZ1pZQ3Via0dlZVN0cnQtVi1OTW1XWk1qaEpTMTZFZzg1dVZzTnVIUUNCY3NIY2p0UGRWUG10WVpKbUFsX0s3a2VScUxCMUZZOEhidFhyVGt3MDd6UzNRRmZFYzJWYTVic081cGdHS1dtQVp1by1IR3hZamc?oc=5",
-    "https://news.google.com/rss/articles/CBMijAFBVV95cUxOUGhvV2dsaUhZS2xGaktham5lODN4RU4wNWFFMHVhdFd0T3NWeHl4UENWNXBiM3MzTk9XRFF2SExUVUhTeGhWZ0tkR2pXM2QwNzV1UWFEMTRILWh3Ml8taWNvaVYzZzFpbmpTdGctcFFueFUzbDJxdDE0V0x3YkhyTWU2cW5wSzRmUDdJSg?oc=5",
-    "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOeWJ3SzdtOTNJSHk2NVhhVE96b2xqX2ZLWmtVWks4TUxVQ1pQNjhFLXBrWVZRcVpreDZuczYyXzJfcC01OV8yaUV2MTRPaXhXZEllbGxjaG9od1hZVnBSV3gyeXIxRkZvbkdncG5Yb3VvNWowZ0F4bDhNM1BHX096cmVsN2RIdUpMcGN4bWJVR3hCOU55MlFNWUlLM0NQQkZwbmVFVW9DQnFaQ1Ezank0ZVpKUjljVmZ20gG-AUFVX3lxTFA0SHFTdVR6TEJjaGFGZ0xTbGVlc3Npd2J0NUhKcXhfLVhxd1RVREV1NVlNdXI1VHBYUllxd0VkNGxzcnZxQm1LamVEemRzX0daeGlDZDg1WGo0ZURyamphUmxEYXktcUhTcFZjc3lUc2ZtZTczb2NlejlKSy05S3M5bWJtVUppVDI0eHhteE5SdjVyTXptZ1NzNUs0b1oyR2tkODNoRDBIeVhzSEtmUTlESTdEcmVTcFBmV2J5Nnc?oc=5",
-    "https://news.google.com/rss/articles/CBMisgFBVV95cUxPc0hsVEx3YmJwdEZuZjh2Q3h6LXExRnFWbHpwZzV4ZkR4RDJGOWpTZHJMWGFyZElWeDgtd25wZzgxUVBWNTk4WU5ZYjV0WVJTVm1jYy1VVURxODJCQ3U3c3hydlpJSG55TDFxdm9XRjBLX0dBQmNuVzhvOVhSTkhBc2oyOGNlU21lZ2tzU1k2eHNfYTdwWnJXeXRrRGFxZVJ2bGlzMHgwS0xLS1RDajJzSC1n?oc=5",
-    "https://news.google.com/rss/articles/CBMilwFBVV95cUxNbHVBSVpLLXFkYUVIWUZ6RzB3OHVWZlZzVUFGYjdBSUxSOG1tOHZXcmtQOE8tNmFtdDlFY2JocHc5ZGUzbUY0ZXVCNy13dVphazdkdFRuWm1WOFNTWXMwRWl5U2ZhR1lfN19RLXdBSGJLOFZoVjdpbUZZbHV2WkQwR294ZEwweDNfZ2k3d1hzUGpqOEpVQTUw?oc=5",
     "https://news.google.com/rss/articles/CBMisAFBVV95cUxOOHBEMzY3ZTh2bHo4TUYzV3lCLURoTkN5OEZkd2JaTzhRRTdtTWRzUGNFQklnYXZNNzQ5aUJ1N3VMTmVSMFhYODFVQ3R1TjJOdDNRMXpxZ2M5bWNQRTl3OHh3RG9LNGNqdFZYODlVdDJ6cHRLNm51LW40Y0phTFR3SWhZdXZvdzY2WWFkV0lrWF9wcDNvY2ZnTzUyZXYxeHRMcENLMFdUeF9RV2dNTTc0Xw?oc=5",
     "https://news.google.com/rss/articles/CBMixwFBVV95cUxPQ2ZyaHNCeUJnenhuaHozR3E2Y054bkQxRlpiV0FvNmp0allPcW1VMjAtMTYtaEo5ZW9wRGRyd2xSc2YyaDhCOXJZcXo2QzNvZ2dVdUtPdVNHQ2lRelR4SzMzVGhnZ3ZuRW9pUzdKQkthRHpybHBTdUo1TFdfa2dKN3FaNzd6RDJBSmlLX043eWx1SVpsWllNd19mRDRnbFFWWFBTWlNFSjk5YXlSazV2d0N2S2VJN1ZsYnkxd0ZNTWJpSUpKODZv?oc=5",
     "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5VU1hNTGhMUDdjclBpYXdmQ3Roa3NJZ2YzWEVDdnEzanI2Z2FKSGM3TEhRX3FDYWJGb3AzUzk0ZkNSNTVKWEpTNUxfSHdocFFTYWRNdHRyVXBTd2c?oc=5",
@@ -7999,14 +7994,14 @@
     "https://insider-gaming.com/final-5-players-voice-nominees-for-the-game-awards-announced/",
     "https://insider-gaming.com/grabbz-departs-fnatic-without-lec-team/",
     "https://insider-gaming.com/gta-6-outfit-change-without-vehicles/",
-    "https://www.hltv.org/news/46206/valve-releases-december-vrs"
+    "https://www.hltv.org/news/46206/valve-releases-december-vrs",
+    "https://www.hltv.org/news/46205/daps-parts-ways-with-nrg",
+    "https://www.hltv.org/news/46193/xizt-on-krimbo-hes-been-a-leader-for-us-since-day-one",
+    "https://thegamehaus.com/college-football/2026-2027-college-football-bowl-schedule/2026/12/07/",
+    "https://thegamehaus.com/fantasy-football/fantasy-football-defenses-to-stream-week-14/2026/12/07/",
+    "https://thegamehaus.com/fantasy-football/fantasy-football-players-to-add-week-14/2026/12/07/"
   ],
   "title_hashes": [
-    "734e6aa7e094a307a59f3a35ed77ab46",
-    "7ecfa769b85f8afd00d04d3719269529",
-    "334e5869810ac584f62fab88f51c2e8c",
-    "dd41ce6c15921fade929721971c1e22a",
-    "f86759b3636a704e30d3722c285fe5a9",
     "48851e22acbb36ba92a946d0e3d328df",
     "eed49da58ddf8e58fad3335015d3c72e",
     "76227465e8223d77c2a3afe46309a092",
@@ -16001,7 +15996,12 @@
     "db5156932fbf8f8dd9a2d8e0c7de042f",
     "b16547383241b6ac8129086bc3b10a30",
     "f72de5ee27cd06b00f1bb8c01f947f71",
-    "2938085ae2659d27b3c8efc1e507b963"
+    "2938085ae2659d27b3c8efc1e507b963",
+    "0b05a8a428d5ca3a6b5caa87a656de40",
+    "048b731211126f34b542aaba4134c16f",
+    "c92a10324374fac681719d63979d00fe",
+    "a974226c4de66dc40bc86addca1cfb8e",
+    "0267ca5b9bc5ffd18379a023efe17dce"
   ],
   "transfers": {
     "pages": {
@@ -21144,6 +21144,26 @@
     {
       "t": "based december handed invites latest lodz out pgl release releases valve vrs will",
       "ts": 1796705280.4338608
+    },
+    {
+      "t": "after canadian coach daps leaves nrg organization parts three ways years",
+      "ts": 1796705285.5593593
+    },
+    {
+      "t": "always been day game going kind knew krimbo leader one paper position really since that well work xizt",
+      "ts": 1796705289.032744
+    },
+    {
+      "t": "1 2 2026 2027 all announced been bowl college date football game have here matchups over regular schedule season team",
+      "ts": 1796705292.41708
+    },
+    {
+      "t": "14 acquisitions biggest defense defenses each fantasy find foot football here look make matchups one owners starting strategies stream streaming their waiver week will wire",
+      "ts": 1796705295.7743642
+    },
+    {
+      "t": "14 acquisitions add but draft during each fantasy football good having league made most need players really season sets several team there time week well win wort",
+      "ts": 1796705299.1883478
     }
   ]
 }
