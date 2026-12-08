@@ -1,23 +1,5 @@
 {
   "urls": [
-    "https://news.google.com/rss/articles/CBMiogFBVV95cUxOUUNURDFhRW9Pb1lobW55WkFnRXpoSmJfXzdvRlVla2g3ak9GWUNnUm5nYk8xc2hoQ1NPbkk0d05lRUxtalNJUWlQeF9NMlMyZFE3V3drLU02MXpiTDZYQTg5d2xub0RXOTBpMTZnQ2xRMlVjNlhjclZSQmxtalFZdkhMcVR1SDhUc0JMQ0lEbTRMV0NscEppYXhua3hvZER5Z3c?oc=5",
-    "https://news.google.com/rss/articles/CBMijAFBVV95cUxNd2dtVDVSa2VRTjVOM3NkQXg5VTRQRi1DVGFoSkpCRFNscjdMMlAxcEpOVlFzZE9icGxQXzRiUXVZUHhqRy1POXdSdGw1Vmh5LVdLMUplV21kak05RVg2d1pnckpmcGFhYzRXNDlGd0tmLUJmYk83NTIwU21vQWdUR0NUcmVPdVp0UHJSbQ?oc=5",
-    "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOTUVMWV93a2VkRGlEZ2ZSM1ZnZVltR3d6azZzS1FYc0FLZEM3SWw1VDdjYnc3UUdjU0ExcHRQWGtOYmRaQkVnNXp1WHhyX2Vwb3Q5MllzdUxKU0l3d2p1akVXMUlELXBvVDEybTRfUEdBemlDUXhIeERfNkFjV3hmOG1RZWVVYlZMTEhkNXlmdk50Rm1KU0F6WGNCWU5IeDlGVTVScnRSRjM?oc=5",
-    "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5DQThzcEk1LU5jc25oMjBQcTRMaVE1NjBrakVkOVZFMkktVjMwaTVFUk5UX3BfMUlHNzFZSnQyTUUteE0wQ2JNQ2QzWXNKY1kwTll2OWZRVFQ1Sm41bFE?oc=5",
-    "https://news.google.com/rss/articles/CBMiakFVX3lxTE1RUVFxZGN5YlZhc1hfREgxazJ6Q0ROZjlTSkZKQVkwWF9ObjdBR20wb3Y0T2dGeno2UDJNb3JLcmMxaUtZeGdIZUFvdk5JVGNraUVUd0VZUjBQN2tUSFBlVGRIVmhMR1diN3c?oc=5",
-    "https://news.google.com/rss/articles/CBMilgFBVV95cUxQR2NuOTBNSjFBX1czcERIR0pDQk1jYjBHRTFFeGtqRGlSekt1Zy1uUGcydnVMWS1aNm41aVJOTlJlQnRuRkdjQTAyMndsY2FXT2pZX1h0X2hFcjRxSjF6M2dCT29jcEtockZOVnJGTEdiWl95UWE3V181dlRSV2RqM201U0dmSk9lSUk5elp0Q1BfaTdZMGc?oc=5",
-    "https://news.google.com/rss/articles/CBMifEFVX3lxTE1DblU5cWJKNzVfc01ZX1hndlA4QUFHVUZGRlhhUnRuRFI0SVdqQk43TXE5OFRzVm1xbm96M0U2RkVQWWpYczd4RjZkUTktYk05X3RMVUh0ZnJydEVLT0FjWXdnNld0WV96Z2U1UnMxbXNoTzJlbG1SMnNVNEo?oc=5",
-    "https://news.google.com/rss/articles/CBMitwFBVV95cUxQZ0k4Y0s1cXpGWWNtUzBIWkFhT21COGlEbWhMd2IyNzhhdXgwY2M2Ukw1NTFyd2pvNnhqT1BvUS1NVWtrT1d4QW9vQTBGOUNDVlhrVGpYR3lSU2p5NkFFLWkya3h4NVBRdklPSTFWSG0tMlphcUstTXBCNkJKbUJ6WXVIV2JMcFZ2YUVZUW5pNXd6VlY4QjVzOVVMdkFwTHlZWlVvcW9kWVdOTDF4SzZranFRYVN4eDA?oc=5",
-    "https://news.google.com/rss/articles/CBMilgFBVV95cUxPamhpb1RnUkU2M3FMVEp1WnRlYnEtMHhRcXQwZGx1bmJpbTdOTU04QWdkaVFVMll6T1dNYnVZeXRZVWxyblB0aW5UNGxoM0FRNUtlZkVFYlNhUmt5Tlh2TU5Ja3hjalVUeW9oN0JiN2ZvVjFZYWwtWG9sRF9SUUhjMEZjSzlHUDRTZ1c0UDFERHhITi1zckE?oc=5",
-    "https://news.google.com/rss/articles/CBMinAFBVV95cUxNLWNYeGVsRW1JSDB3NmJTNlZDU1hZZ0lVN0lpVFJEeDFwdWt0TURZNldiOE16dTV6eTdlVkRzWVdWU0NtVjRSakV2XzdVREZ0aml1YzZxaGpjM2E2clNvdERlU2d2MmJzSDB1VERXckd0RU00N2V6aGdsMV9mNXlDLVFickJGblhlZ202RTdvcHZhc3JRbllVZE5XNVA?oc=5",
-    "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBjZ0x6czlkLXV4a2RCYUVfX1BhTG9UdllGajZBLXFURGp0TWh5N002aHpfY1NPSmpsZ1VwTHZLUXU3Nk8tcG9nbzZBZUg3SkYtbjJiSGNRS1oxVGpFajBnRTdLSlpzWWtx?oc=5",
-    "https://news.google.com/rss/articles/CBMilgFBVV95cUxNX3FKZUFaMUQ2MU1ydDRJWjQxdUxnUEJvTWllNnBKUnlqZENRc1pjelZUbVdidHRmOTNzSEN4VGwzVlM2TE0yMTNRejBlZTd3dzJVaWhpaW5VVHFablpiZDMwLVJlVHhrR1l3M0ZUekw5NUFKT3MtanRzVnJqaHU4U1RfenpMSTVpSi1QZzdrVG05U0ljQVE?oc=5",
-    "https://news.google.com/rss/articles/CBMimgFBVV95cUxQUnFkOGctaVd3VS1kU1pMUFEtV3QzUVhTMmluX1R1aG9FRVZUSF9kdDZyNnN1cFcycGplQllrQ0FwaHloZU5VWEl0d2VrZTI0TTJLRU03aGFwNWlfdGpMbS16TkI3YWcxSmlwQUZUNlFVVUJTMGkwVmVGQXZpVUhyX0VkYTZhdFFYeVNkeDR1Q3djMkxkWk1qSDBB?oc=5",
-    "https://news.google.com/rss/articles/CBMilwFBVV95cUxQdTdVTXdzNktaZzZubFJEU0I2WnhLWEtVVEhfMHMzWU1vMTdsRXJNVC1PZXI4Zmx5YkZsSmx1WXlCZ3ducF91XzBlZHZrQzg5bWNzQ1htM2pPSEtaLUN0MlpTblJDaW5yaS1SMEFGd2E5ZVVGekV3VUJPR2EwcEFRRlZ3dVlXQzVxVWRsbndpUXM3aG81NE9N?oc=5",
-    "https://news.google.com/rss/articles/CBMipgFBVV95cUxOdTU4bmtKTDJ2bGVFbXp3Tm45R0F4VFI4bkpJYkpqX1AzVDFlWU1PTlVCOVAwOEdodFY2UmNLZS1CZ2xWcV83U3Y4NXlsZzRXZTlzV1FhZUxNY3N3Nk4tWFVISFNXX0Zvelc3Z1hpMndBcnZ4YTZfSjhSbFBrUVZ1VU1pNWNLdVFYUndDcGpDLXlpSGRiMUg1a0E3YkdiUHZ0TExCeVpn?oc=5",
-    "https://news.google.com/rss/articles/CBMisAFBVV95cUxQNWNwRXpIT2pCektIRkVvWjBveGQ1akJfZk9TcXFLS1dJdGQ0aUVjT2oxLVVpSDlVT3BsYlhLTjJpM2V6aDJ6QWhLMlp0ZTVETERFVklBQmIyd2NMLTVDTnF1MW9jbTUyNFB3anRZZGFkQ18wcEFFME1nQjBYNXJ0aHB2VE5qVGJreUltb1NCSktETUtrVGNLNHdfdjhNQ0tSOW54UVhpMVpzU0FvVlV1ag?oc=5",
-    "https://news.google.com/rss/articles/CBMivwFBVV95cUxOa29yd1BzRU9nM1FEQnQzUDV0c3p2QkVvOEt4UWRDX1FteUxrUEMzYjBLNU5UYlVJLTZVM0RfWUtJN3RXT2JDYktfdEwxQkkxYUtxYVEwWWNsY2VBZ0YtbldzekNDYWZ3T2FjU0g4bWhsNm9OaFNReU5fS1F1RjJVX0JvTTBlWkNVdUpoVTFLZlpfQzc3M1NiT3NsYlJtdV9fMUpXUGt5bmpjSTdfR0pndFhDb1FSeUlwdHV0NmxDcw?oc=5",
-    "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5fSE5QTm5fa3Ftal93ckFyanpLY0ZydE5HS0t0UTRFTDJQdnkwZVFNelpRNGlYM1FJakRLc0lqV09qa0NVXzlsMk9XTnlZSndqRFFJTkFEVjI?oc=5",
     "https://news.google.com/rss/articles/CBMihAFBVV95cUxNVVRIU1FfdUZBdjB3NnpqTElEVHVXaFpoSGt4Vmw3MGduQWVIZDVqcWlfbDhyQUN5M0gzYVg3N0tETjVPbHJRWmNXYVhWU0Z2ZXZSOE5iNG5aWmZKVUFfSHpROUp3VENLUHUyMUJnR1dnQ3FNRFRMeDdmMGs5ejMzSUJST0I?oc=5",
     "https://news.google.com/rss/articles/CBMitwFBVV95cUxQTkoyYVU1V0pjcEhmYTU4TEJuMGdIcVg1Q19OZ2NjOWI3dENSRF9YNDIyY0EwNXVQbkxhT0pIM3J5eVZULWlCaG1sa1JkdFNONFlkUXI2T05iTUl4ZWVQMkV6UXNCdVhORFBzeTJYUktNRk9vV3pCM2FWMGNFNEFqbEwyMkhVQm4zU1FXaElFaWROWmZXbGZiLTlTVkNha3diRXFjRWRMNE9YOFd0cVEtbnpoMnRMWWc?oc=5",
     "https://news.google.com/rss/articles/CBMitwFBVV95cUxNeW0zSDRhWGlTRVJoQUpmSVkwZmxUNUs1YzhFTHh0VXNXMDFWRVVtOU5ZWnRsX2l5MXFHSXVNUV9VT2NwTHFRRGEzOXdObUZXTG1jR2NSZE85TmRQdHFvV3JBRU9MRWtDVFdfeXNTcVZvSTZaQ2tsMkZaTkF0XzRsVEhzZ2VZX2hvZ0NxVW5vdDNZNjFrTEZ2ZHlxR3djMWNtQU50UWEtQkwxeVVYVm8zc2pnZVVVVEk?oc=5",
@@ -7999,27 +7981,27 @@
     "https://www.hotspawn.com/dota2/news/the-final-bracket-of-the-year-dreamleague-season-30-playoffs-round-1-predictions",
     "https://www.hotspawn.com/valorant/news/vct-players-multiple-regions",
     "https://www.hotspawn.com/league-of-legends/news/lcp-2027-roster-tracker",
-    "https://www.hotspawn.com/league-of-legends/news/league-of-legends-and-tft-roblox"
+    "https://www.hotspawn.com/league-of-legends/news/league-of-legends-and-tft-roblox",
+    "https://news.google.com/rss/articles/CBMigwFBVV95cUxOVExyb3RzNUFvNUlMa2hpRkJiMVNhSTJZRjlMbnJ0OFU5T2ZNb1hYMGJPc25UU21kdkhNSGRZWjhFaXVieHB0ZHptUlJPUWFoMTNKMlZhTWZ0U2NVWE5CWVI4THk1VmFmcXZ6YVZUa3BmUWVtOHZVNjB2ZWtja1NVQ09ybw?oc=5",
+    "https://news.google.com/rss/articles/CBMijAFBVV95cUxPYml6Q2U2M0dDREhlR3otSUNvMUYxbEh1VWdRTjZyN2h1VVhCZnQ1UGdOWUxPZU1LaW9QTlhOMWg0RXZydGx1TlQxSlhQbmNvT0ZrUG5Xb3JRbGtoQUhSdVJmN3Z5Uzk2UWZ5SGxRa05JSENTMDNRUnlOOV9DSV8tQ0dtWEtIdkplcEI0SQ?oc=5",
+    "https://news.google.com/rss/articles/CBMipAFBVV95cUxPWXU4aGxCWl93ZndVOFVwdlhuSlFMZC02S3VLZzk0bl9CNUVOYUt2Si1fRWpfaVIwdTlpaXc1Y29yWlJwakE0bWZUczlQdl9pLXpXaEx2MldxNWpkVVA1NENHeTZuT01FRHRJODR3NFNZODh4TG0wR2dYTnlxbnc3U1VMdEx4emY4dW9iZ1BHOVV5THBTMlZyRlozWEZNNktDYi1oYQ?oc=5",
+    "https://news.google.com/rss/articles/CBMimAFBVV95cUxOWG1SaldHRnBOWmo5bXJnZTJOSU5mUHlFTWowUmpjTThIcHBWMVVLaG9WZjJyMWlPVDVzcURSbW1LMWlpQlVET1RycVpXVHBuNDBxUGlxekJGRHhoTmQtWjVIeWlIc2l1V0lXOWNGYkd1aVdob2FmSTRLZjcxaWQxa2QwOThQTWdJX3hFTG5Gb2pMa2haM2NJWA?oc=5",
+    "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5qUUNXb2hEWGdTWDQ5T0N0cnFyQzhnenZSRmZFbUJVQk5ERUY0anNwNml4X1FWM1BvczhuS21UdGlEMTBsQnpjN3pfWVRSZ09ZZk45WlcydXNCV0RGY2hpdGd0M0JfZw?oc=5",
+    "https://news.google.com/rss/articles/CBMisAFBVV95cUxPMElGeVR1eS1HZVMtbTlFM09yN0FnRGp5NEJ1OWZfUmwwSkNZSE84Z25qRGZiWkNmMkxYbHY5R19IN2RqVDg2X0FLRXRJQVF2a1JkS0NPdktXV3FSX0xqajNSX1ZvQWcyMVVOcF9iWUU5V2VrdzdwUTE0M180TVZrTmNQU0JjaTB5RnEtcDhmZDExSGhQZXo0c2Q1S25iak5RUEFIdjBQT1JVbmFyU0ZyZw?oc=5",
+    "https://news.google.com/rss/articles/CBMifEFVX3lxTFAwd1dBWFdwaUpQZU9DamlfVmQxaGc2OW01ZTN1VVl5NktxY3ZocFl2R1JTbF82dzZKZnpQa3Z3SDBUMko3VkFrRm9sTm9UNkZadDdnejdVdWFRRk5PTE9rV2tJQXpVcHo0X0RtZVVPdGRXTi0zNWFfVFVUSkE?oc=5",
+    "https://www.global-esports.news/call-of-duty/cod-modern-warfare-4-can-i-level-up-my-multiplayer-weapons-in-dmz-heres-how-progression-works-between-the-two-modes/",
+    "https://esportsradar.gg/loud-signs-brazilian-hardware-brand-pcyes-as-new-sponsor/",
+    "https://esportsradar.gg/esports-tribunal-iget-signs-collaboration-letter-with-hong-kong-international-mediation-centre/",
+    "https://esportsradar.gg/riot-games-launches-its-first-official-roblox-games-in-partnership-with-twin-atlas/",
+    "https://esportsradar.gg/moonton-and-todak-announce-global-m8-world-championship-partnership/",
+    "https://news.google.com/rss/articles/CBMikAFBVV95cUxOWWhHbU5sMjI0aWVEaHBTRkxsT0JNaThkZTh2YWxUSndLMUcwdjczX09ZRG40ejBibzMzMVM1ZGh2MHI2UlJLb3hkclgzVWFmVzFacGp0c0hYU2lCQThpcUZ4RHdGMFBDMDg3QWFtR3BGdlBjend3N2ZYUnhCc21hSGc5M0NzbnBoZ2tJTUs5LVA?oc=5",
+    "https://news.google.com/rss/articles/CBMic0FVX3lxTE5xRThWOU1BSGY0LWt3M29UTEwtemVYcHBnSFc0OTBKMzBoeUV5UE94TU9YS2ZKaWRhY2d6all3MlZiYWhMSkEzTDltSm81ZHlUSTBqNFVuLWVwNnVGU19wYmRyTkhpMmRkeFdTMFpHY1NDT00?oc=5",
+    "https://news.google.com/rss/articles/CBMipwFBVV95cUxQS2dPSnQwRkVBcS1seXZLZ0NkVGtGLWVrbTA3LWhTbFM2NDl3YWpHV0ZhUDVZdVR3TnFXM2ExOGJyNjNEVmxhdk4zU0h2dTNadkQwdDd6TDY0Q0JVY0x1VUYtaTlGblRtZVFYYTlOWk5IV2x0Q3JJNC05SWpmTTlFdGJPaGdDR1V2alAyWk9kTGZEak5PdzFvNnZ2T0ZjY2h6Zkl2RWRjNA?oc=5",
+    "https://news.google.com/rss/articles/CBMinAFBVV95cUxPVzdva0o2T0NvMHlJM2ppcXp2VjFHY1NhWjM3MmMtMnF1MGpacng3RjcwR3l3VzVSYmZPd3hRRWJLZ3JUX3Rldzh6LUI4MVlfdzN5TUZmbWpmeXJPdjhBazluMzBoclYzal9GcGVKSEFSRFRDUkhhNHdzS3ZLREg4dUc0Nkt1OUpEUEQ0UlJqd0poLUUtZjF6VUVQMzI?oc=5",
+    "https://news.google.com/rss/articles/CBMib0FVX3lxTE4yRlA2T0Ezb1ViV29sSlFxQV9xRHNNVzEzZEk4VmJwS2s5NzhnTHlZSkI4VnR3ZWN0cWJCM1hSWFdReWhuMDlVaGVsUmFPSDAySXg0TTNPNVUtcndNWHhYVWE3dEdvYUpPQ3JlZkRVWQ?oc=5",
+    "https://europeangaming.eu/portal/press-release/2026/12/08/219589/kendoo-hub88-partnership/"
   ],
   "title_hashes": [
-    "bc6be4266338e6487d579d3fd473625f",
-    "2ad46ca7228bd0ce5576bb5ce317815e",
-    "22d3c347b4abb4dafab03542f3efd160",
-    "5133eabe1228a4f208695458e2bc7a67",
-    "73d5d4e605a2f484422818afcec1de4a",
-    "3c4a6933b24ff2bd1063f7fa0e63936e",
-    "ab7c14e9041621897871912be545c819",
-    "6e2f094aaf4e699485fc00124e64c358",
-    "993c28f2538f2b1e7a5cfc3339721304",
-    "4eb04a6a926f53880496fccf5efad55a",
-    "a3ac6df9ede4ccc3bb59cbc20589e37b",
-    "479ba3240789e4db54a1f2570360eddb",
-    "3b8bf0c044d74d5b28e39a728164c00c",
-    "142c89cadc86a875ed83c16486391747",
-    "637635ece4f3552e6c7190e4bdb96393",
-    "820cb1570a29297f07cacfb85513a2be",
-    "e23fc0a8b2284d3aca7ccd2374302461",
-    "eede85e24aaa59618bf762cabfe6f5a0",
     "a797630bd9ba448005cef27be30f53db",
     "f407182f4e05b52b26beaa6781543ede",
     "9c46625bc36719daba25ae2422183a77",
@@ -16001,7 +15983,25 @@
     "ce519d4116e9ab997d29a65f735cd837",
     "5d97249cbd38bd5eaeda10a34340be24",
     "4aa94d8e00d5a01d8e1f7bb9eff36a8e",
-    "ef9b983dfc1e0303e9df8b8ca6bf16a9"
+    "ef9b983dfc1e0303e9df8b8ca6bf16a9",
+    "173901fb10ab66952372f22ee59bee26",
+    "35c0f481774e6640f39eb7e94fabdbb8",
+    "503742bc56fa5f8e4ff9bf9e65afc4dc",
+    "63c03724334d28486889ffba2f0e0842",
+    "9affd7259b329fa7686148373a09769a",
+    "2cd2a2eaf0947db72b73930c0de151c0",
+    "2cfe919353794fe38434737bb6d8485e",
+    "2c6d0123498c10693df9924f5d29be72",
+    "35cd75c71b6526fa543cddeaf4978fdd",
+    "04af7d90bd855b27a33d96f889e730d8",
+    "da4899216e9ad12a83b17a40377401cc",
+    "8e6ee60c5b05921e1ad9902b961fa302",
+    "fbb0c795f35e6a73e6139ab780e728c6",
+    "3bef20b4f18f53016c14940fbe1bb175",
+    "599c5d6883bf02d2de757eda3acc6f51",
+    "b9025c548206beb457aa1627af577d81",
+    "6ae81ddc3408bb296b6db7f8d7a23993",
+    "26dd1e08c9b268b80546cbb833b46a45"
   ],
   "transfers": {
     "pages": {
@@ -21120,6 +21120,26 @@
     {
       "t": "8220 8221 9 announced called games generation has introduce land league legends new nexus november officially riot roblox tac teamfight tft that will wreck",
       "ts": 1796745777.7547827
+    },
+    {
+      "t": "agreement announced brand brazilian company computer esports financial gaming hardware has have loud makes new organisation pcyes peripherals signs sponsor sponsorship terms that",
+      "ts": 1796745782.9334643
+    },
+    {
+      "t": "centre collaboration document esports formal games have hkimc hong how iget international kong letter mediation organisa out sets signed signs that tribunal two",
+      "ts": 1796745786.2449622
+    },
+    {
+      "t": "announced atlas deal developer esports first games has inspired its launches league legends official partnership release riot roblox studio tactics teamfight titles twin",
+      "ts": 1796745789.5515695
+    },
+    {
+      "t": "announce bang brand chair championship developer esports game games gaming global has legends lifestyle m8 malaysian merchandise mlbb mobile moonton named official partne partner partnership todak world",
+      "ts": 1796745792.9671714
+    },
+    {
+      "t": "4 8217 aggr aggregation among carts gold heading hold hub88 integration kendoo locomotoro one operators platform post pots power reach slots through titles will win zeus",
+      "ts": 1796745796.2641306
     }
   ]
 }
