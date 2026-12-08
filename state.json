@@ -1,10 +1,5 @@
 {
   "urls": [
-    "https://www.gamesindustry.biz/sensor-tower-gta-6-pre-orders-exceed-14bn-with-87-for-the-ultimate-edition",
-    "https://news.google.com/rss/articles/CBMilwFBVV95cUxQbzg1NjBna1kzdGI4U1ZFRjZjZ285V2FjNFNWUHNDckNaeEozM1Nub0FQNmpWVE5wSFpwN1Y2ZWQ0azJ0eFZUXzVSMlhFbjVYck9xb05RUV90UzFhcUx3cHVlTk9DbWRsbWwxYldaZE0wV1lfZWphbGpRVW10cHNkTmo3b09xX2hacnJXLThVTUxqajZlSVlz?oc=5",
-    "https://www.talkesport.com/news/valorant/paper-rex-something-pacific-resident-vct-2027-import/",
-    "https://www.talkesport.com/editorials/microsoft-365-outage-cost-9-billion-who-paid/",
-    "https://www.talkesport.com/business/megaspeed-commerce-doj-joint-statement-nvidia-no-sell-list/",
     "https://www.talkesport.com/streaming/youtube-public-view-counts-co-views-tv/",
     "https://www.talkesport.com/mobile-gaming/bgmi/pmgc-2026-team-souls-international-tournament-history-and-past-results/",
     "https://www.talkesport.com/business/jensen-huang-legacy-nvidia-cuda-mellanox-bets/",
@@ -7999,14 +7994,14 @@
     "https://www.invenglobal.com/articles/29683/lol-and-tft-heading-to-roblox-riot-games-to-release-two-new-titles-on-dec-9",
     "https://www.invenglobal.com/articles/29682/pok%C3%A9mon-card-game-korean-league-season-2-held-in-busan",
     "https://www.invenglobal.com/articles/29681/gca-shares-achievements-of-18-companies-in-gyeonggi-game-production-support-program",
-    "https://www.invenglobal.com/articles/29680/path-of-exile-2-releases-collaboration-track-with-heavy-metal-band-diablo"
+    "https://www.invenglobal.com/articles/29680/path-of-exile-2-releases-collaboration-track-with-heavy-metal-band-diablo",
+    "https://www.invenglobal.com/articles/29679/outerplane-launches-major-christmas-update",
+    "https://www.invenglobal.com/articles/29678/blizzard-announces-next-blizzcon-for-2028",
+    "https://www.invenglobal.com/articles/29676/riot-games-brings-league-of-legends-and-tft-to-roblox-with-two-new-games",
+    "https://www.invenglobal.com/articles/29675/tft-teams-up-with-lofi-girl-for-lofi-remixes-of-prismatic-tour-music",
+    "https://www.invenglobal.com/articles/29624/dylan-adidafc-russo-wins-red-bull-wings-cup-usa-national-final"
   ],
   "title_hashes": [
-    "a8c85e6873e28d865eca8abc74457bff",
-    "63ce89c18f3c1673b1281e61824454de",
-    "d26cdfaea696dd366ded886321c5cfdc",
-    "4b99ac17696f190ca438ca95bacad8f8",
-    "ae4e7036e6eb8f6e255c1c00e756944b",
     "d15d8b37c94e6cf92d3cc2caae62809d",
     "053b2e7c727fc954100db91f083e19fa",
     "234d8f26a03aceb29522c9d57e2c525b",
@@ -16001,7 +15996,12 @@
     "66d74c20fac93c66eb349d9f3099e291",
     "b836f6a442ccd2dce23861945361cf89",
     "ea178a54228326a60c83c7ca1b02de8a",
-    "68bf376099d1a70aa050d8c51270046a"
+    "68bf376099d1a70aa050d8c51270046a",
+    "3aaf8c238c7435feae198def505eb00f",
+    "12c510fb5fdd06d8a52d81bc3a0894b3",
+    "750f963df4f6a75619896147ba6a1949",
+    "85b24c9ecf536c2e083c16b45a36bf90",
+    "7897e503e8e83ed085b5aecdf8a1767f"
   ],
   "transfers": {
     "pages": {
@@ -21064,6 +21064,26 @@
     {
       "t": "0 1 12 2 8 ahead announced band campaign collaboration corp december diablo exile games group heavy kakao korean launch metal official path releases running that track",
       "ts": 1796705204.212728
+    },
+    {
+      "t": "8th anime announced christmas develops has launched launches major major9 operates outerplane rpg that update",
+      "ts": 1796705209.3520048
+    },
+    {
+      "t": "18 19 2028 anaheim announced announces blizzard blizzcon california center convention entertainment held local next november that time will",
+      "ts": 1796705212.785356
+    },
+    {
+      "t": "announced atlas based brings developer games has league legends made new riot roblox tactics teamfight tft twin two",
+      "ts": 1796705216.2178445
+    },
+    {
+      "t": "19 artists girl has including ionic lofi music pentakill prismatic released remixes riot set songs spark tactics teamfight teams tft tour tracks versions virtual",
+      "ts": 1796705219.7302892
+    },
+    {
+      "t": "1 27 4th 7 adidafc andrade beating brought bull chicago cup december dylan event felico final moonlight national red russo sports studios toge usa wings wins won yuri yuri_10",
+      "ts": 1796705223.1668682
     }
   ]
 }
