@@ -1,11 +1,5 @@
 {
   "urls": [
-    "https://www.hotspawn.com/counter-strike/news/100-thieves-and-fnatic-qualify-for-pgl-cluj-napoca-2027-via-closed-qualifier",
-    "https://www.hotspawn.com/league-of-legends/news/blg-daeny-draft-worlds-2026",
-    "https://www.hotspawn.com/other/news/how-to-watch-esports-awards-2026",
-    "https://www.hotspawn.com/fortnite/news/see-how-many-chests-youve-opened-in-fortnite",
-    "https://www.hotspawn.com/valorant/news/crws-full-sense-2027",
-    "https://esportsradar.gg/stake-and-starladder-extend-cs2-partnership-into-2027-with-six-event-belgrade-lan-series/",
     "https://esportsradar.gg/optic-gaming-returns-to-the-lcs-in-2027-as-a-partner-team-replacing-dignitas/",
     "https://esportsradar.gg/efg-signs-three-year-deal-to-anchor-iem-in-beijing-through-2028/",
     "https://www.gamesindustry.biz/report-civilization-dev-firaxis-lays-off-a-third-of-its-staff-following-development-difficulties-with-xcom-sequel",
@@ -7999,15 +7993,15 @@
     "https://www.invenglobal.com/articles/29704/leaping-to-magic-deck-core-with-paralysis-and-silk-thread-a-look-at-awakened-bael",
     "https://www.invenglobal.com/articles/29703/soop-to-host-starcraft-tournament-kevin-scrim-2-on-dec-910",
     "https://www.invenglobal.com/articles/29702/gt-world-series-2026-world-finals-heat-up-tokyo-with-honda-racing-joining-as-official-partner",
-    "https://www.invenglobal.com/articles/29701/regulatory-rationalization-committee-to-consult-with-ngcc-and-grac-after-receiving-9-game-industry-proposals"
+    "https://www.invenglobal.com/articles/29701/regulatory-rationalization-committee-to-consult-with-ngcc-and-grac-after-receiving-9-game-industry-proposals",
+    "https://www.invenglobal.com/articles/29700/blue-archive-updates-main-story-part-2",
+    "https://www.invenglobal.com/articles/29699/bonfire-studios-to-close-arkheron-shutting-down-dec-31",
+    "https://www.invenglobal.com/articles/29697/sesisoft-officially-launches-cheonsangbi-m2-on-pc-and-mobile",
+    "https://www.invenglobal.com/articles/29698/the-first-descendant-announces-armis-retirement-and-melee-combat-overhaul",
+    "https://www.invenglobal.com/articles/29696/beyond-level-60-to-level-61-fast-growing-infinity-server-rankings",
+    "https://www.invenglobal.com/articles/29695/polyphony-ceo-yamauchi-manufacturers-including-hyundai-requested-gt7s-ev-mode-first"
   ],
   "title_hashes": [
-    "5feb1de99e801529b22e7b18cbd004fb",
-    "bd94cd179329e5fd354b58933013e79e",
-    "42fdc8d280e33930dcf633ff9ab618c7",
-    "df46c4fc4964928f9f932c766f6cde64",
-    "8c418be3781675e04572fcd18722ef57",
-    "424f99dd5362970048ccd0eba6fa63e8",
     "e3d51efb6e5935dbc032adacb371b1b4",
     "f78f80ad1eb6ecbf96011218a07ac712",
     "fa6bcd77794000a7754c0d870995c14d",
@@ -16001,7 +15995,13 @@
     "35c0dbfffd05df9733e45ab0394f14fd",
     "372e82271ed6b5d9d12604f04010a4c6",
     "b7b5ca01a5f8aeef1dc8ab8dfa51f8d8",
-    "dce398af0bc856d89243a4f7ab47ae75"
+    "dce398af0bc856d89243a4f7ab47ae75",
+    "ff22c1a0ae87f671b5d3d4170b7e67cb",
+    "bde54665642528c6d3ce7fe8c90e67f6",
+    "afcb87ad940cb82035558bc72d9f360d",
+    "449e76f5ae1bac1e96709372d2dc4069",
+    "5b4f3a5d94e19eced8284679153abacd",
+    "a8ede2192c353b11d94046f3c5e29301"
   ],
   "transfers": {
     "pages": {
@@ -20980,6 +20980,26 @@
     {
       "t": "8 9 after announced chairman committee consult december game grac hereinafter industry jin ngcc park presidential proposals rationalization receiving regulatory that vice yong",
       "ts": 1796745640.086023
+    },
+    {
+      "t": "2 8 added also archive blue december dive event featuring game into introduced its main new nexon ocean odyssey part story students subculture two update updates",
+      "ts": 1796745645.5876672
+    },
+    {
+      "t": "00 3 8 announced arts both cheonsangbi december developed game gni launched launches m2 martial mmorpg mobile official officially service sesisoft soft supports that",
+      "ts": 1796745651.4531775
+    },
+    {
+      "t": "10 acquisitions announces armis combat december descendant first halt introduce melee new nexon overhaul retirement thunderclap transcendent update weapon will",
+      "ts": 1796745655.0446827
+    },
+    {
+      "t": "2 60 61 beyond characters december emerged enchant fast first growing infinity level new opened rankings server sol very wednesday week within world",
+      "ts": 1796745658.3703125
+    },
+    {
+      "t": "2026 4 ceo conference december embassy finals first gran gt7 held hyundai including italy japan local manufacturers minato mode place polyphony press requested series special takes time tokyo turismo world yamauchi",
+      "ts": 1796745661.8968813
     }
   ]
 }
