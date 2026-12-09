@@ -1,22 +1,5 @@
 {
   "urls": [
-    "https://news.google.com/rss/articles/CBMigAFBVV95cUxQbHBHclhiX2Y0UldONzBOWjJGTHdiSUNEZjJKeEZUcEtQRzlnLUFwdTJBSm8tZ0pDLUdxQm9lRHZjb1NnMjBObkRGelRHRmZNSHFkSFdLUnB3dTRHeDQ3czh2b0dlYzJzTWx6blIyZVZBX0wxNDcxM3hkLW50MXo0Yg?oc=5",
-    "https://theloadout.com/nintendo-pulls-smilebasic-4-as-tethered-switch-2-jailbreak-ns2jb-appears",
-    "https://news.google.com/rss/articles/CBMilwFBVV95cUxQQjlhS1k1VmotOXl3SUE0SkxocjNPM2t3bmxENU5pY3ZvWFFJTWc3cE1CWHdzdHhkRGRsZ2FlNTBtSVNIcUdNWDFkR0ZzTHIzV1V2OUVhem9DUHEzMHZYM3BseFlzMzZhU2FBa09USm1jdFBNeHJEakl0VUJuY0VCbnlSU0V3M0ZkZzQ2SUVvVndvS1h2a2lB?oc=5",
-    "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9fR2YxanRIVkNGSDFEWjdzeDhsT21hbEdMU2tEQU5FTEVicDg1d0ZrYlJUdGh0eGtoOWg4VUlxc21nRmRXbHVmOGZ6M0RvRkd2bFdRTUxDN0lJZw?oc=5",
-    "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5pWGVDSEZkeU9QNDZMZDVSVlEydERDbjVmZkotWUo2NHVVUV9nVEYyM0k0a0RLSU1pcnFnSlNxUGhaMlMwdFVucVdHZk9Ddw?oc=5",
-    "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5GZzZ2RDdZZ3h5bk01LWVFcUZJZllZamZOVGhqYVQ1enRCUzNOOVNzZ1Nad05EMkpIOEFCSFBpZFc0dkd0Vm16VDRmVV9PVi1fQ3c?oc=5",
-    "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1aRTFfbTVEOVAyWFZMaElYeTVscWdzcnQwSzcta1ZxSU1FREF0dktHVkpFa2dsNTJGSU9wRV95M0tscjZrWjB0TGJYUXlGa3ZBQXVLcmRnazI?oc=5",
-    "https://news.google.com/rss/articles/CBMid0FVX3lxTE1YWGZleEdPYkxhWkpmXy1WeExnV01fa2JwSHZBYXQwZFlVb3d3R1hjcUNEWGtwTTAwUDlnM0hNd2hReE8xblMwYVJzUG1vRldWZUFnT0h2N2hFOWhPd01nYkRzZDh5d3pjc2pOdWM1d1NEQkRvc19N?oc=5",
-    "https://news.google.com/rss/articles/CBMimAFBVV95cUxQMmllSmZYUmtHSWhxX2hwbG5kZl9rRWN5NzRuLWhHYjA5OGJkNm1oZmR2MTdkUURwNEp4Rlo3MFJlYnR4QmtWRG1RS0hvM09xWTdWUkN3OVpCenFhUkRQZTA1MGFlTWVLVjNrNXFjaVBJVlA2clpfWV9GNjVWU0VrbVdfdE5WWTFqOVRCOUlIRUtyN05NbWY0NQ?oc=5",
-    "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1nb1FCcWhZNUh6aVNsTnU4Z0ZBRTVLNno5Yng3cE9HTnpPOVd2d0phakNVeHIyNzRJbEp6ejJKSzBDd0VxRGFidkJQd0JjM2ZoRXc?oc=5",
-    "https://europeangaming.eu/portal/press-release/2026/11/18/218165/betby-magnus-carlsen-partnership-extension/",
-    "https://news.google.com/rss/articles/CBMieEFVX3lxTE1xZHR3RTlQQVQ4QmhCQUd3TTR0alRyNmFnejl4cnhTZW16LVZmb05RQnpzN2hCT1hFS1FrY0Qtc0VMellNNTc2M1M0TkZlM285QUtrbjlTQTlBdDNfaTk1bTRUTGlvN1hxSmwxTTZ4VXQzX2ZkT3ZwTg?oc=5",
-    "https://news.google.com/rss/articles/CBMiowFBVV95cUxQRWRnSWNyZmR5XzlyRU5KLVFSNUExb2g4RmFBNHpyTzJxZnU1VHV4MFVBTVZKOHBmMFA2MDV1SWlpY3JvWEhEbHltWDhhUWFzaFl1RWxGazgxVzdmYjNfQzdmTTA2eTZkQ0M0amd0eHpOYVEzQXVBT1VaWFowNzZpN08xYW5MWHhCdV9CS2xDYkZpSW1yUXBjaG9fZXlmUERZcV9J?oc=5",
-    "https://news.google.com/rss/articles/CBMikgFBVV95cUxOYzY0TXZJZWZ6WEIwenJGS0JYdWptelE5dkFfMmN3QTg5SUlZZDdxano0SllBT3JqZmJfNUcxeEhUZzI1TGNnYW5wRXZjeFhSdlRzNktSUTQ4em1TSnpnZHFqTmlpMVFGNUIyeEtVX0VYX2NvNTBpMW1ISDRqcnZXZm9sSm1hbENvV240OUE5cFlRdw?oc=5",
-    "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOQjA5OXhnUEZyTlE5NnJObHlXcVAwRWtHY2N6Wjk0eV8tZm4ta0ZhUGF4akRBZ09MOEVvU1F6ajdPZTFKNUROMGU0WTRlT2JMcjZWdlA1Vl92ZjJhbV83QURaVHlfSW02aGs3eXVhd3M0NTZmQkwxcVpTbVVqTm01VXEyaUJkRjRURG9ianZhY2lGcW01bk4td0hKQWlQSnVpanFnN2RvN1BVMUJqSlh1Z3RldHBseW9aRUZ6MW8wVHhHMV9Fd3lKdUVzQklEX25MLUxFLQ?oc=5",
-    "https://news.google.com/rss/articles/CBMinAFBVV95cUxQckgtNjlzRzRlVi1ZZDFLVzJXbmRrMmdWVUlZMlpVYm9jYm56aUw4X19uZFdQLTkyMEhONnpDZ215V1gtMW1KRHJnT05RellEN0o2NzljNU1QNEpUOXRpWVVQRHpleGtmSVhUZjNqX1N2UkFyZGZwSnhCOC1XQnVRaEEtcjUxSVJKZzlXeFI0U0hacy00RURzUUdCMEo?oc=5",
-    "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1ONE5aNmdhOFVsTzVLUURGQlAzS05HX29QNS1JVmFhXzZweUxuUXhNQ2s3enRHNkxBLWFvRnk1dkJXRkE4Y0puVEp4QkpBWDVuRGZUMg?oc=5",
     "https://news.google.com/rss/articles/CBMic0FVX3lxTE0yVno4SDlWME5oZ1RwVUhrZ091UWNZSFdMVUlrdHRFb0VQUEkxdS00SFVSWWRZRThVTktrWmt2LWZ2NU94Y2VKNzk2MGM4QVpyMWZ1cjZtV2tlMS1FeXRJRUUzcDNmMzhiOXBxVmJva2hsTlk?oc=5",
     "https://news.google.com/rss/articles/CBMiowFBVV95cUxQNGRhRHZGd1g2NTFSbms3cEJBVzZ2X215MFJDUzlUTExpX2pTTVdGZ0V0cGlUSGxIN2MzRzZJSDNvSV9ENGdua1FtSFB2X01iZ1NzcjhhbUNNNUxpbmdLazJLek8wMnFSaWJtaVRPaDVKZERUR2pNbzB0REFxXzVHVXhESXVqQ0J0OXgyNWl0NGlZWFhaQ0dUeEprc1FlXzJRbERz?oc=5",
     "https://pley.gg/cs2/snowy-cobblestone-lands-in-cs2-as-valve-open-the-singapore-major-hub/",
@@ -7999,26 +7982,26 @@
     "https://www.invenglobal.com/articles/29711/runescape-dragonwilds-gets-luminance-a-free-update-with-prayer-and-the-elves",
     "https://www.invenglobal.com/articles/29710/farming-simulator-25-gets-free-content-update-8-with-two-new-machines",
     "https://www.invenglobal.com/articles/29709/elements-destiny-launches-on-pc-playstation-and-xbox-with-switch-on-december-15th",
-    "https://www.invenglobal.com/articles/29708/jurassic-world-evolution-3-launches-sanctuary-expansion-with-a-dinosaur-rescue-campaign"
+    "https://www.invenglobal.com/articles/29708/jurassic-world-evolution-3-launches-sanctuary-expansion-with-a-dinosaur-rescue-campaign",
+    "https://www.invenglobal.com/articles/29707/corpse-party-ii-darkness-distortion-sets-july-22nd-2027-launch-in-the-americas",
+    "https://www.nerfplz.com/2026/12/timeless-victorious-skins-all-23-on-pbe.html",
+    "https://www.hltv.org/news/46208/media-legacy-turn-to-luchov-as-insani-alternative",
+    "https://thegamehaus.com/nfl/nfl-week-14-picks-against-the-spread/2026/12/08/",
+    "https://thegamehaus.com/nfl/nfl-week-14-picks/2026/12/08/",
+    "https://thegamehaus.com/college-football/college-basketball-picks-week-of-december-7/2026/12/07/",
+    "https://thegamehaus.com/college-football/college-football-bowl-picks-against-the-spread/2026/12/07/",
+    "https://thegamehaus.com/college-football/college-football-bowl-picks/2026/12/07/",
+    "https://thegamehaus.com/college-football/college-football-playoff-picks/2026/12/07/",
+    "https://thegamehaus.com/mlb/mlb-offseason-grades-outfielders-catchers-and-dhs/2026/12/07/",
+    "https://thegamehaus.com/mlb/mlb-offseason-grades-infielders-and-utility/2026/12/07/",
+    "https://thegamehaus.com/nfl-draft/nfl-draft-prospects-in-the-2026-hawaii-bowl/2026/12/07/",
+    "https://thegamehaus.com/college-football/2026-sheraton-hawaii-bowl-preview/2026/12/07/",
+    "https://esports-news.co.uk/2026/12/08/lgd-gaming-come-from-behind-to-beat-second-ranked-parivision-at-dreamleague-season-30/",
+    "https://theloadout.com/spider-man-beyond-the-spider-verse-trailer-shows-two-miles-morales",
+    "https://insider-gaming.com/gta-6-saw-easter-egg/",
+    "https://insider-gaming.com/how-to-rob-bank-vaults-gta-6-method-missions/"
   ],
   "title_hashes": [
-    "e61101a1118d5e77a3c9f4db52298f96",
-    "8c0320c1aa9adcbbde6118636df742b8",
-    "827f7721b4b81bfba62c1f43fc5f70b3",
-    "c96bc207bdf871af2d6ba08710d4f11c",
-    "30f166e0b1d45333662467b1266ced4d",
-    "a8481e6f2837a66ee7928e5e140262ad",
-    "1bf6aa053aa035131cd398d6b8784db9",
-    "976a0442198731db727219bc5532c706",
-    "7fd6d60a776f1cc46435480c00002d84",
-    "b7f240afce6eb4381e6c0472354d876d",
-    "71fe48e1bafd04bc55c515c38f61edf9",
-    "3774dcfb833ca181214da67a7bb931b0",
-    "799855594adc0f2bd7302c69d3234b5a",
-    "850d1d695ede7a8ff8904a779f7082ca",
-    "850d1d695ede7a8ff8904a779f7082ca",
-    "850d1d695ede7a8ff8904a779f7082ca",
-    "850d1d695ede7a8ff8904a779f7082ca",
     "850d1d695ede7a8ff8904a779f7082ca",
     "850d1d695ede7a8ff8904a779f7082ca",
     "850d1d695ede7a8ff8904a779f7082ca",
@@ -16001,7 +15984,24 @@
     "b2cc65af9e3afd434f1285396dbb8582",
     "2905df142ab972bfe22b271665408090",
     "dce9f30188494e6d0cd17330834e3ef4",
-    "7a18599fc053368f66d41f3ff33cf0c8"
+    "7a18599fc053368f66d41f3ff33cf0c8",
+    "4bedfb7e196c01e2dccf4785f4cf81e8",
+    "7fcb1c0c428f7d2f07de4c71dea2c955",
+    "6fdcc10c4f39f801a9c1c19b9c280a25",
+    "0012af0c98defad385d3c8b0442e9d52",
+    "a629506925b3933e9c4826eb62223295",
+    "24456e76cc6c79b433fe310e552fe20f",
+    "0e5cbfdc31aef5a571e1bdfce180317a",
+    "f52d1c7306ce1d27cd9122b53cffa824",
+    "4b21037e4d7b4827a68db33e01919a6b",
+    "58ccc251bb5d322be60c068599b27f3b",
+    "58ccc251bb5d322be60c068599b27f3b",
+    "25f9a5de02f88fd00a2a05c640755656",
+    "8c0d947c3b9998ef7206b060a2bdb3b4",
+    "281d6238e064662e7901732b8e92d67f",
+    "bdeedd27548c68e52b5ff4178bd607d7",
+    "d4edb1c0905cbeabd4344c388d09f051",
+    "f58907fb17218df2d0145e32aa337bf0"
   ],
   "transfers": {
     "pages": {
@@ -21080,6 +21080,26 @@
     {
       "t": "3 5 add building campaign developments dinosaur evolution expansion frontier has its jurassic launched launches paid park playstation ps5 rescue sanctuary series simulation world xbox",
       "ts": 1796780719.4521942
+    },
+    {
+      "t": "alternative brazilian insani legacy looks luchov media mibr missing out resigned signing star team turn",
+      "ts": 1796780724.8120558
+    },
+    {
+      "t": "14 against but enough even games hard here nfl picking picks season spread spreads straight tallysight tougher week",
+      "ts": 1796780730.711295
+    },
+    {
+      "t": "14 articles can ditullio each even games here his joe make more nfl our page picking picks season straight tough updates week will",
+      "ts": 1796780734.1979353
+    },
+    {
+      "t": "1 2 30 6 after beat behind come continue dreamleague games gaming group last lgd losing opener parivision ranked reading round season second stage two winning",
+      "ts": 1796780737.567264
+    },
+    {
+      "t": "6 bank best but explained gta here hitting how learn method missions needed post rob successfully trying vaults wall what you",
+      "ts": 1796780741.0386963
     }
   ]
 }
