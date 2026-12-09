@@ -1,10 +1,5 @@
 {
   "urls": [
-    "https://www.invenglobal.com/articles/28745/hanjin-brion-signs-mid-laner-setab-song-kyeong-jin",
-    "https://www.invenglobal.com/articles/28744/riot-games-and-grid-open-official-lol-and-valorant-esports-data-to-the-community-for-free",
-    "https://www.invenglobal.com/articles/28743/immortal-wraith-gauntlets-distributed-free-throne-and-liberty-adjusts-archboss-core-acquisition-requirements",
-    "https://www.invenglobal.com/articles/28742/what-to-see-at-g-star-2026-what-to-watch-from-home",
-    "https://www.invenglobal.com/articles/28741/chronomancer-nerfed-and-supports-improved-in-nov-18-balance-update",
     "https://www.invenglobal.com/articles/28739/league-of-legends-team-voice-goes-live-in-na-and-oce-after-delay",
     "https://www.hltv.org/news/46011/cobblestone-overhaul-and-major-stickers-arrive-in-new-cs-update",
     "https://insider-gaming.com/black-friday-2026-gaming-deals-costco/",
@@ -7999,14 +7994,14 @@
     "https://www.invenglobal.com/articles/29727/black-desert-updates-new-treasure-ataniss-shining-bowl",
     "https://www.invenglobal.com/articles/29728/marvel-rivals-launches-second-half-of-season-11-on-dec-11",
     "https://www.invenglobal.com/articles/29726/gta-vi-now-playable-without-a-console-via-samsung-smart-tvs",
-    "https://www.invenglobal.com/articles/29725/marathon-concurrent-steam-players-rebound-to-47k-following-symbiosis-update-and-free-trial"
+    "https://www.invenglobal.com/articles/29725/marathon-concurrent-steam-players-rebound-to-47k-following-symbiosis-update-and-free-trial",
+    "https://www.invenglobal.com/articles/29724/crimson-desert-enhanced-and-dave-the-diver-make-bafta-games-awards-longlist",
+    "https://www.invenglobal.com/articles/29723/team-voice-chat-introduced-to-lol-korean-server",
+    "https://www.invenglobal.com/articles/29722/pubg-mobile-confirms-final-16-teams-for-2026-global-championship-in-istanbul",
+    "https://www.invenglobal.com/articles/29721/cygames-to-sponsor-the-300000-g1-american-oaks-for-a-second-straight-year",
+    "https://www.invenglobal.com/articles/29719/flatout-4-total-insanity-vr-comes-to-ps-vr2-on-december-15th"
   ],
   "title_hashes": [
-    "8ba6ebea0e1e536f1c99012bb68e3f9b",
-    "06c30a3e789418e6657d3bd906ce0735",
-    "1b4535c4a0b1c1a7139090e5783846e6",
-    "ddcde2f6b411526766958afe6dd81a99",
-    "c2f0190350fd238ee22eed0436f9e24a",
     "bbb98547292f9c186fce363d7804d07f",
     "9753ef91f917c44d701bef9eae47af46",
     "f63d12de850dfda49983034f2ff12c7f",
@@ -16001,7 +15996,12 @@
     "685359ab7849ca8906c99bb2fe96c9d9",
     "88af869ac553c3271f58d2a4c6deeaaf",
     "473da513a2f24896d748e204af5aaec1",
-    "23e0cefa2f5323a696b6ebaf044f2e78"
+    "23e0cefa2f5323a696b6ebaf044f2e78",
+    "21818d77ec21ce259b058a645e3390e2",
+    "4714ecdb4d58e9c7e3b8c2b68d3d77e6",
+    "b8c21b4316d658c0a971b7d2c1e5bc93",
+    "eacb90a984476e8d5c1f1ccd400856ff",
+    "f08c794185b30d3611e42d0763a00045"
   ],
   "transfers": {
     "pages": {
@@ -21020,6 +21020,26 @@
     {
       "t": "47k bungie concurrent following free has major marathon players rebound seen sharp steam surge symbiosis trial update",
       "ts": 1796780661.4954374
+    },
+    {
+      "t": "2027 8 9 aim awards bafta crimson dave december desert diver early enhanced finals games korean kst local longlist make morning next revealed taking time two year",
+      "ts": 1796780667.0057578
+    },
+    {
+      "t": "able chat even games introduced korean lol now players queuing ranked server solo team use voice when will",
+      "ts": 1796780670.4069908
+    },
+    {
+      "t": "11th 13th 16 2026 championship confirmed confirms december esports final finals global grand has istanbul leave mobile one pmgc pubg run team teams türkiye which will",
+      "ts": 1796780673.8142016
+    },
+    {
+      "t": "000 300 american angeles anita club continued cygames g1 has its los main oaks operates park partnership race santa second sponsor straight turf which year",
+      "ts": 1796780677.2045524
+    },
+    {
+      "t": "15th 2026 4 adaptation announced arcade comes crash december flat2vr flatout has heavy insanity launch playstation racer reality studios that total virtual vr2 will",
+      "ts": 1796780680.5934553
     }
   ]
 }
