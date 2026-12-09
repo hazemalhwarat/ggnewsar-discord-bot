@@ -1,12 +1,5 @@
 {
   "urls": [
-    "https://news.google.com/rss/articles/CBMipwFBVV95cUxPaWZPdGJCbDlzdGZrbVl6SkpkaG54RlpnU1VWSlJUWjdSNngwYWRRT0I4Skd3ZkVDcU1DN1dWSnJYc1p2VTFLWFB1SU9uaFZBSkJxVlBiLXpqdnNYWEc2ZllvdUxKRG56WlNUTS1wMzJkY1N3RTR0b0VuWlZsQTVGNHNuZGw0aWhNdGRUZUJmcHpKM2ZvM2hfU09JcEQ2NjNoWU9fYTVPdw?oc=5",
-    "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOb3NzOVBFelFuNGtJVlhmeXk3RHZmRjJCS0NYZWFXSnN1NXFOZHI0cmRCX0NoU1FMcmVCb3QwU0p5aFpEY204UFV1QXNPb0RlYkJoUjFCekVqRmZILUVaazlmV1hqcmRkZ00tVk5BaUhTeXkwNndkaS1QZmZiWmZzQnd3aTBSY0pXdG9sNmhERHA0RDV2YW95R2hHZFYyNGt5SHlFV3lqSlJKWUw3aVROOFc5cExnc1pGcXI4?oc=5",
-    "https://news.google.com/rss/articles/CBMigwFBVV95cUxPTW9wQ3Z5d1UyWUFyYy1EMTJEQktiY241RzdUUmV2emQyRVJFVzlQclR5Vm5OVGo1cEYwSDZhV0U5UjBUQXFXcVZWNFFSeWRudVYzZXV3dU40Y21hU0xqemNWRDVrNGlDcEtNWFp4V0wtUzVIWTZQLW52dDJocXEwR0NZcw?oc=5",
-    "https://news.google.com/rss/articles/CBMidkFVX3lxTE9pVFc0LU54ZElwRWRma2dZNGNsNVZQSld4U192WGdDZDBtcUxsWW5QOWZDQWtScDFnRDY4Uy1FQ1RoQl94WmQ4QThGVWVzSjZaSHFiRzhVanF6MnhLdEYyUzE3UTNVZjNkQ0FVb0stUHVPN2Q3X1E?oc=5",
-    "https://news.google.com/rss/articles/CBMia0FVX3lxTFBRMjg0dHNTNjNfNktmemV0VzBaTEMxQWhnSW9fckdzLUdTbkRYX0ttbzhJVURCektua3NNS1BhRFA5dURBWGdqb0lUX25TWDZuNnhnQXViNVF6bzRBcWxydV9uRFhodnh1Q18w?oc=5",
-    "https://news.google.com/rss/articles/CBMicEFVX3lxTE9FWEJzQzI5LWZybHRBYTZVc2Jta25pUzM4WkdCeXNVWUx4U2VseWVCSHk3cF9xVHIxQVdoaHVjeHg2YmdoSU4yREI3QlpzdGNzX0dCWTJVVEpkclZEMTVROXVYQ2hoQVE2aGxrcDZtZ3Y?oc=5",
-    "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOeU1nTWFONml2WjJ4N01la0pvSnIwcVV2OU5GZnExbDNFRjUyNWd1bnpCeUhUYW5MX0FVUVRVVTk0Z0l1eE83Z3ZaM2JvUnhSV0l4N0FLMzcwY1loaUNvZnhBZzFhN1ZYYkRqM2s2LTk1RG1NS3N0WTQ3UXBhNzBhN0REenFna1lRMEVySElkdWRIMGktS24yY1BpR1lDZW5QWWluVkFIdi14X0pvN0FsVHBKb2l4M2QyOGF5dXNDV3BiV3BLR1ZsaDUtSkZoZUdCclE?oc=5",
     "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNNEJ0WHpERkhuMWhPNkRJQ2RRWnJ0aDdDUHVvbkp0QkVhZC10M3RLdzV2SEpZU1U5S2hpMlhQNlp6QXpqbGxGaTQ5c0ZDTnB2bE80QzhxbEstMlNUazJGMUFEYTNqY0xhUThBbkt3clBPWUthaHlHeDRhS2d4NzZpcnNlcFVIUGt1SGlV?oc=5",
     "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQZzVfRnE4SGV4TnN2QXV0RGFzYUVKMG40THZTTE5SNTBBMFJPaDBuTFlNX1R2YTMyRWFNX3ItLWhxQUJyZkY1QUc1M050WE1Zdm1CbHZUYjZCZjJmemdEUFRJR004QlY1bGhObFRZUEZkUHRjWFAxdlR1aDJjb1JHd0R4T2tlN0hYUlp6anVUaVNLeXUtSjhSR0RmS3hGeVBYb0Z3WFNoZUdFU3BCV0kwZkh3a2Z5clhOR0ZGa1dUODNtUmNRNEc2SjdpcGtZemtfUHZCZW9TUngwZW5vNG52dV9MbGZQdlpOSm9sRjV3SVRMbUNmRUtrSQ?oc=5",
     "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOUjltdFZBS3prZjVVeWZ1QkZwcVlSZC1qck9zMTYxaC02a2dWbmJzajk5V0FYaDY3dkd1bHNMZnc3emJaRXN2WVUzUTlvdTFRZkdWN2gxdTZDeUpiMUJxdm5iRmZLTzFTd0F6NkVkWm82U0F1Sk5SZGFlZ2Z3Sk5MNEx1ZzgzSkdUS3JqTkdrLXQ1MWpCeUZJTUtSU2o5RWRWYzhsWC1hQjZKX0JaTXdaek1GTVBucnVUSVUtYVdDR0lna0p4TFMyN0JyQ19iLVp2WHJGTW50WUVHejB4MTBZ?oc=5",
@@ -7999,16 +7992,16 @@
     "https://news.google.com/rss/articles/CBMimwFBVV95cUxPcWZlWTNSUndIR2k5MW5vb3RHWFUyS3ZWVlgtb2tXZDZhU3U2amJ0WWJpRlB5eERZc0lfTmYyVTg0SWxJU0xuWWZ5cEFzc2NLVkpONGlZMVhiZzljdVp6Q1VRdFpoU3BEbFcwOUY3VElYeWNBMEphYUtoaG8tSDZWaDdRaEdqOHVOdlptZmxhamRwdnp2VGx1LXRoc9IBoAFBVV95cUxOaS00bDUzS1NmSy11SGwwNnd4NnBfbW13YWF5TUtzeFhBV05ndlpZT3IwNlRKRnI5MnpRM0tCRVFacVZXNkpPckRRUGRLNDlMR1M4ellGLUFTb05UenF5VnV1VGtQanVYU28wamozQy1KUDFXdUR5Q0lmM1p6SE5xTVp3aE9xM2VZWFNFYWlwRjBET1paNmxNM21ZSXZ3cC1F?oc=5",
     "https://news.google.com/rss/articles/CBMigwFBVV95cUxQZmdrellhX0E4REQ2YVVLYVItbDFYbUUxaTllNmh3RWk4SXRFc01PR2VQaUtUTmtCcVJyc0o5TVEyWXZZcmlKNmxNdHAzWUtIM0o1eWR4RV9DS0lRMmNYUEJvM0dPX3lNbnVtT1FHWVc4Z2xzbkpmZnlLSndzY3BmYk9ZMA?oc=5",
     "https://news.google.com/rss/articles/CBMif0FVX3lxTE05amM0WmFsUHFsWThXSGJpUHJRZk1Kd0RnVmhVcVJQOERuY1JHcFRRczNiTVNoSVp4aFhpdnR6TkM3Ym5XZUpyY1hFLU1YcUY4VWp3VWZrTlVsdG5BRDdKRnA1TXNNR05Wdi1LYzNlc1pwNHlkRnp1WEhYTUxLdUE?oc=5",
-    "https://news.google.com/rss/articles/CBMipAFBVV95cUxQZnRwcV9YcmdlOGpRYUhiQXN1cDhnTy1lMmNwcW4xRVVZLUtlRVNOVHg2QmlBZUJDUUNIcmQ0X1pENzdsUjBWemVBRDNBRTg4VHpybFh5bWswZkNGZnRtUUhrTFJCa2ZjTGduNGhaZ0lFV2JfR3JtQTlsaWEzaHY4b1l5cnBUc3dEWHpvS3ByQ1JhNTF0dVJiUlpuNWh4S1I3Z2lNaQ?oc=5"
+    "https://news.google.com/rss/articles/CBMipAFBVV95cUxQZnRwcV9YcmdlOGpRYUhiQXN1cDhnTy1lMmNwcW4xRVVZLUtlRVNOVHg2QmlBZUJDUUNIcmQ0X1pENzdsUjBWemVBRDNBRTg4VHpybFh5bWswZkNGZnRtUUhrTFJCa2ZjTGduNGhaZ0lFV2JfR3JtQTlsaWEzaHY4b1l5cnBUc3dEWHpvS3ByQ1JhNTF0dVJiUlpuNWh4S1I3Z2lNaQ?oc=5",
+    "https://news.google.com/rss/articles/CBMirAFBVV95cUxNS1czNC03eC13Vk9OcjNvUEVwRXJsOHJZZlRVZ1Y3bW5MTDdfQVJkYUhHc2EzMDdnenhBS3BUZWs4XzV1ZEFMRm1QcVgyMUxOa3YwV3U3bGtMUGJGWUdGdjFqNTBQSHBTWXBrd1NMQjNzU09JYlBVQ3NSYjVTWkhLNHpGeUxCc25XSURpTXFBLVVZVjl0WDR4YUE2MDRaY0Q5VkY5R3JyUWY3MWZp?oc=5",
+    "https://news.google.com/rss/articles/CBMingFBVV95cUxPU0VoVi1qZXRvRDhYeUNaV08xajNyQ2d6ME9PaEx1NnZrV2JvdThFcURYMk9PTU1uX3VaNDJPUGFlNERXM3pFOWY5NWVBZ3ZvTjNQT1JNOHpSSXF2T2xJMGl0bHJ4c0M0R05UeXptUUF4U1NjQTNsNmxsNE51S1Y0X2FKV0NpM0NJd0gtVkZGR0lQbFNlQTlzSGhOclgyd9IBsgFBVV95cUxPU3ZzbXRwM0lyc0sxTXprcFBwSmFsUGNlSkRRX0pIaGRfc0V0SEY2MFZyRGNhNXFYVDRHX0dEU2g5dkt1R3FLbzltQUZXaUFDcmFMR0k1dk1RWmM2UFU0TGxlX2haaHMwNGYxU0pVNTdYVE9kZmZQaDNvQ0N3NnpHb29aVDg4Ql9ZMktqZ3UzYUFXQzFGS2JDTzVRQk41dG1pLVpXSzkzZ0toNnQ5R1F3YmtB?oc=5",
+    "https://pley.gg/cs2/asia-lines-up-ten-big-cs2-events-for-2027/",
+    "https://pley.gg/cs2/anubis-played-only-12-times-across-three-major-stages/",
+    "https://pley.gg/cs2/100-thieves-head-of-operations-on-major-cut-offs-teams-deserve-to-know-their-path/",
+    "https://pley.gg/cs2/g2-vs-nip-preview-major-quarter-final/",
+    "https://pley.gg/cs2/esl-pro-league-season-25-leaves-saudi-arabia-for-stockholm/"
   ],
   "title_hashes": [
-    "1d38ddafbef920515c632b65dbed5ab9",
-    "8a836c4d137f16f8383918af91cca8f0",
-    "8f4e1105589b3d98079ab377209af94d",
-    "58e52aad5981a64ee707d15f33da4a96",
-    "4983b0b5a8dd4c99192c8950d9b60c26",
-    "8c1b7633e7b42a402729f3e09eb848ce",
-    "dc358e5990e212e6c9ee73c7fed51ba0",
     "ce25fc8152b0aa3013786214346367ce",
     "42aee1e503a8ef2a02c23dba0a2c05eb",
     "606d67c3e56ae8f67e6c0c2952069d3a",
@@ -16001,7 +15994,14 @@
     "3f008ece47e1dc29e7f2cb753576e92a",
     "722f6d6989fca42e110fcbbb679c81a8",
     "64b1bb01949ee1812d8d5036ea808b0b",
-    "a14be2afa197dcc0eb0f255ee2afa672"
+    "a14be2afa197dcc0eb0f255ee2afa672",
+    "b6d5a0f7a62de303063a08a6e78d047d",
+    "f80ecb034ff588e297c47d06b55a881e",
+    "0eb632781f4ff0257872d1b9cfdfbeff",
+    "85cb199873a5aecfbd095d5de8cac073",
+    "9503f3e4e27b4abc79f7e3b64c8fcc87",
+    "cd952f517f3ce8e7cb27977131b73a3d",
+    "a2a6458d0fcf71a23e731b07a3c577df"
   ],
   "transfers": {
     "pages": {
@@ -21144,6 +21144,26 @@
     {
       "t": "100 club esports foundation global gulf nbsp programme teams today widens",
       "ts": 1796823953.9239178
+    },
+    {
+      "t": "2027 arabia asia big biggest blast cs2 cup esl esports events league lines major perfect pgl pro saudi shanghai take ten world",
+      "ts": 1796823959.3589313
+    },
+    {
+      "t": "12 15 across anubis approximately egyptian every major map maps once only out played singapore stages themed three times",
+      "ts": 1796823964.9547439
+    },
+    {
+      "t": "1 10 100 aires asks buenos cut dates deserve events graham head know major majors messioso months must name off offs operations out path pitt shanghai teams their theirs thieves tier valve vrs",
+      "ts": 1796823968.4747584
+    },
+    {
+      "t": "benched expect final form g2 his major meets nip old open playoffs quarter r1nkle ratings reunion singapore team thursday veto",
+      "ts": 1796823971.8937972
+    },
+    {
+      "t": "000 1 15 16 2027 25 250 5 arabia esl league leaves march move play pro saudi season stockholm studio teams their",
+      "ts": 1796823975.4685268
     }
   ]
 }
