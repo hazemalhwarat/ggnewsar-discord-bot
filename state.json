@@ -1,10 +1,5 @@
 {
   "urls": [
-    "https://www.gamesindustry.biz/analyst-console-shipments-drop-365-to-64m-units-during-q3-on-run-up-to-major-releases",
-    "https://www.gamesindustry.biz/gta-6-leads-the-game-awards-2026-with-eight-nominations",
-    "https://www.gamesindustry.biz/how-to-build-a-welcoming-company-culture-in-times-of-turmoil",
-    "https://pley.gg/cs2/astralis-head-to-singapore-with-a-loan-player-after-cmtry-leaves/",
-    "https://pley.gg/valorant/last-seoul-champion-zmjjkk-leaves-edg-as-full-sense-lose-primmie/",
     "https://pley.gg/apex-legends/160-teams-chase-eight-sapporo-places-in-algs-last-chance-qualifiers/",
     "https://pley.gg/cs2/zywoo-and-vitality-lead-counter-strikes-big-night-at-the-esports-awards/",
     "https://pley.gg/cs2/faceit-ban-11626-smurfs-and-return-19-7-million-elo-before-season-10/",
@@ -7999,14 +7994,14 @@
     "https://www.invenglobal.com/articles/29747/netmarble-opens-12-week-growth-support-server-one-for-vampir",
     "https://www.invenglobal.com/articles/29746/soop-to-broadcast-3-valorant-offseason-tournaments",
     "https://www.invenglobal.com/articles/29744/master-of-fantasy-expands-cbt-capacity-to-1000-participants",
-    "https://www.invenglobal.com/articles/29745/riot-games-to-host-convergence-fest-featuring-tft-and-riftbound"
+    "https://www.invenglobal.com/articles/29745/riot-games-to-host-convergence-fest-featuring-tft-and-riftbound",
+    "https://www.invenglobal.com/articles/29743/architect-land-of-exiles-opens-hyper-boost-server-for-new-and-returning-players",
+    "https://www.invenglobal.com/articles/29742/the-witcher-4-to-support-korean-voice-dubbing-from-launch-day",
+    "https://www.invenglobal.com/articles/29741/battlenet-30th-anniversary-unveils-timewalking-feature-for-personal-stats",
+    "https://www.invenglobal.com/articles/29740/no-more-start-of-the-month-dread-desired-improvements-for-maplestorys-winter-showcase-selection",
+    "https://www.invenglobal.com/articles/29739/cheonsangbi-m2-reaches-no-1-popular-game-on-google-play-one-day-after-launch"
   ],
   "title_hashes": [
-    "969d46e9bd05de09495373755c9e5cac",
-    "aaac2bfb7a3a2562d05a2dee9a99168e",
-    "a9c0318d25c31f3395208ea007973090",
-    "01ccb05449bb79fcae76549c9a45f5e1",
-    "8740e6fe0ed4c97ece0cdc811dc5a573",
     "bb9ab1734400b511bd018aca1374b609",
     "d95e92f3f05646fac68389053cb627c8",
     "09d3634d7c0a4f9591889830b0371aca",
@@ -16001,7 +15996,12 @@
     "fe7766aabe67783cac05ccf061c5f623",
     "49cad669a843bb8cd887449c54160faa",
     "c23fee77e4d6cb7ccf8d23c2a7c50d2b",
-    "5ed130afcdec58053a1a5d7aa8d6ef9c"
+    "5ed130afcdec58053a1a5d7aa8d6ef9c",
+    "956ac0ebb87f9b5be57a7998cf959023",
+    "17168168bb437b796806caf7f5159986",
+    "dbcfc2c73b6fa3eb627837ba4be2383a",
+    "abccd32c903bc8236d8859fd4ada64b0",
+    "372a5c5806e8bc9cdc6510382c956a96"
   ],
   "transfers": {
     "pages": {
@@ -20944,6 +20944,26 @@
     {
       "t": "000 1 11 13 compete convergence december during featuring fest festival games host hosting las local open over place players riftbound riot taking tft time vegas will",
       "ts": 1796823750.8560092
+    },
+    {
+      "t": "aquatree architect boost developed drimage exiles game hyper land limited massively mmorpg multiplayer new online opening opens players playing published returning role server",
+      "ts": 1796823756.9121008
+    },
+    {
+      "t": "4 day dubbing full korean launch one projekt red release right support title upcoming voice will witcher",
+      "ts": 1796823760.4473736
+    },
+    {
+      "t": "30th allows anniversary battle blizzard entertainment feature gameplay has introduced launch mark net personal players records review stats their timewalking unveils will",
+      "ts": 1796823764.07784
+    },
+    {
+      "t": "12 buffing challengers champion compiled cumbersome december desired dread host improvements its maplestory month more procedures quality raid saturday selection showcase start system will winter world",
+      "ts": 1796823768.043776
+    },
+    {
+      "t": "1 9 after announced arts authentic chart cheonsangbi day december developed first game games gni google korea launch m2 martial mmorpg one play popular ranked reaches sesisoft soft south that",
+      "ts": 1796823771.702553
     }
   ]
 }
