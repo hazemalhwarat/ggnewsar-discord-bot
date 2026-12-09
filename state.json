@@ -1,10 +1,5 @@
 {
   "urls": [
-    "https://www.invenglobal.com/articles/28739/league-of-legends-team-voice-goes-live-in-na-and-oce-after-delay",
-    "https://www.hltv.org/news/46011/cobblestone-overhaul-and-major-stickers-arrive-in-new-cs-update",
-    "https://insider-gaming.com/black-friday-2026-gaming-deals-costco/",
-    "https://insider-gaming.com/gta-6-screenshots-surface-social-media/",
-    "https://www.dexerto.com/fortnite/fortnite-pro-huty-kicked-from-org-days-after-flipping-off-camera-at-fncs-globals-3414261/",
     "https://www.dexerto.com/rocket-league/rocket-league-pro-kofyr-banned-from-rlcs-until-2027-after-allegations-of-inappropriate-touching-3414253/",
     "https://news.google.com/rss/articles/CBMihAFBVV95cUxQZldQeDNVWnNaeEd5cWVRTEhWTGROeUR5UjZyWXFsTG54VUpyLUQ0QnMwc2cySTUyRElIaWJWQTBjMjZ3VV9NRGtIejNLR2R1UlYtSXhUSlpITGw3aEJTYU9XX3NjOVJ4UmprSFJqVUZGVVpoX3RCb0cteEpKem50d3RVSC0?oc=5",
     "https://www.hotspawn.com/dota2/news/can-anyone-stop-the-dragons-1win-essence-iiii-grand-final-predictions",
@@ -7999,14 +7994,14 @@
     "https://www.invenglobal.com/articles/29723/team-voice-chat-introduced-to-lol-korean-server",
     "https://www.invenglobal.com/articles/29722/pubg-mobile-confirms-final-16-teams-for-2026-global-championship-in-istanbul",
     "https://www.invenglobal.com/articles/29721/cygames-to-sponsor-the-300000-g1-american-oaks-for-a-second-straight-year",
-    "https://www.invenglobal.com/articles/29719/flatout-4-total-insanity-vr-comes-to-ps-vr2-on-december-15th"
+    "https://www.invenglobal.com/articles/29719/flatout-4-total-insanity-vr-comes-to-ps-vr2-on-december-15th",
+    "https://www.invenglobal.com/articles/29717/how-us-esports-organizers-can-keep-their-personal-number-off-public-event-forms",
+    "https://www.invenglobal.com/articles/29716/starship-troopers-extermination-update-14-adds-the-morita-mk1-smart-rifle",
+    "https://www.invenglobal.com/articles/29715/gta-6-leads-2027-bafta-games-awards-longlist-with-12-entries",
+    "https://www.invenglobal.com/articles/29714/uk-to-ban-under-16s-from-discord-twitch-and-other-social-media-from-may-26th-2027",
+    "https://www.invenglobal.com/articles/29713/iqunix-launches-ev63-christmas-edition-keyboard"
   ],
   "title_hashes": [
-    "bbb98547292f9c186fce363d7804d07f",
-    "9753ef91f917c44d701bef9eae47af46",
-    "f63d12de850dfda49983034f2ff12c7f",
-    "333aaac0b79e74ea1224e9413274f3d9",
-    "b6e9d46d941db4ce9e7507819a8f7379",
     "29e89f45eb3df17943e413aef897d3de",
     "a704b02d8d234936dedbb119181b994d",
     "dd06401b509eeca9f883a486b3acec1c",
@@ -16001,7 +15996,12 @@
     "4714ecdb4d58e9c7e3b8c2b68d3d77e6",
     "b8c21b4316d658c0a971b7d2c1e5bc93",
     "eacb90a984476e8d5c1f1ccd400856ff",
-    "f08c794185b30d3611e42d0763a00045"
+    "f08c794185b30d3611e42d0763a00045",
+    "0aa5536b6abafc7613a30475a0eb3c86",
+    "edcf0d486f7c5c387b6d5f02a880407a",
+    "1d4f1e9a20fa983cc76151e1357ed1f4",
+    "ce10614eb721d9c622a83ea95602fa95",
+    "d45c4e29568be8e1a3edee9555febe19"
   ],
   "transfers": {
     "pages": {
@@ -21040,6 +21040,26 @@
     {
       "t": "15th 2026 4 adaptation announced arcade comes crash december flat2vr flatout has heavy insanity launch playstation racer reality studios that total virtual vr2 will",
       "ts": 1796780680.5934553
+    },
+    {
+      "t": "about amateur before can checked digital esports event forms hasn how hygie keep last left minutes number off one organizer organizers personal public start states still teams ten their there thing thinks tournament united when",
+      "ts": 1796780686.1162825
+    },
+    {
+      "t": "14 16 1997 adds based extermination film first fps free have industries knights mk1 morita offworld peak person player publisher released rifle shooter smart starship troopers updat update",
+      "ts": 1796780689.6884592
+    },
+    {
+      "t": "12 2027 6 appearing auto awards bafta early emerged entries frontrunner games grand gta has leads longlist newly next revealed theft times year",
+      "ts": 1796780693.0823379
+    },
+    {
+      "t": "16s 2027 26th accounts announced ban barred discord government has holding including may media other platforms social that twitch under will",
+      "ts": 1796780696.4436479
+    },
+    {
+      "t": "239 christmas comes edition effect ev63 gaming hall holiday iqunix keyboard launches magnetic only sale switches ultra version",
+      "ts": 1796780699.9225276
     }
   ]
 }
