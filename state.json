@@ -1,13 +1,5 @@
 {
   "urls": [
-    "https://news.google.com/rss/articles/CBMic0FVX3lxTE0yVno4SDlWME5oZ1RwVUhrZ091UWNZSFdMVUlrdHRFb0VQUEkxdS00SFVSWWRZRThVTktrWmt2LWZ2NU94Y2VKNzk2MGM4QVpyMWZ1cjZtV2tlMS1FeXRJRUUzcDNmMzhiOXBxVmJva2hsTlk?oc=5",
-    "https://news.google.com/rss/articles/CBMiowFBVV95cUxQNGRhRHZGd1g2NTFSbms3cEJBVzZ2X215MFJDUzlUTExpX2pTTVdGZ0V0cGlUSGxIN2MzRzZJSDNvSV9ENGdua1FtSFB2X01iZ1NzcjhhbUNNNUxpbmdLazJLek8wMnFSaWJtaVRPaDVKZERUR2pNbzB0REFxXzVHVXhESXVqQ0J0OXgyNWl0NGlZWFhaQ0dUeEprc1FlXzJRbERz?oc=5",
-    "https://pley.gg/cs2/snowy-cobblestone-lands-in-cs2-as-valve-open-the-singapore-major-hub/",
-    "https://news.google.com/rss/articles/CBMilAFBVV95cUxOYzdlSFdLUXd1WTlPcnRGa2FaWUI0bjROWTZwTXIzT3V5MTV1NE43aTdWSmFNREJkWlloaVJ4d1hGRTBZUElIdU42WmpXQ010WU52WFFqSnhTR1lnRUlqeXJzTzFZVXRKclk3RWlhT1Z0T1piMHFpeUJnbUh2M2dRQmhpQmRfQjNvaTRyRjE1STNkVHYy?oc=5",
-    "https://g2esports.com/blogs/news/g2-and-umbro-team-up-for-a-football-inspired-sportswear-collection",
-    "https://www.invenglobal.com/articles/28785/arkheron-to-launch-into-early-access-live-at-dreamhack-stockholm-on-november-27th",
-    "https://www.invenglobal.com/articles/28784/world-of-warcraft-legends-of-azeroth-box-set-of-pixel-art-collectibles-opens-pre-orders-december-11th",
-    "https://www.invenglobal.com/articles/28783/ishowspeed-counter-strike-2-and-team-vitality-among-winners-at-2026-esports-awards",
     "https://www.invenglobal.com/articles/28782/unity-openai-and-meshy-ai-gather-for-unity-ai-game-jam",
     "https://www.invenglobal.com/articles/28781/mimesis-wins-excellence-award-at-2026-korea-game-awards",
     "https://www.invenglobal.com/articles/28780/100-out-of-100-a-perfect-score-gta-vi-10",
@@ -7999,17 +7991,17 @@
     "https://esports-news.co.uk/2026/12/08/lgd-gaming-come-from-behind-to-beat-second-ranked-parivision-at-dreamleague-season-30/",
     "https://theloadout.com/spider-man-beyond-the-spider-verse-trailer-shows-two-miles-morales",
     "https://insider-gaming.com/gta-6-saw-easter-egg/",
-    "https://insider-gaming.com/how-to-rob-bank-vaults-gta-6-method-missions/"
+    "https://insider-gaming.com/how-to-rob-bank-vaults-gta-6-method-missions/",
+    "https://insider-gaming.com/gta-6-teenage-mutant-ninja-turtles-easter-egg/",
+    "https://insider-gaming.com/astrae-oratio-release-window-revealed-dev/",
+    "https://insider-gaming.com/nyt-connections-hints-solutions-december-9-1277/",
+    "https://insider-gaming.com/lol-patch-26-24-champion-buffs-nerfs/",
+    "https://insider-gaming.com/sony-patent-playable-streamer-moments/",
+    "https://insider-gaming.com/discord-checkpoint-lab-2026-all-stats-create-character/",
+    "https://insider-gaming.com/marvel-rivals-season-11-5-patch-notes-all-buffs-nerfs/",
+    "https://insider-gaming.com/playstation-gives-publishers-until-december-2027-to-order-discs/"
   ],
   "title_hashes": [
-    "850d1d695ede7a8ff8904a779f7082ca",
-    "850d1d695ede7a8ff8904a779f7082ca",
-    "850d1d695ede7a8ff8904a779f7082ca",
-    "7385fa392387df442aaa9807cef0af15",
-    "0038c194311ac3ff6d28005bf4176953",
-    "bae8ab3b6c2cc1db2ffed7c6e7c1ccb3",
-    "0b3d91a70a8b92fc828515a4a3f310dc",
-    "3966a90e98496829a215a7a7318e702a",
     "511659eef31d8007b766fba8ba0c168a",
     "90e47b28e0417c0d8982615b3369f89b",
     "21c83702a544f56dd6faa5ae045b8f5b",
@@ -16001,7 +15993,15 @@
     "281d6238e064662e7901732b8e92d67f",
     "bdeedd27548c68e52b5ff4178bd607d7",
     "d4edb1c0905cbeabd4344c388d09f051",
-    "f58907fb17218df2d0145e32aa337bf0"
+    "f58907fb17218df2d0145e32aa337bf0",
+    "365f923aea95555d87d92baceee047f5",
+    "d8f624ed4bc3be454b3840e37b97c53a",
+    "ac51e93e3680db738eba1465b31681e4",
+    "c1d05f786260166e162a85d61d624d00",
+    "4c8e87878211da570360bc3ab9c5ed4d",
+    "df4b9c10bbb3762ae4db00e193f7b60f",
+    "dfb00e45eb0c6b6a1860335ad945b2fa",
+    "d6fa1679ce6b0848094c683b886fb4e8"
   ],
   "transfers": {
     "pages": {
@@ -21100,6 +21100,26 @@
     {
       "t": "6 bank best but explained gta here hitting how learn method missions needed post rob successfully trying vaults wall what you",
       "ts": 1796780741.0386963
+    },
+    {
+      "t": "6 can easter egg explains find game gta guide has how location more mutant ninja post teenage this trigger triggers turtles you",
+      "ts": 1796780746.3335319
+    },
+    {
+      "t": "38 amp appeared astrae developers director during game hit korean market mobile new oratio post recent release south suggested teased when will window",
+      "ts": 1796780750.0426521
+    },
+    {
+      "t": "allow clips could embedded expe experience experiences game gameplay iconic into latest moments patent playable post sony streamer though turn watermark you yourself",
+      "ts": 1796780753.6675618
+    },
+    {
+      "t": "2026 all already also arrived character checkpoint create details discord get has here how lab more post see stats this time you",
+      "ts": 1796780757.1133075
+    },
+    {
+      "t": "1 2027 appeared approval december discs first game get given gives has officially order physical playstation post publishers until",
+      "ts": 1796780761.7042642
     }
   ]
 }
