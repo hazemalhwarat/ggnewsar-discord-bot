@@ -1,13 +1,5 @@
 {
   "urls": [
-    "https://www.invenglobal.com/articles/28764/crimson-desert-wins-8-awards-at-2026-korea-game-awards",
-    "https://www.invenglobal.com/articles/28763/jungler-ha-vincenzo-seung-min-joins-bfx",
-    "https://www.invenglobal.com/articles/28762/nongshim-redforce-extends-contract-with-calix-seon-hyeon-bin-through-2028",
-    "https://www.invenglobal.com/articles/28761/china-promises-most-favored-nation-treatment-for-games-in-fta-follow-up-negotiations",
-    "https://www.invenglobal.com/articles/28760/nongshim-extends-contract-with-coach-kim-bono-gi-beom-through-2028",
-    "https://www.invenglobal.com/articles/28758/wemade-connect-opens-pre-registration-for-lost-sword-in-japan",
-    "https://www.invenglobal.com/articles/28757/cookie-run-kingdom-releases-angel-of-doom-update",
-    "https://www.invenglobal.com/articles/28759/2026-korea-game-awards-to-be-held-nov-18-at-4-pm",
     "https://www.invenglobal.com/articles/28756/mcst-minister-choi-hwi-young-i-will-persuade-relevant-ministries-on-game-production-tax-credits",
     "https://www.invenglobal.com/articles/28755/the-first-descendant-adds-time-manipulating-descendant-monet",
     "https://www.invenglobal.com/articles/28754/microsoft-kicks-off-ignite-unveils-new-ai-technologies",
@@ -7999,17 +7991,17 @@
     "https://insider-gaming.com/fortnite-disney-plus-avengers-rewards/",
     "https://insider-gaming.com/how-to-find-and-trigger-the-scarface-easter-egg-in-gta-6-little-friend-w-10-smg-free-shirt-vehicle/",
     "https://insider-gaming.com/build-a-rocket-boy-creditors/",
-    "https://insider-gaming.com/exclusive-injustice-3-story-synopsis-reveals-first-game-details/"
+    "https://insider-gaming.com/exclusive-injustice-3-story-synopsis-reveals-first-game-details/",
+    "https://insider-gaming.com/kicks-transfers-from-mandatory-set-to-join-team-liquid/",
+    "https://insider-gaming.com/persona-6s-steam-page-updated-game-awards/",
+    "https://www.dexerto.com/fortnite/fortnite-pro-huty-kicked-from-org-days-after-flipping-off-camera-at-fncs-globals-3414261/",
+    "https://www.dexerto.com/rocket-league/rocket-league-pro-kofyr-banned-from-rlcs-until-2027-after-allegations-of-inappropriate-touching-3414253/",
+    "https://estnn.com/marvel-rivals-balance-changes-season-11-5-buffs-nerfs/",
+    "https://estnn.com/overwatch-patch-notes-season-6-6v6-health-knockback/",
+    "https://www.nerfplz.com/2026/12/weird-pick-180-support-hwei.html",
+    "https://www.nerfplz.com/2026/12/most-overrated-champions-in-lol-10-that.html"
   ],
   "title_hashes": [
-    "6a96ab35c592bb20832d9f2bb4e01388",
-    "da1700b9314bc03e776d1b0197ff67a6",
-    "6fbff550ea62e382706dd04f3b719813",
-    "1ca70e943237cbf4d4342a2e86b66cda",
-    "1bb88b88790d402a029c1fe7cd308d5c",
-    "e62ef64be3cb6490161c1ad6e6f197c1",
-    "20cb72ef951a7827db7e53cc8bf19db7",
-    "2983cd479be05492f9d276c591a22f7c",
     "a0654acf3795f87b35fcad14201d2e8f",
     "a5e8d64456bd59e17ef6504850eeaf85",
     "850d1d695ede7a8ff8904a779f7082ca",
@@ -16001,7 +15993,15 @@
     "564dd5bc4c7fed08ff84e28780c354f3",
     "a86d986d9cd327941f1800dcb6dbeb7a",
     "0c4fc2728ce4987e0332950a425f5c28",
-    "5557d07de66301d4935e5a618ff8a4b5"
+    "5557d07de66301d4935e5a618ff8a4b5",
+    "9654d3b355b8686d2aec4bf2f454c4b9",
+    "597a6470bff6615f820c99e0909dced2",
+    "edf264cc1e4ffbd315c01abb4150a3f1",
+    "3ceee4608d60be3e20a2f7c322541188",
+    "9fefcca188b11ac366c380f7d6170eba",
+    "35fd27d096a11d4b97e270aa570f82e2",
+    "1c4e46ca30d2b6a807ffe1d3ba4f1e4d",
+    "49863695fc88c2cd541bfea5b9bd849d"
   ],
   "transfers": {
     "pages": {
@@ -21024,6 +21024,26 @@
     {
       "t": "3 alongside details direction exclusive first game have headed injustice new post reveals screenshots sequel story synopsis",
       "ts": 1796823833.9333494
+    },
+    {
+      "t": "2027 after appeared days departed emea first has join kickoff kicks kimmie laasner liquid mandatory only post qualifying roster set team transfers vct",
+      "ts": 1796823839.502603
+    },
+    {
+      "t": "6 8217 approaches around awards been corner could game has just new page persona post steam trailer updated way",
+      "ts": 1796823843.0398524
+    },
+    {
+      "t": "11 20261211 27 america balance black buff buffs captain cat changes control crowd december disappear effects every get hela heroes invisible marvel nerf nerfs psylocke rivals seven take utc version woman",
+      "ts": 1796823846.9174013
+    },
+    {
+      "t": "180 almost because carries ever gets has him hwei lane laner literally mid nobody one only pick properly riot separate sets spell support tags taken them three use weird",
+      "ts": 1796823850.5347507
+    },
+    {
+      "t": "10 actual bad can cash champion champions have here just lol makes more most near noise none nowhere one overrated picks reputation scare should shows some team ten terrifying than that them these they when you your",
+      "ts": 1796823854.1495638
     }
   ]
 }
