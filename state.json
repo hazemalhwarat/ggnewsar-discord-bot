@@ -1,10 +1,5 @@
 {
   "urls": [
-    "https://www.hltv.org/news/46012/media-inner-circle-owner-detained-in-italy",
-    "https://www.dexerto.com/call-of-duty/call-of-duty-pro-temp-arrested-on-domestic-violence-aggravated-assault-charge-3421439/",
-    "https://insider-gaming.com/clair-obscur-expedition-33-writer-left-sandfall/",
-    "https://insider-gaming.com/gta-6-ultimate-edition-vintage-city/",
-    "https://insider-gaming.com/gta-6-voice-actors/",
     "https://insider-gaming.com/workers-taking-time-off-gta-6/",
     "https://insider-gaming.com/how-to-take-drugs-in-gta-6/",
     "https://insider-gaming.com/who-is-mandy-gta-6-when-do-you-meet-serial-killer/",
@@ -7999,14 +7994,14 @@
     "https://www.invenglobal.com/articles/29798/benq-launches-rd280ug-120hz-programming-monitor",
     "https://www.invenglobal.com/articles/29797/sudden-attack-brings-back-12-season-weapons-in-2026-final-season-update",
     "https://www.invenglobal.com/articles/29796/nexon-ceo-junghun-lee-please-remember-that-we-are-a-game-company",
-    "https://www.invenglobal.com/articles/29795/kakao-games-donates-20-million-won-raised-via-odin-event"
+    "https://www.invenglobal.com/articles/29795/kakao-games-donates-20-million-won-raised-via-odin-event",
+    "https://www.invenglobal.com/articles/29794/lineage-m-chinese-version-lineage-bloodline-set-for-official-launch-on-january-6-2027",
+    "https://www.invenglobal.com/articles/29792/sunset-hills-physical-edition-launches-in-korea-for-nintendo-switch",
+    "https://www.invenglobal.com/articles/29791/playstation-portal-launches-starter-guide-released",
+    "https://www.invenglobal.com/articles/29793/taipei-game-show-2027-opens-b2b-pre-registration",
+    "https://www.invenglobal.com/articles/29790/neverness-to-everness-reveals-new-20-regions-in-version-16-preview"
   ],
   "title_hashes": [
-    "8233e62151f2d0778c0e7909071b55af",
-    "dea871783c8101f1c40fdc999e9c39d8",
-    "dadcbf10b185d1f6d859cab1369cd751",
-    "dbb86134749e94b0f13cb357bef7e9bd",
-    "305560351aea5101a27a2b6e283aa968",
     "d9c832d148bced3f8275e0fdd50f08d6",
     "98824aa42949dfb06420b6f4ff832d2d",
     "220a0c04c01d540c3ed38cbecc8af38d",
@@ -16001,7 +15996,12 @@
     "ddf8d810e5d19f09e60b8bbdd7405a3b",
     "f6d54fdea68d78334f1ee1437936be7d",
     "dc4572c445a0a066fbb244a01866c5dc",
-    "40ba880bb7cd37422d26ba13ccfa59cc"
+    "40ba880bb7cd37422d26ba13ccfa59cc",
+    "c9f51416b5458c4c8cd057cc79a05be4",
+    "2e1fd0f89d2cf9769d087eae986fc8dd",
+    "9ca50cda99edaf8e34ca16605b2a38d8",
+    "9aec764f8989850815e42353d7376635",
+    "d35b4819a40e0042b5f7909668a1858a"
   ],
   "transfers": {
     "pages": {
@@ -21092,6 +21092,26 @@
     {
       "t": "000th 10 2 20 announced childfund commemorating corp day december delivered donates donation event following games kakao korea million odin raised service that via won",
       "ts": 1796877453.5765622
+    },
+    {
+      "t": "2027 6 bloodline china chinese january launch lineage localized mmorpg mobile official officially set title under version will",
+      "ts": 1796877459.0558763
+    },
+    {
+      "t": "10th across all chapters complete edition hills includes korea korean launched launches nintendo officially physical release story subtitles sunset supporting switch three",
+      "ts": 1796877462.5492778
+    },
+    {
+      "t": "10th also beginners black domestic exclusive guide korean language launches midnight model officially only player playstation portal published released starter",
+      "ts": 1796877465.9791346
+    },
+    {
+      "t": "19 2027 21 b2b game has january open opened opens operate pre registration remain show taipei until visitors will zone",
+      "ts": 1796877469.3494265
+    },
+    {
+      "t": "0 1 2 6 9 broadcast characters class december during ellie everness its neverness new nitsa preview regions revealed reveals version",
+      "ts": 1796877473.4690938
     }
   ]
 }
