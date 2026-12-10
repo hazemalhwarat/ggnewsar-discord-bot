@@ -1,12 +1,5 @@
 {
   "urls": [
-    "https://www.invenglobal.com/articles/28826/gta-6-developers-share-insights-on-the-creation-of-vice-city",
-    "https://www.invenglobal.com/articles/28824/lineage-m-3rd-week-of-november-limited-weekend-special-crafting-info",
-    "https://www.invenglobal.com/articles/28823/jonathan-rogers-poe2s-official-launch-goal-is-1-million-players",
-    "https://www.invenglobal.com/articles/28813/kanavi-parts-ways-with-hanwha-life-esports-after-one-season",
-    "https://www.invenglobal.com/articles/28809/zeus-parts-ways-with-hanwha-life-esports-after-two-seasons",
-    "https://www.invenglobal.com/articles/28810/13-tips-i-wish-i-knew-before-starting-gta-6",
-    "https://www.invenglobal.com/articles/28795/zeus-choi-woo-je-ends-contract-with-hanwha-life-will-he-return-to-t1",
     "https://www.invenglobal.com/articles/28790/disney-expands-investment-in-korean-content-unveils-live-esports-broadcasts-and-new-original-lineup",
     "https://www.vlr.gg/792308/9z-globant-unveils-roster-ahead-of-latam-south-qualifier-playoffs",
     "https://www.vlr.gg/792301/yfp-announces-new-look-roster-ahead-of-na-qualifiers",
@@ -7999,16 +7992,16 @@
     "https://news.google.com/rss/articles/CBMid0FVX3lxTFBxSE9IOTNUeUZQVVJnclIySkMyRnBoS1NGbVVBRXQ1REk1R29Fc0hOdnQzYUY0ZlZsQUVzd0V6SFdTQ3QtSzYxemdrcktlT3NqSnRjZGdQU2pMQ3MzblFhNHdvVEhydkRIajhBbGVES1ZkQkR1Rk5V?oc=5",
     "https://mp1st.com/news/xbox-aggressive-marketing-campaign-modern-warfare-4",
     "https://www.hotspawn.com/dota2/news/new-dota-2-hero-bex-and-bogg-role-and-abilities-explained",
-    "https://www.hotspawn.com/counter-strike/news/falcons-bench-karrigan-kyousuke"
+    "https://www.hotspawn.com/counter-strike/news/falcons-bench-karrigan-kyousuke",
+    "https://www.hotspawn.com/ea-fc-27/news/ea-fc-pro-open-27-week-2-recap",
+    "https://www.hotspawn.com/world-of-warcraft/news/wow-forever-raid-prep",
+    "https://www.hotspawn.com/fortnite/news/infinite-token-in-fortnite",
+    "https://news.google.com/rss/articles/CBMimwFBVV95cUxNY0t4ckJ5REoxeFlmSS0wLVFoaFBuTEtEYldiRm5oaGRLTC02cEVTQTlQV3p5bURTaE9VYkhDcFM1THJDMU9pYWlpUE50WC1NUEZrSUtlbEpNbHUtSnh0WkJFYmNDYlJYUlpiclY1VHh3Z1VwamRQNzNyUFlJamJqdjlfTm5HZlpTUWRycXQ1UWhJUzdNeG03cUlVaw?oc=5",
+    "https://esportswales.org/welsh-club-s-e-a-dragons-crowned-bfbs-pro-league-champions/?utm_source=rss&utm_medium=rss&utm_campaign=welsh-club-s-e-a-dragons-crowned-bfbs-pro-league-champions",
+    "https://esportsadvocate.net/2026/12/overactive-media-private-placement-c1m/",
+    "https://esportsadvocate.net/2026/12/pgl-singapore-2027-invite-bonus-major-sticker-revenue/"
   ],
   "title_hashes": [
-    "c0e024136cb9e0df7021c71da6762ea9",
-    "41bb1f3ed753a8e9ff68404c947bafd0",
-    "483560655377cc634f654af7fd73f79c",
-    "d222e918797fe5a7d59dc3b226d0cbfe",
-    "a86c094dc552725ee2a7230ca2e479dd",
-    "3c78b2e66309fc864e510b5698577132",
-    "fed7c0c157299013f7ce67f47212c65b",
     "47c1040cacb19b856dc4b5ae0927f397",
     "b5eb18ede38e617faf5996d1d86218ab",
     "5768120dc7294673a9b9fd3b9d0ebe03",
@@ -16001,7 +15994,14 @@
     "110010b9f88650de7ede79262a95819a",
     "b727867f3cd59f9049daa54ad89d77e6",
     "064cf8a9bb5298e6340950a0761484e6",
-    "ac8dfce00fd4ba64995dc179ea805392"
+    "ac8dfce00fd4ba64995dc179ea805392",
+    "e1ca5907e08e0417e93a0078481a2298",
+    "f9cdfaf08ddaa678f3c8141b00f3b43a",
+    "a48f207553b9e2f81e33d5a60c35d68a",
+    "9ac83500c0437e18be9c09b78ec68b67",
+    "ce25fc8152b0aa3013786214346367ce",
+    "d432600a4beb91abe545642600da532c",
+    "af67af2dec0fa335e7d1be9458ca05a3"
   ],
   "transfers": {
     "pages": {
@@ -21212,6 +21212,26 @@
     {
       "t": "8220 8221 after andersen been bench confirmed failure falcons finn follows has have karrigan kyousuke lukin maksim mounting move moved officially season speculation that what",
       "ts": 1796877569.873662
+    },
+    {
+      "t": "2 27 belonged board dahman dominated each four groups had headlines jonas jonny nassada nassim open players pro recap respective som take their two week wins wirth",
+      "ts": 1796877575.2330072
+    },
+    {
+      "t": "60 8217 ahead attunement barrow before deeps dropping either everything forever fresh has hyjal important lair let new onyxia prep raid raids remember sort summit thing two walk way while will wow you",
+      "ts": 1796877578.5884604
+    },
+    {
+      "t": "14 although big days everything fortnite game get had hit infinite item last let pirate players prize season shop special there this token twice which",
+      "ts": 1796877581.8944323
+    },
+    {
+      "t": "0 000 025 1 1m 702 92 below cad each koi last less media million movistar overactive owner plans price priced raise sale seeks selling set share similar than toronto units usd year",
+      "ts": 1796877585.3944726
+    },
+    {
+      "t": "000 2 2027 60 about accepting attend collapses counter cs2 each earned far five have highest invitation its major october offers pay pgl ranked revenue say singapore sticker strike teams they top tournament what will",
+      "ts": 1796877588.8439236
     }
   ]
 }
