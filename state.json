@@ -1,10 +1,5 @@
 {
   "urls": [
-    "https://www.invenglobal.com/articles/28805/goddess-of-victory-nikke-adds-new-ssr-nikke-sky",
-    "https://www.invenglobal.com/articles/28804/esports-foundation-expands-road-to-enc-2027",
-    "https://www.invenglobal.com/articles/28803/maplestory-launches-blue-archive-collaboration",
-    "https://www.invenglobal.com/articles/28801/black-desert-calpheon-ball-to-be-held-in-suwon-on-december-12",
-    "https://www.invenglobal.com/articles/28802/neverness-to-everness-nominated-for-best-mobile-game-at-tga-2026",
     "https://www.invenglobal.com/articles/28800/com2us-zeus-god-of-arrogance-wins-excellence-award-at-korea-game-awards",
     "https://www.invenglobal.com/articles/28799/soop-to-exclusively-broadcast-two-international-starcraft-ii-tournaments",
     "https://www.invenglobal.com/articles/28798/witch-the-showdown-launches-in-steam-early-access",
@@ -7999,14 +7994,14 @@
     "https://www.invenglobal.com/articles/29808/warframe-tau-launches-across-all-platforms-adds-two-new-zones",
     "https://www.invenglobal.com/articles/29807/wuthering-waves-evolves-once-more-with-version-40-85",
     "https://www.invenglobal.com/articles/29806/robotnik-attempts-to-rewrite-history-via-time-travel-in-second-sonic-the-hedgehog-4-trailer",
-    "https://www.invenglobal.com/articles/29805/quiry-blind-rudolph-guide-simple-enough-for-crown-tier-commanders"
+    "https://www.invenglobal.com/articles/29805/quiry-blind-rudolph-guide-simple-enough-for-crown-tier-commanders",
+    "https://www.invenglobal.com/articles/29804/world-of-warcraft-forever-opens-first-three-raids",
+    "https://www.invenglobal.com/articles/29803/msi-launches-mpg-infinite-z2-x3d-gaming-desktop",
+    "https://www.invenglobal.com/articles/29802/riot-collaborates-with-qwer-for-tft-prismatic-tour",
+    "https://www.invenglobal.com/articles/29801/uncharted-waters-origin-launches-investment-season-8",
+    "https://www.invenglobal.com/articles/29800/special-force-developer-dragonfly-requests-appeal-to-prevent-delisting"
   ],
   "title_hashes": [
-    "0e44526455707bca37aad78eedf07f02",
-    "6ea15daa686a2163e8835f7774c283f5",
-    "7f2c85fad0830c89d5960de09941be73",
-    "f2a73f4dc0e3a377f95cec7ceb849352",
-    "b727867f3cd59f9049daa54ad89d77e6",
     "e570adbd9d55dc30e67c0a8bf8c7b164",
     "d7fcc44fa2454f082e8c91f4f60e7358",
     "10ea86996ca38b41cb539bdecff5e22b",
@@ -16001,7 +15996,12 @@
     "9116d00d9902033f8bc8db1d0ca00ad5",
     "1a6b9b678aeacfe74c6fd95edd601c54",
     "1152abe043b0b0d8da2a06fb7a54cdde",
-    "5b615e3eefab77f140bdf74feac9c427"
+    "5b615e3eefab77f140bdf74feac9c427",
+    "45ded78ec1126922f851cec91897f448",
+    "cf47d8993518d538c4dd286b00c6b143",
+    "2b8abe88a2ef47972f546d0e3fe734ab",
+    "fe7a18fefa1c508cd0cf72d0dd54154e",
+    "999a6aa4d3febbb060215913c467e77a"
   ],
   "transfers": {
     "pages": {
@@ -21052,6 +21052,26 @@
     {
       "t": "100 blind burst commanders crit crown during enough goddess guide introduces limited nikke quiry rate rudolph simple tier victory winter",
       "ts": 1796877412.40939
+    },
+    {
+      "t": "10 blizzard december entertainment first forever its kst opened opens raids three warcraft world",
+      "ts": 1796877420.3845725
+    },
+    {
+      "t": "10th 5070 7 7800x3d amd announced d7nvr desktop equipped gamin gaming geforce has infinite korea launched launches mpg msi processor rtx ryzen system that x3d z2",
+      "ts": 1796877423.811048
+    },
+    {
+      "t": "celebrate collaborates collaborating games launch new prismatic qwer riot set tactics teamfight tft tour",
+      "ts": 1796877427.2094088
+    },
+    {
+      "t": "10th 28 8 added announced base been corporation games grade has have investment launched launches line mates origin season ships six that this three uncharted update waters",
+      "ts": 1796877430.6187286
+    },
+    {
+      "t": "appeal best delisting developer dragonfly entered expulsion first force game generation has its known kosdaq market prevent process requests special",
+      "ts": 1796877434.0290072
     }
   ]
 }
