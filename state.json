@@ -1,11 +1,5 @@
 {
   "urls": [
-    "https://news.google.com/rss/articles/CBMinwFBVV95cUxNbGJtMmtjN0E2eUZYQmZIZms0Qm5Pczg0RWs4U2sxU3RqZFFDOTBJTC12M2VUSS0zcjNsOU56WWl5N3kxS3R4dnJ3NHpZWDVyY2c3Y29rdTQza0hDbjE5QXpXZjZZaHNnTFRnZVpFNllCRGJ3VkFpVHBYZkpOZnBfZEJtYXJscTg2OGZsZThkTWo5b25zYXN6cWZWamVGcFE?oc=5",
-    "https://news.google.com/rss/articles/CBMioAFBVV95cUxPLVlzR05IU0ZIbFJZcThZb180X3prNE5obVA2cjZMU196TDNOVTRKM29RWWUwUTVXZE9FUW01QlVBaWVIMEZUMEw0S0lUZWpocGgwNGVoVWwwSk9rc2ZRbnpLTkJuVzlJSXQ5SlQ5ZUY3TFFaRldmb3BNdTdxM01iU3hRZm8xMVppd21lbzJKblhqeUZ3bWNzVldyQTJYVnpO?oc=5",
-    "https://www.invenglobal.com/articles/28859/netmarble-adds-melascula-a-new-story-region-and-a-raid-to-the-seven-deadly-sins-origin",
-    "https://www.invenglobal.com/articles/28858/assetto-corsa-rally-update-07-adds-lancia-delta-s4-cars-and-rally-sweden-stages",
-    "https://www.invenglobal.com/articles/28857/cookierun-crumble-update-adds-crumb-clash-mode",
-    "https://www.invenglobal.com/articles/28856/78-minutes-after-the-ending-alone-gta-6-credits-by-the-numbers",
     "https://www.invenglobal.com/articles/28855/10-consecutive-years-of-participation-kraftons-g-star-2026-booth",
     "https://www.invenglobal.com/articles/28854/gta-vi-sets-livestreaming-records-with-791m-peak-viewers-on-launch-day",
     "https://www.invenglobal.com/articles/28853/phantom-blade-zero-collaboration-at-zhitais-g-star-2026-booth",
@@ -7999,15 +7993,15 @@
     "https://www.invenglobal.com/articles/29816/fc-online-launches-winter-event-featuring-illit",
     "https://www.invenglobal.com/articles/29815/legendary-spear-appears-on-infinity-exchange-market-analysis",
     "https://www.invenglobal.com/articles/29814/bunny-garden-2-korean-version-launches-first-dlc",
-    "https://www.invenglobal.com/articles/29812/magumagu-2026-collaborates-with-baseball-drama-gift"
+    "https://www.invenglobal.com/articles/29812/magumagu-2026-collaborates-with-baseball-drama-gift",
+    "https://www.invenglobal.com/articles/29813/laghaim-holds-43-day-year-end-awards-event",
+    "https://www.invenglobal.com/articles/29811/attack-on-titan-3-launches-launch-trailer-released",
+    "https://www.invenglobal.com/articles/29810/wadiz-launches-ai-evolved-ugreen-nas-for-the-first-time-in-korea",
+    "https://www.invenglobal.com/articles/29789/vfive-games-unveils-teaser-video-for-droiyan-m",
+    "https://www.invenglobal.com/articles/29788/pok%C3%A9mon-fossil-museum-december-individual-tickets-sell-out-in-10-minutes",
+    "https://www.invenglobal.com/articles/29787/soop-to-exclusively-broadcast-t1s-osaka-fan-meeting-live"
   ],
   "title_hashes": [
-    "692bf62425e10cffc3e79325f333a790",
-    "5cd5c6570fd68ee741b8d5dfb2d9c31d",
-    "ed0bb9b31906708f5df83ce0a6cfaf80",
-    "585967caac6b1963506ae371492783a5",
-    "0586093e0f26c9fc5f25a07e894c602e",
-    "ffce2a6cfdced38246b1185528c311b2",
     "fbc2adce00028ed44e831c7bca91058f",
     "487cffdda0c3ead865fee93fc7169503",
     "addeb76fca0ef3bbbb8ec7bda8f1f102",
@@ -16001,7 +15995,13 @@
     "db1c2193e5f1bdf75c5b47c28d7f014a",
     "6b1bdba2540ac58775b021231df005f8",
     "0b581bbc3deff75dda126959457a7360",
-    "f58ca337fd21ff464502288ba4abbf44"
+    "f58ca337fd21ff464502288ba4abbf44",
+    "fd4dfc19e4f98bcc86caeed39ed9b0b3",
+    "4510bfc4b5586b53b83eaa083e02cf34",
+    "ecd90999eb4aa41ab741b577fcc333b0",
+    "3b4c55c028467fc3de7745045442b2b2",
+    "f9449adbcba22149309ab49a48f885cd",
+    "e65ce2cf9c51dcb5ea7dac132199f436"
   ],
   "transfers": {
     "pages": {
@@ -21048,6 +21048,26 @@
     {
       "t": "10 2026 announced baseball collaborates collaboration december drama event gift holding magumagu netmarble that",
       "ts": 1796933721.8638728
+    },
+    {
+      "t": "2026 43 announced awards day end event holding holds its laghaim masangsoft mmorpg that year",
+      "ts": 1796933726.9807892
+    },
+    {
+      "t": "10 announced attached ceo december evolved exclusively first hye idx korea korean launches launching line market nas nasync network new product series shin storage sung that time ugreen wadiz",
+      "ts": 1796933730.4017818
+    },
+    {
+      "t": "10th announced droiyan games has mmorpg mobile page released teaser that unveils vfive video",
+      "ts": 1796933734.0812201
+    },
+    {
+      "t": "10 9th all announced december exhibition fossil inc individual korea minutes museum online out pokémon reservations sell slots sold special that ticket tickets visitors within",
+      "ts": 1796933737.4936678
+    },
+    {
+      "t": "12 13 2027 all attend broadcast december exclusively fan five held intex japan live meeting official osaka participating players saga season soop t1 will",
+      "ts": 1796933740.90149
     }
   ]
 }
