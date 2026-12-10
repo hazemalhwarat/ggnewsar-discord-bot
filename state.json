@@ -1,10 +1,5 @@
 {
   "urls": [
-    "https://esportsradar.gg/heat-map-geopolitics-keeps-the-worlds-esports-ambitions-in-limbo/",
-    "https://esportsradar.gg/nse-appoints-sara-heritage-as-marketing-and-community-lead/",
-    "https://mp1st.com/news/modern-warfare-4-weird-washed-out-graphics-fix-pc-after-recent-update",
-    "https://www.gamesindustry.biz/ubisoft-lays-off-166-staff-in-montreal-and-quebec-studios",
-    "https://www.gamesindustry.biz/007-first-light-wins-goty-at-2026-tiga-awards-dovetail-games-takes-home-four-accolades-including-best-publisher",
     "https://www.gamesindustry.biz/call-of-duty-modern-warfare-4-debuts-as-top-selling-game-in-us-for-october-2026",
     "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5WblNsNFZxeGI1Y0I1NkcwT1hsY2p2bkZGQ1Zja1g0Ri1reFlVN3lPd3hhdjdRVGlFY1RsNXlSd2ZvMGdENVVoTkFwc0RZUQ?oc=5",
     "https://news.google.com/rss/articles/CBMifEFVX3lxTE9Jb3FBWXVvSjNuMkJoQWJ4bExGUkg4UF9NSHF5V3JJa25qUHpCbUNlbV9YRk9HWFJXME5SVVlDdHgxbDkyTV94OEkwOTBta0JrN1k5VXBvZ0ZoLURkak1oSkNhaWlOc21zcTZFSmcybTlCQkV1X3RMaDdrSHk?oc=5",
@@ -7999,14 +7994,14 @@
     "https://www.talkesport.com/marvel-rivals/marvel-rivals-ban-third-party-plugins-enemy-hero-picks/",
     "https://www.talkesport.com/news/valorant/wolves-esports-step-away-valorant-vct-china/",
     "https://www.talkesport.com/mobile-gaming/free-fire-max/s8ul-win-jioblast-free-fire-india-breakthrough-tag-runners-up/",
-    "https://www.talkesport.com/streaming/twitch-germany-e-invoice-xsolla-purchases-over-250-euros/"
+    "https://www.talkesport.com/streaming/twitch-germany-e-invoice-xsolla-purchases-over-250-euros/",
+    "https://www.talkesport.com/news/cs2/navi-vs-fut-pgl-singapore-major-2026/",
+    "https://www.talkesport.com/news/esports/pmgc-2026-showmatch-explained/",
+    "https://www.talkesport.com/mobile-gaming/bgmi/neyo-robin-team-apex-gaming-bootcamp-gladiators-roster-rumours/",
+    "https://www.talkesport.com/news/gaming/the-game-awards-2026-start-time-nominees-list/",
+    "https://news.google.com/rss/articles/CBMitAFBVV95cUxPbENpQUpSendMaFIxVGNZLTZ0Zld3UkVBVmlXYnZWUC1JOXFYVG5wcDJhaEZ5UDBYLVY2aE5ZS084UEZYWk1EQkQ1SU02SVpxSGd6Yjg0S2dYb3FTSXV3TnVEampBRXBkdWdGcmplaTY1enlVUFZ3aEpjZ2Y0aDIzNGxLc2UwM1IwQVd6eVZFbkNoVzQzcHVBcGdtRXR6OFpVaWRqdmVmNjQ2azNIWFpxdnN4Q0g?oc=5"
   ],
   "title_hashes": [
-    "509b6ac77d1dc02eea4e5f89a06a9ba8",
-    "e4aee8c2a2786423f6554ee0d7a02de4",
-    "96bc4e945746a4447971af1b41f7e7d3",
-    "ef12e54a0285f1623048d0800ce1a8b8",
-    "3c1c7c13767c1dd50166fb8b05fd1aee",
     "52e0f7d3a8a15743f88e1de76b9ca432",
     "70a551d2ec795580ad9dbb4fbc4719cb",
     "9d72a78906c6b3f1b78eef2732d46353",
@@ -16001,7 +15996,12 @@
     "254c7159347950f1c646f745c492ecf5",
     "dfb6762530a8da1022cca7ba7976a2d6",
     "fa538650985c9149dc5c4aada5d0de9a",
-    "e9f4daf1229880a73835348779543c30"
+    "e9f4daf1229880a73835348779543c30",
+    "9458db675a0aca8b1e831f748c2d563d",
+    "38f0fc2a0dd1cd05e40c89987203fdec",
+    "88d1e6f82871c6fc327ce3ffc5669631",
+    "f2ae10a800cc3822df1aa62dd73f6a11",
+    "ef35c6ab8c5a0f8fe7ecfd68b38a67a4"
   ],
   "transfers": {
     "pages": {
@@ -21268,6 +21268,26 @@
     {
       "t": "1 2027 250 every germa german germany invoicing january kicks law made new over post processed purchase purchases route through twitch under web will xsolla",
       "ts": 1796933932.3731556
+    },
+    {
+      "t": "0 2 2026 book down esports following fut g2 has joins major natus navi now organization pgl quarterfinals reach semifinal semis singapore spot sweeps taken their ukrainian vincere",
+      "ts": 1796933937.4677765
+    },
+    {
+      "t": "13 18 19 2026 3 after bans day december decides explained finals grand how its leader map match one opens overall picks pmgc possible post remaining showmatch supremacy two winner",
+      "ts": 1796933940.903381
+    },
+    {
+      "t": "10 2 apex appear appeared bgmi bootcamp cam coach december during esports features fuelling gaming gladiators has hinted igl jonathan mlms new neyo playe player robin roster rumours season team that",
+      "ts": 1796933944.3113928
+    },
+    {
+      "t": "10 2026 30 31 4 across all angeles awards categories december every full game here list live los nominee nominees peacock region schedule start starts theater time watch where",
+      "ts": 1796933948.3289013
+    },
+    {
+      "t": "business esports how moving nbsp nongshim redforce sheep sustainable toward",
+      "ts": 1796933952.0782835
     }
   ]
 }
