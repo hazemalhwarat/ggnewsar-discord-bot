@@ -1,10 +1,5 @@
 {
   "urls": [
-    "https://www.invenglobal.com/articles/28800/com2us-zeus-god-of-arrogance-wins-excellence-award-at-korea-game-awards",
-    "https://www.invenglobal.com/articles/28799/soop-to-exclusively-broadcast-two-international-starcraft-ii-tournaments",
-    "https://www.invenglobal.com/articles/28798/witch-the-showdown-launches-in-steam-early-access",
-    "https://www.invenglobal.com/articles/28797/keystone-marketing-company-attends-g-star-for-4th-consecutive-year",
-    "https://www.invenglobal.com/articles/28780/10-out-of-10-perfect-score-gta-6-10",
     "https://www.hltv.org/news/46012/media-inner-circle-owner-detained-in-italy",
     "https://www.dexerto.com/call-of-duty/call-of-duty-pro-temp-arrested-on-domestic-violence-aggravated-assault-charge-3421439/",
     "https://insider-gaming.com/clair-obscur-expedition-33-writer-left-sandfall/",
@@ -7999,14 +7994,14 @@
     "https://www.invenglobal.com/articles/29803/msi-launches-mpg-infinite-z2-x3d-gaming-desktop",
     "https://www.invenglobal.com/articles/29802/riot-collaborates-with-qwer-for-tft-prismatic-tour",
     "https://www.invenglobal.com/articles/29801/uncharted-waters-origin-launches-investment-season-8",
-    "https://www.invenglobal.com/articles/29800/special-force-developer-dragonfly-requests-appeal-to-prevent-delisting"
+    "https://www.invenglobal.com/articles/29800/special-force-developer-dragonfly-requests-appeal-to-prevent-delisting",
+    "https://www.invenglobal.com/articles/29799/ubisoft-secures-6431-billion-won-emergency-lifeline-from-tencent",
+    "https://www.invenglobal.com/articles/29798/benq-launches-rd280ug-120hz-programming-monitor",
+    "https://www.invenglobal.com/articles/29797/sudden-attack-brings-back-12-season-weapons-in-2026-final-season-update",
+    "https://www.invenglobal.com/articles/29796/nexon-ceo-junghun-lee-please-remember-that-we-are-a-game-company",
+    "https://www.invenglobal.com/articles/29795/kakao-games-donates-20-million-won-raised-via-odin-event"
   ],
   "title_hashes": [
-    "e570adbd9d55dc30e67c0a8bf8c7b164",
-    "d7fcc44fa2454f082e8c91f4f60e7358",
-    "10ea86996ca38b41cb539bdecff5e22b",
-    "f6a0291df30c7aa4690fdb69778a4749",
-    "d56b699830e77ba53855679cb1d252da",
     "8233e62151f2d0778c0e7909071b55af",
     "dea871783c8101f1c40fdc999e9c39d8",
     "dadcbf10b185d1f6d859cab1369cd751",
@@ -16001,7 +15996,12 @@
     "cf47d8993518d538c4dd286b00c6b143",
     "2b8abe88a2ef47972f546d0e3fe734ab",
     "fe7a18fefa1c508cd0cf72d0dd54154e",
-    "999a6aa4d3febbb060215913c467e77a"
+    "999a6aa4d3febbb060215913c467e77a",
+    "589ebb1f911fbaa91e5d70102ca94975",
+    "ddf8d810e5d19f09e60b8bbdd7405a3b",
+    "f6d54fdea68d78334f1ee1437936be7d",
+    "dc4572c445a0a066fbb244a01866c5dc",
+    "40ba880bb7cd37422d26ba13ccfa59cc"
   ],
   "transfers": {
     "pages": {
@@ -21072,6 +21072,26 @@
     {
       "t": "appeal best delisting developer dragonfly entered expulsion first force game generation has its known kosdaq market prevent process requests special",
       "ts": 1796877434.0290072
+    },
+    {
+      "t": "1 448 643 9 additional again agreement billion cash december emergency hands has investment joined lifeline million once performance secure secures shortages signed struggling tencent ubisoft weak won",
+      "ts": 1796877439.6535122
+    },
+    {
+      "t": "120hz 2 3 3840 4k addition aspect benq delivers developer featuring focused has latest launched launches monitor programming rate ratio rd280ug refresh resolution series",
+      "ts": 1796877443.135436
+    },
+    {
+      "t": "10 12 2024 2026 attack back brings chance december final fps game introduced its nexon offers online out players reobtain rolled run season sudden update weapons",
+      "ts": 1796877446.61174
+    },
+    {
+      "t": "ahead always ceo company deep departure employees game hearts highlight his hope junghun lee letter nexon please remember that urged while will you your",
+      "ts": 1796877450.1904113
+    },
+    {
+      "t": "000th 10 2 20 announced childfund commemorating corp day december delivered donates donation event following games kakao korea million odin raised service that via won",
+      "ts": 1796877453.5765622
     }
   ]
 }
