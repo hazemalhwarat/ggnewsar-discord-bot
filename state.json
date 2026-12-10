@@ -1,10 +1,5 @@
 {
   "urls": [
-    "https://news.google.com/rss/articles/CBMikwFBVV95cUxQS1lBUFMxb1dVa2dORVZsQjE3ZVZtSXVTTzJ5T3R0RWtGREFEcTF0SE9lbmVSN1RCYlNyODdhTm1nNUdCMFU5VEJ0OWhkUXZ3VDViUjRSQ200anYwNFcxSFo5RE02VzFYRW9teFhwRURJdDN1cU05QmZtQlROTXI2NDB2RGVOSHFJaHdkbkcyS2M4d28?oc=5",
-    "https://news.google.com/rss/articles/CBMiekFVX3lxTFBwbXRMUmo4ZXN4UkR4YXJVOTg1eWVOMXZ0UkcxM256UnRjUkpVSDMtUTVzUE4zTHJpZEdFdGtxRHJVMW5Yb0xIb0czdi02Z3JPeHkxSW9VVGJncUdGa29kMTY2elZXazdad0dxam5INWMyWTZvY2RQWUFn?oc=5",
-    "https://news.google.com/rss/articles/CBMic0FVX3lxTE9CaGZjX1I0YnRXRzhiWjNLYk4xb08zWkJfTzRxV1dKSHdZYUh4ZHRKcnZfTm1mTVJtdEs5ZWNEemZlNzQwaF9OeFgwZjhZdlZBd1FTR2dpRmw5TmF5UjRtMlFiYTF5ZVh0b3NTT3FETlllaVU?oc=5",
-    "https://news.google.com/rss/articles/CBMipgFBVV95cUxPUVgwaU1qdjJOSzRtYmtEZWUtMmpGSGpkOUlDREdBaVFxcmNQZjQ1TU05ZnF2X3hFWGZxRVJEWnJ1NzNzUEN6V2JGSHBFZVhvb1dQSGxQLWNha1hrbW95a2NxUEZQb29RYVZNMS1wa1lBcFRBekwyUURqLUNYOUxUS28xcENWeE9JdEg2bmp0cGotMFpQbzVZVU1HRHVZY3h4cmVhd21B?oc=5",
-    "https://esportsradar.gg/heroic-signs-two-year-peripheral-partnership-with-keychron/",
     "https://esportsradar.gg/heat-map-geopolitics-keeps-the-worlds-esports-ambitions-in-limbo/",
     "https://esportsradar.gg/nse-appoints-sara-heritage-as-marketing-and-community-lead/",
     "https://mp1st.com/news/modern-warfare-4-weird-washed-out-graphics-fix-pc-after-recent-update",
@@ -7999,14 +7994,14 @@
     "https://esportsradar.gg/estral-esports-leaks-leviatans-cblol-departure-and-kabums-return-for-2027/",
     "https://esportsradar.gg/ubisoft-secures-e448-million-investment-from-tencent-to-support-future-plans/",
     "https://esportsradar.gg/krafton-raises-over-600000-for-pgc-2026-esports-teams-through-event-pass-sales/",
-    "https://www.talkesport.com/news/valorant/valorant-masters-seoul-2027-artist-alley-sign-ups/"
+    "https://www.talkesport.com/news/valorant/valorant-masters-seoul-2027-artist-alley-sign-ups/",
+    "https://www.talkesport.com/news/esports/fifa-museum-gaming-esports-permanent-exhibition-zurich/",
+    "https://www.talkesport.com/marvel-rivals/marvel-rivals-ban-third-party-plugins-enemy-hero-picks/",
+    "https://www.talkesport.com/news/valorant/wolves-esports-step-away-valorant-vct-china/",
+    "https://www.talkesport.com/mobile-gaming/free-fire-max/s8ul-win-jioblast-free-fire-india-breakthrough-tag-runners-up/",
+    "https://www.talkesport.com/streaming/twitch-germany-e-invoice-xsolla-purchases-over-250-euros/"
   ],
   "title_hashes": [
-    "e206536d5bf912eb16711b831a6a21bc",
-    "7f32c9d038f9d1b9434c90cdb33b3abe",
-    "68111020c046ffcb8b068f4a27c567f3",
-    "77a96fb0961042e7c5fea940a1ae50a2",
-    "94d107020aaf46b828f58d0bc809373a",
     "509b6ac77d1dc02eea4e5f89a06a9ba8",
     "e4aee8c2a2786423f6554ee0d7a02de4",
     "96bc4e945746a4447971af1b41f7e7d3",
@@ -16001,7 +15996,12 @@
     "842eb73c5bb8b0369cd318642608965b",
     "c788be6dd35765d09a691fddcdd10169",
     "475e4ad037ae20f7019575da6ca758c6",
-    "3f305afe7268991e32aba6d91e96d64b"
+    "3f305afe7268991e32aba6d91e96d64b",
+    "374a6c4c724c5f6162fa48a5ab98cb4e",
+    "254c7159347950f1c646f745c492ecf5",
+    "dfb6762530a8da1022cca7ba7976a2d6",
+    "fa538650985c9149dc5c4aada5d0de9a",
+    "e9f4daf1229880a73835348779543c30"
   ],
   "transfers": {
     "pages": {
@@ -21248,6 +21248,26 @@
     {
       "t": "15 2027 alley applications artist deadline december has kintex masters open opened post riot seoul sign ups valorant vct",
       "ts": 1796933912.8387988
+    },
+    {
+      "t": "15 2026 december developed esports exhibition fifa fifae gaming hosting museum opens permanent post zurich",
+      "ts": 1796933918.1884642
+    },
+    {
+      "t": "ban bans can cheating during enemy hero lead marvel netease permanent pick picks players plugins post reveal rivals says show that using will",
+      "ts": 1796933921.8835406
+    },
+    {
+      "t": "2027 after away china esports farewell losing missing not partner post saying slot spot step stepping their this valorant vct wolves",
+      "ts": 1796933925.3788273
+    },
+    {
+      "t": "10 apex beat breakthrough december finals finishing fire free gaming grand india jioblast post runners s8ul tag team win won",
+      "ts": 1796933928.7979438
+    },
+    {
+      "t": "1 2027 250 every germa german germany invoicing january kicks law made new over post processed purchase purchases route through twitch under web will xsolla",
+      "ts": 1796933932.3731556
     }
   ]
 }
