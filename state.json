@@ -1,14 +1,5 @@
 {
   "urls": [
-    "https://www.hltv.org/news/46014/pgl-announce-singapore-major-talent-lineup",
-    "https://www.hltv.org/news/46013/vitality-to-shut-down-academy-project",
-    "https://insider-gaming.com/ubisoft-cfo-confirms-assassins-creed-jade-still-in-development/",
-    "https://insider-gaming.com/nyt-connections-hints-solutions-november-20-1258/",
-    "https://insider-gaming.com/ubisoft-merges-creative-houses/",
-    "https://insider-gaming.com/gta-6-casino/",
-    "https://insider-gaming.com/ubisoft-reports-254-million-loss-net-bookings-fall/",
-    "https://insider-gaming.com/gta-6-map-location-poi/",
-    "https://insider-gaming.com/who-plays-mandy-in-gta-6/",
     "https://insider-gaming.com/ubisoft-laying-off-166-people/",
     "https://insider-gaming.com/deft-returns-lck-joins-nongshim/",
     "https://www.dotabuff.com/blog/2026-11-19-patch-742-first-impressions",
@@ -7999,18 +7990,18 @@
     "https://thegamehaus.com/nfl-draft/nfl-draft-prospects-in-the-2026-transperfect-san-juan-bowl/2026/12/09/",
     "https://esports-news.co.uk/2026/12/10/g2-sweep-higher-ranked-nip-in-pgl-major-singapore-quarter-final/",
     "https://theloadout.com/kai-cenat-amazon-deal-125-million",
-    "https://theloadout.com/falcons-bench-karrigan-and-kyousuke-after-major-exit"
+    "https://theloadout.com/falcons-bench-karrigan-and-kyousuke-after-major-exit",
+    "https://theloadout.com/overwatch-season-6-hudson-6v6-competitive",
+    "https://theloadout.com/rlcs-2027-kick-off-london-24-teams",
+    "https://insider-gaming.com/pay-or-refuse-eddie-acosta-gta-6/",
+    "https://insider-gaming.com/bioshock-legacy-collection-updates-free-for-collection-owners/",
+    "https://insider-gaming.com/100-thieves-enters-competitive-tcgs-riftbound/",
+    "https://insider-gaming.com/head-of-lol-esports-denies-plans-to-merge-lcs-cblol/",
+    "https://insider-gaming.com/wardogs-to-add-new-map-and-night-mode-in-2027/",
+    "https://insider-gaming.com/scooby-doo-skins-come-to-dead-by-daylight/",
+    "https://insider-gaming.com/riot-games-bans-lol-and-valorant-pros-from-prediction-markets/"
   ],
   "title_hashes": [
-    "7c04736b35b3ea95af472ef4d2ecc159",
-    "1003e3e444f4073ca289cd1bbf553cbe",
-    "5241a795806800e3d6117bf373e13f70",
-    "c77b3a340006f4656bbe1735512fb250",
-    "fce31b80fb96301ddcc620096fee72d8",
-    "9a6aaf2fec08cdd5f9a08af035771cdd",
-    "c77b3a340006f4656bbe1735512fb250",
-    "0434f23d96797d3ddee3293ef63fc757",
-    "b5c74fd7bf5568764b6a99bdff782b14",
     "41a07564fdceefb68d4c650f10aef2b5",
     "95d419945731c35c32f60794725119a4",
     "6cc21665fa5f26bfafadc03b3ed0d9ee",
@@ -16001,7 +15992,16 @@
     "02a8c6e0cbea0fe142ef6613ba6a7504",
     "6c2c99746084cc02b24968833c8c1451",
     "921ca0a9f74fee91bf5674bb356bf8b9",
-    "41a56843b86345a32aa37dfe15f119bc"
+    "41a56843b86345a32aa37dfe15f119bc",
+    "e240ec33e121e9211aadcfbd400042b2",
+    "c2b5c94eff9e48a3a46eaa92a9c549db",
+    "e1e1b8b083b6ecd9ad858e581b6e6530",
+    "5ca8e832cd93a307d712f96b49be58db",
+    "a275c9a152a2d92b3f2e40c1604a471b",
+    "c5e52e2ef2f45841a5c3eba3914f8d17",
+    "35f289f0d75f720a23e023d5f4aba76b",
+    "b0fc08a18d29407428cbac5d2e5cc682",
+    "1204eca819cd329ec5b1978f0d330d81"
   ],
   "transfers": {
     "pages": {
@@ -21128,6 +21128,26 @@
     {
       "t": "after andersen available bench benched both comes decision early exit falcons finn have karrigan kyousuke lukin major maksim months now only pgl right singapore team transfer",
       "ts": 1796933799.6655412
+    },
+    {
+      "t": "6 acosta appeared check eddie escape first gaming gta guide insider learn out pay post refuse roof should this whether you",
+      "ts": 1796933804.628783
+    },
+    {
+      "t": "appe bioshock collection free get getting legacy own owners post this those update updates who will",
+      "ts": 1796933808.036023
+    },
+    {
+      "t": "100 appeared based card competitive enters first games has into league legends moved post riftbound signing step tcg tcgs team thieves trading",
+      "ts": 1796933811.442698
+    },
+    {
+      "t": "app cblol chris claims denied denies esports estral greeley has head lcs lol merge next plans post riot that two wants years",
+      "ts": 1796933814.826761
+    },
+    {
+      "t": "2027 address bans code competitive concerns conduct esports games global has integrity its lol markets post predicti prediction pros riot surrounding updated valorant",
+      "ts": 1796933818.2780485
     }
   ]
 }
