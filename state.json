@@ -1,14 +1,5 @@
 {
   "urls": [
-    "https://www.invenglobal.com/articles/28845/hearts-of-iron-iv-gets-romania-focus-pack-to-the-bitter-end-out-now",
-    "https://www.invenglobal.com/articles/28844/why-nioh-and-wo-long-keep-players-retrying-even-at-high-difficulties",
-    "https://www.invenglobal.com/articles/28843/three-winners-selected-for-unity-ai-game-jam-joined-by-unity-openai-and-meshy",
-    "https://www.invenglobal.com/articles/28842/handmade-from-start-to-finish-kim-hyung-tae-and-shinji-mikami-on-game-design-and-ai",
-    "https://www.invenglobal.com/articles/28840/steel-maiden-relentless-slashes-satisfying-parries-and-deep-build-crafting",
-    "https://www.invenglobal.com/articles/28841/webzens-tyrant-of-a-defense-game-commanding-is-the-core-philosophy-permeating-the-entire-game",
-    "https://www.vlr.gg/792389/koalanoob-continues-world-tour-with-any-questions-gaming",
-    "https://www.vlr.gg/792327/they-brought-dan-back-nrg-welcomes-back-eeiu",
-    "https://www.vlr.gg/792319/edward-gaming-parts-with-zmjjkk-marking-end-of-an-era",
     "https://www.hltv.org/news/46014/pgl-announce-singapore-major-talent-lineup",
     "https://www.hltv.org/news/46013/vitality-to-shut-down-academy-project",
     "https://insider-gaming.com/ubisoft-cfo-confirms-assassins-creed-jade-still-in-development/",
@@ -7999,18 +7990,18 @@
     "https://www.hltv.org/news/46222/blast-relocates-rio-de-janeiro-open-to-malta",
     "https://www.hltv.org/news/46221/g2-beat-nip-to-reach-semi-finals-in-singapore",
     "https://www.hltv.org/news/46219/on-the-ground-at-pgl-major-singapore-playoffs",
-    "https://thegamehaus.com/nfl-draft/nfl-draft-prospects-in-the-cfp-first-round-indiana-at-byu/2026/12/10/"
+    "https://thegamehaus.com/nfl-draft/nfl-draft-prospects-in-the-cfp-first-round-indiana-at-byu/2026/12/10/",
+    "https://thegamehaus.com/college-football/cfp-first-round-preview-indiana-at-byu/2026/12/10/",
+    "https://thegamehaus.com/nfl-draft/nfl-draft-prospects-in-the-2026-gasparilla-bowl/2026/12/09/",
+    "https://thegamehaus.com/college-football/2026-union-home-mortgage-gasparilla-bowl-preview/2026/12/09/",
+    "https://thegamehaus.com/nfl-draft/nfl-draft-prospects-in-the-2026-boca-raton-bowl/2026/12/09/",
+    "https://thegamehaus.com/college-football/2026-cure-auto-insurance-boca-raton-bowl-preview/2026/12/09/",
+    "https://thegamehaus.com/nfl-draft/nfl-draft-prospects-in-the-2026-transperfect-san-juan-bowl/2026/12/09/",
+    "https://esports-news.co.uk/2026/12/10/g2-sweep-higher-ranked-nip-in-pgl-major-singapore-quarter-final/",
+    "https://theloadout.com/kai-cenat-amazon-deal-125-million",
+    "https://theloadout.com/falcons-bench-karrigan-and-kyousuke-after-major-exit"
   ],
   "title_hashes": [
-    "9531a633de35acb0838e63b90764dc82",
-    "822ae1d8c3b62c45989f40df09eabc54",
-    "dc302fdca6c98f7e73e471b4e150b83f",
-    "ce12653d2109641ed433074e37f685ea",
-    "4f5ba95cac667155ceb828cd3d844fa2",
-    "a1a1b73669624aa74a871c52eade1730",
-    "a7ca550373c7cc607065fc83c8fbede3",
-    "55c8d970bccb170331eef883f3fc337d",
-    "89d3ef57d8b3ad80a3ecf5ceae32f82a",
     "7c04736b35b3ea95af472ef4d2ecc159",
     "1003e3e444f4073ca289cd1bbf553cbe",
     "5241a795806800e3d6117bf373e13f70",
@@ -16001,7 +15992,16 @@
     "214f74815aa477d015a4f68a3c5ee53e",
     "8327c395487d50089ec80c29bc65ceff",
     "b21211957eb9848bf24e6ad03d23e429",
-    "df242ed60f43a005daf267842c9b0528"
+    "df242ed60f43a005daf267842c9b0528",
+    "5cbd9ead388e9a7aa2e0c6e8497dbc57",
+    "eff80d87cbf934390fff13dadf460f41",
+    "34d96656098f4ef25b7967e3b8539a1f",
+    "772b8164365ce0060828b71514c4d29f",
+    "bc01dc8ce07b53d1daf1a3afeac3c7a4",
+    "02a8c6e0cbea0fe142ef6613ba6a7504",
+    "6c2c99746084cc02b24968833c8c1451",
+    "921ca0a9f74fee91bf5674bb356bf8b9",
+    "41a56843b86345a32aa37dfe15f119bc"
   ],
   "transfers": {
     "pages": {
@@ -21108,6 +21108,26 @@
     {
       "t": "against alike all allows analyze bowl byu cfp chance competition draft each eyes fans first game gives here indiana nfl prospects round scheduling scouts season solid",
       "ts": 1796933779.5089588
+    },
+    {
+      "t": "11 12 2 byu cfp champs college first football good has here hoosiers indiana made matchups playoff presented preview reigning round some straight team their third",
+      "ts": 1796933785.4274418
+    },
+    {
+      "t": "2026 3 6 9 alabama bearcats bowl cincinnati crimson features gasparilla here home mortgage preview tide union",
+      "ts": 1796933788.7590175
+    },
+    {
+      "t": "0 2 2026 beat both continue final g2 higher major maps nip pgl playoffs quarter ranked reading singapore sweep taking third",
+      "ts": 1796933792.263683
+    },
+    {
+      "t": "125 amazon cenat deal disputes eith has kai mgm million multi one partnership prime puts report reportedly signed signs studios that touches twitch value video which wondery worth year",
+      "ts": 1796933795.6744137
+    },
+    {
+      "t": "after andersen available bench benched both comes decision early exit falcons finn have karrigan kyousuke lukin major maksim months now only pgl right singapore team transfer",
+      "ts": 1796933799.6655412
     }
   ]
 }
