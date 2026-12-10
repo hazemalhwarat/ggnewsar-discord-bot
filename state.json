@@ -1,22 +1,5 @@
 {
   "urls": [
-    "https://www.gamesindustry.biz/call-of-duty-modern-warfare-4-debuts-as-top-selling-game-in-us-for-october-2026",
-    "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5WblNsNFZxeGI1Y0I1NkcwT1hsY2p2bkZGQ1Zja1g0Ri1reFlVN3lPd3hhdjdRVGlFY1RsNXlSd2ZvMGdENVVoTkFwc0RZUQ?oc=5",
-    "https://news.google.com/rss/articles/CBMifEFVX3lxTE9Jb3FBWXVvSjNuMkJoQWJ4bExGUkg4UF9NSHF5V3JJa25qUHpCbUNlbV9YRk9HWFJXME5SVVlDdHgxbDkyTV94OEkwOTBta0JrN1k5VXBvZ0ZoLURkak1oSkNhaWlOc21zcTZFSmcybTlCQkV1X3RMaDdrSHk?oc=5",
-    "https://news.google.com/rss/articles/CBMiWkFVX3lxTE42a2NKQTVvekFqWVBUMmNoTTFSaEJRVWQ1TDdFVTJBS2NSN3laaDlYc01Qc2ZDNWFKVDFXdFV5ZXFELXI1SFpmRGFCOVQ1dUNuNU42TEJMYWQtQQ?oc=5",
-    "https://www.talkesport.com/gta-6/gta-6-internet-traffic-record-de-cix-33-tbps/",
-    "https://www.talkesport.com/mobile-gaming/bgmi/cegc-2026-upper-bracket-concludes-8-teams-qualify-for-grand-finals/",
-    "https://www.talkesport.com/news/cs2/esl-pro-tour-2027-schedule/",
-    "https://news.google.com/rss/articles/CBMijgFBVV95cUxPUHBwYWotNlVYMlNmczJvR3V2MHdrSzdKYUJnSlhBWHhYajN4a3RMTmFnQmlLNUY1cVczTklDeGZjNW1xLXlKRUEtcXo4eHBxVXE2S2xIMzhpcWlMck1ET3FjdUdPTVdGTGhkU2lJV3R4UXZmV25NNDZTUjR2cjJNaGxXVHRoR2R5OGR0Snp3?oc=5",
-    "https://news.google.com/rss/articles/CBMihgFBVV95cUxNSUR0MjBzbXV1UzNzWXgyei1XQm1uUjBsQ0FhdC1DNjBqVExrZ0hGNWdMOTRGNnhOWF9nbUQzMTZRV2RKeUtkV1p1VVppZ0xtX2pVWUZfRFNodWZwdndNMC1aeFlXemViODlCUXRxbVVPNVM2UEtlaGdjZVd5RXl5YU1qOXdTZw?oc=5",
-    "https://news.google.com/rss/articles/CBMidkFVX3lxTFBtY2hpX0t5ZlY1YTFPRjVhdTJRWUlQS1Y4d29jWE04Z2tyVzZ0U05ZeDBPQ0drZWNKZXYweDkxbzNhSXZTclNkZTVHLS11U0pKYVZSZzJHZWt3bUxjbFBtU2J3U29RSkdXNGNxaVFxTWpDdC1Ja1E?oc=5",
-    "https://news.google.com/rss/articles/CBMimAFBVV95cUxNSEZaajVMejBqLVdpeVVHMFR0UlVNRUNucUpvcl8yVFRQUzNWRmQyQkxnZU9oSVJZblRnREJDRGpoOER4aDMzX0tKU0hSLXpGOHNCeXhsdWxMbE1yRTFFRmtlbnEwem9QUjZtbFdZU0F1SVlTZVRLSXJldmNJcWVzaFg0NWlMY1g1RU9xOEpabktwSUpxdG0tUA?oc=5",
-    "https://news.google.com/rss/articles/CBMifkFVX3lxTE9ZQmpudTB3a2hUNlViUTU4OXJHV1BsRk91VHd2N3JyVnctWTM0YUExdVFoRlV6bDlueXBUdmE2QlVFOG1hdGN2RUtiUnJQN3B2aS1JR2o3NUZjcENUTms4UHM4TkxwWXBGNHZ1NWVscW5oeDBRVnBpQm9nYlNvQQ?oc=5",
-    "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5TNzV0UUp5Q3ZoUU9tRGFpaEp2eVRfS1hydVpqTGU4YnA0dGZ0MmI2OWx3OWxnVGRMZG5tbVlxQjRaeWFnRGZVSWhqenc1Z0lEN1dZc3czWnZjWFFs?oc=5",
-    "https://news.google.com/rss/articles/CBMiakFVX3lxTE93S1c2YW1EVHBVZnI3SUU4OEpWTGZ1ejBSMld1b05qWnUtZVo1VGJXOWRsSUxSRWoySm1nMFprZFRXMnJpVzlUR0VpQjhKSG9YVURTcUQzZFM1blpRZ05Zb28wMHV6NXFLLVE?oc=5",
-    "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNNk11bzQ3eGJlcjFJVWFyQ1pOd3dWU3JMQjU1a0hLbWs1VkFFWHJnODRwWGFFNXZyOWJJU05IcXBneXhzSlZSaXdEQ2wzVWRSLW51dVNIY0ZLbTVGT0lGb3ktR1FUZGszeUNSLWpTOEZjaWpTb1EtMDVpcFlobEZzZHlvSlZib2xxT1V0MmhiX3Q5QWZFcEFqRmQ4OG5Wc25GbzdOemp3bXp5Zw?oc=5",
-    "https://news.google.com/rss/articles/CBMiogFBVV95cUxPeGNKb3g4RUZ6TF85Q3E1OEpjSldNZlR2eHJ3dGd4c0tvME53TWpLcUhMM3p6VTFScEhZNm95cm90Q0pkOEdtckRWaFdQWWZJcEZGX1N2emlpSXRZNDlBYmw0NkhITkxpN21YY1hYLUVPaHhmQjB6T2VHaDZaN2ktOXpfYnZfbnMxWlc0WkMteVlIbHNPREw4Y0hMak13WXkxN3c?oc=5",
-    "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPdU1BdjMxaDAzVGZHQjNkLTR1cVFKTV9CTWNOX3o4UnNLMmt2Z21SZjRlekFFcGVqV3Uzdko4ZVJHb0xnZEhCNHJPLTJVd2JrRTg2dUhhVmF4b2RRWjVGYVRSRUljM1VYZlBJSm1SX1pRMG5fTUkzTFkzNEU4U2lBTWxDOU5uMFN0NXBxak9ZTC1VcXE1ejJVdHJGOXdraGEtcjN6TXdHNmw?oc=5",
     "https://news.google.com/rss/articles/CBMifEFVX3lxTE1VMThsTnFzRTFsWURScFVaR1VuRlVUMGNlX0pvcXFGaHMtLUFMUDlJdmJ3MkJBMnNucjIybHdfOWpUMDdIZDR2YzdCNXFOdjVHbXdhdXZwTGIyMjVxNHBpcnhBa2tsRW9mbTVfemhfalIxLTd2RlFRVTl3Mkw?oc=5",
     "https://europeangaming.eu/portal/latest-news/2026/11/19/218325/gta-vi-pegi-rating-gambling-descriptor/",
     "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPMEN1TTBhekc1aDhFZkJQNUc5UnBtTFVQbi1NblozNnNUaHplVWRUUW1oV1BaeXRDRzhualZ0UUtGWndxbk1vQnNVNUNZemt4OWY3aklHeU5PbUdJUW9JaVVVaG51U2Z0ak5RMXA5OVFsTGZpT01idnk4dHNpUmdJdTFVamMwbEw4RmxRTXNZdENYWXZoVmFKakVrcWl0TzF4WW05WlcwMW1XU1QxUDhNVmhqVVpKQ1ZadFAzNVB0SnZrVWp3RWJ6dDZsUU52cEtkRW80ZF9uU2VSS2g0TmlabmlULXZFYnBuSEgxVA?oc=5",
@@ -7999,25 +7982,26 @@
     "https://www.talkesport.com/news/esports/pmgc-2026-showmatch-explained/",
     "https://www.talkesport.com/mobile-gaming/bgmi/neyo-robin-team-apex-gaming-bootcamp-gladiators-roster-rumours/",
     "https://www.talkesport.com/news/gaming/the-game-awards-2026-start-time-nominees-list/",
-    "https://news.google.com/rss/articles/CBMitAFBVV95cUxPbENpQUpSendMaFIxVGNZLTZ0Zld3UkVBVmlXYnZWUC1JOXFYVG5wcDJhaEZ5UDBYLVY2aE5ZS084UEZYWk1EQkQ1SU02SVpxSGd6Yjg0S2dYb3FTSXV3TnVEampBRXBkdWdGcmplaTY1enlVUFZ3aEpjZ2Y0aDIzNGxLc2UwM1IwQVd6eVZFbkNoVzQzcHVBcGdtRXR6OFpVaWRqdmVmNjQ2azNIWFpxdnN4Q0g?oc=5"
+    "https://news.google.com/rss/articles/CBMitAFBVV95cUxPbENpQUpSendMaFIxVGNZLTZ0Zld3UkVBVmlXYnZWUC1JOXFYVG5wcDJhaEZ5UDBYLVY2aE5ZS084UEZYWk1EQkQ1SU02SVpxSGd6Yjg0S2dYb3FTSXV3TnVEampBRXBkdWdGcmplaTY1enlVUFZ3aEpjZ2Y0aDIzNGxLc2UwM1IwQVd6eVZFbkNoVzQzcHVBcGdtRXR6OFpVaWRqdmVmNjQ2azNIWFpxdnN4Q0g?oc=5",
+    "https://news.google.com/rss/articles/CBMitAFBVV95cUxQeTVUNWc1YUlmZFBad1ZMRnd0VUpzRDllc2dCQnJITFZKN0dHQ2NnX3pabDZneEZUNmw3YWR4UUtuTXNQejlOQWdfMWhPaFBoVEotelhRSDlVLUVQeUhlbGtOMm9yYVdxTXhhZzlTX0Z1V0hNQlhXc3BJZlJmQm9RR21Qd0FCaWVYZnp4ZUNmY3VhVXJrejQxbmFHNkpub2Z2aVFjczN2RU9WVlBpTHdqVThVWlU?oc=5",
+    "https://news.google.com/rss/articles/CBMif0FVX3lxTE5WMDV5cEF3TUlBaUc1clRlOERyREVUeWQ4NEZPb21tMnM1TE9nN0FRdEFjLW5OM0F2bU5nLXUxVDNDV2J5WU42bndjMmtqaTF4dmIxNzZMMFlNRENfeHdwUWpINWVMQ1BVczVSQW95cnJPbHUxUkNWUl9RVmxISXfSAZMBQVVfeXFMTVF0eFBfVWVxdmJZTzhsRWNPa2dGZEhBTzllWGl4bjk4Qkl5dnppZV9XNnhCblVodlVoLTlTR0ItdUxfcWw4WkV6UkdQUjB4aXQ4eHU0eEtOS1o4NE5TcU1KWnZFSDZ4b0VKNEdQY1VpNENNcVNDOVhpUTgyVk5pYjRFN1M1MzNvTDY3MFpzd2hzS0xr?oc=5",
+    "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPZmdlbmtkTWZ4NUJxM0o4OVQ4Y3MyWTZmYm1uWjlxLWs4QmdYTlZ6MDl0el93QVlmanBrSkZhcTJwLWRLdENOVWZvTFlxVnZXMTVYd0hZQW5aakNYTGtFUnlPZkl5aFhnWWNYQ2o4aU9JTTFLNFI2aDZDalptc21aVzNrNm5PMHBvYUlWMWZqNEdmUWpGMFVISmtwWm5HZkU5TENVTTRrSEp6eE1XdlR4NmFBSnc5eDNud0g5OVFOblNKRGxUSXNrQw?oc=5",
+    "https://news.google.com/rss/articles/CBMiugFBVV95cUxQOG0tQXFwWWtISjFFOGxJdkJpY08xZDdldHNjWHpuTy1KY0ZSaVBJSlZJY05NOXM2TjFTc09oemtqZXdFcXJuT0Q3YTczNElMei1YRVVSZ3FwbFN0aU8teHcxQUJHQ2dEWDVsOUh5ZVBqaXE0bi1WbnRyYnpaTEYyU05LT2J5bkc5UkRIYjh0T2JfT0F0dk1OM1VQU1BWMDhGVlR1VXdRS2s3dmx4dTl3dlhWV1BlTjhKa2c?oc=5",
+    "https://news.google.com/rss/articles/CBMiygFBVV95cUxOd1gtN3o1aUU1Rk5NR0lkbXUyQTB6YV9iMHp3NHNkQi1fbl8yTVR6V0IxazIwNnJvN0huT0ZkNGVwU3FyUzNHQk1YRV9RS1lObExEQU52Zl8wbFNiRzU2VUE4UnZ5STdjQ3U0NjlmZkRuNWRtaTFpREdDeG5xTWM4LWI5XzVXNjJURVJSeGtMMUlfWUhYaDFSVXhwY3FENEtlS3NqOGRjWENmXzNzUlJ5eDh3TFJPb0tvNkVLSWNDWU45X21RQjF2TnZ3?oc=5",
+    "https://news.google.com/rss/articles/CBMixAFBVV95cUxObjNNUGJQb09zdTJWS3Uybk1FUnZ4aVR4d3lTZHNoWXNyb3pTQjkxUU02Z1lNUG90SnN2RFV2OXAwRXRzYUUzdVlIeE5yZnIxV3kzNkUzRWFqamMwTGNnZmlxODUyY2VOc0hPc2Zsb0NwdDMtdEl4TXFxNkRVMkM5cFk5NXo2RnFZYmJ0ZVhvalFxYjNBalhfOEpRWU1wOE5OVGV3Q0VhN0tsYXNDcVNDUzJSazc0bHhUY3VoUFppcTMyVUNY?oc=5",
+    "https://news.google.com/rss/articles/CBMiYkFVX3lxTE42WEZRNEJPc3BZa28ybjlwYTU0aE54dll3eXpDRDd4U1h4S0s5X0o3OHBRLVVjNnVxZ2ktSXdaLXA2WTdEengtaERRMldqLW1lU0VkY1h5VGp5c2lORVg5VEZn?oc=5",
+    "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9aNTQ5RDNWdFFLdVg3WWtJaHVvck9PVVZDdTczNmc1aVl6S19aQVFRZXhOMW1hVV8xaV95ZTk5MHN6T2haeERmS1VqdU1WMEVTU2ZNV0F3c0ExM013Zkpxcko4WTRSaW1O?oc=5",
+    "https://news.google.com/rss/articles/CBMisAFBVV95cUxOcUtTMV9PZldlVHNFSUR1M3hKRHJNN0xiWEU2TUY1aUkyZkFwVzIzNzIxbFV3QmVyNWhTOVMyLTZqZGdTUjlJcUNxbkNzR05CNTd1enNJYlFhSWZKNktfM3ZxVHNkWTJHbWhWVnh6Z2RTU3VCbVhGc1V3enhJUzl1T0tqSVJTSndCaVNKRUJBc1U1NFhCRXYyZG9tZ3RuY3Nxc1ZSeTFNQXRUVS1CcUZCRw?oc=5",
+    "https://news.google.com/rss/articles/CBMijgFBVV95cUxPaUtDcldBd3hHY3BzMmVPR3RORW1jR0d6MHFDT2ZnVEFYNGY4SHFLWTFfbDFKdmhFV2F5Y29pVVRSTlJTRUxpYXpWR082ZzRrenlPc2JnSlp0Ukw4cjlYT2FVYkF3SWctR0dCSi02cTUxZFo1azFGWEoycU9nYmFCTk9TN25NU0luR2JkUmZn0gGTAUFVX3lxTE15WlRETTZ4SzJSM1dXUHk5T3NmdmVmNUdNMTg2a2Rad1plWW0wVm5CVzdKODNLNXFKMEFNek85QmJmQ2w0d1Q2RkplUXJ6alcxeVhzMkFVejEtZU1yTlR3Z1NFYXJ3eTh4UkFvdWlibU5jRG5YOW5zNnR0dk9MWmkwTEZsSnBtN0tvRzcxZmF3ZjFFMA?oc=5",
+    "https://news.google.com/rss/articles/CBMiSEFVX3lxTFA0dHZ0amx2b3NkeEpOMzRoaFpoUF9fNzhzcU1JUW9NUVhmR0dKRUJzZE9IcmU3LUFPT0RuU29SZ250T1V2aVF1dw?oc=5",
+    "https://news.google.com/rss/articles/CBMizAFBVV95cUxPYmxzZk9fdHIxR2xTVzFBSjZXaVVPa2V6cVRGcmtNMDlDVWVDbHVEX0FjSHJMckRhajdXZWF2aTJwMGxiSUcwY0JmdGtJNWVjVUM4Z0RxVlM2ZTJKRzI2MUhlejk2dXI3SUdHTVJ6TkpEVlNTTUM1c0V4cjdTY1BreFh6aWR3bDZKN25zREpEUlByWm1JUU1jLUFlRmhtRVpPRGJfN1lTTGppd2VlUVpOSENMZVhfM3BIWmh2WDBYRF9CRzRTUWhVMmhRbzI?oc=5",
+    "https://news.google.com/rss/articles/CBMikgFBVV95cUxORFZRclJCLXRuSkZ0ZHpMTTNFMm4xek9PZzlncGU1TW51d1U0SXV6YlpzQnNsd01xVjZaWmFWamdkQ3pWbDVYME9zMkhscDlxRklLX2hucEFmN3FURHJiWmg0RTdod0xyeUNwWkNBZm9GakdjNUkzWVgxQVdhMVdXWDE3WkZISFAyc3hPRjJPUzljZ9IBlwFBVV95cUxQVmF3R0NjR0lFaU11V2I5VEJfZWk3NEVsWjlaR2FpVW43eVJ2UE1fV1VXTWhpRDVTbExpSXZYRWpvVG1iNExHT2xQYXUwZGFCUHFKRE5ucTN0VFlOdE53dkJsS3lCWW5FQzJtTG9PTVJHWkZVVFoyeVBTV2JPSzFDcUlTNmIwbVdGQjllU09FczROdWNaaTA4?oc=5",
+    "https://news.google.com/rss/articles/CBMinAFBVV95cUxQY1lPMWZTV1ZIcG1HS25qSnJ5TlB6eXI0bGRLSjRuZkdTc1RYZzVKb2NKMndxY2ZzSzdBZzQydXJJdUZXUnV1WUVfZmk2Qno1VUhQNERJdG5nbUxPaGFnT2w1cXhmWHRoWEdTM3kwcDREcHdhNFl2Mnp6OW9VYm1Md202Zjg2WWJPRVYxc0NlWlhJcjR3YVlxVW0zZUM?oc=5",
+    "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQN2tnRXcwLWI1eWJkMF9IVTJZN0QzUEFVaUxrdWpmaXVXX0NBcVZfWFA5UDhWS29uRUJlamVYQmM2ZnRYazRZR1JJa2J5V3V4b2VTa0s2VTB2X2lZaVVQdlNiWE9GbDd5MHltalpZWklGVlIwMXM0TWo1SVZwVUpMRTBlY0JVTWktd2FGdUFpV2ZVWmNvdTRaeTRPQXAwYkVHSDRwbEQ5bWJ3WWtJalZQeGx3THU5U2kz?oc=5",
+    "https://www.hotspawn.com/mlbb/news/mct-sea-2026-group-stage-day-2-recap-final-2-slots-to-knockouts",
+    "https://www.hotspawn.com/league-of-legends/news/kabum-cblol-los-leviatan"
   ],
   "title_hashes": [
-    "52e0f7d3a8a15743f88e1de76b9ca432",
-    "70a551d2ec795580ad9dbb4fbc4719cb",
-    "9d72a78906c6b3f1b78eef2732d46353",
-    "449139903b16b26559c824ba8d3561b2",
-    "712a956bb2fb1e23b0ecb5e560fa8583",
-    "c98fc6935f3cb502ed8f2a5ccbfe9224",
-    "abf187f66d1f7df99ea7118b2ae86bbc",
-    "7084c994dc4b763baed3309a0e262f5b",
-    "745269fba427cee175413c2c178cb710",
-    "c494ba06f18ab3db41ce4e6cbd7af2bc",
-    "5f59a7d3ca64aac63fc26fd68516be0d",
-    "d03ebd0b48930adecfc8e5da6c411574",
-    "9309c614f0fbdc26e4c67a6cbe7520fc",
-    "cfaeae2728c1b7fba01080d550eabf1c",
-    "282e275aef9f3be9032852ea0f0ac0d9",
-    "9c17ac1742f37eebc29caefea1e59c81",
     "f2faad7a99aabe40ba34f715597b9f21",
     "5c18892b740d7538ab9466c64c4741b6",
     "b3d653b1e092e812121233ffcdc0b77c",
@@ -16001,7 +15985,23 @@
     "38f0fc2a0dd1cd05e40c89987203fdec",
     "88d1e6f82871c6fc327ce3ffc5669631",
     "f2ae10a800cc3822df1aa62dd73f6a11",
-    "ef35c6ab8c5a0f8fe7ecfd68b38a67a4"
+    "ef35c6ab8c5a0f8fe7ecfd68b38a67a4",
+    "c453dc567c0412cf2c5a3e555b7730fa",
+    "eda40e6be1e18f1af8a8b878596e2663",
+    "18f53155e4d847109e17df2ac41ccbc1",
+    "d14c8f75c68c3a44b97aca9e17fcc1e5",
+    "11bc8c53fab6db1f695fa3247e55b6d1",
+    "bee299da8a58adf56affb9d981c6f718",
+    "214f83101dd5cfa976ea68a29029321c",
+    "ce2e7f958ff0c8f6fa1fdd1fb24607d7",
+    "c4307658670dac32a360686869e210a5",
+    "1b362465d3a5bd2ce38012923f19be38",
+    "afe6d4dbfcb663ed73fec182317bc8e8",
+    "8d4528e5c2afb52f776f2d4486daa6ec",
+    "d15fe9ca30b5073d42f1909186daaf69",
+    "81656ef572b95048c9c06aa3d07a5469",
+    "8b36275ef18b47ea3cca52d0aa1ffde1",
+    "fc5a6b39e72d34a775ab95b9cf0ea36a"
   ],
   "transfers": {
     "pages": {
@@ -21288,6 +21288,26 @@
     {
       "t": "business esports how moving nbsp nongshim redforce sheep sustainable toward",
       "ts": 1796933952.0782835
+    },
+    {
+      "t": "bets chosunbiz esports global marketing nbsp nongshim potential profits",
+      "ts": 1796933957.1229775
+    },
+    {
+      "t": "beyond business cna competition esports expand festivals gaming nbsp new revenue streams tap",
+      "ts": 1796933960.523505
+    },
+    {
+      "t": "2027 article esports kickoff nbsp pacific primer sales ticket valorant vct",
+      "ts": 1796933964.0262458
+    },
+    {
+      "t": "2 2026 3v chance claiming day esports final group have included knockout knockouts last mct qualified recap sea slots spots stage successfully teams two who won",
+      "ts": 1796933967.3613873
+    },
+    {
+      "t": "2027 announced been cblol changes das games given guest has ilha joining joins kabum league lendas leviatán los løs major official officially partner partners partnership riot slot take teams while will",
+      "ts": 1796933970.7638266
     }
   ]
 }
