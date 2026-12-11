@@ -1,10 +1,5 @@
 {
   "urls": [
-    "https://insider-gaming.com/gta-6-early-game-locations-make-money/",
-    "https://insider-gaming.com/steam-machine-512gb-2tb-reservation-update/",
-    "https://insider-gaming.com/when-do-you-get-new-safehouse-gta-6-explained/",
-    "https://insider-gaming.com/showmaker-smash-and-cvmax-stay-with-dplus-kia-in-lck/",
-    "https://insider-gaming.com/dexter-morgans-apartment-gta-6/",
     "https://news.google.com/rss/articles/CBMif0FVX3lxTE1ITFVjemtSXzJDVzhoR1NCRUVIWXVuMW04VDdUelYyYXN4RUJEaXo5ZlpFSjE4eXlzVWYzMG9Md20tT0JKeTN4bWM1bkhrMU1oSmlTc3dWRnVjR0d5ajJpUjNaaE9sQUVNTTN5aTlRRTUzT3A3Z3k4NUdVZjM5cms?oc=5",
     "https://news.google.com/rss/articles/CBMid0FVX3lxTE9JM3V1R0tkcjlibG53bnlFeVcwd2pPcHVwWGxSOWVCd3J3V3BUUXU1czh6dGxvMkpPRnJPdDh4VEY1aENoVmFIM0NDSjhTTFpoTko3bHdfV0FXOFI3ajZRV3phNHBqMHhfQkJTSDlNb1N4dnVVZHV3?oc=5",
     "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQLV8zVS04Y1ZhOGRNN01EQ3lzdFpsWUVvYXF6MUhHc1F4UFVVTDAxN3JXME5najN6Zm03eTZVbGZ6ZTZ2LU5HYkMtb1NlY1lBeVpWalBMcFR1ZXEzRUNWR2dDMVdTXzhxSWxUWTdIbmMteWJfZVhzZ2hSdklpRmJJRllBZlJpMUhkRTN5N0I2bS1lYUJBU3FKTXJFbDVmNC1YTXl0dFVKNlF1Zw?oc=5",
@@ -7999,14 +7994,14 @@
     "https://www.invenglobal.com/articles/29904/roblox-to-host-creator-showdown-in-seoul-on-dec-11",
     "https://www.invenglobal.com/articles/29903/crystal-dynamics-new-project-the-lord-of-the-rings-legolas",
     "https://www.invenglobal.com/articles/29901/webzen-holds-character-name-reservation-event-for-r2-open-reboot-server",
-    "https://www.invenglobal.com/articles/29900/warframe-and-soulframe-reveal-new-trailers-at-the-game-awards"
+    "https://www.invenglobal.com/articles/29900/warframe-and-soulframe-reveal-new-trailers-at-the-game-awards",
+    "https://www.invenglobal.com/articles/29902/armored-core-prisoners-vigil-revealed-as-largest-entry-in-series-history",
+    "https://www.invenglobal.com/articles/29899/square-enix-debuts-new-final-fantasy-vii-revelation-trailer-at-the-game-awards",
+    "https://www.invenglobal.com/articles/29898/warner-bros-games-reveals-injustice-3-launching-april-27th-2027",
+    "https://www.invenglobal.com/articles/29897/the-final-showdown-between-batman-and-superman-injustice-3-revealed",
+    "https://www.invenglobal.com/articles/29896/cygames-unveils-new-trailer-for-lost-order"
   ],
   "title_hashes": [
-    "e20ee14d9790d0536ac6c0fa5eade4bb",
-    "43416b19a6b551bac4a43ce9071b5109",
-    "43dc17510630cb6da37b000ca734ed3d",
-    "9306a1d1942f9994137928c49120699a",
-    "c9d97d3b3e9d0384d88012aeb783471b",
     "368b43943f340e077e500b42b5d12e75",
     "236a67f9761e21a2d8455b931ea07519",
     "ba9cc779b8aceb178a927a99f359511b",
@@ -16001,7 +15996,12 @@
     "c61fba3e65881df3ecce4ee94c91c12b",
     "4f5d21b08772774e73538d7207695147",
     "aac47761610bcb1aa2b1c5dace7dd968",
-    "2b308e6ef4af7ec035c66328761071f5"
+    "2b308e6ef4af7ec035c66328761071f5",
+    "10d682ab82f798b1e21bcbbb55808699",
+    "49a2539b477a6e7e30c3824fe73b9d31",
+    "2fe53939993fb30d9c4065a68bb23318",
+    "67abf0832db7bad1407b773b1d9f70f5",
+    "45b1106620a39a5af29ddb866651bc03"
   ],
   "transfers": {
     "pages": {
@@ -21144,6 +21144,26 @@
     {
       "t": "awards celebrate digital each extremes game gameplay has major new recent reveal revealed showcased soulframe trailers two updates videos warframe",
       "ts": 1796984220.336314
+    },
+    {
+      "t": "11 2026 action armored awards core december entry fromsoftware game history its largest mech new prisoner revealed series tga vigil",
+      "ts": 1796984226.0203776
+    },
+    {
+      "t": "2027 8th against ahead also announced april awards battle cloud collaboratio debuts enix fantasy final friends game his launch new planet remake revelation sephiroth series shows square stand trailer vii",
+      "ts": 1796984229.5462594
+    },
+    {
+      "t": "10th 2027 27th 3 adds april batwoman beast beta boy bros constantine december fighters fighting five game games harley including injustice launching march netherrealm new open orders pre quinn reveals series studios warner",
+      "ts": 1796984233.1222599
+    },
+    {
+      "t": "11th 2026 3 awards batman between bros final game held injustice revealed showdown superman tga warner",
+      "ts": 1796984236.6452382
+    },
+    {
+      "t": "11th announced cinematic cydesignation cygames developed game has its lost new order released rpg scheduled simultaneous subsidiary that trailer unveils worldwide",
+      "ts": 1796984240.0733583
     }
   ]
 }
