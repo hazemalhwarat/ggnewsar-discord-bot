@@ -1,10 +1,5 @@
 {
   "urls": [
-    "https://www.invenglobal.com/articles/28862/closers-launches-12th-anniversary-and-winter-jump-events",
-    "https://www.invenglobal.com/articles/28861/umamusume-pretty-derby-partners-with-the-denver-broncos-for-a-collab-event-on-december-6th",
-    "https://www.invenglobal.com/articles/28860/grand-theft-auto-vi-features-more-than-250-songs-from-universal-music-publishing-group",
-    "https://www.invenglobal.com/articles/28856/78-minutes-after-the-ending-alone-gta6-credits-by-the-numbers",
-    "https://insider-gaming.com/photo-studio-pictures-gta-6/",
     "https://insider-gaming.com/gta-6-early-game-locations-make-money/",
     "https://insider-gaming.com/steam-machine-512gb-2tb-reservation-update/",
     "https://insider-gaming.com/when-do-you-get-new-safehouse-gta-6-explained/",
@@ -7999,14 +7994,14 @@
     "https://www.invenglobal.com/articles/29910/maplestory-worlds-launches-pilot-service-for-ai-creation-feature-hwick",
     "https://www.invenglobal.com/articles/29908/umamusume-pretty-derby-launches-part-2-of-45th-anniversary-campaign-on-the-13th",
     "https://www.invenglobal.com/articles/29907/it-takes-another-two-announced-for-2028-release",
-    "https://www.invenglobal.com/articles/29906/occult-fps-guns-of-eschaton-officially-launches"
+    "https://www.invenglobal.com/articles/29906/occult-fps-guns-of-eschaton-officially-launches",
+    "https://www.invenglobal.com/articles/29905/where-to-transfer-infinity-server-weighs-growth-options",
+    "https://www.invenglobal.com/articles/29904/roblox-to-host-creator-showdown-in-seoul-on-dec-11",
+    "https://www.invenglobal.com/articles/29903/crystal-dynamics-new-project-the-lord-of-the-rings-legolas",
+    "https://www.invenglobal.com/articles/29901/webzen-holds-character-name-reservation-event-for-r2-open-reboot-server",
+    "https://www.invenglobal.com/articles/29900/warframe-and-soulframe-reveal-new-trailers-at-the-game-awards"
   ],
   "title_hashes": [
-    "6340a8e1597df2f108c200f40190d318",
-    "eed4aefc3df581d2da66014f5543ac23",
-    "e4aed2276ed582c5f71bfe4ddf701774",
-    "8ebe55db6c97539008c7261e964623f5",
-    "a2a93690faf7ee9c37e5cba0dd003d0f",
     "e20ee14d9790d0536ac6c0fa5eade4bb",
     "43416b19a6b551bac4a43ce9071b5109",
     "43dc17510630cb6da37b000ca734ed3d",
@@ -16001,7 +15996,12 @@
     "e7f12065dd404c583a33186f884121dc",
     "a15868ca56ec2b6a20b33bd926b9bb4e",
     "4ba7a8f8d6012ad0904bd0086caf893c",
-    "87d27aae2ef61cb85b2565d79fad9e4b"
+    "87d27aae2ef61cb85b2565d79fad9e4b",
+    "c5710c84279b920ee7118ee471cc879d",
+    "c61fba3e65881df3ecce4ee94c91c12b",
+    "4f5d21b08772774e73538d7207695147",
+    "aac47761610bcb1aa2b1c5dace7dd968",
+    "2b308e6ef4af7ec035c66328761071f5"
   ],
   "transfers": {
     "pages": {
@@ -21124,6 +21124,26 @@
     {
       "t": "4divinity 5 9 december entertainment eschatology eschaton fps game guns launched launches occult officially player playstation series single supports two well xbox",
       "ts": 1796984200.6520336
+    },
+    {
+      "t": "9 atmospheres choosing comparing december exchange growth homes hunting infinity market new opening options players reviews server spot their transfer transfers wednesday weighs where",
+      "ts": 1796984205.9369657
+    },
+    {
+      "t": "11 16 20 competing creator creators dec december domestic event features global host hosting its million pool prize roblox seoul showdown total tournament won",
+      "ts": 1796984209.6131306
+    },
+    {
+      "t": "11th 2026 awards crystal developer dynamics first game held legolas lord new project protagonist raider revealed rings tga time title tomb",
+      "ts": 1796984213.0438218
+    },
+    {
+      "t": "14th 17th accepting can character event holds midnight mmorpg name names open r2 reboot reign reservation reservations reserved revolution server starting until used webzen when",
+      "ts": 1796984216.5191271
+    },
+    {
+      "t": "awards celebrate digital each extremes game gameplay has major new recent reveal revealed showcased soulframe trailers two updates videos warframe",
+      "ts": 1796984220.336314
     }
   ]
 }
