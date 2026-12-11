@@ -1,18 +1,5 @@
 {
   "urls": [
-    "https://news.google.com/rss/articles/CBMie0FVX3lxTE40WlotUGJMM1pqX2tGcHFDOGhtcDFrVHZPT2o1QzBPdG5iY3NNY2dOejcxcWNKd2h3SHQ3aTg5WWY2aTNQb0tIQVE5M2ZXWWdKc2wycHVxYkxjemhhVmdjWThwcmtFVkRMaEJuUHZKUHVKRk9BXzBHanRHRQ?oc=5",
-    "https://news.google.com/rss/articles/CBMic0FVX3lxTE1mcUhjUVJfSzJUejNLbnZ1YW1OMjlfM1N0QVgwNWZlMVpTeWJxc3pnbkZNMGZSbEhGeWlFWlBZMHZoRTZocGxJSXRUdUJFdGI5TWJoRmRLWlZaNlA4cTZQVnVZY2thNjNSaVcyeWxQcmJrRTQ?oc=5",
-    "https://news.google.com/rss/articles/CBMikgFBVV95cUxOU194dGVpVFpkNjhoWU1qRWxOMDQzLU42V1ZiNXhPcTZwbDNHMTVEWGRpa0wtWHZKMl9ocFlrb081cmpIYjNjSmJNN1l6bDZuTzNJWGxuQzlmTng0cU92Q012a0syNGUxM2lWR005YzRCWHBfaFRpZUoxb3FLY1RGUE5Pcy13R0pweGxvSHdEZXhhUQ?oc=5",
-    "https://news.google.com/rss/articles/CBMiggFBVV95cUxQUkpuaV81WERDZVlCeFdZc2c2Ykl3THNkNU9RaDVIbkVHQzhjRHBvbC1JX1VGOHhIS0ZOVU5ZZmdPMnJnaDFRS09TUWUwLUhuYWxraVJTbF9oR0lCMVg0OTlEenBELWhocTBoNHhqWHFVQUR4b2pZRWszRHVOOERLaWRB?oc=5",
-    "https://news.google.com/rss/articles/CBMifkFVX3lxTFA5M1ZxY0NmN2t0bTB4S0lCWldPajlKQ0ZsLXZlbE1hLV9OMG8wamhFU29nZlBpRlVha1JTT1NLb1BnOVZHdDBaM2Jodk1PTXhCVGU0VWFQOHMxazVaMW1hbV9KaGt2T0xpYWhDQ2gzaXhYek9QMTdlTFM5VHFyUQ?oc=5",
-    "https://news.google.com/rss/articles/CBMiugFBVV95cUxQVzNFRXlINW5HS0g4N0hnWUFVbzZhbmdqMHVlN2FjZVhhRXc2YzFKTlBySFpJOUVKXzlyN1l2MTQ0WHZmQzdYcDYzQWZYQk9MTDdwRjAwU0NITXhnZlE0dXVpQXJLR0Y3ZmhOR1lIT0N5X1JDZW52ekpJSmJLd3Y4QU1HcWdjTHJRZEVHMy1wTDRrUGc5UkY0WklCNTlnZ2JEZUFPNlBXVDhtQUV1Y2lhVXFIQTNYRGd1QXc?oc=5",
-    "https://news.google.com/rss/articles/CBMihAFBVV95cUxNdV8wOWJwV1dUQ2RTb25lQWwxV3VKaXNlXzNjWHRRdFNlTENVZUQ2T3B3a3djd0FOelowNGpjcHZUdzRPbFoybFlqN1prWGVUWHRfZ05QRi00MnZiQm1KdkJRY1A0QW1aSmNib0dPQ19SQUg1V0N3dXBUT3NtNUdGZ3FRWjQ?oc=5",
-    "https://news.google.com/rss/articles/CBMigAFBVV95cUxQeGx5UXhMWGZ5MWp5MjlCZEEtOW54YkVsQ2F5ZVdpaTlNZVYxd0N5NUIxa25mS0hqQzJZQXh1aWJIT09FZUVwX1R3LVZ4aUZDYUFpcHFMLXRDSUEtOXVJRTl1cnhnMlhlc3FjeWluTkxjdnpRTXlGc05rcU00cExqaw?oc=5",
-    "https://news.google.com/rss/articles/CBMihwFBVV95cUxPYThqNXRrbUluUzZ5SjEwZG5WMXBTM1NxQjJhOUZGRDlEZERiaDlWS2VBYUFudHZTN2dzczRPbDU5NzNfOUJ1Y3lRTks1R2U0a2NxdXlCNmhGWUhYZ2dmMGZ2bjhsWWhianh6S0dyZlZHbUZkMlkwUWRDVi1LRE02QTVtQ2Jsa00?oc=5",
-    "https://news.google.com/rss/articles/CBMikAFBVV95cUxOQmZpd2VudmwzeWRvamR0ZlR1V0s1b0w0UjcteU9CLXU0NzV5MnNmaDFuempBMHFLUi0yYkJEdTV5a3dLS1hzZVBIelBCbV9fdmdmM2g5aEI2UWVXT0lkWVNVM2VTMmFmREFRSmFaTkstR2xJZzVCS1FnNlZ2YmNHS3hUbTBkWjNWYkstMDR5Rkc?oc=5",
-    "https://news.google.com/rss/articles/CBMifkFVX3lxTE0wcDVJNkE0dU9SRUFqRm41dUUweWMxdTlkeXFyd1RDQnNqZ2xpeXNaQ2tGS3ZyMms0SmN0NUtJR0VVZXI5TDJkN3pPSzlUZ0YyenYyaXNQRlQtbFhRYUxRcTRYOVVUNEZsTVJRUnByRjJwS3V6bU9CdVExMF9XUQ?oc=5",
-    "https://news.google.com/rss/articles/CBMiogFBVV95cUxOYzJsaUNyTng2Wk1TSEtDSHlLUTloYUtxOE53dnJDUVZZVWhSN2IzNHRpVGV5b2pvanJCTU1oUmcyVExvRG9MOGlxbGZCdGh2TUZabEJqMzNjdFhCLWRtZ2VjWWlMTWtXVHRDVEZxS0l0eXlvWFRKZDZxQTNIOHlXTjZobjZoZkFOWlBLUEpmOUtPU0tiUmk3X2E3N09FZTVmRkE?oc=5",
-    "https://news.google.com/rss/articles/CBMiogFBVV95cUxQc2hEa2RGRXgzOFcxdHpsaXJxeTdBMVRHbGR1OUtmc1gwM1I5cklSU3RyRkNINEgteW9sVC1PQ0pmRm1ITnFKNDk5Zklzb2d0LUYtb25BLVpFWWQyOUlmLW5RdFZ4Q1ZWU185b2hzNVgxaHNzVkRuOVk3UnV6bFVreDh2WWVKS2M1NWFvYS1sSU94SnlJNDJkWVFFaG9ENkZyX3c?oc=5",
     "https://news.google.com/rss/articles/CBMinwFBVV95cUxPWUdvSThGRUJJV3lmUFVMSlp6N0tnMER6RFQwdHRsUWRSdFRXTW5GRy1feUZlRVRhSHYwM3lsQklkTW5RVEZWQVdGaUxKRWJDSjdXdW0weDRSbDI0ckNZSXh3VnZNMEpJQlgwX2VER1d3MkJtUkFNLUdoTUR5dVpzdUwxZ0NMeUgyRzFELTl4U19PMEcxNzl1ZnJEaXhiaFE?oc=5",
     "https://news.google.com/rss/articles/CBMinAFBVV95cUxORS1uX0wyVlBmYmZzeGRGVGNObWdKa0Z3Q3RGS0g1QVh3QlQ0ckhNZkhreFRoTTZWaTBjTll1MVpkcmhERVYtRGszT09HbzBhbnk4SkR6NWdTSDJVMXVDVl9obzJ2N21XTzc0MHE0NmZMQmJreGFQdkFMV29Cd1p2alU1QXpRallkakQ4M04wOWFXNXAwdVBnUTc5UnU?oc=5",
     "https://news.google.com/rss/articles/CBMikwFBVV95cUxPanM2RUlDeFk3VUVsZE82emMyeXVlOTFUb2JVdG5NbVp3X0tBOWhMdWdYR1h2RjNnMkhGQTZWVlR6WDMzTXJ5ajF2aGowUVZ0V3lxNTExNEQ5cmdMcXJDWjdvVjhGd1dDZ0JHN0R3Ym9JckhoTVBhNnZHaE4yZndjQTdielk5OUJma0RQbGFJNjRjOVU?oc=5",
@@ -7999,22 +7986,22 @@
     "https://insider-gaming.com/new-crossfire-story-trailer-debuts-game-awards/",
     "https://insider-gaming.com/resident-evil-veronica-release-window-revealed-during-the-game-awards/",
     "https://insider-gaming.com/armored-core-prisoners-vigil-revealed-game-awards-2026/",
-    "https://esportsinsider.com/2026/12/qt-dig-sweep-murash-to-win-japan-kickoff-qualifier-upper-bracket-final"
+    "https://esportsinsider.com/2026/12/qt-dig-sweep-murash-to-win-japan-kickoff-qualifier-upper-bracket-final",
+    "https://www.vlr.gg/800244/new-look-g2-gets-off-to-2-0-start-after-day-one-of-rbhg",
+    "https://www.vlr.gg/799936/rex-regum-qeon-picks-up-autumn",
+    "https://www.vlr.gg/799893/wolves-esports-steps-away-from-valorant",
+    "https://www.dotabuff.com/blog/2026-11-19-patch-742-first-impressions",
+    "https://news.google.com/rss/articles/CBMid0FVX3lxTE9YSWVSem5iYmZNVjZGNDdCQXBlQ0V1QUxvUHp3ZG5wdHhxSnpEMEJwN1pUYTJ5REVZd0dhRWR3dHNuNXEyRGVOeE1oVFBtUXV6VGV5bHBpbnhwOHpMOVJhb3FpNXBZU3RSZW9VNTZyZ1NhblduZXlz?oc=5",
+    "https://news.google.com/rss/articles/CBMihAFBVV95cUxNYWlGellQRjRaY3EzN0RNdnoyVFcybFpYcEFGc29EZGFOWDg1aFlkTkxrZmExZGNQRVlsbThrZVdobEl0ci1EZTd2eldHVUFkSEpaYmoxZzJ5UzV6NWtrWUR6QmVXVm8xRS1QaWtxOEZyeUtpVi04b3lWMXhiYjdRVTFoc0I?oc=5",
+    "https://news.google.com/rss/articles/CBMigwFBVV95cUxOS0tEZ1ZaV0FJY1FZTm9ZbG1ySHZPNjhDYk0yQU9xNlp3b041NVQ2ajBFZGZaQ2dXaVlBeU85YlljS19DdXlLWlBwYVpwdG9RODhkRFNRdktRYUIzZ0hJbGk2c0N4aHgyeHdlbDBod2xjZFVDUHVXNzBZNm8xdWlkcFBoWQ?oc=5",
+    "https://news.google.com/rss/articles/CBMihgFBVV95cUxOd2tpcEFxQUFzTF9keGRSRHJDbU8yR3lBOFhsQy1oeWF6UWxCbTVfd3hTRWgwemJmSHk3c01IWFZJRV9HcXdqUVpyWnlYaFhwaHU1c3NUU3p2UEVlSFFfM0RWQXYxdWJKZUhEUWhLdTJ1a0s5OTdNeUtXbXJKN2RfWWJCZ0xHQQ?oc=5",
+    "https://news.google.com/rss/articles/CBMiekFVX3lxTFBoMXRFUVBIVlU5UGhnY3dCdUJmRnpRN1hoNDNvQy1idHVSX2VicUR6M05Lck1uMjBlSXhRSE5VRzZMVENIZGZQd0xKS1B2OUhuOHB1dEgwQ1JaRm0yZXlpM1NtRWRBTXZLd1NHVHVZM3dfRUxHQXpoZGxR?oc=5",
+    "https://news.google.com/rss/articles/CBMikgFBVV95cUxPYmozRDNlREFhU19zdFF1RHA0YjNoWElBNks2QkxGeW5abUoydXFxcV9QY0xycjZRZWV4NkVlNlBFNG5rbXJCQ3lMRjJWWjNTRUxtM0NzczhheVZBVTlSN0xPZXU4a09CX0VKSmdhM1pjbExhTkZleU5uMUI5NXIzX3BNRHBCWS0yTHNUVFpvUDREZw?oc=5",
+    "https://news.google.com/rss/articles/CBMif0FVX3lxTE1lQmxIZE82NC1oY2hhcHFGT2ZIWXVEWVJCWWotY0w2dmVPQ2RZR25JakM5R1BjeXRJWnp0eEdlbUV4SnBjVUJoVUEwb0hkU1luVnJrTkhGTmV5UWtiN1A0b2JxeHNSM2p1VWtsSUpfX0JhOE5QOFE5R0w3R084dWs?oc=5",
+    "https://gameriv.com/the-game-awards-2026-winners-announcements-snubs/",
+    "https://gameriv.com/arc-raiders-pve-extractions-more-dangerous/"
   ],
   "title_hashes": [
-    "a17cc580747c753e6625f29b0035a22a",
-    "ad62228484e7513f2a1a6c560466657c",
-    "80a64c70be99c47df9e3c7c1eda46323",
-    "013ae670582719c0f2b5f9995e5243db",
-    "9db43d89ff87292027fa8badb099aa34",
-    "b06bff22d2f269d77b284ec35cf6af90",
-    "d06c131543fde562c15e772143a8eb4a",
-    "b639647818560ec49ff5c511acabd4b7",
-    "dec411a68b3b49a89f688cb74b7fe67c",
-    "93746df8b304a23726b09fb7d103f53d",
-    "1f59277abc4e495df2933d1f77159379",
-    "9711b7777fecc7d7ef9484761dd7faf4",
-    "cba1a05342d1b4320aa2ae569d01d697",
     "8f8545c4b2e5a9d6b276b817b651f69a",
     "36e3d6ed2bd87a7e57248885413ef811",
     "e4837a661464ad852af93b3977ef26ca",
@@ -16001,7 +15988,20 @@
     "35b304672543bebda5a4baa0164b8d6a",
     "ec576ad4901e20acee2a9c5fca429451",
     "d0e11441e7fb4d518bf44425e2db95ac",
-    "7f3ca0838e079d4f0d2958266eb9a129"
+    "7f3ca0838e079d4f0d2958266eb9a129",
+    "22af645d1859cb5ca6da0c484f1f37ea",
+    "69963f209e99df53e8a78d6fab42b7f0",
+    "934f5d4a8c699cc40b29ebde5f685c1b",
+    "9309c614f0fbdc26e4c67a6cbe7520fc",
+    "b47fd47e84458969a3b7c83f7ef05ef2",
+    "eede85e24aaa59618bf762cabfe6f5a0",
+    "322c784721e2f7d88f3a54bd2ae4f7a2",
+    "c36713f2a9ff5597ca8b2d4c606742e0",
+    "5fdc3dc69cf9cd06caee06bd4c4c5485",
+    "c4dedfd848bcf66efa9dfa7d05349306",
+    "b7e3b9b612a21a6ecb317ee0ede404f0",
+    "98ef6bc0c8256c7b767d26844f78ec47",
+    "465914aba543feeb6adc7852e3cb92f3"
   ],
   "transfers": {
     "pages": {
@@ -21204,6 +21204,26 @@
     {
       "t": "aside away bangkok bracket dig final friday grand january japan kickoff line murash now one pacific place post qualifier reach rebuilt series sweep swept upper vct",
       "ts": 1796984279.592363
+    },
+    {
+      "t": "0 1 2 action after all day g2 gets look new off one rbhg start wrapped",
+      "ts": 1796984284.9158797
+    },
+    {
+      "t": "2027 aussie autumn joins picks qeon regum rex rrq",
+      "ts": 1796984288.341459
+    },
+    {
+      "t": "another away bites dust esports org steps valorant wolves",
+      "ts": 1796984291.6732202
+    },
+    {
+      "t": "2026 all announcements auto award awards away biggest coveted eight game games grand has highly home including new night officially rockstar snubs theft took upsets walking winner winners wrapped",
+      "ts": 1796984295.0405424
+    },
+    {
+      "t": "another arc around backpack corner easily extraction extractions feel full getting hiding kind know loot meaningless moments most never one player point pve pvp raider raiders really says stressful valuable without you",
+      "ts": 1796984298.44107
     }
   ]
 }
