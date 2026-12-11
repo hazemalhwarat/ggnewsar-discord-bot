@@ -1,13 +1,5 @@
 {
   "urls": [
-    "https://news.google.com/rss/articles/CBMif0FVX3lxTE1ITFVjemtSXzJDVzhoR1NCRUVIWXVuMW04VDdUelYyYXN4RUJEaXo5ZlpFSjE4eXlzVWYzMG9Md20tT0JKeTN4bWM1bkhrMU1oSmlTc3dWRnVjR0d5ajJpUjNaaE9sQUVNTTN5aTlRRTUzT3A3Z3k4NUdVZjM5cms?oc=5",
-    "https://news.google.com/rss/articles/CBMid0FVX3lxTE9JM3V1R0tkcjlibG53bnlFeVcwd2pPcHVwWGxSOWVCd3J3V3BUUXU1czh6dGxvMkpPRnJPdDh4VEY1aENoVmFIM0NDSjhTTFpoTko3bHdfV0FXOFI3ajZRV3phNHBqMHhfQkJTSDlNb1N4dnVVZHV3?oc=5",
-    "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQLV8zVS04Y1ZhOGRNN01EQ3lzdFpsWUVvYXF6MUhHc1F4UFVVTDAxN3JXME5najN6Zm03eTZVbGZ6ZTZ2LU5HYkMtb1NlY1lBeVpWalBMcFR1ZXEzRUNWR2dDMVdTXzhxSWxUWTdIbmMteWJfZVhzZ2hSdklpRmJJRllBZlJpMUhkRTN5N0I2bS1lYUJBU3FKTXJFbDVmNC1YTXl0dFVKNlF1Zw?oc=5",
-    "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1Gdl9DN1BhNlBwTk5sMGJhQ2lod182c2I2LXc0YVc0NTZRNkJFVlZnSmNlYTcxa2FsNGlMdW16Vk1JVUZSd0s3dGt3?oc=5",
-    "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVktJS1ZZUk9BRVlFSWNFd0JFa1diQVE5TlA0bi16LWdKM2xyQTlfeDdwcVhZUUpxZWN0dXQ4NFhGVlg3Wjg0d1ZUZUR1ZFU2T2JhYUtSaFExTnFYSzQzTW1HdGE0WXVYX2kwcnpMRW5wMmoxRkM3V3JhLWRmckFlWnNTSkZxREc2cF9KajBVX1pYTWdTa1dESEJ1SUpGeEFhbkZFNVhCQQ?oc=5",
-    "https://news.google.com/rss/articles/CBMiigFBVV95cUxPUk1ISmw5M0VMVVJ6NU5xTHVQOC01ZDRLTFpjUHlKY0UzQXVvck5tWjhOSlhXNWdjRm55alUxSkpEd1ZLRm4wbW1xcVlzLTBwUVY2bFRVaU52a2JmMFFkQ0xSWVZ5WTNTd0dxa055ODJwS0l5UlVUaXU3ekQ1dTk1QzFUNHJPb3NSanc?oc=5",
-    "https://news.google.com/rss/articles/CBMif0FVX3lxTE1ybWt3S1pmOHpGTXBBNXNHT0ZIanhZSTVySGxSbHBLODVyRm5UNG5GVWtTWDRSeTJQWFlyZEJvZkU3anVUVmVGR0R1cV8weVdQRlQzXy1qUXVMTlpKalpMMUNsLUlqWjZ2SXlRSVh0TjBiRkh3dVhTR09Yc0dkbFU?oc=5",
-    "https://news.google.com/rss/articles/CBMigwFBVV95cUxOVkNFU0dMRGpxLUM4NGZDOGlQYk1aMW5ja3I3U183SnRmRzdockdZLVBRekdlcFJaRzQtejZKZGcxWWhBUzV6c3o2bVMwckttbWljZEhvZktKSkNoVzdOYXN4eDhSSUlIR2pINW9XM3VlVmZ5OXB2STdMaVI0M2JvRGoydw?oc=5",
     "https://news.google.com/rss/articles/CBMif0FVX3lxTE8zT2FWdHFxRXNRZ2dyZXcxYWxoYWpxYTNxTGttWXE3SjJxZTBsVVNUUUZRQVFoM3p2Zm93a0swVkZFZnQtREl6dlg3cHh5WE56Ql9BRC1NS0tpNV9fUmZibkV5NTZjSVFiUThyMExjMUowLUx6TGlOZHBaWEtPMkk?oc=5",
     "https://news.google.com/rss/articles/CBMilgFBVV95cUxPZlpuTXZPa3FObVdyVUR5dkRkTEtSOGVGU1VaUjJwUDlRVnBSNVd0MmRfY0tUV1hHajlpRjkyM0F6UEx1QnNsaFJnMzFKcHVHYmUtR0dVanRaS2xrTEhkRld2Q2hzYVBQUEdaZnpMTnNRbS1rOFBVblFad1MyZThnVmp4YlZFbDhTcy03QnlEUy1GdHFkbFE?oc=5",
     "https://news.google.com/rss/articles/CBMijgFBVV95cUxQN2FaVFJuYVgyUXRKN1VkbjZQV3hJNHRGcmZPRjd6V1cxMkR3ODFxLXpfVUJqc1YzTk52cmo5dkYwdVZ5c3huLWZsX3VTWWhweTlTYjhXaEdFUmNrc0lUaXlrcmt0ZU9NU1hFbU45VTl0R0VTdzFUT2RyRE5YdF83M21jdTlra1ozM3B4eHR3?oc=5",
@@ -7999,17 +7991,17 @@
     "https://www.invenglobal.com/articles/29899/square-enix-debuts-new-final-fantasy-vii-revelation-trailer-at-the-game-awards",
     "https://www.invenglobal.com/articles/29898/warner-bros-games-reveals-injustice-3-launching-april-27th-2027",
     "https://www.invenglobal.com/articles/29897/the-final-showdown-between-batman-and-superman-injustice-3-revealed",
-    "https://www.invenglobal.com/articles/29896/cygames-unveils-new-trailer-for-lost-order"
+    "https://www.invenglobal.com/articles/29896/cygames-unveils-new-trailer-for-lost-order",
+    "https://www.invenglobal.com/articles/29889/vindictus-defying-fate-confirms-january-open-beta",
+    "https://www.invenglobal.com/articles/29882/seoul-battles-giant-mechs-cinder-city-enters-global-cbt-in-march",
+    "https://www.invenglobal.com/articles/29868/lords-of-the-fallen-ii-dated-for-april-29th-2027-on-pc-ps5-xbox-and-switch-2",
+    "https://insider-gaming.com/team-vitalitys-javokhir-sindarov-becomes-world-chess-champion/",
+    "https://insider-gaming.com/cat-shelters-built-for-pubg-united-2026/",
+    "https://insider-gaming.com/marvel-rivals-servers-season-11-5-december-11-downtime/",
+    "https://insider-gaming.com/game-of-the-year-game-awards-revealed/",
+    "https://insider-gaming.com/kotor-remake-trailer-the-game-awards/"
   ],
   "title_hashes": [
-    "368b43943f340e077e500b42b5d12e75",
-    "236a67f9761e21a2d8455b931ea07519",
-    "ba9cc779b8aceb178a927a99f359511b",
-    "1e80b376ef42c8a9ba64c172e519510c",
-    "11049db118d4d75df1f2ca40a6945a2b",
-    "903f1e42eacea2e08aa01f04c7501d13",
-    "437f01f796b65e95f65a4a09522b52f7",
-    "9cb4a9acb93d164ba122faf646c97ec2",
     "6d3b6b8c7102dd3b5241deceb8249e3e",
     "dd9b5a506f920a7978d72eec63fe72f1",
     "793403688e6135e494575626d62ad33d",
@@ -16001,7 +15993,15 @@
     "49a2539b477a6e7e30c3824fe73b9d31",
     "2fe53939993fb30d9c4065a68bb23318",
     "67abf0832db7bad1407b773b1d9f70f5",
-    "45b1106620a39a5af29ddb866651bc03"
+    "45b1106620a39a5af29ddb866651bc03",
+    "15d211025950bf7d151fc92c9c326ec7",
+    "781c5670c83f3d2419e69ad841ba3587",
+    "43f20c110a61bd1aa7893c01bddc5d63",
+    "e920067993c9ea4489d36004421e3891",
+    "d63e3623b5e600f5895bcb46f501a789",
+    "74d7e7ca36e0d661264f97c1da9762a9",
+    "69df42f0eb3be30bc3e318baec81f193",
+    "34f11e47c035a91b3ca697f81408f0b1"
   ],
   "transfers": {
     "pages": {
@@ -21164,6 +21164,26 @@
     {
       "t": "11th announced cinematic cydesignation cygames developed game has its lost new order released rpg scheduled simultaneous subsidiary that trailer unveils worldwide",
       "ts": 1796984240.0733583
+    },
+    {
+      "t": "5 7 8217 after become becomes cha champion chess defeating dommaraju fide gukesh has javokhir player post sindarov team vitality world",
+      "ts": 1796984245.558104
+    },
+    {
+      "t": "11 13 2026 400 appeared benefit built cat cats celebrate december event firs istanbul post pubg shelters street united will",
+      "ts": 1796984248.9123416
+    },
+    {
+      "t": "11 5 about all back december details downtime including know marvel need post rivals season server servers when will you",
+      "ts": 1796984252.4605148
+    },
+    {
+      "t": "6 absolutely auto awar awards but category could game grand iteration one only post stacked theft there this winner wins year",
+      "ts": 1796984255.8733459
+    },
+    {
+      "t": "appeared awards but during following game kotor leak leaked meant post remake resurfaced revealed this time trailer where",
+      "ts": 1796984259.7651875
     }
   ]
 }
