@@ -1,11 +1,5 @@
 {
   "urls": [
-    "https://www.invenglobal.com/articles/28868/solo-leveling-arise-adds-thalia-de-rossi",
-    "https://www.invenglobal.com/articles/28867/steelseries-supplies-gaming-gear-for-114-station-demo-zone-at-g-star",
-    "https://www.invenglobal.com/articles/28866/umamusume-pretty-derby-launches-summer-days-you-graffiti-event-on-nov-19",
-    "https://www.invenglobal.com/articles/28865/wemade-launches-mir4-6th-anniversary-festival-in-korea-on-november-19",
-    "https://www.invenglobal.com/articles/28864/dragon-village-3-adds-5-rescene-collaboration-dragons",
-    "https://www.invenglobal.com/articles/28863/legend-of-darkness-adds-shadow-contract-solo-party-system",
     "https://www.invenglobal.com/articles/28862/closers-launches-12th-anniversary-and-winter-jump-events",
     "https://www.invenglobal.com/articles/28861/umamusume-pretty-derby-partners-with-the-denver-broncos-for-a-collab-event-on-december-6th",
     "https://www.invenglobal.com/articles/28860/grand-theft-auto-vi-features-more-than-250-songs-from-universal-music-publishing-group",
@@ -7999,15 +7993,15 @@
     "https://www.invenglobal.com/articles/29915/kingdom-hearts-iv-adds-haunted-mansion-world-and-final-fantasys-vincent-valentine",
     "https://www.invenglobal.com/articles/29914/rep-cho-kye-won-urges-support-for-gaming-nominee-kang-yu-jung-considering-expanding-g-star",
     "https://www.invenglobal.com/articles/29912/sword-fairy-the-twin-blades-gets-may-28th-2027-release-on-ps5-and-pc",
-    "https://www.invenglobal.com/articles/29913/machine-mind-launches-on-ps5-december-10"
+    "https://www.invenglobal.com/articles/29913/machine-mind-launches-on-ps5-december-10",
+    "https://www.invenglobal.com/articles/29911/rep-kim-seung-soo-criticizes-app-store-fees-nominee-kang-yu-jung-promises-answers-directly-in-the-field",
+    "https://www.invenglobal.com/articles/29909/epic-seven-updates-main-story-episode-6-part-2-ashen-apocalypse-and-new-hero-psyche",
+    "https://www.invenglobal.com/articles/29910/maplestory-worlds-launches-pilot-service-for-ai-creation-feature-hwick",
+    "https://www.invenglobal.com/articles/29908/umamusume-pretty-derby-launches-part-2-of-45th-anniversary-campaign-on-the-13th",
+    "https://www.invenglobal.com/articles/29907/it-takes-another-two-announced-for-2028-release",
+    "https://www.invenglobal.com/articles/29906/occult-fps-guns-of-eschaton-officially-launches"
   ],
   "title_hashes": [
-    "ded460000f4619f0703e5dd6e8a870a5",
-    "8abf940f4f019386003278ffcd6484bc",
-    "d5ffdc53ce496dd81fdba2d26d5a0454",
-    "7c3c82a28014cdf0ae2f5007d3bba40a",
-    "174595741469df7253a1f4cebbe30714",
-    "e215e32b6f94d52998d08981702c6ac7",
     "6340a8e1597df2f108c200f40190d318",
     "eed4aefc3df581d2da66014f5543ac23",
     "e4aed2276ed582c5f71bfe4ddf701774",
@@ -16001,7 +15995,13 @@
     "b7dd12191b198e492cffb1a3ae9b66b8",
     "6cc95e8daa9a9a5108d9df47c4b2ba2c",
     "669e04ab7f686e102ea05168513117a0",
-    "c9ac3f020ec9ad5b50165bde3ad97c87"
+    "c9ac3f020ec9ad5b50165bde3ad97c87",
+    "75aba0303e945b7fd72964786ba80d31",
+    "e0bc45ceaa24f790e46bb055257cef08",
+    "e7f12065dd404c583a33186f884121dc",
+    "a15868ca56ec2b6a20b33bd926b9bb4e",
+    "4ba7a8f8d6012ad0904bd0086caf893c",
+    "87d27aae2ef61cb85b2565d79fad9e4b"
   ],
   "transfers": {
     "pages": {
@@ -21104,6 +21104,26 @@
     {
       "t": "10 5 action apocalyptic chudo combines december developer elements game games launched launches machine mind playstation post ps5 publisher rts survival targem that",
       "ts": 1796984180.278007
+    },
+    {
+      "t": "answers app appointe companies criticizes culture directly facing fee fees field game issue jung kang kim market mcst medium minister nominee once promises regarding rep seung sized small soo sports stated store tourism",
+      "ts": 1796984185.7871063
+    },
+    {
+      "t": "11 creation december domestic feature hwick its launched launches maplestory nexon pilot platform sandbox service worlds",
+      "ts": 1796984189.1974888
+    },
+    {
+      "t": "11th 13th 2 4 5th anniversary announced campaign derby game games kakao launches mobile part pretty run that umamusume will",
+      "ts": 1796984192.5830722
+    },
+    {
+      "t": "2028 announced another arts cody daughter electronic father game have hazelight inc new plans player release ros stars studios takes title two unveiled",
+      "ts": 1796984196.0110078
+    },
+    {
+      "t": "4divinity 5 9 december entertainment eschatology eschaton fps game guns launched launches occult officially player playstation series single supports two well xbox",
+      "ts": 1796984200.6520336
     }
   ]
 }
