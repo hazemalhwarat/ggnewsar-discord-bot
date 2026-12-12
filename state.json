@@ -1,6 +1,5 @@
 {
   "urls": [
-    "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNWDdQRm81ODBrTG9wc2VaNmxrNkt3amI1X05rUDNJeXR2SWJ4bjA4ZmNZRWg3b1R5cGp6N005bm9saVd4eHNaaTVuVEZwZXNKWUNUVHBQQzdnNjU3YWMyRHd2UHg0Vk0xa1RTWGdMeHlnazNwTTAyVnF2cDByaFVXVzdyUHRFYkdw0gGIAUFVX3lxTE56NWx2SnhxVGVVQlRMN0kyODVwVnJjd1dabl9ucUVwNHlEZkduN2xCUS1XbUczblA3ejZqb1pvNHRURmdmbGFpZ2xDUXpuQzRYOFJPN08wTXFQVFY4THdubHpMMjVXRkFRQ1FhazFPTTRWVlJYWDVuUks4aTB2a080d3V2OUZnWGs?oc=5",
     "https://news.google.com/rss/articles/CBMikwFBVV95cUxObkQtZ3AtRnFlYmJjdl8tX0cwa0JheEFLMHpTTGc4OFlCWWMxaVk3aXR5OGpQY1BRZWl0c1g3S3A0WERUdUpIdW8wUWFVaDE0TzBRUjlNSUFZZXpvc0hxNnBBVi1ieWFPSEdETGlSOUNQcHVIQVFHV192NkpZb19jY05wZHkwS0o0WXNqT2tFanF4VlE?oc=5",
     "https://news.google.com/rss/articles/CBMikgFBVV95cUxQZHdHY3JCZkhVMTQyYWhCY192YmVYOGJwSTZweDhVMldnSDl5UUJBWVBqbGwtcEI4LWt3NjRXOGJyRzVvd2tVNC1NNE8zLWtWb1ktZl9TX3pzZkZ4UmZRVGp1RTllNVlZUTVkd3hGN05GbWZHTUpTT1JCY3cyNkJ0Nlo3a05sUlpPYVliMW1rOEllQQ?oc=5",
     "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOWnltNnhwdGdoQUlNTUNCNmp1NWlvNHlOREN1azllM0hqeGYyYU94LUEzakRZcFVScGdOOHFYZk1jMF9CR0Y3ZlRHcGllTGtaNGQ5dFhieXB4c1NBVGMzRFdJMXJYbGx6ZUh6LWhJQkxmR1B2V0NvSDRnOTl6djJEZm02dkRMTWRDSkdj?oc=5",
@@ -7999,10 +7998,10 @@
     "https://pley.gg/valorant/leviatan-reverse-sweep-all-gamers-to-win-radiant-invitational/",
     "https://pley.gg/cs2/furia-the-one-2-0-major-semi-final-fallen/",
     "https://pley.gg/cs2/launders-sindarov-dragon-lore/",
-    "https://pley.gg/cs2/navi-g2-2-0-major-semi-final-seventh-final/"
+    "https://pley.gg/cs2/navi-g2-2-0-major-semi-final-seventh-final/",
+    "https://pley.gg/cs2/pgl-major-singapore-2026-live-playoffs-day-3/"
   ],
   "title_hashes": [
-    "90e7e08dd618e715af33e71277f9ce96",
     "928a70e5f0d415e711ed9c4037054ae8",
     "dfce32fcd5e46e6cadb7c61c82dd59bd",
     "6159ffbf96e910720da414ff798e458c",
@@ -16001,7 +16000,8 @@
     "72fae85b4a97afcdfc66dda923b2ecf9",
     "30090d8b4322884b5cdd4b80b36d3d9c",
     "07d0489148de2d63ebe63a7f0257ec73",
-    "1d1123a7e9899a9272018e757386cea0"
+    "1d1123a7e9899a9272018e757386cea0",
+    "f262493c607c3bc9d05b2ba1cd4e048d"
   ],
   "transfers": {
     "pages": {
@@ -21252,6 +21252,10 @@
     {
       "t": "13 4 9 any beat breeze dust2 final g2 led major mirage more navi organisation other past reach seventh than their w0nderful way",
       "ts": 1797101141.1255836
+    },
+    {
+      "t": "0 12 2 beat december final finals furia g2 grand how major navi one pgl reach results saturday semi setting singapore stats sunday updates went",
+      "ts": 1797101146.228489
     }
   ]
 }
