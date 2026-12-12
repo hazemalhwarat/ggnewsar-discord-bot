@@ -1,18 +1,5 @@
 {
   "urls": [
-    "https://news.google.com/rss/articles/CBMivAFBVV95cUxNNHltRkVVOVJQQnhwUm85cW16VzJ1U1AzUnkxZERsR1JSaENXLUFEMXhzQjNleVlwT3dSTVFxRGJJbkVmWklHemFudV9YYUhBWFQzYUdlcWw5LUxKZ0VCWWhfOHk0djNqT2pyRG5yWjlBQnZYR1dfTGRiOVdVT25RV2l0UXU0dzlqM2ktVlRWT3llMzRQRFpSNFRETlV2U2I0MXgxX05jRDlWZ3pSY3c0cEZMT1E3OHdKWFpqeg?oc=5",
-    "https://news.google.com/rss/articles/CBMifkFVX3lxTE1kS2hWMHB6eVdabUVkc1VadUhBVllFOFVGQ21wMUg4a2tZRDZFQVhNT0MwNXRpVUlacnQtTjB4R1VYZy1VdWt3UndtRkg3VWJXMlY4WFJ1NW1BR2w5bm4tM1NuWjY4Qk14VTl6eFhmT2s3TDliWnNvdkFVVHFCUQ?oc=5",
-    "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOd1Z2cWN0YWs5Y050aDBYUkhGU2U1YzYzUkJVd2Vzd0RfcW5Pbm95cTVXS3o1dkozM1BIRTNpNk00MTB2RXFua0k4SWh2LUdWUlREM2pVejlGNmRGR3QwMm5DaGlEVnBvb1BBRk53OEJUNld2NGoza05WUWE3RklQTWZTWjc0Q05iUXllZU9iYkxSNjAyOVAxWWVXMU5MblNTMm9YV3RNNU02UTQtdmdjYVBzR0hseHNPdDRrdmV0cDgzbHVoQmk3Qg?oc=5",
-    "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOMS1FU2QxT0dJcndlQ0RtODNLWGlYSjRQRlhpbEk1QVVXcU9YMEdfVXJvYUFFYXMzNWxGakNfdTZkdWRraDhoNktpMVJKUDFDTzAyZzQyQXpuZkFRU0dmLXNmcDYyRFFubWtscE95NjBoT3MzLUF0amk4NVd2OGFNZXk4aGs3UUxWS1cyZHlTa2J6QW1WcmdYZmpSRkpNOF9xN3A4ZE5jX1otQUHSAbgBQVVfeXFMTTM0VTdQZVlabVFVV21Ccm1YYXRpaEkxaXNGd3ZsWUZXMTE2dWhVamh3dmt3OXdMYWdZczRXcWxKTkhPNERfVDdiNHhsRG1KV3FtdzJMSUJyQXZCQzY5ZDA3Zlh4UGZONGhPN3lWeTdES1VCazNicmRpdHNOWDRVaXBSTWkyVWd6ZTBGTW5PM0ZvTXVxbU5PdFNwNjcyLWVQbVp4cEJqc1JoSmF0Y0ZFMmFYdXI4MTlsaA?oc=5",
-    "https://news.google.com/rss/articles/CBMigAFBVV95cUxQMVM3bmhkZTcxVzBRWVFVMGFUUUdpd2E0YkpKbTZ4cVdqQnp0OXZrRWtyWnNqV3FGZXJ5VzlYUjZjY2xCOGlvc2JuNVUwNG5xMDJDTzBJV2NZMlNybXFBUTdrajE4bXY3aVpMSzFsTUQ1WUF0d2phMHlGbDNWOHFJRg?oc=5",
-    "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPZ2V4eC05NFJLc2hrT003NjhEaHZUdzVfTDhsRlJkMXN5ZHZTRlR6YS1LOFRMN19NdUI2VjZJUDJTU1lrMVp3QmtRSVA2bl9Tb2hLYW1GTXdDUDMwWVl2T1NTZGNTZGphbTQ5dzVnSjJuRlp0WmxwVXpoYW9WYXhUWTdid3NmMDJ1cDV2LVF5c0hIOWpJaHdlRXFDV0FQLVA1YzE2dTYxUGk5Zy1wWi1lQWVHTjdDRkdpcWFPYXdSaFjSAcYBQVVfeXFMTlFULTMxZ0ZOcE05YzNqU2RUQUppNWJSZ1Aza0Npc0k1ZnVNWktMY0hHNzNNS1FVSTBVeThhemxPdHZsN3VqMmU2d29LbF82MnBGU3hQWldrSXFTd2ZmWm1UREtyREw4bS1PbkMzSHVCRmtCbm03bGxOYUNMU3lYSkl2SWVEU2QwRVFIWkFqNnRqaWJpSFJLTFpYakRNcnc1cG5saGVoYUZjUklxZmlXTEhlM2ZwNGZGU2dXek1QamZrSzlhcEVB?oc=5",
-    "https://news.google.com/rss/articles/CBMilwFBVV95cUxOT0xoaU55VlduTkFQLWxtRVF0RmVULUxYVFkyd05OWmttX2hwZ2tFQnpSX1FCOHZRMUw3YnpXR0llWGJiWlBnYk5oc2tERHBJN05YUDdaaS1zeTlvMkNrNlc1dXBfSXZybG9VME9wTE1vYUpWck9uOUp4Y2Rad3dHNVlKRWpmU0w5MXVMbkc4STNxcTdxa1I4?oc=5",
-    "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBCMzdNczhYeTBpQm1JaERyZGdsem1KSmJwNkVSZWRTSzl2emh3Zk8xdEx3Z2hzdFBFel9faDJNTVJFblBQZ09pcnlwcXlydnFUR3VmQzN0RDFUUkhPdUVYUQ?oc=5",
-    "https://news.google.com/rss/articles/CBMia0FVX3lxTE1MOExLT2I4N3BPRkh5M1pDWlNmaVRsUDlOdHVNbWEwaWpKNU5aYkNSckw1MENvZDZGN2NnS3RDNTlVU1p4UTgxaS1sVWJBSFEwVi12SzJKLXEzeVlKdk9wSEJBQi0tUUZNa0Uw?oc=5",
-    "https://news.google.com/rss/articles/CBMiekFVX3lxTE9pdm93TVpOS05ldldKek9OTW1PNi1ldDlRRTZoODU0QUVZWUd5LTVPaDBSQmxfenc5eS02SUM2NmVBUWRnSGNiYjFPYVRnNmFKSDZmQWZ4eEFxZkRoV053VlZHWW5Mck1UdGY4dXpHZGtsdjlQMjlFNXJn?oc=5",
-    "https://news.google.com/rss/articles/CBMilAFBVV95cUxOd3hIN3Exb0REX0hOTW9ESzNpYUFTTEJ3R3NUR2RFd3BFclhTeEVQaVpHSEdHWVR6TjNPNGh3Rk52eFJMMzFFdHZaWUdwb0drakRJR0VYdExIX2xUSTFZSVNGOEtNOFdWbmdoT3g4OUdaMEFkSGliU1V6UHd5S0UtVDJVVDJKd0tNcVplNERKY0dPMTFl?oc=5",
-    "https://news.google.com/rss/articles/CBMifkFVX3lxTFA0am5NbTN6X2JCVmFqV2psUno3ZGxtX1ZhYjExX0hvSjNKMU8xQ2VFbFE2MHZOcmJXUVJYQ2l5M2Q1cXJyVHBJQWpjUmtDeVB4MGhHUTdFdVZhdTZSLWVtdTBvUWlGZDY0RFM2MGpTR2pvMHh0REJhUHZyNFlYQQ?oc=5",
-    "https://news.google.com/rss/articles/CBMijwFBVV95cUxPdnIzUlJucVY0MUYtOHNrYm42cnNpVUQ3YmpGRVN5eUhjTFl1WHpiaENzckRBVXdBaEhjdzJZc09hUG5fbVNpSEN2NE9rNlFsUWFVZ2NrS1NkM19TN0J1T3ZkNGpIUzdtNEVfNUZSa3NEVW5EREZaOTB5TGtNaVZ3bWxycm1IMnRVa3FSY05nSQ?oc=5",
     "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1KYldsMHVlSEhRVlVTWElmdVJaOG9xRXNvTTRHUUJtbzBrUzBlZDFqdml4S18tSXBiX1BydEZkb3pLLVBMUzZfMlRrTGxKN1daRWUw?oc=5",
     "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQcTRMTWlfXzMtM1pQOERaTU1rU2tKOGNITVZaeFd3Z3gzV2xiTGlWTEIyMUI2NDFoTlQyWS0zckNlLTczOHlMYVVxTTd5TG9IZ2dzdi1ET2x4NVh6VlR5eTZsS0pLLUh3X1drSkdoaEhWblNZNlo5cTJXWHZTNmZwYVpEX2JOQ0hfV1M2V3huSlZpWTE3dF9HaDRWUlg4bUNNb0NiOEk1QXA?oc=5",
     "https://news.google.com/rss/articles/CBMixAFBVV95cUxPci0tRUp1eGkyTDhQazhEQl9NQ0ZiNFhEYzlwOElUMXM1OE5XWTM3Z0ZhcmhPWjlyLTRBMGRwVUttalRGcmlYSVBtS04wY0lzNnZNbkV6MC1HbTZGNG9CRWd6TElPRTIwYjRfNW5iNUxsdHprbl9HNktYSnJXVmVLWXNUV3VaYXYxaXp0eWVxQTNodGRlMS1KQ05CRzlaZXhJZF9NRnFMWHpHaEEyeGJqSF9VRE9hNmZ3Wm8yQjcyRmJ5bWJ6?oc=5",
@@ -7999,22 +7986,22 @@
     "https://insider-gaming.com/kronovi-named-first-inductee-rocket-league-hall-of-fame/",
     "https://insider-gaming.com/nyt-connections-hints-solutions-december-12-1280/",
     "https://insider-gaming.com/rocket-league-esports-hall-of-fame-announced/",
-    "https://esports-news.co.uk/2026/12/11/unranked-the-one-stun-vitality-2-0-in-pgl-major-singapore-quarter-final/"
+    "https://esports-news.co.uk/2026/12/11/unranked-the-one-stun-vitality-2-0-in-pgl-major-singapore-quarter-final/",
+    "https://thegamehaus.com/gaming/all-game-awards-2026-winners/2026/12/10/",
+    "https://thegamehaus.com/gaming/everything-announced-at-the-game-awards-2026/2026/12/10/",
+    "https://thegamehaus.com/gaming/the-game-awards-2026-leaks-and-rumors/2026/12/10/",
+    "https://thegamehaus.com/nfl-draft/nfl-draft-prospects-in-the-cfp-first-round-texas-tech-at-miami/2026/12/10/",
+    "https://thegamehaus.com/college-football/cfp-first-round-preview-texas-tech-at-miami/2026/12/10/",
+    "https://thegamehaus.com/nfl-draft/nfl-draft-prospects-in-the-cfp-first-round-boise-state-at-texas/2026/12/10/",
+    "https://thegamehaus.com/college-football/cfp-first-round-preview-boise-state-at-texas/2026/12/10/",
+    "https://thegamehaus.com/nfl-draft/nfl-draft-prospects-in-the-cfp-first-round-iowa-at-tennessee/2026/12/10/",
+    "https://thegamehaus.com/college-football/cfp-first-round-preview-iowa-at-tennessee/2026/12/10/",
+    "https://www.hltv.org/news/46233/yekindar-i-feel-like-today-everybody-was-nervous-on-the-server",
+    "https://www.hltv.org/news/46232/magixx-its-a-difficult-period-of-time-we-are-just-not-playing-well-enough",
+    "https://www.hltv.org/news/46228/groove-i-dont-know-of-a-single-team-objectively-comparable-to-vitality-so-beating-them-is-really-a-special-kind-of-reward",
+    "https://www.hltv.org/news/46229/mezii-the-way-we-lost-the-last-couple-tournaments-is-not-on-the-igl-or-just-one-guy"
   ],
   "title_hashes": [
-    "f5d7e2532cc9ad16bc2a41222d76f269",
-    "ea3415ec6830319e2719ad7b60bab924",
-    "388c30924a84bd1ff7654ca1860fb9f5",
-    "370abf4bb6dee5c1ba61e0caa284f5c8",
-    "a4a25849ab8d782fb46af675a60d971f",
-    "f5d7e2532cc9ad16bc2a41222d76f269",
-    "4f84661047e258cdd2d0e2a27c45a3fa",
-    "840a8e4c1221ade21236ea2c48b6b160",
-    "880dccbdf49af8f72ad3f3987e08891d",
-    "2cb9748a37a3b024fb5a49154908bbc7",
-    "e55e8cac9cb41e627f802f99ed6c2d57",
-    "8257de1e142e6609c3c708eedf8acbc2",
-    "f32d9f295772c6f641016ddbdff97bcc",
     "af50dafa0926fc5df8eaf7c6dd15068f",
     "ab78971b015e37054e0ab98d9c01f315",
     "fc9050852b2d9adc5b9785e0fc9540a3",
@@ -16001,7 +15988,20 @@
     "fb4454c24352b4ba7f9550429757064d",
     "a7c063bb66953f414f244ffbb005a33b",
     "69ac06190311255c6901a6fadcd8c75a",
-    "f7efb97ca22ca72bfd23c89125be61ab"
+    "f7efb97ca22ca72bfd23c89125be61ab",
+    "92158daea15aef15bea4dcf2f903d790",
+    "421ef95562f4f13504f5cabe84c50f81",
+    "99fd3bdf27c55edf8f17c1b3715a8d47",
+    "df242ed60f43a005daf267842c9b0528",
+    "5cbd9ead388e9a7aa2e0c6e8497dbc57",
+    "df242ed60f43a005daf267842c9b0528",
+    "5cbd9ead388e9a7aa2e0c6e8497dbc57",
+    "df242ed60f43a005daf267842c9b0528",
+    "5cbd9ead388e9a7aa2e0c6e8497dbc57",
+    "e1522abbb641f4ed5324dd38fb92db2c",
+    "fa6ea7f330338e0252147831502aacdb",
+    "7f203a257b863ccd0d9b4d005505f01a",
+    "6cfe2689a3c9aee07d481b22d3d59cc3"
   ],
   "transfers": {
     "pages": {
@@ -21056,6 +21056,26 @@
     {
       "t": "0 2 2026 continue final major one pgl playoffs quarter ranked reading second singapore stun swept third unranked vitality",
       "ts": 1797046003.6105003
+    },
+    {
+      "t": "2026 30 8217 again all awards cate duke favorite finally game gamers here kinds most nominations out their time titles watch where winners wonderful year yet",
+      "ts": 1797046008.5877147
+    },
+    {
+      "t": "after against break came challengi coming days definitely everybody exhausting feel finals five furia like major map nervous opponent out playing quarter series server spirit strong such three today top yekindar",
+      "ts": 1797046011.8972454
+    },
+    {
+      "t": "about difficult ended enough game his just leader loss magixx major not period playing run spirit spoke team that time well went what wrong",
+      "ts": 1797046015.2028224
+    },
+    {
+      "t": "after beating coach comparable couldn don groove hide his kind know objectively pride really reward russian single special team them victory vitality",
+      "ts": 1797046018.5019186
+    },
+    {
+      "t": "1win adapt brit changing couple credited failed game guy igl just last lost mezii not one play says their tournaments vitality way which",
+      "ts": 1797046022.9230692
     }
   ]
 }
