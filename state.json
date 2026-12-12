@@ -1,15 +1,5 @@
 {
   "urls": [
-    "https://news.google.com/rss/articles/CBMixAFBVV95cUxQMDRhZUkzUWU4YUpQZnllajBNX2VlZE43Z2VnTTM1ZEtMNjVFRS0wYnhCRG9UUTVJc0pjV0tzSmFhUUVjbUh0Q1RqNzVEOGlXdFM4emJpam9WbC1HSm9kN2tmU1dZWC1OeExPVi1lbTVzT19idmdhclVqekpaTy1lbmJHUmlHbTkyWXAwUmk3UnhLaDR3WTlZQjdnSF9iem1OZlRYakFSZ3E2b2s2ODVJSmJWSEI1aUVQS29sYUNocm43OTgy?oc=5",
-    "https://news.google.com/rss/articles/CBMinwFBVV95cUxOUlN4U1VGTHdzeVhJRWZRcFd2SmhrU1NJY2RJdGhiWmZ0b0pUeXl1YWVaekFURXllLXRwX1N1MFpUTEE1VnpwZkFpMTlLSklGTzR5bHB1M052RUxCcTJSbEJhdWtNbWtGTzdMbkdJMFhSeWE1Qm1vWU9tcVZBdHBjVU1VZHZ3dWc0YnA3d0sxZVl2WDlvME45eGVrZnBTd1k?oc=5",
-    "https://news.google.com/rss/articles/CBMijAFBVV95cUxQOFBxWDhCM3FGeFlkU0h3TFlDdzBOWVgtZHNvdHQwNExRNXlUOW10c2VXUDdrdGpWWTFxeHBrVG1wNDFya2U5XzhkcTl0QTEwUk5kR2dia1ZIRTd3TXlqQkk1QWNaSDBtdS1faGREM0JQNHAtRTNIREZDVFFzenJ3MzJpWW5KWm1nTXZaRA?oc=5",
-    "https://news.google.com/rss/articles/CBMipAFBVV95cUxPd3AwTkVPODRza0l2UlRDRnNWMkRNeEYyWEU5NHYzRlBsbVVXVXpBcWJqbjU1X3phUktaa2RiU0N0TnBfRjdEbE4wSmRkSThFSFZ5bWsydFhuei14NDNQSkZHZkQ3YUwwUHlIbDl1ZXBnSEluU3BCUmVqVE9tYnRyQjRQd2pZaWx2aDJ5Y1owbWlCWVNVZTU0bWF1Q3lFWE51VGZ4Mw?oc=5",
-    "https://news.google.com/rss/articles/CBMisgFBVV95cUxNZHhOM0RzSG90OGFxS0NFVEN2T09kbE9MZ0l5b3k0YVJ3TGJUaE5HR29Kb3VNb05qR2VPaEZtaXNVVUoxRHNKU29pZTI0Z3czZVJlaTRfZV9McF9la1JkYkJJZl9MTWswM0RCYTVCem1RV0NzRzhVLWVsYXIxN2VHX2FMMGp2S2JQNEhQckdNOXM2QlJRMWh5MzhWOFFUQzQtWVBHcTUtZEdnUkNJZkl6eVpB?oc=5",
-    "https://news.google.com/rss/articles/CBMihwFBVV95cUxQX0h5VmRBSHQ1cTRYVEMzdkxFcTBfWjd3dnRzWEs2TWlRMmlIZzZrRDBWQklBY0k1M0FrZ1ZlZDZlWlk5aDdHcEpzN3V6ZkNLSFdBb1FaS3Q4SVpsZ25lN3g2ZTBlOUViMlN1dzUzR0RHeWgwNnp1YWg3X0ZOcVFpRzhYNHQ3MWs?oc=5",
-    "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNODFXZC1UWUZHVHNMWTRHNFhta1lnTG5jNG9UdFJ6dzlGUkZTWGZHdWRpeWROc3RjVEtTMjNSUW1aT1FvbURnM1F4U0NuSFp3OGFteE9oMU5PTVktZkZic2NxV2ZQMTdaR3RlOUFqRnNmS3B2TFQwczdzSy1UWmtxN3BZM2x5QWV4R3BXOG1EZU51T2h4Z0hoS1RVVjR2Q1dlOC1LczQ5c3o?oc=5",
-    "https://news.google.com/rss/articles/CBMidEFVX3lxTE9iS1FHNkJSek5wNlVlQnlsNzlvM0lRQ3M5Y3JjWGplNDBIYlB0dG1pSmFIOE9vOU51WVJFWHU1T3VXNFlEV3JlUW1LU1dUSXRXLXZPazJyNFc3OVBsV084bFJmVGlOckgxZUJjT3ZlUDFtNzZR?oc=5",
-    "https://news.google.com/rss/articles/CBMidEFVX3lxTE5RdkVKTGI3bFBwUXlBRkY2R3JPbVlPcjJrdV9kUFRJWkQ5ZjFOaVRZZnY2MHUzVlM4RVA4RG0wclNYY2dsN05XUlR5SjZtTGx3ZERMQnBPcUxnUUpFdl90UWhkUnd5X1NvYmcwNU1pM01PVFlH0gF6QVVfeXFMTVBxME1MMUQyUmZUdklaNVFNYnktemJSQlFPTEZiR1dhd3pfRjBfdEdTbHB0X0N4NmwwT3VDTVk2TXF5WDFXRGRuSHVvN0MzMEZzOWZZWklTQUNVd1ZqcGlrOWZpOHlrWjJ0MDlEblI0RW1TSUQ3dUVXZWc?oc=5",
-    "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPU0MxZXplNE9XaW5zTXp6N2dEckNzeTFLcTdCUXJ0Q3hZWVAxOGpVbkZCNEdDTG1HbkRLTjRBSlgzVXM1aHl5am9DR0pNZzRFSU5DX256X1YwTHFnZEgxbWl4OXhzcGJZeml5R3VudXlfM3JxX2ZXMWhOSHlIakxKNC16NUlUNUhNa1ZUcFhJeG5wZXNCV0loaFhYTFV3UWNsZC1DcVBoeVY5RGJQWFRzVHpTNDVwV2Yyam5xOEZaQk1RN1BuSU0zMW94emtIdGk5LWRydEc3WU1NQ0dINmpUdkYwRDJodw?oc=5",
     "https://news.google.com/rss/articles/CBMiswFBVV95cUxPSGRjcENyX1pwRW5qcXhEQlhZUi1kR2V5RkM5V1FHdFlfRHMwQTZuelptelBxanZTR3ozMmpKNS1LbHdLcXVRd3hJT1Q2MFVCU3ZER1I2RTcxblZUb1k0c0d2OGF2UVZ1SUd6Zm5wUndjaUxzMWRKVmFDcDUxVVZTQmx4dkU3VnpaUDRxcXpjV19MWFp1aHNPTFVDN29RdnBSQU5lb1czM0JiT2JzenVZallJQdIBWkFVX3lxTFAxUEJmWHhGRGRTWTZ4dVpTSmtEaE1fNm9ZVkt1MmlXeW15dXJwaEl3d2lfcGJKTDZwM3ZGVW5taG9NOHBmTGthNzJhaXZBVGxtOWNEZjJ5UHd3QQ?oc=5",
     "https://news.google.com/rss/articles/CBMijAFBVV95cUxOZjBWNmRjS1lrNGdpaU9DV2lzWnVXZjNleDg1Vk0tZmtRdXp4ZUNiaW5vWjFqTk9iaGhvcUZReEJXc09tQk1QVjl5Z0JWQmF2VnpCMFVSU2w5MWNTbExsT2Q0cl96TFVMeXlLSDMyQm8zeEl4cmdMTFIxN2lPQTdDTVJhYlpEazBQNlNhcg?oc=5",
     "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5GZENSUW4xNGxfbV94dFBwYzVXcXN4REd3R19ITVNEeWZyTlE4NTgzMk1US3oyQnlhdVUtZl9uTzlITV9sMFB2dm9PWmNEOXZDNkEwTjFDRjdOb3RlMGc?oc=5",
@@ -7999,19 +7989,19 @@
     "https://www.invenglobal.com/articles/29883/archeage-chronicles-adds-new-raid-and-warrior-weapon",
     "https://www.invenglobal.com/articles/29881/resident-evil-re-veronica-unveils-new-trailer-at-tga-2026",
     "https://www.invenglobal.com/articles/29880/soop-to-host-wow-forever-challenge-on-dec-1213",
-    "https://www.invenglobal.com/articles/29879/new-cyberpunk-animated-series-coming-to-netflix-in-2027"
+    "https://www.invenglobal.com/articles/29879/new-cyberpunk-animated-series-coming-to-netflix-in-2027",
+    "https://www.invenglobal.com/articles/29878/single-player-ready-or-not-title-warrants-announced",
+    "https://www.invenglobal.com/articles/29875/nakwon-last-paradise-unveils-new-trailer-beta-test-set-for-march-11",
+    "https://www.invenglobal.com/articles/29876/the-simpsons-hit-run-remaster-launching-in-summer-2027",
+    "https://www.invenglobal.com/articles/29877/reverse-1999-set-to-launch-version-40-carnival-update-on-dec-17",
+    "https://www.invenglobal.com/articles/29874/arknights-endfield-teases-rhodes-island-return-for-version-20-in-game-awards-trailer",
+    "https://insider-gaming.com/how-to-find-and-complete-m7-weed-grow-in-gta-6-location-all-key-valuables/",
+    "https://insider-gaming.com/roger-craig-smith-batman-injustice-3-april-27/",
+    "https://insider-gaming.com/amazons-toejam-earl-movie-gets-a-writer-director/",
+    "https://insider-gaming.com/vejrgang-deducted-all-points-in-fc-pro-open-27-group-stages/",
+    "https://insider-gaming.com/dplus-kia-and-jd-gaming-top-pmgc-and-pgc-standings-after-day-1/"
   ],
   "title_hashes": [
-    "3e044eabf725c1eee29767a9784addc5",
-    "2ebd1b0568a2a7ad1be1158aa45500a8",
-    "361a686ba4641df30c2bf32ea497af0d",
-    "d026060eeeb3825c308e3736f7783bdd",
-    "eeb2d9c790b9dccf26d241993648a50f",
-    "70f8fce07ec4fedc95cfa1939a2e4521",
-    "4a3f119d959bb584bfee8bad0c486c7d",
-    "633c7ab8bb6af8854b7ccafdf9242ece",
-    "98dc1777c4b488e870f62794632555d3",
-    "114140383e9671965ff2591ea65adbe7",
     "6fcf5e7d1e46c9d9b518d296f0093d8f",
     "4b340bdc9bc3fd06c4e6bc6e7b574172",
     "ac401e26ee2e86f3eb2971e25e8068d8",
@@ -16001,7 +15991,17 @@
     "5916236219d6b38f68fcc5ac64339350",
     "38904ccd4cacf8565f7a20dfa6285fe6",
     "9c8127bdfe2032199969d2768547984e",
-    "6bccedf228d78a6feb055345d61abf3a"
+    "6bccedf228d78a6feb055345d61abf3a",
+    "b293f8c0ee35bdd263d5def9013c6227",
+    "0f701427747312dc1e27055b2c4f8c9f",
+    "4c128f1057be7f4ba190db47553b3c9c",
+    "b1c1f4c4a45206eff36b418b5a096fa8",
+    "dea2294803e4ff6ef95ffdf3999d0254",
+    "9b16721ab0a566ef4ad9d75cd5c468ad",
+    "e20d911243201044f2ff78e12642783c",
+    "339eb941ea3f2710088ba04f7f72a039",
+    "61d12f8ca45f76631a1b47a79e2798ef",
+    "60da5e4241642b6fef334b62f038ebc8"
   ],
   "transfers": {
     "pages": {
@@ -21016,6 +21016,26 @@
     {
       "t": "2027 2077 animated animation announced anthology around city coming cyberpunk netflix new night projekt red released series set seven stories studios that universe will",
       "ts": 1797045966.734874
+    },
+    {
+      "t": "6 all complete detailed find finding grabbing grow gta guide here how illegal its key location m7 operation post valuables weed",
+      "ts": 1797045971.6236196
+    },
+    {
+      "t": "2027 27 3 april batman confirmed conroy craig fighting game injustice kevin launches over post roger smith succeedi succeeding taking voices",
+      "ts": 1797045974.923445
+    },
+    {
+      "t": "38 amazon amp based direct director earl franchise game gets mancuso mgm movie new post report rudy sega states studios that toejam video will write writer",
+      "ts": 1797045978.252958
+    },
+    {
+      "t": "27 all deducted first group has official open points post pro round rules sports stages vejrgang violating",
+      "ts": 1797045981.5446682
+    },
+    {
+      "t": "1 after championship day dplus finals full gaming global grand has insider istanbul kia mobile pgc pmgc post pubg results rundown standings top türkiye",
+      "ts": 1797045984.843334
     }
   ]
 }
