@@ -1,11 +1,5 @@
 {
   "urls": [
-    "https://www.invenglobal.com/articles/28978/kang-yu-jung-sponsor-of-first-game-act-bill-nominated-as-culture-minister",
-    "https://www.invenglobal.com/articles/28977/tokusatsu-otaku-magician-clan-nakano-tokusatsu-research-society",
-    "https://www.invenglobal.com/articles/28976/neoplayer-2027-everything-about-neoples-conversion-internship",
-    "https://www.invenglobal.com/articles/28975/fategrand-order-unveils-agf-booth-and-program-details",
-    "https://www.invenglobal.com/articles/28974/nikke-teases-main-story-season-2-starting-in-2027",
-    "https://www.invenglobal.com/articles/28973/gta6-lives-up-to-the-hype-proving-to-be-in-a-class-of-its-own",
     "https://www.invenglobal.com/articles/28971/the-log-pc-bang-playtime-rises-82-in-3rd-week-of-november",
     "https://www.invenglobal.com/articles/28970/first-wild-rift-smash-in-korea-draws-around-3000-attendees",
     "https://www.invenglobal.com/articles/28969/astrae-oratio-unveils-agf-2026-on-site-program",
@@ -7999,15 +7993,15 @@
     "https://thegamehaus.com/nfl-draft/nfl-draft-prospects-in-the-2026-frisco-bowl/2026/12/13/",
     "https://thegamehaus.com/college-football/2026-frisco-bowl-preview/2026/12/13/",
     "https://thegamehaus.com/nfl-draft/nfl-draft-prospects-in-the-2026-poinsettia-bowl/2026/12/13/",
-    "https://www.vlr.gg/802197/fnatic-prevails-at-red-bull-home-ground-2026"
+    "https://www.vlr.gg/802197/fnatic-prevails-at-red-bull-home-ground-2026",
+    "https://www.vlr.gg/802118/rex-regum-qeon-solidifies-roster-signs-xavi8k-and-pho",
+    "https://www.vlr.gg/801994/vct-americas-kickoff-opening-matches-drawn",
+    "https://www.vlr.gg/801979/vct-emea-kickoff-opening-matches-drawn",
+    "https://www.vlr.gg/801975/vct-pacific-kickoff-opening-matches-drawn",
+    "https://insider-gaming.com/contexto-hints-answer-for-december-14-2026/",
+    "https://insider-gaming.com/gentle-mates-win-rlcs-club-championship-2027-kick-off/"
   ],
   "title_hashes": [
-    "ddb831312b7c90737d1b4e82abf90c90",
-    "60e02577a297a40e3e54443b9860cc3d",
-    "51cd889f7fdaf7e4f798d4504b18e38f",
-    "bc12251e1cc3a7e3fac301ba7481f837",
-    "08a0c5a2b3259dd1255c55f056d115c9",
-    "141a89d41eec4ff0cfcb6199f687e044",
     "957ae35ade18026d451f1da0a8792509",
     "f37f75fb3e5314cd76d20b9e2f7d30c0",
     "fe88f20d84982be6a5b89f2220d491f0",
@@ -16001,7 +15995,13 @@
     "8ddb0c96be9cc3800abf6d409c8acd60",
     "f479776d97ff615a8e36620005006a54",
     "99db7d4d9a8c7fc4172a91d7f34839b5",
-    "1ab09be4e6a62cdc57f760b506e1a3b2"
+    "1ab09be4e6a62cdc57f760b506e1a3b2",
+    "6919859a559adc3390fa903d0e57d6af",
+    "766f8ad87c47e23b8539a741ef1c8c6c",
+    "7a44dfb63968ff9a166a884fcf722740",
+    "a9503c3868a8c5626f60cbb5665ed13f",
+    "a7a6a5dfbe86c2bd9b1a56bc7a163b2e",
+    "64af67cfeec82fcf6c77fb0ef89848a8"
   ],
   "transfers": {
     "pages": {
@@ -21032,6 +21032,26 @@
     {
       "t": "2026 angeles bests bull fnatic g2 ground home los prevails rbhg red take trophy",
       "ts": 1797245089.2363703
+    },
+    {
+      "t": "emerges pacific pho qeon regum rex roster signs solidifies strong team vct xavi8k",
+      "ts": 1797245094.0778005
+    },
+    {
+      "t": "americas drawn january kickoff matches opening set vct",
+      "ts": 1797245097.381728
+    },
+    {
+      "t": "been decided drawn eight first have kickoff matches opening pacific vct",
+      "ts": 1797245100.6482382
+    },
+    {
+      "t": "14 2026 amp answer appeared contexto december first full gam get guess hints insider post stuck today trying you",
+      "ts": 1797245103.9481313
+    },
+    {
+      "t": "2027 atow championship club defeating first gentle its kick lan mates minds off post rlcs superteam twisted vatira win won zen",
+      "ts": 1797245107.4460878
     }
   ]
 }
