@@ -1,10 +1,5 @@
 {
   "urls": [
-    "https://www.dotabuff.com/blog/2026-08-24-dotabuff-is-partnering-with-statlocker",
-    "https://www.dotabuff.com/blog/2026-08-23-the-international-2026-champions",
-    "https://www.dotabuff.com/blog/2026-08-22-the-first-four-to-go",
-    "https://www.esports.net/news/gaming/paper-rex-break-up-2021-core-bring-back-patmen-and-add-primmie-for-vct-pacific-2027/",
-    "https://www.hotspawn.com/dota2/news/blast-slam-ix-group-stage-decider-predictions-whos-going-home",
     "https://www.hotspawn.com/dota2/news/1win-are-finally-a-real-team-again-as-two-more-teams-secure-playoffs-at-blast-slam-ix",
     "https://news.google.com/rss/articles/CBMiekFVX3lxTE5QM1pWemMtbm1hcFdPaVNIVkZsUExwU2o0ME85eUxHb1ZXYzNSaGV5MmtESWZqaExJS21vMzI2VlpTRURJOHJqNXM3R0NJODhzVWdoQkY0bTZKcUNVd1VFSFI2MV8tZ0EwY1g1OVZTUy00NkN6c0ViYUNR?oc=5",
     "https://esportsafricanews.com/astrallis-esports-win-the-deca-cup-as-africas-mobile-gaming-scene-levels-up/",
@@ -7999,14 +7994,14 @@
     "https://www.talkesport.com/news/pubg/pgc-2026-viewership-drops-23-to-a-375k-peak/",
     "https://www.talkesport.com/news/valorant/riot-vct-pacific-open-qualifier-hardware-location-lock/",
     "https://www.talkesport.com/news/cs2/pgl-cs2-calendar-2029-2030-dates/",
-    "https://www.talkesport.com/tech/microsoft-azure-outage-december-2026-xbox-status/"
+    "https://www.talkesport.com/tech/microsoft-azure-outage-december-2026-xbox-status/",
+    "https://www.talkesport.com/business/fnatic-administration-bootstrap-europe-high-court-sannpa-losses/",
+    "https://www.talkesport.com/news/pubg/pubg-esports-2027-roadmap-11-regions-32-team-pgs-pgc/",
+    "https://www.talkesport.com/news/pubg/pubg-india-league-2027-pgs-seeds-pgc/",
+    "https://europeangaming.eu/portal/press-release/2026/12/14/219848/pragmatic-play-pump-plus-arcade-game/",
+    "https://europeangaming.eu/portal/latest-news/2026/12/14/219843/supplier-deals-win2day-st8-agreegain/"
   ],
   "title_hashes": [
-    "e2d7ccb46b83176fe06620d044c122d5",
-    "7af0436d060a2f7cb14b42af33bc48ba",
-    "4034a2be8caa9e9e90eb48dcf8bd7c41",
-    "1d54db85eec8267af66c5e09b4584906",
-    "0f738f850f66e918399cd8e97f652af0",
     "76c59c3dfa95a8f271c3796dec6da530",
     "127b92f3b2dd763536dd10942325c03d",
     "c5e1d7365f40ce9a4f1d1619eb1617c3",
@@ -16001,7 +15996,12 @@
     "e139e9247c1f3f06bfb6c96b8e977ce8",
     "8d4a3ff68ceaa3d229cdb03d864cb6c5",
     "da5916bd24e892cff19ce2143485d841",
-    "9e7681f3895b1282d8598ad5d6067e6d"
+    "9e7681f3895b1282d8598ad5d6067e6d",
+    "78e0f54176a225466be366b584c06214",
+    "4e520d900200dd5a2e159826243c307f",
+    "37d3016ee345f669290bf6b968769f8b",
+    "b96c9afa55ff26e40c0455741fc71be4",
+    "6473f8d96a2018aa9d010298acfcb8c5"
   ],
   "transfers": {
     "pages": {
@@ -21112,6 +21112,26 @@
     {
       "t": "again azure but disrupted down dozens failure goes has hit hits holding holds indigo microsoft outage post regions storage while xbox",
       "ts": 1797245162.7422686
+    },
+    {
+      "t": "46 6m accounts administration administrators against appoint companies court faces filed files fnatic group has high lender losses notices post show three",
+      "ts": 1797245167.645156
+    },
+    {
+      "t": "11 2027 2m 32 automatic brings esports krafton leagues more partner pgc pgs post pubg regional roadmap slots team",
+      "ts": 1797245170.9269457
+    },
+    {
+      "t": "2027 appeared every first gets guaranteed india its league own pgc pgs place post pubg seeds talk two",
+      "ts": 1797245174.202976
+    },
+    {
+      "t": "24 any arcade balloon burst can change difficulty four game how keep launches likely play players point post pragmatic pum pump pumps round settings stop their winnings",
+      "ts": 1797245177.3935578
+    },
+    {
+      "t": "3 added aggregator agreegain austria backseat before casino day deals licensed market more one online only opens operators other others peter post reached routes sons st8 studio two wazdan while win2day",
+      "ts": 1797245180.6364548
     }
   ]
 }
