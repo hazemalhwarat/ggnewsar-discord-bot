@@ -1,10 +1,5 @@
 {
   "urls": [
-    "https://www.vlr.gg/793815/dplus-announces-new-peri-led-roster-with-estrella-hermes-flora-wolverine",
-    "https://insider-gaming.com/fns-reflects-on-vct-qualifier-exit-im-sorry-that-we-didnt-do-everything-in-our-power-to-win/",
-    "https://insider-gaming.com/navi-wins-brawl-stars-world-finals-2026/",
-    "https://news.google.com/rss/articles/CBMigAFBVV95cUxOel9pT2l6cFN4SXNMTng0dDVzSGxrbVdPZWMzNXNabVFzTlFPUVNzRXpoNjJVV1BnbzJEbVhyMVpoRm1TbHJoR1JUUGpnV0ZqazV0dF9xWEYxbHI0SjQwcW5nWVlCako2LTZPVGZDQ0hPV25haVNScXF1RHB5Z21oLQ?oc=5",
-    "https://news.google.com/rss/articles/CBMihwFBVV95cUxPdldHQk4welUyWE5rVWZpOGs2eGIyOHZndnpLRk0zYkFRaWpWNXlOejcwWjI0a1h0VHY4RlVIYkNzTnV3MG9wMUdJWTZpY1Vnd3F2SEFFTW1XVEJzSm02VVFMeGc5bVJDQkRGeXJURzl6SWhyOHJPcks5OC16bTVrVF83dmpEdHc?oc=5",
     "https://www.dotabuff.com/blog/2026-08-24-dotabuff-is-partnering-with-statlocker",
     "https://www.dotabuff.com/blog/2026-08-23-the-international-2026-champions",
     "https://www.dotabuff.com/blog/2026-08-22-the-first-four-to-go",
@@ -7999,14 +7994,14 @@
     "https://news.google.com/rss/articles/CBMif0FVX3lxTFBoQmNmVFRIWGE0V29FYWNTalNYV0lrdGxjUl96bFk5R3RJaTFwSGwydzNXNDFPYU4yTEZkeVMwa05raWtpUjQtM05TMThzbGJjZ3VEaThQU09mYzlhQ0RnMUdQYWhOWEtfdUlTdnhoZVZOMnI1ZDVueUtIdDhlSzQ?oc=5",
     "https://esportsadvocate.net/2026/12/fnatic-lender-moves-to-put-esports-group-into-administration/",
     "https://www.gamesindustry.biz/eve-online-hit-with-data-breach-users-email-addresses-usernames-and-character-names-exposed",
-    "https://www.talkesport.com/news/sheru-bhai-simulators-take-top-3-spots-in-google-play-store-india-top-games/"
+    "https://www.talkesport.com/news/sheru-bhai-simulators-take-top-3-spots-in-google-play-store-india-top-games/",
+    "https://www.talkesport.com/mobile-gaming/bgmi/snax-explains-team-souls-poor-performance-in-pmgc-2026-grand-finals/",
+    "https://www.talkesport.com/news/pubg/pgc-2026-viewership-drops-23-to-a-375k-peak/",
+    "https://www.talkesport.com/news/valorant/riot-vct-pacific-open-qualifier-hardware-location-lock/",
+    "https://www.talkesport.com/news/cs2/pgl-cs2-calendar-2029-2030-dates/",
+    "https://www.talkesport.com/tech/microsoft-azure-outage-december-2026-xbox-status/"
   ],
   "title_hashes": [
-    "9f077cc2f2be6d258c32973e43cf789f",
-    "e1083ec0ab2c7a9bb944015ef7ba0f70",
-    "166a2e571b4ea10936c3ecadaa2b5c87",
-    "9deb639a0aa71193b33f8de2b9242fa6",
-    "db05c0e1284f6c28bc8cd56b71a2a059",
     "e2d7ccb46b83176fe06620d044c122d5",
     "7af0436d060a2f7cb14b42af33bc48ba",
     "4034a2be8caa9e9e90eb48dcf8bd7c41",
@@ -16001,7 +15996,12 @@
     "443209bf7f8d683cdfcade0405f33cd0",
     "9793f48da2a450d73b3487d13303ff84",
     "42874a22f5784df69185fb5cd9f0c840",
-    "9a4c625e0fa994d9552a64204f9226ae"
+    "9a4c625e0fa994d9552a64204f9226ae",
+    "26648a7fa6224505783e3eaf96ea4c42",
+    "e139e9247c1f3f06bfb6c96b8e977ce8",
+    "8d4a3ff68ceaa3d229cdb03d864cb6c5",
+    "da5916bd24e892cff19ce2143485d841",
+    "9e7681f3895b1282d8598ad5d6067e6d"
   ],
   "transfers": {
     "pages": {
@@ -21092,6 +21092,26 @@
     {
       "t": "10 20 3 50 all bhai chart five free games google hold india none play sheru simulators spots store take three top twelve",
       "ts": 1797245144.5825238
+    },
+    {
+      "t": "16th 2026 after could explains finals finished gauntlet grand handle indian not performance pmgc poor post pressure run says side snax soul strong team where",
+      "ts": 1797245149.4545214
+    },
+    {
+      "t": "107 2025 2026 23 375 375k 439 700 about according average below cent charts drops esports istanbul minds peak peaked per pgc post title twisted viewers viewership won",
+      "ts": 1797245152.7531247
+    },
+    {
+      "t": "11 2027 25h2 before hardware hold location lock months open pacific players post qualifier required riot roster rules six they tightens used vct will windows",
+      "ts": 1797245156.0572777
+    },
+    {
+      "t": "13 2029 2030 appeared calendar clash cs2 dates esl events first has its pgl post revealed reveals talkesport two",
+      "ts": 1797245159.3455696
+    },
+    {
+      "t": "again azure but disrupted down dozens failure goes has hit hits holding holds indigo microsoft outage post regions storage while xbox",
+      "ts": 1797245162.7422686
     }
   ]
 }
