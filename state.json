@@ -1,14 +1,5 @@
 {
   "urls": [
-    "https://news.google.com/rss/articles/CBMikgFBVV95cUxNZ21ULUppemZmWmpDTUd3WU1TcmlSd2hNdEE4TTRubHhQaFFqT19HOXlpWHVNZFhWd2RUQjJSVDNkZ1B2Ulk3Sld5Vk5LNm8xbDBXWTBvUHU2XzZ4SWplbTh2ZkkwRV96RWpsc1JYWGhnUHhYaTJpeFhBMnFtM3c1aVlVTW1PTExsbUxnOHJweGFVdw?oc=5",
-    "https://news.google.com/rss/articles/CBMiogFBVV95cUxQSVpMRklodWZZUDhtZ0hkd0J3cDhUc3VfUE43Y2gtQm9WWkt2aWxNUFBTR1FRSHZiYnJuWHhIcy1UNjNERmVHREFXZndZWFk5OHliSHVyNE0wNkpqNVEtOWsyY3VmMmxuVnp1SHRaTGdScHdFdTVXamxucXl1bkxNMllEUU1rSUdBOVpScVZTdmFrT0huanV3aWhUaXlTUGlhRlE?oc=5",
-    "https://news.google.com/rss/articles/CBMifEFVX3lxTE44Tzk1cGJMY0VUd295Y0NjSTdyUlJUeFBMTEgyQWhISEo5MkRKektxaXcyNnRRa1NaQzNmeUZxanZxRTI5VnBBWXFyazV4bGJlZlRoZWY3VWRIbGZXNGYyYlR6RHR5M2J3X3hCbWRXTTVjTlp1TXlIMUUtaEM?oc=5",
-    "https://news.google.com/rss/articles/CBMirgFBVV95cUxNVWt6RVN4ckVoYU1CaFRQNjhaTnM0VDJYOVA5OS11TEVkN3RoNlFNZmxMb0pabmx6djI3TmhGT0lOY2ZLWFhNbWZJNERVRzQ2RVJKN01ZSWtpeUdWQlVpVlE3ZW9KaUo5dDAyVTJrNE5mdG5jUzhfNWZEVkZSTzVQRDZDLVZJQTRkOExfVExqSnFEWTU4bGx3M0FSX05JRWZjb2NERzBVV1BLY1hoM3c?oc=5",
-    "https://news.google.com/rss/articles/CBMie0FVX3lxTE1QQUdZR2toTlJNbm5Xc0tWVGxycGRTSEV4YThEcHpQbnZpdENGYjIyRVpxOEVyakJIT0RyNzJJUFRldnMtT3hXcjgyd1huUDFfVzI2NGFZaGFzN083YUtDY0xBeVZtZWlHb0h6WVhZaVhwRXBMYUVvQXQzdw?oc=5",
-    "https://news.google.com/rss/articles/CBMijgFBVV95cUxOM3pTRkRJdVBHLXNJb3lfSk5oVWpFb2R4RHdRRzc0UF9EOE12NWdvX01fWWZIenFmQlVKMl95a2JNVTY5M0RvNmJrR0tIZ0JfeG13WFRaQTgxRnBHVmMyMnVZZkpLOVh4M0J2aHJCRDFReC1vNHVnQUlvbUVWc0k3RGtJcmZXdXJFLTJHX1NR?oc=5",
-    "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9EME1TVS1QdG9SbGs1NTh4NmlreXhCTmJfakRZLWZ6d3JPNTZ1SVVhcjNXc0k4ZjRCcEt3ZVFVSVpJbHBtUmdtNTUwQlUxRWk2TW9nNDlxcmN3eDRVbFAtT0thS19XMGs?oc=5",
-    "https://news.google.com/rss/articles/CBMia0FVX3lxTE1DandOMFdrV2J3aVRadEJwam8ybGFMY0JiZmZNLVBmMG9TTzF6V3dFdng0eWJ0aUFObXRoVjZGR3VvMTE0TDZzckdZcVpaZmc3M2xWSnVzcnhFUWxGWG56OS1tSEJEZU5pVFdv?oc=5",
-    "https://news.google.com/rss/articles/CBMinAFBVV95cUxQbVZfY0pPY0tPbkEwbFYyS0J2VFdGS2o3Q0tkWmVQMGtkWjEtLUp2TUxDU1lvR2lrbXhVbGJ5bFlfa29UZHpYTzJGS0h2MWp2MHRtNDZscENvYXNfdHRVZXhPQklKdm0tdzdMUlBDcjlYb0JRelFhVU1nZkRsSW9lYVRLaWdkRFFBX1hiNDAyV3BkdEs1eFdKdUNEWFQ?oc=5",
     "https://news.google.com/rss/articles/CBMilwFBVV95cUxNbDN0c1hVVjFybGlmeERYNWpfNHF0UVlmN09sUXZzcE1CMUFBZkZaN1cxRjJCaEhuNWJWb05LX2JTQ1hkOC1keUhrUXFvZ0dUMVktTkptNmN6RnFVSUlTcVhDZG5QcGhmUmVKRGR2dGtjQmxoUDlQRzV3Z194azlRSEdqQ0ZwLXBQc3N1Yk1XQ0s1WW9DM2R3?oc=5",
     "https://news.google.com/rss/articles/CBMieEFVX3lxTFAtcHdGXzJMRnN0UlZlVmtVQmtpU2R4dFE0NXRjc1BhZzdZWFUyMS1zQWpzTWpMWW9GZHVBNzc2enlRVkp4d3NZUlRBOFhlWlJyOXBxNTFMeU1OM05wOEZRQ0JKZzdkelFVZ3RMdEd0MnB0NzFaTWRBdg?oc=5",
     "https://news.google.com/rss/articles/CBMiiAFBVV95cUxORmpBOGVkeUlFQk5lYndIaGZVb0k3Yk1kYnNaa08tcHdrclNDSWhoNEpWd2F2Z2pDT2lMSk1VY3FUSjhtYU9PcXRKSEFiTzNBa080THVyOGJuU3RiSWM4dllyUVdDbG5QWVcxSmozUU9lYy04NGk0NVBueVJOTElUMi1pTFFCdUtm?oc=5",
@@ -7999,18 +7990,18 @@
     "https://insider-gaming.com/faze-vegas-gentle-mates-new-standard-cdl-2027/",
     "https://insider-gaming.com/nyt-connections-hints-solutions-december-15-1283/",
     "https://theloadout.com/fnatic-bbl-esports-vct-emea-kickoff-karmine-corp",
-    "https://theloadout.com/gta-6-wins-game-of-the-year-and-8-awards-at-the-game-awards-2026"
+    "https://theloadout.com/gta-6-wins-game-of-the-year-and-8-awards-at-the-game-awards-2026",
+    "https://theloadout.com/zeph-karmine-corp-head-coach-lec-2027",
+    "https://traxion.gg/tommi-hallman-wins-fia-esports-rally-tour-at-awards-ceremony/",
+    "https://news.google.com/rss/articles/CBMif0FVX3lxTE9YUFFSenE0YmEwNEx0TUlKbXJqdWNhbVBOQnYzSUM0YU5URldvVnozS3hzbFJUWGpsMEZCLWhJYlpYMUN1X080bGJLYkdodXRoWHFtUWt6cnBhN21pRkN3SkVEWHI5a1lrVVpMTUkzNGJMdVVvdnE5V0lBWlNoa28?oc=5",
+    "https://news.google.com/rss/articles/CBMic0FVX3lxTFBNNGYxNWlQUVVJaS01OTdBdXZoeW55X18yWnp6bDJBS3FEZGZwTWVTTjVzYllMcHRneTBqR3BlQVA5aWUtYjJWU1FicGxONy1na1hnTER0ZXJtOG9ZbjhuS2p2VnRKd2loNWFnVzQ1ZFRZeFU?oc=5",
+    "https://news.google.com/rss/articles/CBMifEFVX3lxTFBITXliend0OC1ETEhTUkRsWkhwV1FzZXVHbm1YQmkxVkFsalNRMzFjUHplcWFBUG5iQkZHOW9mOUZIbmQ0YU5IT04yNVNVZ05pYjdfSXR6bV9nRkROWl93LVZ0alpMVXZUbmYwUXlJVExOQUFoYUg0dnY2c2c?oc=5",
+    "https://news.google.com/rss/articles/CBMid0FVX3lxTFBlUkNLMEVmM2hTcEhuaWctTFRjZmlxbVV6WUpQby1KVTE1M0tWaVhERTlPc2ZKbWxXaW05TUxCZ0I2elZlclRlb2J5bF9GaHl2ZF8xVUZ2YjRFVHRpZDlzWkM1bHBNeUdmSEU5VVZBSTRiR05wZU1F?oc=5",
+    "https://gameriv.com/path-of-exile-2-switch-controller-keyboard/",
+    "https://gameriv.com/fnatic-acquired-out-of-administration-anna-baumann-ceo/",
+    "https://gameriv.com/path-of-exile-2-ps5-couch-coop-second-account-not-working/"
   ],
   "title_hashes": [
-    "c870c977d31975e316f6c729b3c9e064",
-    "48929b68f5b895dc87150c7edf905d97",
-    "3014366a66c66f03b44f8451931042af",
-    "2fa0b4e3aab6c403fc6b3e7f9e6fde79",
-    "54fbca011d7b10b25b75f07124869737",
-    "f94a718e7ccf006559356a2e752eced2",
-    "5228b3130d608dee03bc521a60a2611c",
-    "a28b238927403fdf1361a1265c1765db",
-    "a15849c8d515b45bda923b5a3feb4672",
     "bef9df4d0dbb22cae3e71ee42a3188e2",
     "99f857e6e4ca38e33daf3b577e9ba658",
     "67fbf267465e48e881d6babbc9305af7",
@@ -16001,7 +15992,16 @@
     "f5623c0d7fe915fc4f026b6a6057a996",
     "4ce24c45c274a99d499f5e711afb9e26",
     "b7d9ff541cc5b24909379a02a0220683",
-    "cfdead2ae693becaf9033673c2977651"
+    "cfdead2ae693becaf9033673c2977651",
+    "596c440c21db0e330b86853342b606d5",
+    "1437c7e3dbc11ff5bba7a44a7d03245c",
+    "16c7f4d87982d982ef833803f02c5ded",
+    "401cbb49cf37c97653496f095f84c879",
+    "c66188dacc9b57d14ed7ad171f448d37",
+    "6c0df5a08f52b87cb80f3c0f910877b1",
+    "2429b470af1cebe804385ab635b258e4",
+    "9e389dfe1c96225d058e56bb290a6d83",
+    "dd82fe38cdbe4b6eec43d345b3d416de"
   ],
   "transfers": {
     "pages": {
@@ -20848,6 +20848,26 @@
     {
       "t": "2026 6 8 auto awards eight epic first game grand gta has its left leonida mos nine nominations prize rockstar show taken theft time top wins won year",
       "ts": 1797321710.4680176
+    },
+    {
+      "t": "2027 after ahead arrow assistant become charge close coach corp first flyquest former four head him his joining karmine lec promote set team time which work years zeph",
+      "ts": 1797321715.5637066
+    },
+    {
+      "t": "antonelli awards ceremony champions competition crowned decider elfyn esports evans fia formally hallman included kimi likes live martin post rally scott sim tommi tour where wins",
+      "ts": 1797321718.9183266
+    },
+    {
+      "t": "2 access between change character controller during early entire exile having how input keyboard logging method out path played probably remember return selection sorting stash switch through wanted whenever without you your",
+      "ts": 1797321722.2778268
+    },
+    {
+      "t": "14 2027 22 8217 after announced begins bootstrap chapter dave december esports europe financial flores fnatic following group heading including into investment karl most new one organizations ownership recognizable that troubles under years",
+      "ts": 1797321725.6335857
+    },
+    {
+      "t": "2 8217 account affecting but can cause couch dual exile friend issue known new not own partner path play player ps5 second sign their there trying workaround working",
+      "ts": 1797321728.9411252
     }
   ]
 }
