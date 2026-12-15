@@ -1,20 +1,5 @@
 {
   "urls": [
-    "https://news.google.com/rss/articles/CBMiigFBVV95cUxORkt2YlNjdEJBbWRUT0Z0RjRnLWc0ZTVxU1NZcllkYWV5MGtMV0JXYk9JNVFwbmRYbXRkY1BobGtlcmY0ME0xdm91R3Y0MHNRM2pha2JzZ3lOQVdGV3FYQ1ZEN1ZtcHhncm1LTm9DeXBWdXMzblFqNmtUbjU0emhEOUJsUmdtVHdnRGc?oc=5",
-    "https://news.google.com/rss/articles/CBMif0FVX3lxTE4wMVRtcFJmeTJSTEdGTGV2Z1ZVZG1SVk1pbWhTQWtMQkhUX01KenNHSkxzYmtxeW1LZDN2NDZUd3BLMUNlRjgwSnFrdlRkTmxZblRVcDFWYmMtenRnV1UyeU9QMXZ6NGJmMHNFalBkTFZuWTZNd1JkQzg4b2JkR1k?oc=5",
-    "https://news.google.com/rss/articles/CBMicEFVX3lxTFA4Z0NUand6LVgwclZNSGkxNDhzX0Fybm5BNnBpNzdBYjlvOUlXVi1jTnB4Z1J0V1pwZWVudm96SXBCT1kxM1gxYmcxeEREM3ZmVFZ1a0FPLXNNVmV4dGtiVlRCdHNMOFZGSmRkRlVNelM?oc=5",
-    "https://news.google.com/rss/articles/CBMijwFBVV95cUxPWnBHYThMUGxjcVRHYVBVRHg5bWFHbXRyOTREWl9ESGVqeW45aVlvN0RmZVJtbTZJRXQ2eTFkNjg1WmxqOExaYnl3bER3aGpGSHN5SW5mbEh3dlRWWW1lVFB4eGhQM0ZTVWlyc0kyNVA5VkZzcFYxMEhibTIydXVnLWZacXJvdk9hdnVyUWpPcw?oc=5",
-    "https://www.hotspawn.com/league-of-legends/news/lec-2027-roster-tracker",
-    "https://www.hotspawn.com/fortnite/news/scott-pilgrim-fortnite-collab",
-    "https://www.hotspawn.com/league-of-legends/news/karmine-corp-skewmond-2027",
-    "https://www.hotspawn.com/counter-strike/news/five-teams-to-watch-at-pgl-major-singapore-2026",
-    "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBLaEJ0X3dYQjdMMkd4VmxBeWRCUG93d0YtVWxqNEpoSHpNWDhLMDktY0JxLXdWOVV4bHRfZVhwZTdsS2g0SjNHSmhPT0lGbmRvcDR4dkVMd003ekk?oc=5",
-    "https://news.google.com/rss/articles/CBMickFVX3lxTE9ud1FYOVY4c0VWOU9oREhGdGpydVFnNEVJZzROYmt2WENTNEQ5QkNXLVk5VXJoeFRNdHBmblRjV0dvZVc4MEJEdXpiZWpUOUExeGRHcnYzYjJJTFlZdUtWVHZKSXQzTnZyT3BQZnFkVEZIUQ?oc=5",
-    "https://news.google.com/rss/articles/CBMic0FVX3lxTE0yWThUNEZ5YlZQajNrZTZNU1Vrd3dOeEluOFhTUU93S0dVWXNTZGJLN1J1TTREYlMwb1I4QzAxTzBmZEdRNmV4UmYtYmxxVV9PcVcxRTMwX012TTdWb2R5eUNVWnZFNF9wQzdaT3pGMzZ3M2M?oc=5",
-    "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPd1V1ZVRTdUs5QzV4OEJQMHlCRGxuRzZldFQ1RldxWFVUa1FSZEdFYjZnTHN4TTQzSE1tRVhXR1ZsYkdwSExzQ3hxNVN3MnNXVmFNamFFM0tmdDFJa1pNRF8wYXdxRFQ2bktjbm5uVU1mMDU4U280Y2p2TmRxdzdKLXpxRE1uYzR0c0hEREVxSFFqREViZ2VBZ3lGNUJ1alFsM3c3UWZidFBEUQ?oc=5",
-    "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1kZ0dUWnFPYmpud2s5Qi1rQTZ5TEE5YXlhMGxaeU5PTV9GY3ZVRlZSV3BYajI5ZGtOM1lqM1lrYWpQRlVidVFpUmsyWmNlRjEtT0hNU2EtYU1IRXQwYjJoa3pMNWJhRDl6?oc=5",
-    "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5zc29rczJPOEVuNkl0U2N5ZXFfMEthMENmMU54ZHBOdk9rS3pBek9mT3JXaWJ6RDBuT1d6VzhsT3MwR3pUNGdBVXo1UXNnNW5ROWJxeEhkZmE4b2syZElBVGZyaU8?oc=5",
-    "https://news.google.com/rss/articles/CBMieEFVX3lxTE9JWVB3LUo3NGxYdEl3bmZKZ3VoSVhwMXR6NEgzU3poM090anB1ZkpQanlFbzRhenZSYV9DMlNRVmdlb2t3aklGbzRrOTFuaE53VXRLRmJ5aUJqLU1VN0hPbDBFRFF3bzJLaXdXcl9TLWZkcmgyRWMwZw?oc=5",
     "https://news.google.com/rss/articles/CBMijAFBVV95cUxPQnNrOUNwSjV2azg5WDRiN0hzVllDa09OeTV0aVZfc21WTUlENThpRFZHbHgtUnNFcU1KeXdqTWpIT0xyZXQwY0N4azZHN1hJRGFwcHdLX2JTSFlfVGpBV0pfT202c2R6UzVsNkpGZEtKMjZJaXJUTTRqOF9aUjE5QS0yd2NxSkJCWkZXaA?oc=5",
     "https://news.google.com/rss/articles/CBMibkFVX3lxTE5jcmhOSUlsZUdtem5VR3A1VTlET1dhNzdIbFlndktScnlTY3R2dl83U0s0VVM2Z0swOXJjNVRidC1hV2hTdVZWUUJ3S3hxNVZtNHBkS29BcHNrWTBqMFV0NllkRDQtbzZvdFRfRU1B?oc=5",
     "https://news.google.com/rss/articles/CBMidEFVX3lxTE5SVm14d3oyMFdoLWNqcnVTSEJuRkVOMmRmbVlJenBYcFQwNWwzWVM2eTZWa3VOcTdCeWhRV1BpbHFHcjVUeUhoRXFONzBsdy1XU2FTOURZRzZNQjUwcFZ5U0xUR3p2b2JMMmo0djNCVmhGcWFm?oc=5",
@@ -7999,21 +7984,24 @@
     "https://www.invenglobal.com/articles/29984/lee-eung-gun-becomes-first-korean-player-to-win-shadowverse-wgp",
     "https://www.invenglobal.com/articles/29985/my-little-chef-adds-88th-restaurant-wait-a-minute-rest-stop",
     "https://www.invenglobal.com/articles/29982/mabinogi-mobile-previews-8-combat-content-additions-for-season-3",
-    "https://www.invenglobal.com/articles/29980/survive-the-squallies-officially-launches-with-korean-language-support"
+    "https://www.invenglobal.com/articles/29980/survive-the-squallies-officially-launches-with-korean-language-support",
+    "https://www.invenglobal.com/articles/29979/nexon-to-recruit-cbt-participants-for-returning-kartrider-starting-on-the-17th",
+    "https://www.invenglobal.com/articles/29970/the-sea-remembers-inside-thats-no-moons-crossfire",
+    "https://www.hltv.org/news/46256/sources-astralis-close-in-on-dawy-and-anlelele",
+    "https://www.hltv.org/news/46254/short-news-week-48",
+    "https://www.hltv.org/news/46255/sources-luminosity-in-advanced-talks-with-rez",
+    "https://www.hltv.org/news/46253/fnatic-comes-under-new-ownership",
+    "https://www.dexerto.com/call-of-duty/call-of-duty-caster-maven-quits-after-admitting-relationship-with-co-commentators-ex-wife-3416394/",
+    "https://www.dexerto.com/counter-strike-2/kscerato-on-furias-major-heartbreak-fallens-influence-and-chasing-his-dream-3407176/",
+    "https://www.dexerto.com/esports/gothamchess-joins-basilisk-with-goal-of-helping-its-players-take-down-magnus-carlsen-3402177/",
+    "https://www.dexerto.com/esports/10-year-old-street-fighter-player-goes-viral-after-incredible-tournament-performance-3401122/",
+    "https://www.dexerto.com/fortnite/fortnite-at-ewc-2026-streams-schedule-teams-3399711/",
+    "https://www.dexerto.com/apex-legends/apex-legends-star-imperialhal-says-the-game-sucks-now-and-has-lost-its-identity-3399139/",
+    "https://esports-news.co.uk/2026/12/14/team-liquid-fight-back-from-2-0-down-to-beat-team-yandex-at-dreamleague-season-30/",
+    "https://www.nerfplz.com/2026/12/league-of-legends-2026-year-in-review.html",
+    "https://www.nerfplz.com/2026/12/formerly-op-27-old-kayle.html"
   ],
   "title_hashes": [
-    "0a1c1ebee0a1361b12cd77a1e9add859",
-    "1c1fd1c5c651d60cc3c7ffc08f220b2b",
-    "47319a89a949dff7659e3e678e310116",
-    "296c3ad2d3f87cf203c858e2651345ea",
-    "583c0382756684d2956185a019bc16d3",
-    "aa6ad478db66d06baee778b7283e21da",
-    "14dd55dc3f7292e8a46b78803ad0518d",
-    "08667a7f72757f8baf4abeaf9572c701",
-    "7f17edc4bdf14edba10dfd4436f7b3ff",
-    "8e7487eb49854d3cce235bf0413f26e9",
-    "35e925018e593dabc36c38d5cdede60c",
-    "deb82c96440cf9cdc603b9f6cbcbf932",
     "2fa0bf5f64ba831e4d6ce88d7e3da3bc",
     "1f10343f7bfef7bc6e40af7f2079ccda",
     "fd30255033514ccc9b17697117eb2128",
@@ -16001,7 +15989,19 @@
     "7cdb138dd4f6f40344d8f73ba6256b25",
     "6f8a4199d83ae1ae24244c13071989d9",
     "e7171abd0fc46a5bd197ca4c3e6707ad",
-    "916535a2333809d5d68230294046f527"
+    "916535a2333809d5d68230294046f527",
+    "e6838b4983dc64b2b92071c654a5735d",
+    "b56ce8453a4825a6b4c02a0e604147ad",
+    "39e5853ec977bc022d9bd69a0a31f0f9",
+    "d55c2f22602ddbbd0971eb2865081e23",
+    "f94a718e7ccf006559356a2e752eced2",
+    "5228b3130d608dee03bc521a60a2611c",
+    "a28b238927403fdf1361a1265c1765db",
+    "a15849c8d515b45bda923b5a3feb4672",
+    "bef9df4d0dbb22cae3e71ee42a3188e2",
+    "613a13316a1709577858aa40eac048da",
+    "a998b720825b15a0ce05565ef6b7f046",
+    "6d4a8617c244c51f93101e6634abfc51"
   ],
   "transfers": {
     "pages": {
@@ -20788,6 +20788,26 @@
     {
       "t": "14 2026 december first game horror including korean language languages launches muckalucka officially person released seven squallies steam studios subti support supports survive windows",
       "ts": 1797321652.8925893
+    },
+    {
+      "t": "48 catch counter more news short week",
+      "ts": 1797321658.161863
+    },
+    {
+      "t": "acquired brand comes fnatic founder group has including mathews new ownership sam under",
+      "ts": 1797321661.5413973
+    },
+    {
+      "t": "0 2 30 back beat bracket came continue down dreamleague fight games liquid lower ranked reading row season side take team three through title top won yandex",
+      "ts": 1797321665.012471
+    },
+    {
+      "t": "2026 296 416 accounts after announced banned bilibili boosting controversies day everyone gaming got league legends lock plan pulled replays review riot streamers this won worlds year",
+      "ts": 1797321668.5520225
+    },
+    {
+      "t": "27 about button didn early forget formerly game had have her invulnerability kayle laner level old one part people ranged she six survive that top weak",
+      "ts": 1797321671.9409132
     }
   ]
 }
