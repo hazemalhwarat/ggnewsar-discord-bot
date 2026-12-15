@@ -1,19 +1,5 @@
 {
   "urls": [
-    "https://news.google.com/rss/articles/CBMihAFBVV95cUxOaU5XaFBBbDFVMDZWNVZaLW13Vzl5QWpFbWgxY2VWVFJxOU1kTDdIWVdGaFlydVBRQ0J0MDdJNkdFQnFURW1MbDFHT19nNjVqNHZsNldSMkY3MndEbktiS2F1RTNyRWdIdTRWcFpHRDY1ckN1dFRSSVBjLW9JczRveE54aDE?oc=5",
-    "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPdG15ZXROei1RNjZVVVZKRVpDSEFfZXlxQ0Q3aE4yeDFHeVozN2JJUi1Fd0dNTVBjN1FCWTlUZF9jeU1oVFVsTnhYU3lOTjYzbmd0OXBWVWF6RnpIcnBSQzd5emVDSXFrUTRJby1SdHc2UExvUzZHU2xELXNUQ01EOW1ZTFBVUDBZNmNTaVZvWl9DVXpUdUNaTDZHLXNlNWluUHJ6TkxZeUFLUQ?oc=5",
-    "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBhcjZjZDJ1YlFyQ1RZZFRBOWlWMERSVmk3OHhtb2JNMXItWjQteVVoMkNxLTNGLXRpMENWd2txWTgxNUVoSF9XUUxjTXM2aU91Q2MtaGtqaHhTNEhXSEswb2ZRUDhMTHhx?oc=5",
-    "https://news.google.com/rss/articles/CBMihgFBVV95cUxNaXBUV2JrVm1LUGZselBpX0FkTFZkRXdZVlJWZlNBVFEyMEdvQ2FiVFRQZXd2STNDZzA5ZHpVdVhTV29hTUpaSmdJSkZCWnNoLTFQRm1KTGlPblpJZnRTeUltWW1hcVdSdHNVc2l4NEJ6T1F4Zk9PY0s3MVN5N0s2SmtNcW1BUQ?oc=5",
-    "https://news.google.com/rss/articles/CBMiakFVX3lxTE41UTE0Qzd1NFVaWXFUbVlzTmVKR3hLcUZEdlpYdEtXVUw4eFp1YVR4YzEzRTR2ZXNsWENsU2pudjl4bkZOUF92aFpkQXZWVGN0bThIYTVWblVuaEs5T3ptZWtpMThSVkhVSGc?oc=5",
-    "https://news.google.com/rss/articles/CBMiakFVX3lxTE1DRjRPY2Q2UVp3OXZXc1BpTEQta2JXS01IWVlyeDZqdER4QTlTam5FdGZyYU52VGQ1WXo1UG9vZ2IzRmRITnFwZWpUTFVXRHI4Mno5eFJpR1BZNVA4cExITjIxLVlaUl9Zd3c?oc=5",
-    "https://news.google.com/rss/articles/CBMimwFBVV95cUxORUFhcm91b1RmemlDTnRJWFFJQUI1UURNaElIQ3NQOUlXaXYzSkl1bTBVMVZhY0VWbEx2NUhleDd5OEFwTE1SMlZyWnJ2TkFncGJYSmJwODhqbC1KQ0g4N29FNzJZMXZQeUszWnV5WXdxbDRIMl84Z0tDR3dBUmJ1LS00bUQyaGtkaGVRZGV0cFRvc2xKbGlmM1pYNA?oc=5",
-    "https://news.google.com/rss/articles/CBMiZkFVX3lxTFAwZW9CTUpLUUFmTno0NncwaFVIVms5N0tjN1Z5ODd1VkptbHhhS3B6QzJqV0MwbmxWS2FoaGthN3FSdU5xTkRUbjYweXBseXk2d0lEWUZfVHhxR0E5N29SNjkyaTNRdw?oc=5",
-    "https://news.google.com/rss/articles/CBMihgFBVV95cUxNak9YWUlzYlphVWZKTDgzTmhJeDRBcy1FMXdwdGwwRzdMQmg0VDM1RC1STW5lQThfSFFWUW5JZE9SUC1kU29scUZwMGRiLTFyb1FFaUMtMERwV2N6aWh4N3l6RnJKZFFkdkdtZHV0NlljNVlQOTlycDhPWWQyMXJHcURyY3R3Zw?oc=5",
-    "https://news.google.com/rss/articles/CBMigwFBVV95cUxOdFpmQmc1RVBxZkNST3FuRzZqSnBLem5PME92UkcwRDk3WVFMZzZxaVRFa3djMnlMb2dyX2pPOTBkdVp4Y2p2VVVDbktFSDFCMDRzMEFOOUZ6YmRoaXByWE15YWhIRWRYQUxWd3l6UWhSeUxjWE1WLXMzMkFLUFBvbWx3OA?oc=5",
-    "https://news.google.com/rss/articles/CBMid0FVX3lxTE5nQ0tOVTR4YU1UcHo3UFpaUFhzX0ZuVzdyWUlTTW1oZjdjZVhVUzZSNWFNQ1QxNjhmQlNDUmhFOERoMjRMQnNYaGdxLVA2bUEwRGZ4Y0dfRzVkTjlnWmtMbzNBbVR6eGdlc1hRSzR5SFJFeE9hU21v?oc=5",
-    "https://news.google.com/rss/articles/CBMidkFVX3lxTE84VzVEdzUtV1ZDakNxZ3VpSlJOUFg0ak96cjV3YmQ1Y0hYRjY3ZFdJT3hwZjdUREZieUJtUFpTNHpzVHcyU2lDWW80NkxBcGlSMkVQMUJhZm9vTlBoTkxVVmVtTFFGVGttejEtcWRsN3BOTTAwZnc?oc=5",
-    "https://news.google.com/rss/articles/CBMikgFBVV95cUxQNE5pbmk4V1JGckxxT2RZTHVDR2V1bkNqQ1o2RUdnakgtOVB5dURkSUhMU3hkYlVoVHVCNkFVOUdoREZVcXpnck9CQnpwOV9uazJVTVZpaFU3WFg5YXZRZ0RPcERmNnlVUkgwQkVnazU3UWtmSkxET0NmLUhYanR6WGczUm80RGw2Qmc3ank0LVBXQQ?oc=5",
-    "https://news.google.com/rss/articles/CBMijAFBVV95cUxOQkpTRjdOX0JKMFppcmhQalpWWWllSGJkZGdpY2Nna2NpYzh6eGFtWTNhX1h5VmJzMzhrVmZoRE44M2V2ZUxad2dnMmJsRFJBUFFPdmFvdkhMLXFRZGhtNUswMkwyQ2RQbm9oYUZZZGlOTGo4czlicV9WMTc1NmpmOEJDcWxraDQ5Rko0Rw?oc=5",
     "https://news.google.com/rss/articles/CBMihAFBVV95cUxOcmN6SjlXVGVYMV9xUzlveFNiNUljVzR2c3ZqaDNJTnQ2dzZVVDcyQXhzZVlQbzFyWHIxdDFPbXpUX1k0b0tLaDd2NV9mcGF1VnZuc0tQWXF5XzNLQTd1VmphVGh4R3ozNGhyV0x6ZmxKdVQ4RjNQT2tONnlkZW1vanRrR3c?oc=5",
     "https://news.google.com/rss/articles/CBMinAFBVV95cUxNbzNGcjZ3Z2xETW43ejVMd0daYzJ1eG1LRzE5eHpSV3JRbUhPT0ZhazBxWTNXVE54cDJ1Tm5tNHV0T2JxbUxVSWRuOTZDcXVvSFlWXzJJTWpvYkM5cFBBODJPbW9GOHIxdk96SFh3bXBJTzFjSXFHdHpseUpfamotYUVGczZKSU5mYzlvVzVHSGtPaUlLUDMxREpvdkY?oc=5",
     "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNeHctaUF1d05FVERWUWRCM3FqclRnSHc0dmJGMHFBN1ZpNnpJMUxWbmYzQ2dfSGZvczFoUEZPZzc3SDBjbHhhOFMyS05BRUxsMXZuTExCeWtlNFM5Sm5nRkhqZDZCblE3Tno5YmpJQWY2Z3dPSlUzZXNGY2VSTUtWeGVacVpZN0p2TTdLVGljUGhKckFzcDJXUVFCV01MTVRNWXNoQXZKeWlVWms?oc=5",
@@ -7999,23 +7985,23 @@
     "https://www.hotspawn.com/valorant/news/qt-dig%e2%88%9e-xipto-vct-pacific-kickoff",
     "https://www.hotspawn.com/counter-strike/news/is-the-vitality-era-officially-over",
     "https://www.hotspawn.com/valorant/news/leviatan-valorant-radiant-international",
-    "https://www.hotspawn.com/counter-strike/news/all-pgl-major-singapore-2026-mvps"
+    "https://www.hotspawn.com/counter-strike/news/all-pgl-major-singapore-2026-mvps",
+    "https://www.hotspawn.com/valorant/news/vct-2027-kickoff-draw-pacific-emea-americas",
+    "https://esportswales.org/team-wales-finishes-6th-in-the-world-at-hado-world-cup-in-shanghai/?utm_source=rss&utm_medium=rss&utm_campaign=team-wales-finishes-6th-in-the-world-at-hado-world-cup-in-shanghai",
+    "https://news.google.com/rss/articles/CBMia0FVX3lxTE42ZWdBd1RIbUZ1T3FnVUJwOW9kRnVyR1FmdzAyVTVJM3RVRHdkNUVRSmxSZFoxOVk1bTZXVldkeUhmVmdrMXR4QTdXaV8yRGdwVTlGR256STg1OW1ZOGc0LWw1dVkzTkZWdG9V?oc=5",
+    "https://news.google.com/rss/articles/CBMimwFBVV95cUxONUhvWGc5NUg3ejdJRFRxY24tNndHc0h1eTdiVlhXckp3NzBRbGxyQnZXU0pYTmZrMVV4N0R3LTdVTDEteTlwSVhhOGk3anplX3hRRmtOR1Ywb0NHWW9kMjhtbnZFNHR5eGFqaFZyUl9XTk41dGFCS0pZaElfSEdVZkt0NHVYYjBrQlZSVENfcG1TUmE3SmlSSjVlbw?oc=5",
+    "https://news.google.com/rss/articles/CBMinwFBVV95cUxOaVRTc19ZTEdMOXRoS1Rta1M3UGZDNVNQbzdfZVBfM2dNd1NxMmtnRkJfbFpZaUExX3RyNXVVNXk4ai1pb2h3TkZfOFltMzI3RFR6aEVsenFfSDBxWGpsMFdtTHRMeC1pSFZ1b2ktZTBQeHBLa3poa29jSzlDcmJmcXNCWnlqaUU4YmFrdXcyVVFJd3Yxc1UwNV9SYkxQbk0?oc=5",
+    "https://news.google.com/rss/articles/CBMif0FVX3lxTE9GX0xWV1FzRFlHR2ZIdFRHYU1kZXMybjNjdDF5bWo2NDg0WlFTYUxnNTNjMkVpaXVYX2ZzQ005QktFVU1QVENpRE5hS0luTXdqRUpoMnNXZHE0QnZ5V0ZnVFgxQktyT2N6UjlvSS1NNXRBdUpwSFE5U192WXZCWVE?oc=5",
+    "https://esportsadvocate.net/2026/12/jones-family-fund-gamesquare-porter-sale/",
+    "https://esportsadvocate.net/2026/12/fnatic-sold-out-of-administration/",
+    "https://news.google.com/rss/articles/CBMijAFBVV95cUxPOEZSWWc3cWdTb1NjcmxxeGF4WDB0elJ4Z1R3X3IzV3BuUVQtTF9aOWNoQThRSmhLY1lUOGFuQmVTZjM3SmxRRmF3M1pVNFA2NFRGZzlCdXNXX1hNaUdreUlDQXU1RzhJV19zNk9oVERPU1MxczFYSDE0M0YwNkZwTEhaQ1h0N3JLdGxLMg?oc=5",
+    "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNV2RoZ1gwT043N0QzaXBBM0FPRlQ3MmNqdkwtOElXb2FRSlZ5alg0SXhHTnE5SXV2X2ppaGs1VFV6Q0wxaEdGblRfOXNQYmVTN3NNRzVOc1hSVVRkUTJsbWFGZ3FONXowbVQ5M3N3bHNQa3cyQUxXWk1FQ3Q5VFk4MUU5Qmt0bXFyOW9tQ1F3X1UzWkhOZDAyM2NnNEdsX1QwMHJHWW5mU215SzA?oc=5",
+    "https://news.google.com/rss/articles/CBMijAFBVV95cUxOTF9oMVM4RnBTUDFGRHY3M2Z2R3dpVXVvOGZCUV9wako3RVpnRHk2NW1sWVJmX1NKcjhrN0FhYmJQM3NCLVYwQTFWWDB1TUY5UVZZOUFxamM0MmdsSDJpWGp5b0ZCMXpJZGlSbVJ2cVlVZUdpVTZYN0E2MU42d2kwWGhTM3QyZy1nWkNteQ?oc=5",
+    "https://news.google.com/rss/articles/CBMiggFBVV95cUxQb2tXVEFObnY1Ym8yVW1SY3BpLUI2ZUh6d1lzdmtsUWlwbjRvRG5HMkpSUkV2b0JXOXB4aFRwUWpQVzVvLXZYb3phYlZCc1NzYlhLZElLWUIxTWx2cnBWYWtZSDItd0xJaFFjUzVvYXp4Z3ZTMWJibVZQbkpieUNpRnRB?oc=5",
+    "https://www.talkesport.com/streaming/kick-never-required-stake-deal-santamaria-stake-us-exit/",
+    "https://www.talkesport.com/gta-6/epic-coo-daniel-vogel-gta-6-ai-tim-sweeney/"
   ],
   "title_hashes": [
-    "936f9bd8d9e03a45d60f0ab7ba0b938e",
-    "d5bc96df7402eba51647a65fb47aa129",
-    "63ed910bab0a3518c429cc5708322134",
-    "88809a1e6a24706e7c53c4256a6518f0",
-    "8690b33b402421a6334be22b36dddb2d",
-    "672043148c402d0d97b2c06fe383d816",
-    "e2db12a2f5b55987cc78b06e17635801",
-    "d023216e6c6e37da1dcbeb0a3dc3f4dd",
-    "3eb8406c135ad06965232de3f298831d",
-    "b4de621f32eb3e2c53c90acfecaec001",
-    "49bd252a4688135b5dc951418aa195f7",
-    "41a42891ddcf4feb24765a35026087f0",
-    "2f064e12d7f1b75b92259041dc10e0be",
-    "3ca4e5e2a0f7092e361bf192a3531820",
     "be348f61f5c74b80d7242ea14afbd723",
     "f6a0291df30c7aa4690fdb69778a4749",
     "b50720780ce414e5d916d2087cafc2d0",
@@ -16001,7 +15987,21 @@
     "342b8240d2b75881ba4c89176708c818",
     "ea242c0e8cdf4a91e151fc9bc99f908f",
     "46258aa9def97da7ad08bf23ae72d3c0",
-    "5fe7dd5f88df3b7d0bddf2528d739f57"
+    "5fe7dd5f88df3b7d0bddf2528d739f57",
+    "024e3edc5b0d258f5e3b9cf1763b48d7",
+    "647b30c578fabd0013e6a24443464716",
+    "41234576abc265a59edf470a3832ab3c",
+    "2dee8c10afbd7a5188db0418df666f85",
+    "e0462e71e9cf57ca23dd26acd0054085",
+    "8221c2e2a85ed69f8eff4464ab865c2b",
+    "fb6841c0b21bc069f0e1e70d6f711546",
+    "b0c3266825b39b1880c2b189b0bccbb8",
+    "c895ffc7e05574370e4456e880d53ee5",
+    "13f4a1b63811beaf363b4936a0ccadbe",
+    "dd940359a77e486ec36c4d25a921f1bf",
+    "55018b26c84d394a6186c256b1d7e955",
+    "7173015d027f3337b4cd184ac67f3726",
+    "3b4b807fd19e7edd50836266875cca79"
   ],
   "transfers": {
     "pages": {
@@ -20908,6 +20908,26 @@
     {
       "t": "2026 8217 all awards but champions decided furia major matter mvp mvps pgl put singapore small still there together winner",
       "ts": 1797321767.0775075
+    },
+    {
+      "t": "2027 americas beginning bull draws during emea games kickoff masters matchups opening pacific red revealed revealing riot road seoul shape take through vct",
+      "ts": 1797321772.2828102
+    },
+    {
+      "t": "1 38 60 about blue cowboys dallas director esports family faze fund gamesquare half has holdings investment its jones most nearly one owner owns sells silver sold stake that vehicle ventures",
+      "ts": 1797321775.6627722
+    },
+    {
+      "t": "administration administrators announced appoint been bootstrap buying days earlier esports europe filed five fnatic group has includes leads lender organization out over sold that",
+      "ts": 1797321778.9747248
+    },
+    {
+      "t": "after back began casino creators days executive kick needed never out platform post promote pulling pulls required says stake",
+      "ts": 1797321782.3280892
+    },
+    {
+      "t": "6 8217 affirms backed coo daniel epic features gta has him none out post reach says sweeney tim vogel",
+      "ts": 1797321785.7258646
     }
   ]
 }
