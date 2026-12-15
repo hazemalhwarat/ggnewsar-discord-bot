@@ -1,10 +1,5 @@
 {
   "urls": [
-    "https://www.talkesport.com/business/nvidia-reinstates-jensen-huang-ceo/",
-    "https://www.talkesport.com/gta-6/gta-6-player-profiling-insurers-employers-claim-no-proof/",
-    "https://www.talkesport.com/gta-6/gta-6-60-fps-glitch-xbox-series-x/",
-    "https://www.talkesport.com/news/cs2/cs2-singapore-major-2026-stage-1-schedule/",
-    "https://www.talkesport.com/gta-6/gta-6-update-01-002-002-size-rollout/",
     "https://www.talkesport.com/news/elvish-yadav-and-jonathan-gaming-fans-clash-on-x/",
     "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5oTWVaczR4MHlSVkhueV9tdzhqWnA0NE9Hb2loRmRPNXVWbzl2NEw2NTZVWFlyNVhWdm9nWmIteDV3MlQ5RkRqUERuMXNKazlIdlVPMHJ2MFZfb3Y2UmVF?oc=5",
     "https://news.google.com/rss/articles/CBMifEFVX3lxTE9DbzRwYmdza3Rxb1I1NHdiYjRjZmZMZTZZRXVteENKT1lJNHB0Q1R0NDh0TFAwQkdtVllXeWFXVGJxMHkwR25TaDVKZ3pJR2JKREFZU1JmNDRIT0kyYXJzY1dNTnV5blNDZ3lFWEY3M2lpU096YWFGMmM0RGc?oc=5",
@@ -7999,14 +7994,14 @@
     "https://www.talkesport.com/news/fortnite/fortnite-rifted-relics-fish-puzzle/",
     "https://esportsafricanews.com/from-kuala-lumpur-bronze-to-banten-18-african-nations-take-on-the-world-at-iesf-2026/",
     "https://esportsafricanews.com/astrallis-esports-win-the-deca-cup-as-africas-mobile-gaming-scene-levels-up/",
-    "https://esportsradar.gg/kiwoom-drx-signs-partnership-agreement-with-daejeon-metropolitan-city-to-support-esports/"
+    "https://esportsradar.gg/kiwoom-drx-signs-partnership-agreement-with-daejeon-metropolitan-city-to-support-esports/",
+    "https://esportsradar.gg/100-thieves-signs-challenger-tcg-to-enter-the-riftbound-esports-scene/",
+    "https://esportsradar.gg/atk-gear-becomes-official-publicity-partner-for-hltv-awards-in-china/",
+    "https://esportsradar.gg/moonton-games-partners-with-thailand-esports-federation-to-support-mlbb-esports/",
+    "https://esportsradar.gg/fnatic-announces-acquisition-by-new-ownership-group/",
+    "https://esportsradar.gg/pgl-reveals-counter-strike-2-tournament-calendar-for-2029-and-2030/"
   ],
   "title_hashes": [
-    "fbff4753702e4c0f19c65549c5241581",
-    "6afc696169bfcaeac8c45bfbafb74ea8",
-    "5d443c4c00df4edd5df690ac3f9d028e",
-    "f5d59ade0c16ee5d3a872ad24fcc6056",
-    "1a1442f507597576008cee79c822846f",
     "8317f3c1b02f9e006be07344147d365d",
     "d3b08b2cd3fb1eacd7aab560f7a08ead",
     "37a0e5adb0efede2b08e452c5217e466",
@@ -16001,7 +15996,12 @@
     "251da7c24579a94d76ee806683edfd0f",
     "4d7f003cf9eaa6b577a926f060cbd8f1",
     "0d4a46dfeffe5d3fbe609cf4cbd40335",
-    "2cec545606d04cb57d974c478a872fc8"
+    "2cec545606d04cb57d974c478a872fc8",
+    "8dc46430ba0d3e7c15633d036433df80",
+    "abaf2a22f6cb7bd18fb4d21fb38bb133",
+    "43df376ecb435d3cfc123d0f77839b75",
+    "a677ca8466ec1f28b7caba22e9c3ce47",
+    "c90e6ce7d9b586d9d48f3b285b285265"
   ],
   "transfers": {
     "pages": {
@@ -20968,6 +20968,26 @@
     {
       "t": "8217 agreement city daejeon dest drx esports gaming has kiwoom korea korean local metropolitan one organisation partnership promote scene signed signs south support year",
       "ts": 1797321823.8018641
+    },
+    {
+      "t": "100 america american card challenger competitive ctcg enter esports first game has into its marking move north one organisation riftbound scene signed signs tcg teams thieves top trading",
+      "ts": 1797321829.0044312
+    },
+    {
+      "t": "821 agreement atk awards based becomes brand ceremony china company esports event expanded gear has hltv its official part partner partnership peripheral promote publicity serve shenzhen will",
+      "ts": 1797321832.4179258
+    },
+    {
+      "t": "bang deal esports federation games growth has legends mlbb mobile moonton objective partnered partners partnership primary support tesf thailand this",
+      "ts": 1797321836.3448286
+    },
+    {
+      "t": "acquired acquisition announces based been bootstrap dave esports europe flores fnatic founder group harris has investors its karl led lender london mathews new orga organisation ownership sam",
+      "ts": 1797321839.7162695
+    },
+    {
+      "t": "13 2 2029 2030 across announced calendar company counter esports events featuring has includes its officially pgl production reveals romanian schedule six strike tournam tournament two years",
+      "ts": 1797321843.1466784
     }
   ]
 }
