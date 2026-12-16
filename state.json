@@ -1,12 +1,5 @@
 {
   "urls": [
-    "https://news.google.com/rss/articles/CBMibkFVX3lxTE80Qjg5cm1WYkFsSDNWVFVPRTBGQ0ZwZ0x5eUpyTVM3LWYwS05TN0F4NmFsSVViZ19yUU1TRFBFcy1id0wzXy1HaWtTSC1xbUQ2SHdEVTEzcjRsTVdFREZWUDhJcWctWkh5bW82Nk1n?oc=5",
-    "https://news.google.com/rss/articles/CBMijwFBVV95cUxNR2dGM1p0YzZYX181OXE5c3BybzBwQ2pjbzJrSElkdng1cVVMOUpiR0E5MHI0Vml5bWJ1SUQwSWppZzJaeU9kajhlajRfdFhUMWU3LUVFVkdLeTNsT2pjMEotZDZ2TTBjYkV0X0ZDdElfSEVvUF9Vc2J0eW45dkE5RUtGX0Zjby01c0VKOUFfWQ?oc=5",
-    "https://news.google.com/rss/articles/CBMimAFBVV95cUxPVEpkZTdqQnhMLVd5RktMQ0VfZEcxMWhkT3pBbWQ3WkFKdkVOMXRyZlFVeFU2RHJaWE41d2JHNEdtaURpbVpKbVd0U2JUQUFFNjZMemZvNzFua296aHpJVUJ2ZnlNQ1BnTlc5VXhDaGR4SGVLY0hwZlk1dld4QWRTay1wb3BEX2tBUGN6MXFlQ1ZLYkVUY1RjTA?oc=5",
-    "https://news.google.com/rss/articles/CBMijgFBVV95cUxPVEVXdU93c1hOc3JzX0tPVXkyUk5pVFJaX0JmVnJmNXM5MGZtVzRZXzRlb0pkYmhVNDV0OFhkSktwZlZId0NSMVBGdTk0Znd3M2dqVl9lYWxxdmlJaEpwWll0c0hpOEhuMHJCOHZNWGN2Q0I2eDRERGtGZmdqZUdKbmtNOW5UX2xFUi1VV253?oc=5",
-    "https://news.google.com/rss/articles/CBMiowFBVV95cUxQYzVTQ0JTMW9aYXlDdEdpUFdxTEVwNlM3V20zeEhjM1BuSC1xNmZCd1FUaTJQazkzeS15V2lNNjhLZ0E5aEthckJjTFYwNThQczFGcW5UMHlKQlRLZVNSQm80aDVVSGZyUEdnOUJSMnB0QWdMNnlFV2R2NmZEcVRjX252T3gtVWNVUVNPbFZoZDlKVjhDTTZ4WEU3ei1MeUpfaWpJ?oc=5",
-    "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNbVMwUlBFcVZUVldWRVVoWW9aNGtXcnVDMFI3M2gzWTF1ZEhzdDhfREkwVEZaX0ZHRUpUQzB5cS14WTdmSVg2RVlFTFY3anJVaFNBaTZORTZ5WXhnbjJFMWNhRzM5Sk9Xa3NFejR3ZGM2Szlvb1ctWV9yc2lwSHp1TklCSXlqc0RVUlNkVUlwY0VZcTFxM2hqaE0zSjRrNUNESU5rTk1pU0RlQ245Ui1pWFpqcm8wRlhnZWV2Y01KYlVsOURfM3RuOVZacE9zY3lMbGhGZE9DSC1pMVla?oc=5",
-    "https://news.google.com/rss/articles/CBMizgFBVV95cUxPUTB5ajB1SXc5elpWWlFqNXE2QjhRbFoxYU5nNWRYRlBRNjRwUkVGaHdaVGRxOXRJNzNucnRlR1BDbk95WXhBNEVpOFRsR0RPWThxdUFaZ0RfaDFLTjBSMkpFOEJjMUhyTmxiU0xuV1hReFdYbTA5QkZmMk9FTWhya0pqbHdXTjFwU2tYZS14Rk9WWDQyMmJkQnZtVHZBSVQwT2V4QnJMbmlzenA1Y0J6RU5qLVdTcDBGbm12cEdOZTQ1MkwycW1yb3NVUTN1dw?oc=5",
     "https://news.google.com/rss/articles/CBMiZkFVX3lxTFA0S2F4WHRZOUdEN1oxM3UtRkJnWFlpTVZ3TzBjWmdXTjRYR0stZTlTVnl2cHd2VGFKTGs4Vk1LazVGRDE1Q0pKX3k2dXB5SlR2ejN4RmpfMzhxVklzeFh2ZU16Z1UzQQ?oc=5",
     "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQeHBWUWdXRW8wVV9ZbHZlNWNCdFZTeGVJWEtTZWh2blZ3Tm84ekZ2Y25sNjIxZS1fTFFmNkNXek5OSGFxS0Q2a2YyM3FvRnN5UUlWd3R2cm16SHFxdnYxS2I1RzVVaDdBZVpGQkVoc1pkMk8wRmtiZGZXdzZzb0s5T3VQbVVZT1lMcnR5QnVodW5JR2Q4WkZJWTNSX1FYUFo3QmVwN0Q0OUhjVUU5RFZDM0l6RGQtTFZxS0p2WXpMZ2k?oc=5",
     "https://news.google.com/rss/articles/CBMibkFVX3lxTE5UaHd4aTJKR2NtU1VKTUJ6UjdZdTlnTUpwRTRjdkVyYWRmbF9GWkxCbnQxWVlCMnkxa2Y4NExiMDNjdVRNRlNZNm5qWEl5TzQ3RW1BbEJHV1JVdnNrVkVFMmJ3aV9fLXotY0ZpeTh3?oc=5",
@@ -7999,16 +7992,16 @@
     "https://insider-gaming.com/nyt-connections-hints-solutions-december-16-1284/",
     "https://insider-gaming.com/krafton-head-of-esports-interview-pgc-2026/",
     "https://estnn.com/palworld-update-1-1-side-by-side-patch-notes/",
-    "https://www.nerfplz.com/2026/12/best-champions-to-play-when-youre.html"
+    "https://www.nerfplz.com/2026/12/best-champions-to-play-when-youre.html",
+    "https://gameriv.com/marathon-update-1-3-0-1-patch-notes/",
+    "https://gameriv.com/tim-sweeney-backs-gta-6-ai-claims/",
+    "https://gameriv.com/path-of-exile-2-english-item-names/",
+    "https://gameriv.com/path-of-exile-2-death-recap-guide/",
+    "https://gameriv.com/marathon-steam-player-count-symbiosis-decline/",
+    "https://gameriv.com/modern-warfare-4-infinity-ward-sbmm-interview/",
+    "https://theloadout.com/sneako-fbi-seized-45000-streaming-gear-syria"
   ],
   "title_hashes": [
-    "f588e7f35b78cf895759baa7b65a6f99",
-    "79ef488db0c6ff3bce66a32a3f47e957",
-    "c7a2457c4619de4c24ec6c1633f1e519",
-    "68aa3781316103f38804539a28e60507",
-    "60619d8e8e2e35bd34b751b54a7754a5",
-    "8323b57337f74344bd0693cb8df7a0cc",
-    "6e2e1b068ebbbbf323c81e351eaa8e93",
     "a94d5c44b90f475c8cf8f74cb61d318d",
     "01997cfcba1840e1b21be83933b328a5",
     "1829c98d609d8f9ff94e76514d26bfba",
@@ -16001,7 +15994,14 @@
     "953dc0584258f0708c47970ed33bab13",
     "0569e217d5351a3938c06db8f14720b7",
     "56d4a6464eae7e7f9eeed019194a1cb8",
-    "b8607aad4f5fad4a2e4a4adaa6892a9e"
+    "b8607aad4f5fad4a2e4a4adaa6892a9e",
+    "d1234f8755f561bf523d2836d6cdfd7f",
+    "770bd9864e96db863356842a82534027",
+    "5b49494fafcd4c1806c9734459a6fe9e",
+    "0dc2cb55d57690ed11cdd13423eaea34",
+    "f17da25f6a5febc5c29a2a1a5699d1d8",
+    "b8936b734bb788a29fa171ba3371b6b4",
+    "4e7f4c0ddfbdbbf0182c2636e4b0c7d9"
   ],
   "transfers": {
     "pages": {
@@ -20848,6 +20848,26 @@
     {
       "t": "10 almost anyway ask bad best can cham champions fine hands just least lost make night nothing patience pick picks play queueing row something teammates ten that these three tilted when worse you your",
       "ts": 1797391966.6803005
+    },
+    {
+      "t": "6 8217 artificial backing backs ceo claim company coo could daniel doubled down epic fea features games gta has his intelligence push reach recreate sweeney that this tim time toward vogel within",
+      "ts": 1797391971.4951718
+    },
+    {
+      "t": "2 8217 another build but can changing confusing display english exactly exile following game get guide how item its language looking might names path playing translated what without you your",
+      "ts": 1797391975.1605554
+    },
+    {
+      "t": "000 10 50 8217 above after below biggest bungie climbed concurrent count days drops enjoyed extraction fir following its just marathon much needed peak player players release resurgence shooter steam symbiosis update yet",
+      "ts": 1797391978.5266035
+    },
+    {
+      "t": "4 about answer back based cade call commonly declined duty ign infinity journalist matchmaking modern more onder que questions referred refuses reportedly revealed sbmm skill spotlight that ward warfare",
+      "ts": 1797391981.8797908
+    },
+    {
+      "t": "000 45 about after agents fbi federal flew gear his home including indefinitely keep kick kit lets paperwork says seized sneako streamer streaming syria that them took when without worth",
+      "ts": 1797391985.210839
     }
   ]
 }
