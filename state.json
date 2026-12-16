@@ -1,25 +1,5 @@
 {
   "urls": [
-    "https://news.google.com/rss/articles/CBMixAFBVV95cUxNckpRX2t2ZVEydjVVODVacGhRdy1rTFNGdzVVTllSQkZEUWFyZW0xallnWTMtTl9LbW05VW5hQTFKMlZ0dkFhUWhKVC1qWklsaU0ycjRKT0x1VHZBX193bm9WbmVHMXRYSVZqSWxVRnN6X0RmbWVzZVhlZERXM1dqSXJ4QUp3VE96VE5pVU9qbnBlRmRtYWxsVXdxaGFyWTRFSEMtX2ZIa1hfdGIxdXdFbFpDNWtkSnRGLTlQSUViQmVZRnFH?oc=5",
-    "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9aY0RRSTd5SmZIT0F5UHJsY3RVa0RETGdxZ2tHeTU0cXZ2OTVrd1p2ZVFRZmRPOEVWWW1Fc1FrUjN5ZloxRW5palhOSHQ?oc=5",
-    "https://news.google.com/rss/articles/CBMiTEFVX3lxTE13MVYwMlNqME9pd3N2cjBZXzRGQXAwbWZQdUVaNmQ5SWtlWGdtbk94OXFrcVg3NkkyS2xnNFlLSm1HcDRjZkUyZHJNWGk?oc=5",
-    "https://news.google.com/rss/articles/CBMiTEFVX3lxTE4zQ1J6bkNTNHB4OXNFVW16cFJTZXc2R1Nrb3I3dzAtV2ZkUF9jeXloWXY5VXhJSEdUNW1GUEV3cWRwbTZHSDM1YnpJT1I?oc=5",
-    "https://news.google.com/rss/articles/CBMiTEFVX3lxTE50TEkwLW1YWmNtMXl3UUxTamZFXzRRdERvc1NNV3J1cnhmN0NkRDRlMVdRcTJUQ0FmSWk0bU43VjVVLVhGSnp6bU13bTk?oc=5",
-    "https://news.google.com/rss/articles/CBMiQkFVX3lxTE5DQ0R0U3lJcmc5MXhTd3U3c29CLTdSVVJwQUw5YmlobnJXN2tFSHYydUk5ajE3RktrV0JuQzRSdnlHdw?oc=5",
-    "https://news.google.com/rss/articles/CBMif0FVX3lxTFBlMExEQmNhb3hkNTMzSm1JZTdiLWk4TDNITXdFQ254OV80aXZlanFvSWdsS3VSQi1rMEVOZXo4NEE3NzRUMURPOEptS1lfb3F4aWNfVUVtRjhPaUNtYXpRUlJ3UFNDSVFiNlNMVHlnWWpLOHdKRlpaSWR5OXdjWk0?oc=5",
-    "https://news.google.com/rss/articles/CBMibkFVX3lxTE8yaUd4Rk9vSlgwa1JHenA3RWo5YzFUdVZGOUpSdkZLLWFKejFEaFA5akYzemctM2gtX0N2YmFEemxTT3N4S2RPZk1Na3BNeU1DUHM4WVl2dVgwc1ZtVDdraHhxV0RxcHc1YTZ4QjhR?oc=5",
-    "https://news.google.com/rss/articles/CBMipAFBVV95cUxOX1dqazlfOU5BRkpNSFRZVkctMWRza3JiaG41bWdQSHhWeEFvZFJPdW0wWGpac2FCSWNRV3A4cF9tdVRNNldnVU0yUGpNcFNxcU0yUnptem53dE5UVFNoc1BPYUZWa2p0Q09YYnZRVmVEaW43TC1hOElNOHN1R2t2b0ZlYlF0ZGNUNk5UYmc2MWJOVWcxdzRrZ3dRV1NSZ0RjRkktYg?oc=5",
-    "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5tbzdjRlJvaTF1UlVWVFJIcDVleXdJT0s0dVV4aEo1anhvZFlzSUI3dFJzeHE5bjNpdXpTR2wwU2ZtQ2s3STVWbXQycw?oc=5",
-    "https://news.google.com/rss/articles/CBMia0FVX3lxTE5SSUVqdWtRM1RPay05ZDRjVUFkOHJFV1JFSjNBNUctWVJSYXF2WTlPX1piMU5SM0h0OUVXbzZ0d1U3QlE5d0E1MGZScjVUeEZqdF9FLUJUcUpXd1g2X3ZnMjFQTWZXUWRfYzRj?oc=5",
-    "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1PbkhxNFdHc1FmY2FCUHhOS19uSFdJdVU3UW1BcS1LWE1ZaE5Ndl91OHNuNjgxakk4dGhTa2xaN1g4ZGcwNVRnMw?oc=5",
-    "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1zSUhGWVFKMDdSalZKQlItV0tqNjNhX3AwVnN1RFF3QTF2aVdHbzEwb044X0R6akZJdHhmc0JJaDNlZ1lvVU9ILVpRME9pQ2lwdmxqVA?oc=5",
-    "https://news.google.com/rss/articles/CBMiT0FVX3lxTFA5SHFJN3JaWkwxVGg4UGl1TjBaNjJCNzRSWmFoRmhFam5nMDV5djhETGJvYllBTVpaWGtzQ2t6a1RPaDVscUZRM0ZBNGpQS3M?oc=5",
-    "https://news.google.com/rss/articles/CBMidEFVX3lxTE9NaTZzVWVOLW4zcWxqOFFMaTlOTU9LNUR2NVBxeHJEM1hSZW9zNnNNODhxR0FvMURuNjB4RXBDelJyd2R1cm9idWd2T0lxcjJKMkVpM1U0Nk8xOGIwbHh3NnVPQ0NlRHVZdjY3Wm4wUng3c2xx?oc=5",
-    "https://news.google.com/rss/articles/CBMiZEFVX3lxTFAyUkVjTHNVNEVXaTM0NF9iYkJCc2s2VFBSWGM0bWFVSE5qOGJTbmE0Sk1tdDNPUVlJVHJXRmE2ZU84SG9FWkRWamJSLUN0MWFJZnM0c3RFQktPS3VkYXR0UWk2OVg?oc=5",
-    "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5Wb2FsbHFJMjRwWnhOT3JkTFlubHJNd194U0wyQVc0TWxsNGlfMFdrWkhYZVFiRk44MGtvVWRJNy1NUldZNzZsR1JYVm1PUQ?oc=5",
-    "https://news.google.com/rss/articles/CBMiYkFVX3lxTFA2Y2RyZWF6bGUtZFc3OGRfRTNxV0ZYbFdmY2hhRVdxZFZfbDJidzMzZy1wVktJSExRYTFWQlBXZlpQeVJJY1ZtRW94SkNTRVN4OUNkSFdWbzRYRHYzYzB4T0h3?oc=5",
-    "https://news.google.com/rss/articles/CBMiTEFVX3lxTE54SGV0RlVlUEd0SU9RN0JxS1FTeThSLS1rZjBpeGZWMy1EMnhhTHRvWllGRzg3MmZETkQ0bG40VlNTZWRveHFEdVU1eVM?oc=5",
-    "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5jOWJQQ01EdkdoWjM0dXY4d0JES0JkeHNoSHhmRWF4SEI0N3VWdDBVeFdlYkNVUzd0bGtoZzhuT2xOdkVLc0ZPWFF2SmhfT3loY25JdExtd3RNZw?oc=5",
     "https://news.google.com/rss/articles/CBMickFVX3lxTFA3WlZ0Mm1OckhJMFl3LVNiR2ZIU0pGYkJxd2VOVV9nSDhQanlRYmJFVGVDZWxJdGE0LUptS1JWWGNnUDJVcVZEaktvZXFJZFJMcE1kYmJjNV9iUzYwTGppUjNHTkFhTk9qZl8xeXJKSWREQQ?oc=5",
     "https://news.google.com/rss/articles/CBMieEFVX3lxTE9Mb2EwbWN2N0VWSWx5YzlNZ1lJcnhGcWkxNDJ3ZmlBTGd2MXhPVzBWOW0zR3Mwc2VDQlJsY01EYl9RNDlMUTJOdzFfMi1mRmQ0TkF3b25JQ0Q5bGZTV1BjRmthQThPWV8yNmExY1NoR1VBUjZEb1ZZNA?oc=5",
     "https://news.google.com/rss/articles/CBMickFVX3lxTE9jSFJsSUt1NHA3cWUyS0lrdVZkV1R5ZmZ6UzhlaGl4dUpmNFBoeGRsZF9qZ3Rsa0tyTmp2Sm0xRHpjNTBuY1FLQnJKczFWZGFrSjROQXB1STN6THBSQVlQRWNKODVOY2wtbGJQWEhIVnFBZw?oc=5",
@@ -7999,29 +7979,29 @@
     "https://news.google.com/rss/articles/CBMicEFVX3lxTE1jV0w2UldGMnVLYmJFNmIyaDBoQ3I4SEFYWjNDOUloblhRaHJQcHAzRURRZHE1VkJIcWRaYUFWSmZOeE1IWnl1ek1lTElSQ2w2V1hyNlBWT09EZG9QZWJERk5zNTRSR25RckhDYkxOXzM?oc=5",
     "https://news.google.com/rss/articles/CBMic0FVX3lxTE9CaGZjX1I0YnRXRzhiWjNLYk4xb08zWkJfTzRxV1dKSHdZYUh4ZHRKcnZfTm1mTVJtdEs5ZWNEemZlNzQwaF9OeFgwZjhZdlZBd1FTR2dpRmw5TmF5UjRtMlFiYTF5ZVh0b3NTT3FETlllaVU?oc=5",
     "https://www.hotspawn.com/fortnite/news/fortnite-girlies-cup",
-    "https://www.hotspawn.com/valorant/news/team-liquid-kachoww-kicks"
+    "https://www.hotspawn.com/valorant/news/team-liquid-kachoww-kicks",
+    "https://www.hotspawn.com/other/news/roblox-rivals-esports-nations-cup",
+    "https://mp1st.com/title-updates-and-patches/black-ops-7-warzone-season-5-reloaded-update-1-105-fires-out-on-aug-20",
+    "https://mp1st.com/title-updates-and-patches/black-ops-7-update-2-04-delivers-season-5-reloaded-on-aug-20",
+    "https://mp1st.com/news/score-a-modern-warfare-4-beta-code-for-free-via-the-mp1st-giveaway",
+    "https://mp1st.com/news/black-ops-2-ps4-ps5-plagued-modded-lobbies-will-brick-player-accounts",
+    "https://mp1st.com/news/black-ops-1-2-need-proper-remaster-but-not-remake",
+    "https://mp1st.com/title-updates-and-patches/black-ops-1-update-1-05-1-005-fires-out-ps4-ps5",
+    "https://mp1st.com/previews/call-of-duty-modern-warfare-4-hand-on-preview-mixing-it-up",
+    "https://mp1st.com/news/modern-warfare-4-beta-dates-and-content-announced-cod-next-set-for-aug-21",
+    "https://mp1st.com/news/call-of-duty-movie-will-be-set-in-modern-warfare-universe",
+    "https://mp1st.com/news/black-ops-black-ops-2-ps4-ps5-manage-reach-over-7-million-players-in-first-week",
+    "https://mp1st.com/title-updates-and-patches/black-ops-1-update-1-04-1-004-pushed-out-fixes-ps4-ps5",
+    "https://news.google.com/rss/articles/CBMieEFVX3lxTFBkRVB6S1RxdjdfWjJhOTE2TFpRTTEyZ3pHRHZkUTJvMWpXMW00TFBxU0phdlo0TVVlMVFoZ0VhQUhvcDQyd3BEaGhtZ0VGWkNHc3IyWmRwcGxwS3BNYjZkMjR6ckFrdmFkUm5QSlBKejBrM2FkdGlIQQ?oc=5",
+    "https://news.google.com/rss/articles/CBMipgFBVV95cUxQWGdmOGRkcE1nOXNrRDJLSVhXQkNpX0lHb1dqeTBJZFdrUTVyWmh3RDhLUEMxVUVpNnNJVDJYNTVpLU52SlJLWmU5b1JocS1qYTgyWkoyXzJJaUVfQXlYaFA4LUFNaUh4YkNCNEVlSjZScmpDQVNJOEI4V2NNdkxEdVVJb1J2T04yM3hJWXBiV04yYUFrRUVWbXJsbWJRRVlTaDJQVW9B?oc=5",
+    "https://news.google.com/rss/articles/CBMiekFVX3lxTFBvVzRhMzQ0YjFuRXZrNk1nMVRlSU5vaVJxazFfRzRxTzA5dVRNNXZJYS1mQWg0OGlmb2drZ1hxa3RXUzF0WVV4M1NudWFRdHUzYXZrNWVMOGZ6V3pKNGk0Znl1SlpzcXNIaVFFQmNoQ3dzSU02bGNjc1lB?oc=5",
+    "https://esportsradar.gg/fnatic-crowdfunding-backers-pre-pack-sale/",
+    "https://esportsradar.gg/esports-foundation-adds-roblox-to-enc-2027/",
+    "https://esportsradar.gg/pif-unveils-savvy-entertainment-with-eas-andrew-wilson-as-ceo/",
+    "https://news.google.com/rss/articles/CBMijAFBVV95cUxNamF2U2ljWjJIN1lCRFV1T1ZGRHZPYVFsNE1McndFUlYxNmdvdDhzd1pYelltSElhWXFBUTdMbHYzWDFXUDFvR3NVNXhRaUUwQkYzdUVsU0p0SGlvLTlMblZTRjhWNHZWUGpoNWtiLVN2b1FNOV8wVl8yNk9ka3g2T2drNk81SzAya0JLQw?oc=5",
+    "https://www.gamesindustry.biz/eu-state-aid-rules-now-cover-games-letting-member-states-fund-studios-without-commission-sign-off"
   ],
   "title_hashes": [
-    "dca6360ad90785bdc59382167037bd67",
-    "9c5fa853c7f897518565386bb1ad1124",
-    "0c33600949d98112422d5521053c2e8b",
-    "3c58a4402fa0ca9243c8b453e7a3eb9a",
-    "03a6d02a379bd667e8d88fe571fa6fa3",
-    "d8edab3055515f9ef3feb1c989c13d76",
-    "3ffe68f334d48e4fbad79284bcf1d629",
-    "1dc4d6c947bb350c48afe9dc75499cf3",
-    "e7a601579519bfc4d7e3bc075b02cc68",
-    "a8ff611d58c004dee552c4a2f5795d65",
-    "6a572faa2eb2fdc9b5ae868b64e13f17",
-    "52d4b40eda5dc18e1d5947d0e1ed238e",
-    "971ea87937eecc0eb07a8e69051b4d50",
-    "80cbc94ec5ca15bc5978705bdcb00cd6",
-    "ca35ab69f3e205bffdecc7e8b3943782",
-    "8b437105824ef8b34cdda6237a219080",
-    "9bce5195a9387cfcd99ff4ea0715daaf",
-    "58c57c51ba791ba7feba062975e4cc2e",
-    "33a3bcc9f5b3d6e03f34b6cc0aa6e4f7",
-    "64bbabd477bbd1a3614b9460b62a5493",
     "facb45e3ebf0c90e83efb0b70292ccba",
     "b6f7b54a547b3d2d9a17d12db6a80f66",
     "9be1a1dcb93ff1712f26fba87d3a001b",
@@ -16001,7 +15981,27 @@
     "e2394401455ae4a76a98890eb0cd711d",
     "99b3958044b92b31b17201884cc1c783",
     "695cc22bce2978db3699b3f9d8bf799c",
-    "cc799eed9d703bd4937ab6a3a5757534"
+    "cc799eed9d703bd4937ab6a3a5757534",
+    "d10949627a294e33472a00f3f3874aae",
+    "16b3367e7769cbfd3018fb014388a39a",
+    "54ea746f2e754c0292a10e8334740eb0",
+    "7c766030814cde81169fa45990ee0d97",
+    "855d07379a6bfc434758b0df585ab48f",
+    "cf3e409ece01e85d9020c24a6766c89c",
+    "72f4709643c428e7247b6041abefb524",
+    "b5e3841f8d7ae150c1d3bf415e6e5c94",
+    "a037928d683d7f09a9a815ab9e74b975",
+    "95cfa3ff827d883bd6c0c194dc40d1e8",
+    "18f83e6aad18d3bea0ebc0df334a9cb2",
+    "1bbc0e2a6a1af45cb333d15e52013946",
+    "225f83f5a095b038d191cc7c4d7cb7e0",
+    "47a34771070aab563c8090ae13c5bd7d",
+    "d5b02053090423c1d8181a87c2a7d873",
+    "6e25159614ffccc609de613e5ca0c1ad",
+    "75dc974ee32ad1575c3e21f8dc488d6a",
+    "35ca45feca70733c8bf8886b294fd094",
+    "f2c55d33f931444c14d4f33c3a1b2e2c",
+    "5e8053a9f9f411343c4775473f57019d"
   ],
   "transfers": {
     "pages": {
@@ -21156,6 +21156,26 @@
     {
       "t": "17 2027 8220 8221 arıcı complete completed duelist emea esports fire flux have kachoww kicks kimmie laasner liquid old roster samet signing team their turkish vct year",
       "ts": 1797460034.233451
+    },
+    {
+      "t": "000 2027 250 announced bringing cup enc esports first foundation has inaugural its joins marks nations november partnership person pool popular prize rivals roblox shooter this",
+      "ts": 1797460039.3417692
+    },
+    {
+      "t": "16 2026 after backers com confirmed crowdcube crowdfunding december equity esports expects face fnatic holdings investors loss organisation pack parent platform pre retail return sannpa that their total",
+      "ts": 1797460042.870622
+    },
+    {
+      "t": "2027 adds announced bring competitive enc esports foundation gaming generated have inaugural into lineup nati official partnership platform rivals roblox shooter strategic user",
+      "ts": 1797460047.2273016
+    },
+    {
+      "t": "andrew announced arabia arts ceo electronic entertainment formation fund global has interactive investment mobile pif platform public publisher saudi savvy scopely uniting unveils wilson",
+      "ts": 1797460050.6675336
+    },
+    {
+      "t": "adopted aid allowing commission cover development european explicitly first fund game games has letting member new notifying now off read rules sign state states studios that time without",
+      "ts": 1797460054.1346889
     }
   ]
 }
