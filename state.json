@@ -1,10 +1,5 @@
 {
   "urls": [
-    "https://news.google.com/rss/articles/CBMisgFBVV95cUxPZUFWRnhLY0ItMmVkNDc4RlozN3NUWFFjdnFmd2tDTUJFOEZvSmdTd2h3a2RFNTB4ZG5MdDYyLWNSQk1xaTdLY0VnTFdrYXE2Q2pIRld4TzRFTkk5TmV2dHFwWndaX0hrS3VYV042OGFWWENPaUpTUnMzajVOSkctOWRKdDJhRXVDWU9kdHdBSEhMcWlVa2wyQkFZODQ1emg1LS1Lb0NGX2VvVnJyWkdmMzZ30gFaQVVfeXFMUEdyMFpPelVJbzlkcVh2U3B2cnhXRGpTMUNpazlZY1k2T0s5aVI1WHpJR2pfb1lDaXhJSURPS0JQQ3FEVUVneDJ4andYM2VfdFd0UEtCWG1RWWNn?oc=5",
-    "https://news.google.com/rss/articles/CBMiswFBVV95cUxQTjF5aG1NcEp2ZGxHWFh1dThSTkMyZ1BwRmJCWjRYTVRIaFJTSmF0VXo3c1M4dkdkMEhhWkJHdGYtZm85STdEQWFERDNFTVlOWGk1X3FfZWJHWUdNNm44cmVETHhGTnlXUlp6eXN0VEVMYlNwUkRIcURudWdmM0VRSGdNbzhTd1RhQ19PbVJNdHNaV3lXOTdlR3BjVDEtNVZ1SjJyVFNnd1VqNWx3d1l5S1RPc9IBWkFVX3lxTE5CZC1wOGh4MW55X1pGdEhvN1dnOFdUTTdSTmJFakdOZUp3eU9POG9IOU8yNXZjZkFtWTB4TUREZllLNzJ3UWoyeUxITHotU0czSjk5WjNGOHc3UQ?oc=5",
-    "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOTml3RXcweGRnaHNoeThiWHg2bEo2UE5kY2k0aFJ4QUczRWU3ZVRUVndJVnJWdXExSVJjUklCaVRiU05CSWFfVk5qSFUxd2ZoX2tsR2hibm1Zem5tUktDY1R1b0xrRlZMTUF0TzBkTHpPOXpsTzBZMFhib2lPeXgxVXhoaVBmVmJpQ0NyVFAxWHNpWml2Mmo0N2hvUXBOSzJPMUxDN3RqYXJybG42RWNhb0RYalhxMy1mbGRjTXAzT0pTTlk?oc=5",
-    "https://news.google.com/rss/articles/CBMirAFBVV95cUxNb05DNGZhUGZzMGNPaldUYk93V0ZjV1RlZ0lJN2ZpQmxnOVpOY045dTJaR0x5VWtiVlc1X3Bsdk0xN2FaYmtxMWtCdVNHb1MzRC04RHgzcVplUV94MzFCbWwyaTBldmJsRHBxeGZYYWk5amVhWUpaXzJWbjY1UjdJOWpURkRJT3YyTXhmYXNkal82Y09SYl9nbTRaVmdybndOWS1sa2dQMFhuSUl6?oc=5",
-    "https://news.google.com/rss/articles/CBMiowFBVV95cUxNVVFNWHRvWmRJRWE4Z19KSnVpYjFRLVAzdko0TWV3eFpwNWhqOU9KNHZLTjdQNDU0ZlNiNU85U0N1ZC1FdVZ6R09uOGoyNXpsS25Tak5tTG5JdEVqN1VBMnJ2WXZTZUNOWDU2RXVhMl9VWGRxUUhzalZJYU0xelYtRm9NZGE1cEp0TzVWa3hMaV91amp5YjYzdnQ4ZTdoaWVSOVln0gGoAUFVX3lxTFBWTVdfYklzVTdWMTJYcXUzcVd1dEdhZkxRd2JkQ3I4eE9yMGFFbjkxRU82cHpldU9uMDdNWkJSUE5WekUwUEZJeVMzUHpoSmNCZWNndVhzbXlwRWJlZzkycTZJemY1SXd5bkxiMmdxRlJUalRFdUFPZlhiSzVmQ0VBb2E0Qk5aaGwxT1JPcFBFMmZBSUVFUHFXVGJHVkpxczlNVDBjTlBpMA?oc=5",
     "https://news.google.com/rss/articles/CBMitgFBVV95cUxQWEcwNjFnMkxSZHZtTmFoM1dPbGRRbFRLdjl3U1RxaXZfcFo1Tmd6VWJ1TEVmQ0RnMjZjSHpaekp4RlBCYXU4d2tPZkFzZkc4NDdJbWVJemUwQUlPRXZkYXZiQlJ3S3dzQ2hGeGNPT0Z4dG5hTXpXLTd0dFpzbjRCa2tXUHI5b1g5Nm1TQm5hTk14TV9RN3VMdHpQUHBhVWZzYTNNb2xHOGIwTGxtaVhJaWt1TEt2UQ?oc=5",
     "https://news.google.com/rss/articles/CBMif0FVX3lxTE1tQ0k4bFNmdHY1TTE1eWZDbUc2MGZqdXBXNnFmN0tGVzRkZFpOem0xSzRTSmZjaGc2LU5mczhRYkxaYnBnUVRfVDRoaXNIV2NyaTdNcC0zN0o0SDZfb2UxTzBUc2xSNTU1c3hVeFlDVHQ5SWxobDBNR3QwRXZFbmc?oc=5",
     "https://news.google.com/rss/articles/CBMiTEFVX3lxTFA4V1g3M1QxcXNtbEMwR3kxUlZyLThmMkNPWHFUWXRBSjd4Tl9kVVdtOFpCb0dBaXp5ZVBTRG5kSlQ0VzBJMHkzS3pqU2E?oc=5",
@@ -7999,14 +7994,14 @@
     "https://www.invenglobal.com/articles/29971/every-door-is-different-inside-warrants-ready-or-nots-lone-officer-story",
     "https://www.invenglobal.com/articles/30062/awakened-agent-and-ferrika-arrive-bdo-dec-16-patch-breakdown",
     "https://www.invenglobal.com/articles/30061/tainted-grail-a-king-foretold-announced-as-the-series-final-game",
-    "https://www.invenglobal.com/articles/30060/lost-records-bloom-rage-tv-series-in-early-development-at-warner-bros-variety-reports"
+    "https://www.invenglobal.com/articles/30060/lost-records-bloom-rage-tv-series-in-early-development-at-warner-bros-variety-reports",
+    "https://www.invenglobal.com/articles/30058/satirical-comedy-film-halod-will-tell-the-story-of-bungie-and-halo",
+    "https://www.invenglobal.com/articles/30059/lineage-w-introduces-quality-of-life-improvements-and-christmas-events",
+    "https://www.invenglobal.com/articles/30056/splitgate-studio-1047-games-publishes-postmortem-now-down-to-about-25-staff",
+    "https://www.invenglobal.com/articles/30057/com2us-holdings-opens-global-pre-registration-for-asvald-the-unseen",
+    "https://www.invenglobal.com/articles/30055/maplestory-worlds-unveils-2027-vision-for-3d-and-ai-creation"
   ],
   "title_hashes": [
-    "8586c4c13d75fa389bd4eb7238398c93",
-    "cd0f43a18da44d1b4008283168cd0b6f",
-    "a314b332c48903299b63f0ad570a9a4f",
-    "5f74a2464556007db06735057fc762f4",
-    "21f15850713a05ea5a257fdc6c8b7747",
     "1c4e5ae44cfd3cdd9965c6074d5c6d63",
     "850d1d695ede7a8ff8904a779f7082ca",
     "a31766084133beedeefacf37c151b714",
@@ -16001,7 +15996,12 @@
     "0f77cb9fda4fc9b24475e6583f563797",
     "f5e557330fd22be18e460cdd753d08c3",
     "2700982dd336e645b60f61341be68e18",
-    "cc24938e4392fab13aaf219016fbcbbf"
+    "cc24938e4392fab13aaf219016fbcbbf",
+    "ef44ea43661e1e7c83927b642f3eb522",
+    "69fed34dc99129603c6673387866ee2d",
+    "9ded550b6d0dfb6f4d5db5271ec46c2c",
+    "8b4f7b6e4be824663f5155f7013290e5",
+    "51a952c11cf0661ad52285f9b0466c55"
   ],
   "transfers": {
     "pages": {
@@ -21116,6 +21116,26 @@
     {
       "t": "based bloom bros development don early lost nod rage records reports series variety warner",
       "ts": 1797432441.4599743
+    },
+    {
+      "t": "15th about actor attached bungie comedy darri deadline december developer exclusively film halo original reported satirical severance star story tell will works ólafsson ólafur",
+      "ts": 1797432446.671575
+    },
+    {
+      "t": "16 alongside cards christmas december doll enhance events improvements introduces life lineage magic morph ncsoft new out quality rolled skin this update usability wednesday",
+      "ts": 1797432450.042923
+    },
+    {
+      "t": "1047 25 about admitting developer down few games has its last lengthy mistakes now people postmortem published publishes revealing shrunk splitgate staff string studio that years",
+      "ts": 1797432453.8412325
+    },
+    {
+      "t": "16 announced asvald com2us december global has holdings opened opens pre registration that unseen",
+      "ts": 1797432457.226082
+    },
+    {
+      "t": "2027 3d announced content creation includes introduction its maplestory nexon unveils vision which worlds",
+      "ts": 1797432460.5961034
     }
   ]
 }
