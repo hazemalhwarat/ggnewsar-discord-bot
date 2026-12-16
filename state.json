@@ -1,14 +1,5 @@
 {
   "urls": [
-    "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNRjdRY05oeU5kcEhFY0JKODBDU2FwbTBRSW1QTUwxWWJmakw2WlNiZGVoQ2kyYU5aODR1WUZxU1lMMGZjUFduZnJ6SmZSOVdaQlljb2FaLVl4SmFjY3NtOVl3dEVRZlhKWnlwY3A4N1o3YUlDRThfbjhnczAyRHdIWmVxM29CdF9pU3U5VE15ZlJvNUV6U1c5bzFsNHpMSlFQdzlOd1NqcFJINThSRFppbGh6cVRZTEloT3lvSU0wenk?oc=5",
-    "https://news.google.com/rss/articles/CBMifEFVX3lxTE5aSlNuaTl5eEVqYUJBaTJVSmtLeVZjZkNELVdWc1hKZURYX1docjJqRTduZnhNZ2JjOFRsUVZkc2FxVTN1QnRJcnM4T01sSzFxekE2Y0d1QTA4ZUFDY3kwZ1RuYTJlSFVDaW9Yc0VmSGhwVVVWS25BS0xqNDE?oc=5",
-    "https://news.google.com/rss/articles/CBMigwFBVV95cUxQcldmd2FrX0ItTXVhWXRHaE9JYWpHV1NMYlJUMUZtbW1FNXpCMDlkMU5wcmNuNndVb2o2SlZZTGlNak5FWFhrQTB6R0prT2pIQU9sSC1uNGxlTjZIWEkzLUJkbW1mTTR2b042VDJvMEQwSUwxOGl2VnhULVZRQ0xoVDIyaw?oc=5",
-    "https://news.google.com/rss/articles/CBMiP0FVX3lxTE1rNGlxN204QlhoeU84M2s5NGZUbEkxTGtkUzQ1TnU2UGVWVHhxZ0RJSTlkeVlHWUd4bnM1aHE3NA?oc=5",
-    "https://news.google.com/rss/articles/CBMiowFBVV95cUxPTTAzNHFKcTV6ZTNGVXdjZkMyUkpPOWJ6N2FCYXV2SWpyd2hnMXE4eHRrTkNWWjZFQTEwdGhaaVpLeVhGdG5kMWpPSWxWbURMamhocFQ1dHUydXd0SV9tN3pqckZ1NjVFVFc5Zml0eHBkY296dEJ1eWN2S3VKUXdmMXhiX29zeDg5amlRYmN0cV9aUWs5R0QwOGZsaW9scXE4TUQ4?oc=5",
-    "https://news.google.com/rss/articles/CBMijAFBVV95cUxPWUZVWjFib0VDOUhTdmhaUDZkZzlsUGp5NG5ZQTJOWTNsRVhqX2w1cm55WS1WQ0tsSXFpLW5UZzM1TzljSFp5Wmt0OXYxWGVEZ1hZcWdkU3ZJYXpHdW9yY1BUTzlGbTdqcGFZaHBMcHEyb0V5eHMzaFRTMThfVlNjOHM4OG5MdlJiYkJVNtIBkgFBVV95cUxPdkJ0RjNRc1FvaFI0OW1GeG9MVnd5NUcxMzNncG9yQWp0eDlwc01nVnFCalZoOWlDTl9ydER3ZEI5M2JabGgxZEVaSXUyTkt4STFaSFhPSnF2U1liODV2N0RqWHdkSTM0UU5IZGpvRWxER0l0NWlZX0FSSGZiNXAzTm9XYzluRnlqVm8zMmd4bUhJUQ?oc=5",
-    "https://news.google.com/rss/articles/CBMixgFBVV95cUxOdk1IRVBWeE92dl9TZ21QVERoM1hnZnJJSkYzRnM0QS1KQ1hIMzJ4U3M4S0t3QmFDT1RacW9HR0VjTl8zZ2paU1JKd1AxdEFhQ2dEQkktLTJpNlB1OFdxUmh4V1dIeFB1ZUoycjFpYWZ1YXgzUnkxb1lNYmNLMTcyVFAtUnduamg2TTBDbHN3ZDFGWWc4bzUyU2JscEVzVkw5ODJjWC1Ja1pjZGt2bEozQnpxTGtqRlhQSTNDaUhwWGJnak1hSXc?oc=5",
-    "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1SdlFYMllCMENINHFkRklaUTBKb0I4Q1R3bXY1MXlIQ2pCb3JpbE5QU3pIaEpyRjBtOEY0WVNHc1YyNGVZN0dEMFphUUFxWUtoemtxcTQ1UFg4Zw?oc=5",
-    "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9Yd1ZXdmdaeTBCVlJXSy1OcnMwRUV2ZzNRS1VDT3dtQlR4Mmh4Vk5YcHpocTlleGl0elhhSjV2U04zRGVHQ05RemlmY3BQM2NxYW5uQUhDdzhSLWV6UFE?oc=5",
     "https://news.google.com/rss/articles/CBMikAFBVV95cUxQYmhXMkpVRG5zbkJrdndjMThIaU9hallRbHl1X2VjT0k1SUJPY2dCZ0ZWTWVMclF2cmtJVG5CMmZaZHJIYlJkR18wRVFvbUk5bDJHQUJVdUtYdXNIQWxYa21QT3JMeWpTZ1JIZThjNEJyWlhVeVlseWFoTkVxRUhkc1VJREp2RzRxWDVyZTZHVUs?oc=5",
     "https://news.google.com/rss/articles/CBMimgFBVV95cUxNVlVXN1h3T1p1R3RDZW8tZ0UtRUx0TnQ1Yk5IRzNkTEVSZmpPdWMwZ1l4enZGcFd0c3NMNFFReHZFcUtzN2N6eVJzQlBUNXFhT3R4a3ZxZ0hjY0VhTFJsYUxQdkQ1NVNkWnNENUxRc3ZxUkFsenA0ajlRWF9wbHo3M2tjMVdjcTRZc290Sm9GSmpNSWRpNVc5SDVB?oc=5",
     "https://news.google.com/rss/articles/CBMiqgFBVV95cUxObzJ4b2l6R0ZtRE5fUTZTTnVxWlo3RV9TWDNfTWktdmlBTUhCZlpaamp3VFFmb1F0d1B3cUNXSTM2Tkc5dnV6cXk4ZjJHSHIxREY2RDBobGRGU19EdlpTZnZ4ekJBaW1wdXRXQTF6dGhFTWdEZTRLVUFQNTgzbndEazNkU3Fwc1hPRkZnQ2lmb2lmcVhLeFRKMkc5WkxQTHlLVHNUUEpuQWdsQQ?oc=5",
@@ -7999,18 +7990,18 @@
     "https://www.invenglobal.com/articles/30019/muse-games-sets-february-18th-2027-steam-release-for-stars-of-icarus",
     "https://www.invenglobal.com/articles/30018/kanotype-releases-free-dungeons-by-the-book-demo-on-steam-ahead-of-december-24th-early-access",
     "https://www.invenglobal.com/articles/30015/beamngdrive-041-update-adds-snowy-north-cascades-map-on-steam-and-ps5",
-    "https://www.invenglobal.com/articles/30017/the-game-awards-2026-hits-record-peak-viewership-of-577-million"
+    "https://www.invenglobal.com/articles/30017/the-game-awards-2026-hits-record-peak-viewership-of-577-million",
+    "https://esportsinsider.com/2026/12/fnatic-sold-out-of-administration-to-lender-led-group-as-crowdfunders-left-in-the-dark",
+    "https://www.hltv.org/news/46261/sources-b1t-w0nderful-and-makazze-commit-future-to-navi",
+    "https://www.hltv.org/news/46260/1win-and-based-esports-to-run-six-100000-private-club-events-in-2027",
+    "https://www.hltv.org/news/46257/new-player-comparison-page-goes-live",
+    "https://thegamehaus.com/nfl-draft/nfl-draft-prospects-in-the-2026-new-mexico-bowl/2026/12/14/",
+    "https://thegamehaus.com/college-basketball/college-basketball-picks-week-of-december-14/2026/12/14/",
+    "https://thegamehaus.com/fantasy-football/fantasy-football-defenses-to-stream-week-15/2026/12/14/",
+    "https://thegamehaus.com/fantasy-football/fantasy-football-players-to-add-week-15/2026/12/14/",
+    "https://www.dexerto.com/fortnite/fortnite-pro-accused-of-having-a-man-play-for-her-drops-out-of-womens-tournament-requiring-webcams-3436939/"
   ],
   "title_hashes": [
-    "480c7ebd3455c541e423d5666848ddf4",
-    "a79cf1357e8069ae54b3a0037d8849ea",
-    "f6d5ae2136d0babea1a52410e763ff62",
-    "0c24aeb66e5f417dcb68cfc2349b596f",
-    "9cfb9921ee425ddaf8fe8a7aa02d777a",
-    "fe20d25570c919c9c2d72cc5cc9596b2",
-    "832deb28af04126dfd10d6c7f3ad7686",
-    "a1a2d8ea3e64adf3bb651491d1bc7701",
-    "4cd0b3cbfe7f6d00fe8b3254d2edca29",
     "b723623ff13529d7983fe36fe034cbfa",
     "c81fcacdd7807b94d87ce9322241e37f",
     "d19c178a73b421b50568bdccc6f3dd90",
@@ -16001,7 +15992,16 @@
     "81c774c964df9f2df514c6ab46571d3a",
     "87ac4d48b944d9f5d53dec8dbae82ef1",
     "f64ea8d63386efe4d8c55bb76e379c7a",
-    "cd7dd1cc6ce6ea80be7ec2027a2255a3"
+    "cd7dd1cc6ce6ea80be7ec2027a2255a3",
+    "4daaf2c68e85d435622dcbad355befff",
+    "6f7d440fa0ceb313c4987377b10635ba",
+    "9645c366d79a2554903462eb89b062a6",
+    "e55b59cf3ee38f24867495130bd43867",
+    "a9475506d8184b081158ebe7e6cb4848",
+    "6296166160499138fa1f96bd9e22e304",
+    "7835e25f4724853839e4f728afc46a58",
+    "f344c8da067caf883a93aceacf0d7c9c",
+    "8d757217d20f68cc978b105e65ea8b4f"
   ],
   "transfers": {
     "pages": {
@@ -20788,6 +20788,26 @@
     {
       "t": "2026 5 77 according all awards broadcast charts concurrent esports exceeded game hits live million peak record set statistics time viewership",
       "ts": 1797391910.5674942
+    },
+    {
+      "t": "2027 administration after best carry court crowdfunders dark days esports filings five fnatic group has high includes into known led left lender organisation out own pack pre rescued sale sold teams that through",
+      "ts": 1797391915.4155602
+    },
+    {
+      "t": "b1t commit contracts earlier future makazze navi new organization penned sources this trio ukrainian w0nderful year",
+      "ts": 1797391918.791793
+    },
+    {
+      "t": "000 100 1win 2026 2027 after based circuit club continues esports events lan private run running six tier two",
+      "ts": 1797391922.3234313
+    },
+    {
+      "t": "advanced compare comparison goes has line live new overhaul page player profiles received tab",
+      "ts": 1797391925.7336805
+    },
+    {
+      "t": "000 100 accused albaxna allegations before cup drops former fortnite girlies girlybella having her man out play pro raised requiring teammate tournament webcams week women",
+      "ts": 1797391929.096295
     }
   ]
 }
