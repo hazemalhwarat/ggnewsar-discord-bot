@@ -1,15 +1,5 @@
 {
   "urls": [
-    "https://news.google.com/rss/articles/CBMiogFBVV95cUxQZVRTNkV0TUE5NGg2TkpPX3p2M0d5V3ZDaXVGWTNYRlNkTmFYUVZWX0JUSnN0M1ZrbDEzTmJfZHNwclVOZzBFV3k2V0RkbDRSYmI4ZFZ5ZXRHUDk0LTVDOE9feWlPdEMtM1JBYThwa3k2NnVVVDhhYWhqc3NwdDM1d2syUlUxNzlYV29hZmYzY0NBaXZnTlRfV1dwUzlfbmRyRGc?oc=5",
-    "https://news.google.com/rss/articles/CBMivwFBVV95cUxQSUp4RlI3dnN1aGp0dUh3ZUpSY2pobmsyWXpubG12T0ZlMkxoYS0zbUpnajJDOUdSM3NXcnNDZlZ3bjBMMFBLakVob21mR0pvN3BqNm1tODQtZmxLM0ZPSkd4aUEyN2tMbUlHWTJhUUVOMWVBT1B0Y0ZHOVdYTV9TV041WkRwLVBzVDFYOXpWeWJrdVRzWVc1NXRqWXg5MW1ldzltaDd0WElDellhWVNaVmg1SDRRbkpuc1VNbnhOVQ?oc=5",
-    "https://news.google.com/rss/articles/CBMirwFBVV95cUxNQUZhaFpTTjFMdDl5TVBmSV94V3VaOUVYOW1HaXB1TXlHTkhUdnBRT3ZISld6X1FxVFA3VDBUajlBWlBUY1gwUlU1TEJrT1FmZEZTUzRyV0ZzUjRGYTdxb0xMSVk1bW5sNHIyWThodE9xWENxZ1pyTElwVjR1dG95cXZ4d1pSQ3RQNFEyRWhqQjlBNnhuZFVDdk1uUFR6ZVh6ZGNuQUpHSGdORE9Ld29J?oc=5",
-    "https://news.google.com/rss/articles/CBMioAFBVV95cUxPWW43d1hTRDFGTkNXMy1QR2tYMm5hZnZCQmZwYzRqZVBQVllHUjllSUVfa2xvN1U5d0NtSXpwVVJTb2l3UERNd0JLVE4yTVFObm9fUUFpYjRLa1IyZnJfQXVSQ0N1cmlUWHY2TFQ1Z1RKZHlwRmRScFFldlBEd3F2dXRxOW5ZRHBsaFNtUkhhZ3drQ25oQzU2LUo3LUI3cnB3?oc=5",
-    "https://news.google.com/rss/articles/CBMingFBVV95cUxOVDV3OUVFbjRlM0h2WG5rcDJxSnVMekVZT3hqTnhrUzY3Z1FtN0VtUF9SamktZDdIUW5qTXRaaENmYVlzbWJFRW1kZi1wVEZ3VDVFYm10VzQ3S3NOZWU4Z3c3VV81eVFWVTA4c2tndUxpcHNYNWVkaUgtcHRpS2J6ZUwxc21vSTdDM2pnejdROEo5TjFuYVRfQy1rd2FfQQ?oc=5",
-    "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPWVJKQ05aNmk3TWpiZ3pibTZaOG5GSVZncElZNEt0dFphcGt0QmtfVmFYTXFPa214cTFtSjdWUF9KcnlleFNFSUliOWFCZUVmcjBYRFJodVlBTHVRMXFQREJYS01ZNURqMjhTQTVFYm93ekdDQ1NULUFUM01PUnNsNDZ2bk41WWhQMW9TN0dFX2xHMGU1OHpXQ2VNdmRQVm9Sc0s5a2d3OTAxUldzWEhkdEl0YzFvWWVEWFk4?oc=5",
-    "https://news.google.com/rss/articles/CBMipAFBVV95cUxNbEVjQ295aVBTWUdwQTY5T1Vnam5BakNZSDEwVERiWFVhOGljZ2ZEeG85T1o3TVJVNDNSTGZ1QlYzVWN4ek9SYU44WWlYLWU0N1NVNUtncm5pNkYxRXBtM0tlcEp5YkZYNVhzbnVnVVY2cnFtVUhDX3lHb2s4V1YyRnliTVBLZnNsYktqU3NkVnMzT1B6NkxrdG5ZT2stWXNtWS1JNQ?oc=5",
-    "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOT0dRODMzcnRPR3NHTzJydnZtUV9IUGI2SmJMZGhOb0w3a0hrWmk0NnVtWjZaZ2FuSzEtdE53Qmc1U0t6MUlRSHdWRTQzYVBTZE1JMHJiUmlKcTJHTjV6cXZDVzM0RlZZdFlLVTdtT0c5MTdjSVJET0dBQkZSMGNWYTVvZlF2eUQ2Z0dvVGVUSXU0TU1EQl9pWFg2ekpZd2VGcXZ6OW9tbmZVQQ?oc=5",
-    "https://news.google.com/rss/articles/CBMiekFVX3lxTFBTc0E1NUJGZmlROWdVWkdSdzNJVWxzbHpIVXl6cjN2LWkyS0Juc3FJb1pacU1mS3NiRUFNZEJBUFNXcFA5UTBEZ2dEbWlGcFZrcXExSXdKanRlb0UwdDZqRnJWNXc5c3RQT052WGFaNi0xYzZNb1JfSXVR?oc=5",
-    "https://news.google.com/rss/articles/CBMijAFBVV95cUxQOE9IMzZGTTFWS0o5RE1qaGZxX2piTm5jdTJlRzZMMnh0cDFVYUZGb2dCTmRPSFMzQXZQWEprVWp2VFRLd1R1aWJSN2R4SVRCN3R3Qk9PQ3FEVHNHc3YyYTBHRFVDSjBTRVlKZXhkU3ExMXJMTzl5OTllRGtSV25DWFk0cWxpQlNlT05RUQ?oc=5",
     "https://news.google.com/rss/articles/CBMisgFBVV95cUxQSklOOWlwVVkzUC1aOFJZa1RhZ0Jpbl9wZnhZNzFpNHZJa0J5RDM0SURwR3JhNFVkREdNNGdjOVFka0hTVjNlaGk2b1ZYOXpRVUhJaWlXaDVwaWh4UWljWk9tTzdmNnM4TEdZZWp2TjcwQTBaemRCQ0RLNk1HakxnTkhCZGc1VGY5T0taUjd5Y1pPdjg0bXlSTWVERWgwX3ZXY0lPV1k3Y1FhOFJBeHlsZ0FR?oc=5",
     "https://news.google.com/rss/articles/CBMigAFBVV95cUxNcWFsbzV6Vm1UUU1iLTY4TkJUYUZqampWZl9HQXVVZk1IWlB1RGdWN3A0cHNab05vcUF2UlJjMjJWanFoNHNvdVVFblY5SUFaVlRfUWxYdWNBTUt5Tm55cnV6VDEwNnktZlFXQm9DakNuUHdwX1dqVXRQY0liOVd0WA?oc=5",
     "https://news.google.com/rss/articles/CBMieEFVX3lxTE85ME0td3lHWHg2MldQSFA2MFlZZTZXc201a0lyRjl6Y0NFVmJfZ3pValNpNDNnX3JfWWVyb3FyRmZpc3FKNlllVk5ibnF3X3BuOVJ3c0hQeTJud0I2WU54WnltYThrQlJ4cUNzZFY0cEY4NGdEQnJzVA?oc=5",
@@ -7999,19 +7989,19 @@
     "https://news.google.com/rss/articles/CBMinwFBVV95cUxNbGJtMmtjN0E2eUZYQmZIZms0Qm5Pczg0RWs4U2sxU3RqZFFDOTBJTC12M2VUSS0zcjNsOU56WWl5N3kxS3R4dnJ3NHpZWDVyY2c3Y29rdTQza0hDbjE5QXpXZjZZaHNnTFRnZVpFNllCRGJ3VkFpVHBYZkpOZnBfZEJtYXJscTg2OGZsZThkTWo5b25zYXN6cWZWamVGcFE?oc=5",
     "https://news.google.com/rss/articles/CBMiogFBVV95cUxQbnFVdDctc3gzSHRFQlVFTzRhakw5Yi1XUlhweVpPMzZxQUFWazJSb2tYYzBWbXlESHpNcVUyRDAyRS1YTFV1eVh6TkJFTzktZ3VDY3FOUlJsdmZRQXJMTkdPM2lrck16YVZaTnotNlB6bHZYMDhnU2hOd0ZFQ0h4djlBS19BY2F0ZC1Mb1h5amVUUGdPcDNvOWlNazdYNmlGQ1E?oc=5",
     "https://news.google.com/rss/articles/CBMirwFBVV95cUxQVTBuZFFEU2JuRG14UXhabmc4eEFwV2lUR0l5Vmt5RGdUOVhuTFpZckNIcmp2YzBibnZkSjR5ODlqb2lqNmdpb0h3R2oxd0lTOGZWUzNvdGk0ajcyOHdyWkNmOXZSNjI4Ymt2MXBiOXBBRTBFVExXQndQYjI1eUZWa1NKTWZSVC1XN0NxcDY2VHdXS0ZLQmk2dUZWWlZDMDU0ak9Qa3lCOUc5X05wQ3JN?oc=5",
-    "https://upcomer.com/last-chance-to-play-these-ps-plus-and-xbox-game-pass-games-before-they-leave/"
+    "https://upcomer.com/last-chance-to-play-these-ps-plus-and-xbox-game-pass-games-before-they-leave/",
+    "https://news.google.com/rss/articles/CBMixgFBVV95cUxOQnV6WWVGcEZ4QnZBaWo3WW5VbHN3T21pYjhsNmZmdXoydFJNMHFTM0RqUFowU2xmaHNJcjVLbFM1QzdsbTBNUFRQR3Rrc3JBRUlHTmhha3NJMVhwN0ZxREhUdEh6VDVnMmV4OUdIeUJRZmlwV3FKRWlKUTNKazJaQ3dsY21GWGZSWXcxWVc3N1pmOHdhUEFSS3BEM1gwQXZnRGFuZmpnSjFuU1N4S29yZ3VVTjVGM0NVRGxodmJvajltU2NTT0E?oc=5",
+    "https://news.google.com/rss/articles/CBMiygFBVV95cUxPRC1CTDNXRFI3Z2pXbk1xSzYtY0x5d2Raa0pZb2hoZGFKOS0wckRCalY5a1d3ek90R0RTM3Y3V0ktSGlaVUhHSmVaQ21mdXB0Yk9vczhURG05YVFJTl9mMFZoZ2F4YnNIRkFYU2hBUngtaUt6MWxTbTl3Mjhsd2czTklWSGRRakZuRDNxQVBWd2lnRHUtRk9zX2NRc0FZUFBjNHVqZ3l3aE9pLWRLYklGNXZJWjl5bmRVZHItX1RVWXZobzVUQkg5bkRB?oc=5",
+    "https://www.invenglobal.com/articles/30042/rdjs-acting-is-great-avengers-doomsday-debuts-at-51-on-rotten-tomatoes-series-low",
+    "https://www.invenglobal.com/articles/30039/lord-nine-launches-collaboration-event-with-star-embracing-swordmaster",
+    "https://www.invenglobal.com/articles/30040/archeage-war-adds-universe-dungeon-rift-of-omen",
+    "https://www.invenglobal.com/articles/30041/cookie-run-kingdom-launches-castle-of-the-waiting-dawn-update",
+    "https://www.invenglobal.com/articles/30038/rusheight-unveils-official-teaser-site-for-crazy-park",
+    "https://www.invenglobal.com/articles/30036/ragnarok-online-plus-begins-pre-registration-in-south-korea",
+    "https://www.invenglobal.com/articles/30037/horizon-walker-adds-two-imperial-maids-on-dec-17",
+    "https://www.invenglobal.com/articles/30034/three-kingdoms-tactics-introduces-season-s0-with-new-year-project-s"
   ],
   "title_hashes": [
-    "b2048ac427207e82177265188e57fca6",
-    "3abeb1f710dd21b73ef5e0feccf0e397",
-    "b7ad2201492b5e0f3c73c0386b7f5066",
-    "2b92c730927ee125db055675a951d97a",
-    "29edcd2bed9f2ba4dd81bf1ab5150d0a",
-    "f2c871676852b67387849fcb58be4f10",
-    "4668d923d20fd85773f2b32c96f8b35a",
-    "fa8d052ef989e14e06f06977be76f3fe",
-    "a47d1795125f4b5e0ed1369e138913d8",
-    "5bc8c4cef6233c41f63b7bca7cb52887",
     "d14c8f75c68c3a44b97aca9e17fcc1e5",
     "99baa75b5b511a30d5ed7e3617fd4f00",
     "2f4997418ecf12500fa8d49fe6562c14",
@@ -16001,7 +15991,17 @@
     "7b5c979918f09086f6ce967218915707",
     "63c0b14595af7d6840fc631ae203abdb",
     "d81982de9f7070998ae722b1165c0ef7",
-    "3b3818159828ae7d68c4885d01d0e563"
+    "3b3818159828ae7d68c4885d01d0e563",
+    "d12b9e744c70be009eb33064d5ce9ebe",
+    "a0259e46ed182eb739a4cec4c079130f",
+    "bbd67583e006c133ee26eb3a848292fb",
+    "1bba9080b8e092dbdecf98dd55eb3b37",
+    "9c712daee9570dd5c315d2de9cd1129b",
+    "163949bdcfb03986548be7d5f5217051",
+    "1b462f2e677acb4260cf5021631b7453",
+    "bf2b80f1e5fe6c8ae7fcb48a72fe678b",
+    "de59e4a004a5b0c7552d07c860e93306",
+    "ca7ee0a8e003285302b7b11c4fbc3af0"
   ],
   "transfers": {
     "pages": {
@@ -20710,372 +20710,24 @@
   ],
   "recent_fingerprints": [
     {
-      "t": "15th 41st announced center cultural culture disabled experience foundation game has namyangju netmarble opened opens that welfare",
-      "ts": 1797321575.5305548
+      "t": "16 alongside announced collaboration december elixir embracing event featuring growth has introduced launches lord new nine smilegate star swordmaster system that webtoon",
+      "ts": 1797391839.8732474
     },
     {
-      "t": "127918 android antiquarian astrae books clan developer dynamis game grimoires gyaru info ios mage magicalgirl moondrop one oratio platform popular recovering shindenki subculture tags title urbanlegend",
-      "ts": 1797321579.5939248
+      "t": "16 added adds archeage battle boss december dungeon feature featuring games kakao mmorpg omen rift stage three universe war",
+      "ts": 1797391843.269688
     },
     {
-      "t": "15 500 added adds announced being character corporation december games genesis has line mobile new offered players returning sigma summon that tickets war",
-      "ts": 1797321583.0190232
+      "t": "castle cookie dawn exploration has its kingdom launches ninth run theme unveiled update waiting world",
+      "ts": 1797391846.6691349
     },
     {
-      "t": "15 abyss added agent also black class competitive con crafting december desert gear genesis grade introduced mobile nebular new pearl region releases ulukita update",
-      "ts": 1797321586.4999638
+      "t": "17 add adds alongside announced characters charlotte clara dec december event features game gentlemaniac horizon imperial inc its maids new reunited that two walker will winter world",
+      "ts": 1797391850.0545602
     },
     {
-      "t": "15 150 announced care center children december delivered donates dotoriho dotorihouse foundation funds hospital integrated million national nexon nicknamed operating seoul that university won",
-      "ts": 1797321589.9207237
-    },
-    {
-      "t": "1st 2 aion analys anniversary baboondol boss burnout celebrated content creator drops easy explanations guide intuitive its last meet new newbie november pattern preventing produces there through understand videos whenever who",
-      "ts": 1797321595.2614405
-    },
-    {
-      "t": "15 19 across announced bank card december event games hana joint launch nara netmarble participating promotion running sarang that through total",
-      "ts": 1797321598.6043942
-    },
-    {
-      "t": "15 agreement announced contract corp december dragon flight game games has idle kakao mobile new publishing signed signs that title working",
-      "ts": 1797321602.3406534
-    },
-    {
-      "t": "both comes crossfire exchange feels ground happened heard less like line middle milit moon now remembers sea that trailer voice what you",
-      "ts": 1797321610.6845806
-    },
-    {
-      "t": "ahead apocalyptic beta changed city collide coming everything game infected korean last must nakwon nexon other paradise players post pvpve reso ruined scavenge seoul set survival survivors that title upcoming where zombies",
-      "ts": 1797321614.3896224
-    },
-    {
-      "t": "2 2027 21 announced delve dungeon edition gamepia january korea launches ltd nintendo officially physical release roguelike south survivors switch that will",
-      "ts": 1797321619.5599813
-    },
-    {
-      "t": "15th 9 announced card designed event game getting guide korea nine participatin player players pokémon rally road running runs stamp started step that trading",
-      "ts": 1797321622.8988388
-    },
-    {
-      "t": "18th 2026 20th beaver demo demos game held its mukgames rocks seoul setec will wonderdeck",
-      "ts": 1797321626.34309
-    },
-    {
-      "t": "15th 2027 30 30th 9 announced between collaboration corp derby event february game games gs25 kakao launch mobile nov place pretty run stor take that umamusume will",
-      "ts": 1797321629.9036617
-    },
-    {
-      "t": "26 after around board centered chinese directors figures forming founding gaming hong industries kong leadership new pass wemade years",
-      "ts": 1797321633.3188505
-    },
-    {
-      "t": "clean digital distribution eshop game games its low mass nintendo platform produced purging quality regulations tightening",
-      "ts": 1797321639.1921265
-    },
-    {
-      "t": "2026 became becomes beita beyond eung first grand gun hereinafter international korean lee player prix shadowverse tournament wgp win world worlds",
-      "ts": 1797321642.6418545
-    },
-    {
-      "t": "15th 88th added adds announced bpmg challenge chef cooking game has its little minute mobile mode regular rest restaurant simulation stop that wait",
-      "ts": 1797321646.0088093
-    },
-    {
-      "t": "17 3 8 additions announced blood combat content course december dragon eight introducing launch mabinogi mobile new nexon over previews season sequentially that total will",
-      "ts": 1797321649.504118
-    },
-    {
-      "t": "14 2026 december first game horror including korean language languages launches muckalucka officially person released seven squallies steam studios subti support supports survive windows",
-      "ts": 1797321652.8925893
-    },
-    {
-      "t": "48 catch counter more news short week",
-      "ts": 1797321658.161863
-    },
-    {
-      "t": "acquired brand comes fnatic founder group has including mathews new ownership sam under",
-      "ts": 1797321661.5413973
-    },
-    {
-      "t": "0 2 30 back beat bracket came continue down dreamleague fight games liquid lower ranked reading row season side take team three through title top won yandex",
-      "ts": 1797321665.012471
-    },
-    {
-      "t": "2026 296 416 accounts after announced banned bilibili boosting controversies day everyone gaming got league legends lock plan pulled replays review riot streamers this won worlds year",
-      "ts": 1797321668.5520225
-    },
-    {
-      "t": "27 about button didn early forget formerly game had have her invulnerability kayle laner level old one part people ranged she six survive that top weak",
-      "ts": 1797321671.9409132
-    },
-    {
-      "t": "6 bear black bret condition detailed find get gta guide help how location post pristine snapmatic this will you",
-      "ts": 1797321677.2183094
-    },
-    {
-      "t": "0 4 everything experience got here hour how little mechsuit new over play post preview takes that underwater update waves wuthering",
-      "ts": 1797321680.567499
-    },
-    {
-      "t": "15 27 after all deduction despite escapes five group his losing matches open opening points post pro remaining round stage then vejrgang winning won",
-      "ts": 1797321684.2806914
-    },
-    {
-      "t": "28 after back battlestate but come comes confirm day escape has have hour maintenance more online outage post quietly seems tarkov than yet",
-      "ts": 1797321687.7139819
-    },
-    {
-      "t": "5 allegedly appeared being chat creators disclosure disclosures fee giving ios million not post proper revenue split sued super through youtube",
-      "ts": 1797321691.1063807
-    },
-    {
-      "t": "anime arc around based clothing collection elbaph esports g2 has hit inspired its manga one piece post release released second series streetwear theming this time",
-      "ts": 1797321696.2532055
-    },
-    {
-      "t": "0 2026 3 appeared beating bull claim emea esports first fnatic g2 ground home impressed new post red roster sweeps trophy valorant vct win",
-      "ts": 1797321699.6503603
-    },
-    {
-      "t": "2 2027 bar cdl faze gentle hell high kicked likes mates off one paris past post set standard this vegas weekend",
-      "ts": 1797321703.129871
-    },
-    {
-      "t": "2027 await barely bbl beating between bye corp draw earns emea esports first fnatic has into its karmine kickoff meeting only play roster round stand that them two vct win without",
-      "ts": 1797321706.431637
-    },
-    {
-      "t": "2026 6 8 auto awards eight epic first game grand gta has its left leonida mos nine nominations prize rockstar show taken theft time top wins won year",
-      "ts": 1797321710.4680176
-    },
-    {
-      "t": "2027 after ahead arrow assistant become charge close coach corp first flyquest former four head him his joining karmine lec promote set team time which work years zeph",
-      "ts": 1797321715.5637066
-    },
-    {
-      "t": "antonelli awards ceremony champions competition crowned decider elfyn esports evans fia formally hallman included kimi likes live martin post rally scott sim tommi tour where wins",
-      "ts": 1797321718.9183266
-    },
-    {
-      "t": "2 access between change character controller during early entire exile having how input keyboard logging method out path played probably remember return selection sorting stash switch through wanted whenever without you your",
-      "ts": 1797321722.2778268
-    },
-    {
-      "t": "14 2027 22 8217 after announced begins bootstrap chapter dave december esports europe financial flores fnatic following group heading including into investment karl most new one organizations ownership recognizable that troubles under years",
-      "ts": 1797321725.6335857
-    },
-    {
-      "t": "2 8217 account affecting but can cause couch dual exile friend issue known new not own partner path play player ps5 second sign their there trying workaround working",
-      "ts": 1797321728.9411252
-    },
-    {
-      "t": "2 6 8217 act all before biggest bonuses brings but campaign close endgame exile few find four heading into passive path permanent pick rewards set ski still them there this upgrades weapon where",
-      "ts": 1797321734.141447
-    },
-    {
-      "t": "2 6 8217 achievement ass called chapter completing earned editor getting gta including over players question senior some suspending suspension temporary tits tom verge warren weekend xbox",
-      "ts": 1797321737.5014489
-    },
-    {
-      "t": "2027 any begin cfo coming ctbc each esports fans flying format gam lcp means new officially open other out oyster qualifiers revamped support team through what whether will you",
-      "ts": 1797321740.8884273
-    },
-    {
-      "t": "0 2026 3 another bull campaign capped claiming dominant esports final fnatic g2 grand ground have home led new off offseason over rebuilt red roster second securing their trophy valorant victory win",
-      "ts": 1797321744.208389
-    },
-    {
-      "t": "2026 8217 ahead back bit bold both cs2 each educate esports fun game look looking our period play predictions put really scene some start together upcoming year",
-      "ts": 1797321747.4900537
-    },
-    {
-      "t": "14 acquired administration after announced based been ceo december down esports fnatic group had has itself less mathews new officially organization out ownership sam steps team than week",
-      "ts": 1797321752.5940006
-    },
-    {
-      "t": "0 2027 3 asia beat booked both dig esports finals gaming grand have japan kickoff murash pacific qualifier qualify representatives sea slots southeast their vct winning xipto",
-      "ts": 1797321755.9386685
-    },
-    {
-      "t": "2026 after barely come could end era exit finals graced hands has instead major officially one only over pgl playoffs quarter shocking singapore stage vitality watch",
-      "ts": 1797321759.393568
-    },
-    {
-      "t": "0 12 2 2026 3 after all china dec final gamers grand have international invitational leviatán radiant reverse sweep sweeping trailing valorant win won xiamen",
-      "ts": 1797321763.7197738
-    },
-    {
-      "t": "2026 8217 all awards but champions decided furia major matter mvp mvps pgl put singapore small still there together winner",
-      "ts": 1797321767.0775075
-    },
-    {
-      "t": "2027 americas beginning bull draws during emea games kickoff masters matchups opening pacific red revealed revealing riot road seoul shape take through vct",
-      "ts": 1797321772.2828102
-    },
-    {
-      "t": "1 38 60 about blue cowboys dallas director esports family faze fund gamesquare half has holdings investment its jones most nearly one owner owns sells silver sold stake that vehicle ventures",
-      "ts": 1797321775.6627722
-    },
-    {
-      "t": "administration administrators announced appoint been bootstrap buying days earlier esports europe filed five fnatic group has includes leads lender organization out over sold that",
-      "ts": 1797321778.9747248
-    },
-    {
-      "t": "after back began casino creators days executive kick needed never out platform post promote pulling pulls required says stake",
-      "ts": 1797321782.3280892
-    },
-    {
-      "t": "6 8217 affirms backed coo daniel epic features gta has him none out post reach says sweeney tim vogel",
-      "ts": 1797321785.7258646
-    },
-    {
-      "t": "10 4 activision added back black blackcell cod free gives has modern owners plus points post removed returned skips tier took warfare",
-      "ts": 1797321791.052626
-    },
-    {
-      "t": "15 2026 8217 after airport astana december fans furia gets hero home international major medal molodoy mvp packed pgl post singapore took welcome win won",
-      "ts": 1797321794.364854
-    },
-    {
-      "t": "8217 ads advertising agreements appeared ban can developers even forcing games have into licence new opt out post pre roblox roll whose",
-      "ts": 1797321797.6959634
-    },
-    {
-      "t": "2 20 375 414 5 6 76 about creator creators credited earnings estimate fifth first gamerz gta indian ishowspeed kapwing launch makes million mrbeast post puts second since techno top",
-      "ts": 1797321801.1981497
-    },
-    {
-      "t": "ahead appe appear card confirmed credits free gift has holiday holidays its menu microsoft not offer offers player players post promotion qualifies shared some value who xbox",
-      "ts": 1797321805.1460505
-    },
-    {
-      "t": "15 2026 2027 about access activated arrives cheater confirmed crackdown deadline december epic expires fortnite has here its odds period pirate post rare shop today token what",
-      "ts": 1797321810.250513
-    },
-    {
-      "t": "5 51 8 action alleging chat class creators december does fans fees filed how iphone kept million much not over post proposed reaches says sued super tell thanks youtube",
-      "ts": 1797321813.623726
-    },
-    {
-      "t": "emote find fish floor fortnite front gives here how loot mounted opens post puzzle relics reward rift rifted route second sings solve wall what when where you",
-      "ts": 1797321817.104136
-    },
-    {
-      "t": "18 2026 africa african banten bring bronze counter egypt firepower iesf kuala lumpur medallists morocco nations return south take women world",
-      "ts": 1797321820.403477
-    },
-    {
-      "t": "8217 agreement city daejeon dest drx esports gaming has kiwoom korea korean local metropolitan one organisation partnership promote scene signed signs south support year",
-      "ts": 1797321823.8018641
-    },
-    {
-      "t": "100 america american card challenger competitive ctcg enter esports first game has into its marking move north one organisation riftbound scene signed signs tcg teams thieves top trading",
-      "ts": 1797321829.0044312
-    },
-    {
-      "t": "821 agreement atk awards based becomes brand ceremony china company esports event expanded gear has hltv its official part partner partnership peripheral promote publicity serve shenzhen will",
-      "ts": 1797321832.4179258
-    },
-    {
-      "t": "bang deal esports federation games growth has legends mlbb mobile moonton objective partnered partners partnership primary support tesf thailand this",
-      "ts": 1797321836.3448286
-    },
-    {
-      "t": "acquired acquisition announces based been bootstrap dave esports europe flores fnatic founder group harris has investors its karl led lender london mathews new orga organisation ownership sam",
-      "ts": 1797321839.7162695
-    },
-    {
-      "t": "13 2 2029 2030 across announced calendar company counter esports events featuring has includes its officially pgl production reveals romanian schedule six strike tournam tournament two years",
-      "ts": 1797321843.1466784
-    },
-    {
-      "t": "after app challenges chips classified court despite game gami gaming having india its money new octro online over patti players popular post regulator taking teen virtual way",
-      "ts": 1797321848.3114266
-    },
-    {
-      "t": "content copycat crack down eshop games guidelines has introduced january low misleading more new nintendo quality read targeting",
-      "ts": 1797321851.7158356
-    },
-    {
-      "t": "2027 announced been between cancellation days discovery event february fest fill game games gap has james left looking lucy new next pla place showcase steam take team week",
-      "ts": 1797321855.226967
-    },
-    {
-      "t": "10 200 active around coin cutting despite developer employees its jobs laying master moon more off read record reportedly revenue roughly workforce year",
-      "ts": 1797321858.5970073
-    },
-    {
-      "t": "6 adulatory all auto becoming biggest easily entertainment games grand gta had impact industry launch lessons marketin praise receiving review reviewers seismic should take theft this time what year",
-      "ts": 1797321861.9415393
-    },
-    {
-      "t": "3d announced announces debuted developed engine epic evangelist first former game games has immens including initial investment its lead level powered shows team trailer unreal unspecified veteran",
-      "ts": 1797321867.133384
-    },
-    {
-      "t": "administration along backed backer been boostrap bought consortium deal esports estab europe fnatic founder has including investors its mathews organisation original out pack pre previous sam update",
-      "ts": 1797321870.5061426
-    },
-    {
-      "t": "180 185 4m after agrees aim available brands business capital cash deal draw emma expects gaming group hold its keep listed million more online only post prize romanian sale than will winvia",
-      "ts": 1797321873.8898103
-    },
-    {
-      "t": "1 19 across actually any buys compared each europe european every games jackpot lottery odds payouts plus post prices prize spent ticket what",
-      "ts": 1797321877.3425763
-    },
-    {
-      "t": "all destroy esports fanboys mlbb moonton nbsp partnership tesf thailand",
-      "ts": 1797321880.756561
-    },
-    {
-      "t": "acquired anna baumann ceo consortium esports fnatic founder including mathews nbsp over sam sheep takes",
-      "ts": 1797321886.269772
-    },
-    {
-      "t": "antigod esports featuring floryn leaks melissa nbsp new reveal series skin xavier",
-      "ts": 1797321889.7655184
-    },
-    {
-      "t": "announced close club deal gamerlegion has hltv luminosity move multiple neither reports rez rifler sources swedish tell that",
-      "ts": 1797321893.1064703
-    },
-    {
-      "t": "aleksib captain change claims conclusion his insani navi one only out overdrive own replace says sure will",
-      "ts": 1797321896.4173937
-    },
-    {
-      "t": "000 450 656 800 brazilian breaks final furia gaules had kick more one record semi streamer than twice viewers weekend",
-      "ts": 1797321899.792081
-    },
-    {
-      "t": "26 32 calls coach credits fallen furia major pistol pistols rounds sidde title way who won",
-      "ts": 1797321904.9360092
-    },
-    {
-      "t": "13 2027 2029 2030 26 avoid blast but clash dates december each events four none organisers other overlap pgl published they times two",
-      "ts": 1797321908.298301
-    },
-    {
-      "t": "among anna baumann bootstrap buyers ceo continue deal europe fnatic founder group including its lender mathews named pack pre rosters sam say sold their will",
-      "ts": 1797321911.662677
-    },
-    {
-      "t": "67 captain clutches fallen five furia has history jame major more most now passes singapore title way won",
-      "ts": 1797321915.0421116
-    },
-    {
-      "t": "12th ahead falcons final furia iem january keep league line major nip one place pro puts ranking set singapore usa win",
-      "ts": 1797321918.5097759
-    },
-    {
-      "t": "aleksib insani navi nbsp out overdrive pley rumour says",
-      "ts": 1797321923.639253
-    },
-    {
-      "t": "before chance game games last leave pass play plus these they xbox",
-      "ts": 1797321926.9801323
+      "t": "16 announced december games introduces kingdoms launching new project qookka s0 season tactics that three year",
+      "ts": 1797391853.4797914
     }
   ]
 }
