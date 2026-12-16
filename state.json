@@ -1,19 +1,5 @@
 {
   "urls": [
-    "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOODk4ZGppRkdUZWZhRENGb3djYXc2cGxFZldMQWpNYlpDc19KV2tXQ0tnVVhlcWZ1N0pJQzVxMnh3Uk1wLUhKTWNZcExNNk9NNEdiQkxrUFJqZUlKR2hhZEZTUk8zaGdnRTFtRjFEWkJ6ZlBqalh3SnV2bm94cEdmOUUxMXE0X3pXTWdaekFyaEp0UW11R0g1ZndNV2VPR2w1bm13Nms3Q3dCQQ?oc=5",
-    "https://news.google.com/rss/articles/CBMimAFBVV95cUxPOFBoY3RXV1NncVU3RlVENkZiMEthWXd4cXRnOG5taHUtUktHbmhEbHVpNFdNS21sb3dya0J1aHZBdHZLblY1dFk5QjFuNW5tS1VmX2dkTnFYM3dUNkRybjlxaDBFZzlXbV96SWVVYjdKbHI3Z2Qwb1owRU9ZNXNRd2RGcnpZOU5fM3ZRVnB1aGVTOWlsVFZuRA?oc=5",
-    "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOTzF2dktVUFlvemdqUGRQcGJJY055WHJUR1RuaXZUYmx6cDZPOXNQSnhEYkVfcGVpQ19BRGprSHlkSlV0UHFaOTdGWDRzbV90MUI1MGx5WG1qZG1PVTdJSWNyNHFjSkZpUENOdGRPcDhnMTNlZmNCZHpOM3NTUHpySWdrX18wZzNvWGIxcE5kYmZsVkgtTkcxRGFTVU16ZEphZ21TNk0zQzdTRzg0NkZWemNOd3ZyQkpUOTJ4UngwWVR3Zw?oc=5",
-    "https://news.google.com/rss/articles/CBMivgFBVV95cUxNN1U0MFdaWHdmRVVmTzBHUHNOYWhlLUljb21UU1QzVUJZQ3hwQzZNdWNrVElTbUl1SWd0Q0tJOTVYOEZFUTY5ZjZxRzh1OVJpNU1xV25rbFNkdTA0WWVjSlRpMmo1eXZvTGo2cUs0eWhnMHVhamlOZnlPUUlfTXhDa0ZNVzJnbE02TGVXdzVBTmZfM3dPbnVHMHp6Ulh6Y0w1ZXR0UngxV1VWMmhLWVU2M1ZPWmozR0lvSHhtakhB?oc=5",
-    "https://news.google.com/rss/articles/CBMiwgFBVV95cUxObm1IM29KcmFFSzZFSnF4TkpxUC1Wakd0UUF1MFNXNjUxbGRSOVZnUUVfSC1LX1BoZjZfaFowTXFWRXR6RVo3Y3R2QVd6RDZhTWZOSWZ2ZlU2eHFuM0tJTTJJdmUtNGtpdlJnaUg1U3ZBTDFKQWFLc05vR2VreGNMLUszQ2U5bWlIZUdHQ3dVaGk3U2xVNTVmSUFmUTdzRWV0RzMxcmtIZTZnQUh5bExySURsR00xQzloTjRUemhlZkk1Z9IBxwFBVV95cUxNNS1FQUkwWjhZZDl5ZlVZR1BZR05Bb0owRTluRmJQY3g3bmN6ZHAxWjk1TWQtTEFUNUoyU1FNV0QxM25Qd290aWdfSlBZd1JKYno0TENTVmlzX1l6NmE1RE5OWmVMUnFwQVc3Q0l6bjVzRXdKbEd4eEJfcDE2RWJhakRxNHpmWGdLdEZqd0VTUFdKMDNZdHc3dFhNSzFzRXN3ZXJMcFIwVE5OUW16SWx1bGV5MENMbWVWNmp5d2QxTWw0VktKMllZ?oc=5",
-    "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNTXZIX1RpbG50d0t2LXV3RDEzMlRkT3Fwd0FFQ1hfODZoTUpJLUMyODh3X3BHWkh6MHZ3VkZlcWVHWWdTTEs4d19iU3RmejgxcXVpZWNzYjFESTdDY3cxLVhrTFZDYlFJbzJvNlVtc2xwU01EbE1NQzhJZ2VNaHFGYUZXbThHbEM1LVZ3?oc=5",
-    "https://news.google.com/rss/articles/CBMibkFVX3lxTE1jZFVxN1hHeEd1RmhsV0dTVGlmbVJhSzN0eWI3cWtWZXU4d1NyRlhCaHhYN2ZXMEJNVnRDMEZVVEUxVXZlNXVSbzVSZFBjcVBZMVAtcmpHakxMcWVZNjUzSGhlZk0tZUM2VmdQV0FR?oc=5",
-    "https://news.google.com/rss/articles/CBMimgFBVV95cUxONWVzbnVhcEV1VGZhMmtfSFdjbkdNaWdEa0VFZmRyWnotY3psb0t4RVYySFZQZzNVZzV0OGEySjhGNk5lZFFReENrblRwX0J4TTlNU3RXMjI4TUhQNlM3RXRnY09TTU81V2JSUlhYb3JtanRkbk1UWHRLdjh6LTFqODl2MDVrbzRpcUItV1M2MkZ6Rk14SEI5a2Zn?oc=5",
-    "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQcGpQVXBOVUVsSmFvTVBzY29JMnpZN0ZuTm5EXzVTcU1SbTBxWXg1eGtVQ0tVTlFJWHE5Z3FhdkZEWElOcF9id0NrMmU5Z2NhQ0k2MzQ5eWhQSTdabldZd3VqeGpYRnlfS1pXdzJsSHFXSnkwLWpxNmtjd2lrTVFldjZ1dy1HU3cxU19CMkF1ZF9Qa1BHbzI0bWRyY25aejdmZWU2NzFjbHVTR1U?oc=5",
-    "https://news.google.com/rss/articles/CBMilgFBVV95cUxPNDBpRmNuSkRlTDdEYklGWEtCNUtOWnVQOXFoaGpKblBGd1pCNTh6YzNIaHI2NjVLZUpTTDgxckN6MkhuREVPSDU4RE9Pd2N3YVYxTDlpMm9FSmlqNEl0SDJjTzk1dlJWZUVra0VjQ05XUTNqWTh3LWZoZEllbnRCREFSbnZjZ2RsVmhGemF2WVR3TWtCOXc?oc=5",
-    "https://news.google.com/rss/articles/CBMiakFVX3lxTFBScGVSS21GVTlveVpKVVM4RjNtR2xYbUktdXo5WUJramxQUnNzSU82N215b3pDbURZXzJqeWkzNDhfOUxlVGVGOVhrUmZBQl9oRzlKR04zS2ZpZFFYSG5aa3lMdUkzUWxTZmc?oc=5",
-    "https://news.google.com/rss/articles/CBMivAFBVV95cUxNUlNuSEN1c0RIc3lHYVV6UnE5TXo3U3ZUeHliRkEwNnVibG1WZ3ZSaXJyR2s0anFsVl9vN1dIVG9VUWF3emdrYmQ2UTRwSmhaUWszdV8tQTZucGxRRDg5dDNXbzNGVzBHWjQ5eEJWbkhkMnhFZDB0T0hiUDVhUFJ1TEVTSXhhamJ3LUFuTU1jTUNvbzhRUVdyQUxrdXhXeHNIRmRWVTdJeHlVVlU3Q2JBU0lCYVh1N2ZTY3pnbQ?oc=5",
-    "https://www.invenglobal.com/articles/29037/webzen-adds-3rd-rebirth-and-expands-level-cap-in-mu-monarch",
-    "https://www.invenglobal.com/articles/29036/tfts-ionic-spark-to-release-sparkle-on-december-1",
     "https://www.invenglobal.com/articles/29035/soop-launches-ai-search-feature-to-locate-specific-vod-scenes",
     "https://www.invenglobal.com/articles/29034/2026-steam-awards-celebrates-10th-anniversary-open-for-nominations-until-december-1",
     "https://www.invenglobal.com/articles/29033/lineage-classic-exceeds-expectations-cbo-sung-gu-lee-says-season-2-is-where-it-truly-begins",
@@ -7999,23 +7985,23 @@
     "https://news.google.com/rss/articles/CBMimwFBVV95cUxORUFhcm91b1RmemlDTnRJWFFJQUI1UURNaElIQ3NQOUlXaXYzSkl1bTBVMVZhY0VWbEx2NUhleDd5OEFwTE1SMlZyWnJ2TkFncGJYSmJwODhqbC1KQ0g4N29FNzJZMXZQeUszWnV5WXdxbDRIMl84Z0tDR3dBUmJ1LS00bUQyaGtkaGVRZGV0cFRvc2xKbGlmM1pYNA?oc=5",
     "https://news.google.com/rss/articles/CBMipgFBVV95cUxQWTlkRlVCOXhpNzNSVTRhbHNCeldoaENqd2NIaXNpcGRVR3hyalJpREFlUFMxdUZRYTFYcXBlWE1aRTloNWtRU3RNNWZUM3lZQjlYNlFWc2dfQ1JnY2ExcVdpejNrUXpleFB3MjV3Vmh5UUdWYjN4ZUMzRXVUNTV2NWxvSE5IWFBPQWxCX1lqaGVJRGNpSW00OHlGQUpfemxIbU92VWtR?oc=5",
     "https://www.hotspawn.com/fortnite/news/fortnite-winterfest-2026-leaks",
-    "https://www.hotspawn.com/ea-fc-27/news/fc-27-team-of-the-year"
+    "https://www.hotspawn.com/ea-fc-27/news/fc-27-team-of-the-year",
+    "https://www.hotspawn.com/counter-strike/news/spirit-roster-change-rumors-december-2026",
+    "https://www.hotspawn.com/dota2/news/the-ultimate-guide-to-creeps-in-dota-2",
+    "https://www.hotspawn.com/dota2/news/ultimate-dota-2-roshan-guide",
+    "https://www.hotspawn.com/dota2/news/all-types-of-creeps-in-dota-2",
+    "https://news.google.com/rss/articles/CBMic0FVX3lxTE0yWThUNEZ5YlZQajNrZTZNU1Vrd3dOeEluOFhTUU93S0dVWXNTZGJLN1J1TTREYlMwb1I4QzAxTzBmZEdRNmV4UmYtYmxxVV9PcVcxRTMwX012TTdWb2R5eUNVWnZFNF9wQzdaT3pGMzZ3M2M?oc=5",
+    "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPeXpwdFlQOGhGSHFldGJoS0dNYjZDcER6MHp0UW9sUnF2UXZWOHNudUhoMC1ibzQzV2RHRDlfT0g5cTFaX3J0a1ZTMl9SX3FpVTNpTndGOElVZURNMGFpNmpGMWZMdGxodEtfTGc2N2hJQm5tT1h6ak10eF9FYlFPaGhhcWRJSnJI?oc=5",
+    "https://news.google.com/rss/articles/CBMiogFBVV95cUxQSVpMRklodWZZUDhtZ0hkd0J3cDhUc3VfUE43Y2gtQm9WWkt2aWxNUFBTR1FRSHZiYnJuWHhIcy1UNjNERmVHREFXZndZWFk5OHliSHVyNE0wNkpqNVEtOWsyY3VmMmxuVnp1SHRaTGdScHdFdTVXamxucXl1bkxNMllEUU1rSUdBOVpScVZTdmFrT0huanV3aWhUaXlTUGlhRlE?oc=5",
+    "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1HLXRmdHo3RzhzdGdSTHlnb0hqTWVQYzZWZnpzZUI1VjhDeU91N3ZlUm5hQXY3Y3g3ZzVkRUwycVhFQTd0THNuV1Izampoa3ZFSFAxWWFVTld4d0xTZXRpOGwyZVM?oc=5",
+    "https://news.google.com/rss/articles/CBMijAFBVV95cUxPWVgyTW1jbkV1eGZxNXNOOFpwTlVmQXRIakF3b0VSXzFjVXhIbnBSLUtlRmZiNlpqcE5nZ3p5UW5COGhVeV93Um5vM2JSQnoxUE5VQW51b0hhcTdnUFdGdzZnVTF5bE1OdG9ZS2ZjM0o1MVNzWmxRLVJ5ODNuWjF5RzlHTzFMU3BVVFV5RA?oc=5",
+    "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPTmlSZmFsNzJJUktHWXNPVmcxRWJHenJUS0IwbFprZnRocDZILXBkMTFNX21uZmNrd1gzS2RtQmtIYTUtQ2RUeTZEYVI2XzhYQVlGNU5GTEJLNkJjTGUtUkZTZTQxWU5lNDlvZDl6NVBzMDVrR0ktZ1BBdThWbG9ETld0dlp3QWE0VHBoQXVCcXB4V2lLeDVLYjVsMVNrbFpJUFVYdW9IOExWdw?oc=5",
+    "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPdG15ZXROei1RNjZVVVZKRVpDSEFfZXlxQ0Q3aE4yeDFHeVozN2JJUi1Fd0dNTVBjN1FCWTlUZF9jeU1oVFVsTnhYU3lOTjYzbmd0OXBWVWF6RnpIcnBSQzd5emVDSXFrUTRJby1SdHc2UExvUzZHU2xELXNUQ01EOW1ZTFBVUDBZNmNTaVZvWl9DVXpUdUNaTDZHLXNlNWluUHJ6TkxZeUFLUQ?oc=5",
+    "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBhcjZjZDJ1YlFyQ1RZZFRBOWlWMERSVmk3OHhtb2JNMXItWjQteVVoMkNxLTNGLXRpMENWd2txWTgxNUVoSF9XUUxjTXM2aU91Q2MtaGtqaHhTNEhXSEswb2ZRUDhMTHhx?oc=5",
+    "https://news.google.com/rss/articles/CBMiogFBVV95cUxOWGdhWjFJZXZ6ejlER0huNnVRTGNCV2VqdXBtNzJ4bUxMclhfTjFkN19fUUFCV015Q2JGZnNJRDh6NEEtQjJqSUU5ZUNfdV9ZVl9UcW5tLXNuQWwydUVnWllDOHhaY1F3UVdFSE44QTNjVEhFZVNTd204MGRiclV5LXgtYVpIVVV4WHhTTUVKQWp2YjJzWDlvWFpCMmRqWUpJekE?oc=5",
+    "https://esportsadvocate.net/2026/12/pubg-partner-teams-reapply-2027/"
   ],
   "title_hashes": [
-    "c062a56f12d21623c8362f89997c6bb0",
-    "8c43ee918fa300b791145a0f14f82cd0",
-    "5430fd7662747a344ad156674cb20c08",
-    "786ab7dfd624a27f503b73eb4a9f6184",
-    "633bc4e1001b77608266e39ece8102ee",
-    "e0f11624f2ba8e80ae562d4b06f006e1",
-    "2b0c651d66cf8d041c6a5134b97272ad",
-    "67806810266bb9e418ef3a3ad373977d",
-    "ac5ddf6ea5dbb7677c5a46c91034e3d8",
-    "759e9e2c3da10484c18e78ca0705a3dd",
-    "64933453742d1a9b6f1dc84510b33b90",
-    "5a34534df0c64c6dad9d0631a8b2b480",
-    "ae2cca5b20773d43b369dfba0a18d63e",
-    "0e5e06d2bb4ab572f365e86c444853d7",
     "b6ceeb69904a8bc984b1d69807b99b8d",
     "1d4757d384c39dfa1f3bdb97ad46ea1b",
     "a18360e51238fc09d16d421a376382e6",
@@ -16001,7 +15987,21 @@
     "22ec4f915b77c5217b373edcd855b378",
     "4486f80cfa36f6ed396d6dbdf599f3ad",
     "840faf9f141a99a37087a4eaeaf047c1",
-    "d2dd19dccb2697aea15436db682a82a5"
+    "d2dd19dccb2697aea15436db682a82a5",
+    "b641f58aaf3e5ecf168aa6b953977b79",
+    "8446268c4378ef8eca875287f509be20",
+    "f27877cea9b1b73acd94fec41fd42cf1",
+    "7f3cc6290cf408c6d564781d1941f9c1",
+    "f5d59ade0c16ee5d3a872ad24fcc6056",
+    "70d4b28e1aece81c9b74e7feb3d3b025",
+    "21aa660614d2ef5259c502b83cd42100",
+    "bcb234824755bf47c370a15cd1ddce30",
+    "4bf8bb8953560c6a170d75898bb83bd6",
+    "87a8695b596ce572f2888422486d19f4",
+    "3360dd3264876ca9af026fa8d44ea69d",
+    "30f26ca693bfdde1cf17d0dd77331de7",
+    "3554e82a65a973e6dbea6329f7dc542c",
+    "69414be8e36e6891f4bf20cd0303475f"
   ],
   "transfers": {
     "pages": {
@@ -20888,6 +20888,26 @@
     {
       "t": "200 27 8217 across again can drop fans football here men nominees now open player team that their time total toty votes voting women year",
       "ts": 1797392003.6972723
+    },
+    {
+      "t": "8220 8221 but change cs2 danil donk enough fortunes get good have inarguably kryshkovets latest looks main microscope not one roster rostermania rumored spirit start teams their they top transform under underway",
+      "ts": 1797392008.7450979
+    },
+    {
+      "t": "2 creep creeps dota economy entire essential existence experience game gameplay gold guide mechanics part primary relies serving source ultimate understanding",
+      "ts": 1797392012.0848086
+    },
+    {
+      "t": "2 about advantage ancient around boss built changer critter dota drops everything few game guide hold know much need neutral objectives only roshan securing serves significance some this ultimate when you",
+      "ts": 1797392015.429811
+    },
+    {
+      "t": "2 all creeps different dota experience fundamental game guide heroes income look main play role source take they this types",
+      "ts": 1797392018.866745
+    },
+    {
+      "t": "10 12 2027 all applications battlegrounds closed deal dec entry global guaranteed guarantees has its krafton longer makes making only partner places program pubg reapply seats teams that tournaments without",
+      "ts": 1797392022.6992574
     }
   ]
 }
