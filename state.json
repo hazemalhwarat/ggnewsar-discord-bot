@@ -1,21 +1,5 @@
 {
   "urls": [
-    "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1Ed0RMWGx5MFd0RTluSElPVHplNllCbXZfc3gtanVwdzRjdTE5azZLNmhPOWVxOG05MnF5YU4zLUMzQ0t3dUY3UGJTMHQ0VWZxVW5hckdBOA?oc=5",
-    "https://news.google.com/rss/articles/CBMid0FVX3lxTE5LZ05VdlQ1Y2dyZGdkYXdxdEgtNi0ybUg5OU92MmZBdlJXdVZCNVF3T3RIaW02ZHo2ampkcklFQXJTdm4xZFg1aU1icjJxeEFnbElDSk9Samk0a1k3R2lEaWtjTmxkbm5iZDUxajZXTkxZVG1nQ2JN?oc=5",
-    "https://news.google.com/rss/articles/CBMiggFBVV95cUxQQ05lSHpiTFRORlpvQnVEQkxyX1R5V2ctcE1PcjJtRGNnMjkzal80S3N3Wm1pZk9NV3IwSjgwbUd3OVRzaGNhN1VIX092NFJHT0RjUlo5eDNtMmZ2Q1VlbmJIVTREYzNtNEZEUkg0TDkzeGRtcWpZa3JYUGZJekFCVXZ3?oc=5",
-    "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBqY1A3WDRWeTlNWTMzbWx3Zkd6ZkdWRU5oSjRUYk1jS1gzcEtLQUhrb1lBME53ekcycVpGZTdIZmN1dC1kUWpRSnpyQnZOWGtteVh6WHE4LWMteG5XLTN6S2VNblNPdmhV?oc=5",
-    "https://news.google.com/rss/articles/CBMid0FVX3lxTE5KXzczNGh3UUJLN19kWV9CZkJabmhFclBBTVp4aE5LNlIzRnB4WENwcGN6NXMwNVdGbDhyWXFqZ1JqZzV4WlF1X0NnWWoxa29pVU1ZTGlTUjlVWUg0TENCS0FWSENBUndocWJoMlJWNDRXd2JtUmo4?oc=5",
-    "https://news.google.com/rss/articles/CBMirwFBVV95cUxNNHEyRVZoTlM3LUFXOURZZU45cnBoMGE1NWYxeGY3OU9Sc3FMdWpJQy1lOU82eWUzVkhrRVo2ZEZ1cWpvQ3FKM1R3bEJNMUozeVZqbGkwa09JbFFoQ096dkx3cjBlb2VkMzZYbnhqcTlmWDV3WlRfcnJHeElWVDdTb0x0YllONFVNWktLNjhxS2xITHRTN2NYY2ppVURkMnFCUWU4LXNEaEJ0Ui1HVXNN?oc=5",
-    "https://news.google.com/rss/articles/CBMiswFBVV95cUxOOTlhMlN0aUFLOXQtTTFZdHM0RXpuYjJFd0pJMnZGS3R6c09hZ21iem44Mjd2S01lbndSMEY5bVNTQWs5Q0NZdGV2T05lQ2kxUThKVnd1UlJFYkJSNXNPQ0RueU0zQzdFbzM4TWs1aThZeTJHTFRmMDdmWkJVNFpBZkpMWTR1MnpwLXptaEg3NjdIbWVIWnNmVHBmdGlKNy1ROTd2Sk5yZ0w5Wmw4VnB2Y1ZwMA?oc=5",
-    "https://news.google.com/rss/articles/CBMijAFBVV95cUxOanIzQUlZMVI2NDJ4STFlR2I3T0VBUTIyREVlR1BReGlXT3lYNkFTbGNYYmx1VTVGY1VUS3BSUXRHejVSQzliNF8wdy1JbjF5Z2dpeVZjeXpTZ0o1ZDJJNHBWYnNTeWE3OHNCcEhsVDBTTE5CNHU5ZmdPNDM2UDZvcTl5MVlXdmpHVDZoMg?oc=5",
-    "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQc1RyWWFuZW9KX1ZHZUhRSTVJOGpuTjk1Sm85UDROSi1ZVGNjRV85WVNxSHU0R05oLTNyeXh3YTdNWG1ScHVpTmpYV1hqZXhpV1lCNEl1aDdVTVlZNWFnZ21ERVBTaHR3U1RZNGJqNVlDd3ZHVHAwR0hDU3BUYUxRUTIwUnJKTUVGMXI4eFQ0STJIek9TLV9sdll2LUU4MjAwVnZJc0dONXF3QQ?oc=5",
-    "https://news.google.com/rss/articles/CBMirgFBVV95cUxQSWJHSzBIZ3ZPcXhSN2RmNkdNOTRlR2ZtX0JneU9JT3c5WnYzNjZIM0FDYmU3bFN2cDdrMmhISkNKX3NfUDIyMi1OTUNCZ215aExZNHhwUm9tTmZaejdyamx3b0M0enVjWnZfQTN2TXdNZWZJbHl1Z09xdS0xcl9ndmZZVDc1UnhRV0RrYVlCcHYyQkNaZ2U0MHRmQVlkR0d6eWlsLV9HWmFoOFZWTlE?oc=5",
-    "https://news.google.com/rss/articles/CBMif0FVX3lxTE5LUDNfZzhZQUFMb3V2dlJseURNbFh6Y3BpZU90OE1fUFVqY3JVekJiVXNtV1FwYU1sSWVoU3VOZy1JZmV0TlgzNzdFcDZ0ZDZEU1g5Y0hYQTd6cDNRbVdyaW1FSDNRdlI5SzZ3OHN4dG5PeEVheG81Z1FhTHdZaGs?oc=5",
-    "https://news.google.com/rss/articles/CBMibkFVX3lxTE1UZUpsT0VOV3pzVS1uS280cVdsRDdSZ0cwVk5yRDluNXhLM3Z0aUlVMXE3ZG9oM0V5WFoyTFJCVVBhU1FzdVdMTGh5MGF2ODQyRnNDOUhfT2QwSzBzdXI1THFkQ2pLbllmbVFRaUJR?oc=5",
-    "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5kc2laUENtdFdQb2lOTktLUW42X2tWWkJUV2pobUlBdE94NGtCejlLR01kaXRGaEdMdWhTWk03TXdVLTZROWJxLWNZdkNIT0hBZXJsUzln?oc=5",
-    "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9hN1pER3VXU1pBU096aHNWd09sSm81UWFucUc5QzNxT0NhUk9RcVVYRzBNMFVOY3JhX2ZHdS1MdkZxYTVOd3JKY0pzX1R4NmVBdmc?oc=5",
-    "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNaXc1R3RzeDh3bUpaZjQwX2ZIR01GcmVJNWVfemNRWEZIWVUtTURvSlB4cG45ZGRQcHNUZWJvdG5LUFRaQkdnMmxxM1N4RDlMMVR0MVZYQW1lRUZ2VG5HQWdxSHoycFFyeU93QUw3QkxpY3FXQlItNnQxRS01OE1SRW9DNzQ1T3ItaGNR?oc=5",
-    "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9TU1llZTNpc09yVUVEYURGUkJYTVZpSkNBWWplOU82ek1JMzVJZGtTWmk5STVvVzdvVTYxaTNVQUlyZ1FPUko5WGgyR1EwUQ?oc=5",
     "https://news.google.com/rss/articles/CBMixAFBVV95cUxNckpRX2t2ZVEydjVVODVacGhRdy1rTFNGdzVVTllSQkZEUWFyZW0xallnWTMtTl9LbW05VW5hQTFKMlZ0dkFhUWhKVC1qWklsaU0ycjRKT0x1VHZBX193bm9WbmVHMXRYSVZqSWxVRnN6X0RmbWVzZVhlZERXM1dqSXJ4QUp3VE96VE5pVU9qbnBlRmRtYWxsVXdxaGFyWTRFSEMtX2ZIa1hfdGIxdXdFbFpDNWtkSnRGLTlQSUViQmVZRnFH?oc=5",
     "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9aY0RRSTd5SmZIT0F5UHJsY3RVa0RETGdxZ2tHeTU0cXZ2OTVrd1p2ZVFRZmRPOEVWWW1Fc1FrUjN5ZloxRW5palhOSHQ?oc=5",
     "https://news.google.com/rss/articles/CBMiTEFVX3lxTE13MVYwMlNqME9pd3N2cjBZXzRGQXAwbWZQdUVaNmQ5SWtlWGdtbk94OXFrcVg3NkkyS2xnNFlLSm1HcDRjZkUyZHJNWGk?oc=5",
@@ -7999,25 +7983,25 @@
     "https://insider-gaming.com/clair-obscurs-paris-concert-sells-out-in-just-two-days/",
     "https://insider-gaming.com/dokev-gets-2028-release-date-with-more-updates-to-come/",
     "https://gameriv.com/marathon-free-starter-edition-march-2027/",
-    "https://gameriv.com/apex-legends-anti-cheat-enforcement-update-december-2026/"
+    "https://gameriv.com/apex-legends-anti-cheat-enforcement-update-december-2026/",
+    "https://gameriv.com/pewdiepie-marzia-edgar-pug-passes-away/",
+    "https://gameriv.com/playstation-plus-2026-game-catalog-stats/",
+    "https://gameriv.com/ea-savvy-entertainment-andrew-wilson-ceo/",
+    "https://theloadout.com/casinos/instant-withdrawal",
+    "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1FbTZIbllDMkpuWTM1VHNwNWdLZTJfVXdibGZPdndRbUFzX3Zfd1hCM2ZlcHVtb3dWTVROaXl6Rmt0UQ?oc=5",
+    "https://news.google.com/rss/articles/CBMilwFBVV95cUxQeUZiZjRrN1JvRUpsTjBDcE56UVotdXZoblAxYnRFY2tsN2Qzemt3cndJTV8tdjBScERGZGo4Vkg2bDhxVFJjQkxhRlVLS1dKZ0UyNTR5aFhKRzdZYTZxUkZZMThVS1RpTVdwVjRFNHVNZlQ0cDZONUhaTEVVcGo1VlA4VFFTRzE5YnlaTEd2Tk5icVR0RUVZ?oc=5",
+    "https://news.google.com/rss/articles/CBMihgFBVV95cUxNdER1czNPc3E0NzNUYmdzWjUzeUNZMFJiUzduVEVKSVJlZWRubWJpS2JKQ2YxeWtnT2pJWUNWMm4zUFNhLVdiQS1ibXk0Mm1PX212MVJ6UEtGY2R6R3NNMzFlM0N0SUlVUUVKdm90MnpwVkJ1OFN6VFM1NVBRdlJNNHpNdk5HQQ?oc=5",
+    "https://news.google.com/rss/articles/CBMif0FVX3lxTE1qZDQzRVBPVlhzbExtMjRhUk9MLThfckw4bFNfZmY3bW9ZSGVpSl9rM0hKcExnUEN5N3hxSnlrMm5kOXBDVlF5V0RZMlBFb0I1c0Z2UFZJYXBWck9NTkR2c0FYSVNGS1phSldrQjR5WEdWMjdWalRrdFlkU3dnWG8?oc=5",
+    "https://news.google.com/rss/articles/CBMihgFBVV95cUxNLTc4LTNSa0s2TVFYMmR1VkZSWTFoZHBua21SQWVGXzZybEpwS2Z3bnRJNFNwOEdBbXE4TFBWX1NMZTdfY1RDazV5SThmanVQdGhMT1VGcXhQYzZ5WGtFT1VtcnVuMk5UOXcwN0dSbnFuT1AzcFZ0TEtNYllSOVdwd01Yam1kQQ?oc=5",
+    "https://news.google.com/rss/articles/CBMiREFVX3lxTE9tQllPU2drZGZwWThiWU82Y25IcUhiYVZlSlUzc042aUZ4VWYwcFVUd3IxSFBydGJ4TjBTenhteVNHR3Mw?oc=5",
+    "https://news.google.com/rss/articles/CBMibEFVX3lxTFBVYk4xZUg5TWhrM19KZnJWZGhjT1VxNFFoOExhazVMUk1mcUEyT3JQcWR6ajFmTFJ6NG1faE1UZFpKRUlibHhFbWlfT2VnN0U1Wm9CQ3RxQmNJZWptNFUwczFWTzl4NDhzVnp2aw?oc=5",
+    "https://news.google.com/rss/articles/CBMiZkFVX3lxTE15cHVlQ0RqS0huNGw3RWhKemFPTlA2Nll4c0VzWFFtdDE4TVlzOVZ2WXhicWxVMGFvTDNGeEMzUXlCRW9DMTlLWlpSc3B6WHQtbGhBdzRHdTZHb0dpaXJhYTFpUkllUQ?oc=5",
+    "https://news.google.com/rss/articles/CBMicEFVX3lxTE1jV0w2UldGMnVLYmJFNmIyaDBoQ3I4SEFYWjNDOUloblhRaHJQcHAzRURRZHE1VkJIcWRaYUFWSmZOeE1IWnl1ek1lTElSQ2w2V1hyNlBWT09EZG9QZWJERk5zNTRSR25RckhDYkxOXzM?oc=5",
+    "https://news.google.com/rss/articles/CBMic0FVX3lxTE9CaGZjX1I0YnRXRzhiWjNLYk4xb08zWkJfTzRxV1dKSHdZYUh4ZHRKcnZfTm1mTVJtdEs5ZWNEemZlNzQwaF9OeFgwZjhZdlZBd1FTR2dpRmw5TmF5UjRtMlFiYTF5ZVh0b3NTT3FETlllaVU?oc=5",
+    "https://www.hotspawn.com/fortnite/news/fortnite-girlies-cup",
+    "https://www.hotspawn.com/valorant/news/team-liquid-kachoww-kicks"
   ],
   "title_hashes": [
-    "4626ff3a6da03ec298ac9bfd79c9c12f",
-    "221a8d0213f0ce5665ea45e4ee747c48",
-    "07a4bf1a03d6fb92ef74b0f45349b3e1",
-    "247b5c4b28bce7e64878ee45e72ce2b3",
-    "39e6876afec1b79d924c53497738d7f8",
-    "984d44174b72eab84e3066a948862212",
-    "35f2df868d8e03cfbea22cd774c36e07",
-    "4c80dc3a9ab111e2e053225d8b578e09",
-    "711bf14b83def140572e10d9bf46edfb",
-    "b217d22e7cfda41225905c59aaa4ecd7",
-    "1b3f765fe397fb99b4ed86ba589fbe8a",
-    "d5b02053090423c1d8181a87c2a7d873",
-    "2eaac9145acc1a9d62f1739c9306ca04",
-    "47a34771070aab563c8090ae13c5bd7d",
-    "8857dd955370166a6d99bd439dcf100e",
-    "225f83f5a095b038d191cc7c4d7cb7e0",
     "dca6360ad90785bdc59382167037bd67",
     "9c5fa853c7f897518565386bb1ad1124",
     "0c33600949d98112422d5521053c2e8b",
@@ -16001,7 +15985,23 @@
     "ed29972551228ceff77729d40007bbdd",
     "6f6239deae98283fe96026c29afdcc6e",
     "3deef04c609657b9b18f630269950c7f",
-    "c7937ab1b0148243211a4a42eaf12736"
+    "c7937ab1b0148243211a4a42eaf12736",
+    "4904aaf0114a00762b4997a16db5eb46",
+    "d2a2a224365d4dbdc0c62010c34cfae5",
+    "92cc2f558249dc2241153f8ddea4ce56",
+    "0ce18055c6386344661dee1377669fc9",
+    "35f2df868d8e03cfbea22cd774c36e07",
+    "9ff71fe761a6f9617bfdf66b4709aaa3",
+    "1dc4d6c947bb350c48afe9dc75499cf3",
+    "687f9ca489ff361dbb871328959223c9",
+    "c19f1cbbb7b9a01718ad76ba26cbbcac",
+    "262f0c5a1fad977df94014e6027f4b3e",
+    "711bf14b83def140572e10d9bf46edfb",
+    "1fe426934a8f179b708449fa9e8dcbff",
+    "e2394401455ae4a76a98890eb0cd711d",
+    "99b3958044b92b31b17201884cc1c783",
+    "695cc22bce2978db3699b3f9d8bf799c",
+    "cc799eed9d703bd4937ab6a3a5757534"
   ],
   "transfers": {
     "pages": {
@@ -21136,6 +21136,26 @@
     {
       "t": "366 6 apex bans cheaters console controller enforcement hard hardware has high latest legends level lobbies million over particularly players pressure ranked ranking removes respawn resulted those turning unauthorized using wave",
       "ts": 1797460014.9392638
+    },
+    {
+      "t": "16 8220 8221 away beloved day dog edgar fans felix his kjellberg longtime loss marzia mourning old particularly passed passes pewdiepie pug sad their this who wife years",
+      "ts": 1797460020.201555
+    },
+    {
+      "t": "2 2026 5 billion busy catalog game games had has hours january monthly more new over players playing playstation plus recor revealed setting sony spent subscribers than that titles year",
+      "ts": 1797460023.622684
+    },
+    {
+      "t": "1 2 2026 3 4 5 all best betonline casino casinos december how ignition inst instant page reviews sites slots star super test this usa what withdrawal",
+      "ts": 1797460026.9932673
+    },
+    {
+      "t": "000 50 big but coming cup december esports fortnite girlies huge majority new only over pool prize this tournament unlike vast what",
+      "ts": 1797460030.422223
+    },
+    {
+      "t": "17 2027 8220 8221 arıcı complete completed duelist emea esports fire flux have kachoww kicks kimmie laasner liquid old roster samet signing team their turkish vct year",
+      "ts": 1797460034.233451
     }
   ]
 }
