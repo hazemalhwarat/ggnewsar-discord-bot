@@ -1,10 +1,5 @@
 {
   "urls": [
-    "https://www.invenglobal.com/articles/29022/t1-wins-owcs-asia-finals-4-1",
-    "https://www.invenglobal.com/articles/29032/lineage-classic-unveils-season-2-tria-new-rogue-class-and-naval-occupation-battles-introduced",
-    "https://www.invenglobal.com/articles/29021/kiwoom-drx-signs-kof-national-team-player-lee-madkof-gwang-no",
-    "https://www.invenglobal.com/articles/29020/monmon-masters-tops-charts-on-both-major-app-stores",
-    "https://www.invenglobal.com/articles/29017/aion-2-addresses-player-feedback-and-reveals-season-2-roadmap",
     "https://www.invenglobal.com/articles/29018/doomsday-last-survivors-collaborates-with-dune-part-three",
     "https://www.invenglobal.com/articles/29019/tower-of-fantasy-releases-version-65-update",
     "https://www.invenglobal.com/articles/29009/webzen-adds-new-legendary-equipment-for-9-classes-in-mu-online",
@@ -7999,14 +7994,14 @@
     "https://www.talkesport.com/news/rahul-kohli-saros-video-game-acting/",
     "https://www.talkesport.com/news/fortnite/fortnite-winterfest-2026-start-date-doomsday-reload/",
     "https://www.talkesport.com/news/steam-replay-2026-release-date/",
-    "https://www.talkesport.com/news/ps-plus-2026-stats/"
+    "https://www.talkesport.com/news/ps-plus-2026-stats/",
+    "https://www.talkesport.com/news/cs2/falcons-cs2-roster-2027-rumor/",
+    "https://www.talkesport.com/news/cs2/only-0-2-of-cs2-singapore-major-pickem-players-earned-a-diamond-coin/",
+    "https://www.talkesport.com/news/pubgm/pmgc-2026-viewership-peaks-at-1-64-million-up-26-5-as-hindi-streams-take-the-lead/",
+    "https://esportsradar.gg/riot-games-retains-full-vct-americas-sponsor-roster-for-2027-kickoff/",
+    "https://esportsradar.gg/moonton-names-joytify-as-a-global-partner-for-mlbb-m8-world-championship/"
   ],
   "title_hashes": [
-    "f98e552cc90c3c9341ef1dbbefdc1e50",
-    "11da319625f954547f3b3cd4a63f6ea7",
-    "01ade650d62c18cdadc9092838c433db",
-    "8c0f7296129d8b1a56a7cc03abd41925",
-    "579e97cd65d8a4f36faa1e0c06dde50d",
     "6de8e78a56459ab2c173182b570368b9",
     "06d8a65bc13b08781a6289e80e449e35",
     "3acdc3aab71352447b4b46626a3f1dd7",
@@ -16001,7 +15996,12 @@
     "4f27dfcd6fb73f2d782ddd39ddd70cac",
     "2f121340401d139da0e9b702e64253a9",
     "67c6861597b56751f709315c86d3e692",
-    "c2580e0e5c9b7d07d7890f08b646614b"
+    "c2580e0e5c9b7d07d7890f08b646614b",
+    "34c2bca0e905a8cf45580b7be22a86e2",
+    "d85bf18f3591dcde9947224131afe678",
+    "32979f4a7b9ac349acccbf7ca30ca1f6",
+    "4e0595b06bddc0f639461077ec196c10",
+    "aae81ac46c8e8429fa9797a40e7fb034"
   ],
   "transfers": {
     "pages": {
@@ -20948,6 +20948,26 @@
     {
       "t": "1 10 2 2026 5 between billion blog catalog december game hours january members more numbers part played playing playstation plus post reveal shared show sony spent stats than that titles",
       "ts": 1797392059.719205
+    },
+    {
+      "t": "8217 8220 8221 astralis closing david disappointing exit falcons faze following frozen lineup major out pgl revamped roster round rumor singapore staehr verge victor",
+      "ts": 1797392064.636927
+    },
+    {
+      "t": "0 1 2 210 223 584 about accounts coin common cs2 diamond earned holders just major most only pic pick players post reached silver singapore tier tracked while",
+      "ts": 1797392068.2467597
+    },
+    {
+      "t": "1 2026 26 5 64 audience broadcasts channel drew gaming hindi istanbul last lead leading million more pea peak peaks pmgc post snax streams take than viewers viewership year youtube",
+      "ts": 1797392071.6173458
+    },
+    {
+      "t": "2026 2027 ahead all americas champions commercial confirmed eight full games has its kickoff lineup partner portfolio retaining retains riot roster season sponsor sponsors tour tournament valorant vct",
+      "ts": 1797392074.9789286
+    },
+    {
+      "t": "appointed championship developer digital flagship game games gaming global has international joytify lapakgaming m8 mlbb moonton names official partner platform top tournam world",
+      "ts": 1797392078.845648
     }
   ]
 }
