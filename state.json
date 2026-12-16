@@ -1,19 +1,5 @@
 {
   "urls": [
-    "https://news.google.com/rss/articles/CBMigAFBVV95cUxNZ1AwaWN4ZHYyTGpnM084OHVoa0JZcmI4cEJld3BGR1RLOW5uN1JoSm00cUQ4S21mUWNBcXQ5S2wxTk1GaWhoMXhwVmxJY2c2bHFpeW1GVzZDUENDdld5eDlRZGtLZ1QtUmcwUWxBY0R2eVdWcDhuUGlsWUhYT0Rxeg?oc=5",
-    "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQejhxRXl3b0ZBM0pHMEZyOXlHSEIxTDRNdHZxc2ZwOF8tYVdiemxOay1HNHhmbjQ0SXY1TDJHWE1Odi15MWhwTjNHelF1XzhBNWUwYzZaUDQ5ZlVMeVNTQ1A5R25oSldUZzJBVkVhN2lxUDZFVDRtZGtpVTBQVlF3X0hRT1JzUGZOUTdxVkpfeHliTTI1YXhqeU1Ha19wU3NxQnBzM2ExXzZ1cG93N19mbkZWMnVOTjZzMlpzdHE1cTc4cV93bTBadk5uMWVrNkhSVVBr?oc=5",
-    "https://news.google.com/rss/articles/CBMickFVX3lxTE5nMG9HYnNYY0VFaWR1dld4ZnA1MTFVRWpkWkFZRURIeWRxV1BqREVrcHVSSENnbnN5S3RsWF8zMzBlOThtVVhxZENBZGZEWWpIc3hmcmJ5TGZmV2JTRGQ2Q2g1dkp0QVN0Y1VPRmNLQmpwdw?oc=5",
-    "https://news.google.com/rss/articles/CBMipwFBVV95cUxNRjNNWWxrSENLV0FlbmtQMDIxNElDazZnVGFtbXJmUzVQeXlhOVNNZkFOZGFoeGkzbEhFOUtRT2FuY0hWTWFfandBaXdtd0Fxb1lFUVFoSjNfMG1VcTNsN3NFdzZ5NHU1Tl9SRjJDbEhPYWptaFFKTGU2ZXo2cURsajdGSWkxN1dXYUxDZUpmOXJFNlY0NU5DSjFJZkhnZ1JnTEVWNzl4bw?oc=5",
-    "https://news.google.com/rss/articles/CBMimgFBVV95cUxORjdsenF3a09FT1d5d3ZETWltbkdEN2d6eUJZZTZ2NDlKemRWY1plWU1oQ1hHN0pjZ2dtQjFMVXpXSDVTUkxpR19uWnlxOG9LMjlWNnNnTk5tNkVHRTFaZGo5X0JWMmV4ejFqRzlFNy1UMHFrdDFxYzd1dzhya2F6OFNLQVA2Z0JueURCdG9fZFhKWnlaZktEYWFB?oc=5",
-    "https://news.google.com/rss/articles/CBMic0FVX3lxTFA1Z1Z1T0Q3VmlkQjI1MmZXWFdrYkRveFI1M2hEMUtJNXhiTFAtMVl4UVh5MlMxMWFqTENkamo3WEtqMWc4UkxfeW5Ra00tdEhXZEtsdW84bWJHVzJaUEpNOUlsZG1kTmg2cWlsT0pGYThLV0U?oc=5",
-    "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQTHBUdWNVdGE5MmlWd2lzRkc2eXY4NWI4VHVFYkhuVEJCdW04WHY4RDZBbnVVenUtZGF6bUVWNVlhNXJLcnh3R0FNQzZHaXZiaXJhMWVwUzRfbHdsNXN6OWhyaFBJS3JyZnphb2ZfancwV3Q0WWM5RmtjbXFuNll5Y3JfdXhyMjZkUHQwMWhLc05oWmtkRUgzYTRQZHY2TXpPcE1JSXBQRkJZQUlyRjhMeHYwMnhRMzdMdmZCTTVFV0gyNjBvMGs2WVdlQThVN0NmUE5RcTgyRnE?oc=5",
-    "https://news.google.com/rss/articles/CBMif0FVX3lxTE1QT2FzaVd5bkloSTdHNHJZZG1ubTFFWWpTSHVNSEpCQi16d0d0VlJXLUxmdFhyU3JtTldFY250TTh1dlRPWU54ckNmbkZscHB1ZEdXYjBxOXk5SmZrb1N2UEstQUtCbTdpZmJfcXNZbU8zWERGTWlCWmRyNloyVjA?oc=5",
-    "https://news.google.com/rss/articles/CBMif0FVX3lxTFB4R0hkak4wRTJ5b1VUQ01lSTh6bVZHWUNLWW5qZjUtVERLUUdCdXcyTGRXRnUxYmdXcm5IMWxSUW5lQU9LcndXejBqS3pnd1hFX0puZTRoa19Vcy1IMkFRajN4QkNKYkI1U20yVWtMOUtFTVg2YThnTkdUcUduWFE?oc=5",
-    "https://news.google.com/rss/articles/CBMiswFBVV95cUxOTldFV2J0UE9QaUVrdWlRR1djWmZfTVVRWS14T1E3LXFFSWVOOXIyVVJLVEVFMEd4QWtOb25mTWZiRVhaVGlaRFNRY0xQREkzS29Uc1JWVEVMT2RTdjZWSVhuOTNIdV9vYjM3Z2JtZXhGTUF2TWRBdGxxS3BXUjJwV1M4ZnU5dF94UjZUZ0ttNnNIblNCbkFsQVJiQndEaEhMeDRBUEN2bUlaYjQ2T1ZLQmMyUQ?oc=5",
-    "https://news.google.com/rss/articles/CBMinAFBVV95cUxPWkZocXFNUnJPUDB4ZmgxcHY4Z2F2UDl4VHlXYnBuOU1jLXh5MHI0X2FGaDJmcUxGU1dyTk9yTFhOYkZNekRwZXllalRMZGFtTThFZWE0YUVxUi1zZVFOdl9NU0RyTW1xT3AxRHBlbjF1dldEZm4zbklwNG5mX3hfRTBKY2lkTlM2NC1OWGF3R1EwWl9mb1hIUEJpSDg?oc=5",
-    "https://news.google.com/rss/articles/CBMijAFBVV95cUxQUHUway1qMWNFeFFFLWNPMDh2aDhwekx4b0RlMFlCWXIxVDAwYzk1blAxejZKSnZmdVlrUzV4akozT3ZBdHdOWUlaZEN5VmNxTVdySXZzVWRhX2JaNERPU0RzUFBMaHFpUHhBX1dRdTZLMFd1bFRVUGxwak1DWlpUYURUTEE4RkJNVUpFZQ?oc=5",
-    "https://news.google.com/rss/articles/CBMickFVX3lxTE81WnlmQlF6aWNWdC1OTXhzam14Mkp0S3JERk1PRFJuZ2tILUdVdlFOLWEyOTJ2T21NUHF3Z3VLeXhuVFVGc0xWY0Q4N2dLdXdwR0lzRC1QT1BFWllZMnEtdnkydWJRbUJuZ0wzSVZLY1E4UQ?oc=5",
-    "https://news.google.com/rss/articles/CBMiggFBVV95cUxNN1MzTmRYOGNWeTNIc09HYy1VX3BZdDR5UHBRT1M4YUU4UVVMXzB4WDlSbGhzR2FkZzFzSUVzUGNZR0NQQXFnclg3d0dxMUk2LW1RU2pHdktScFc2YVB2M04ydXdyZUxQVmFMNGJvY0pWeVpIcEtDYVd1ZEE3X3pZckF3?oc=5",
     "https://news.google.com/rss/articles/CBMikgFBVV95cUxQX3hBRHQ2WG9LS0hZd3FpM3lUNnd6YVQ0M1p5NGNLbU5leE9iSU4wT19NdEVTNjdUWDdVdmZiZF9QZlJGRFhZVmxEakxyaHdHMGlwdmZuNHlpN0d5dnFOdk9Qdl9CZG9oM2ZVT3BzMUNtZ3ZKZms3UE5FQTNjMWZzdlJ3T2Z0RmFYOTFVX2wwVUtXZw?oc=5",
     "https://news.google.com/rss/articles/CBMikwFBVV95cUxPQ1VoektObkxqM2lPTjNULU1FNW9CQjRsR0ROM1AwdXdpUlJSQXpJNldmMUxvSGlNYkRxdk8wNUgzZEdXVXBMell0ZUIxTVVLUlJqVUdqcEJlTHptQWV0bTRUemZfRjVVQnZTc1ZQYWxtR1kzMy00d01seE9sZ2RQRGdlQ1UzcENNZ2JoVEI5Y1VpYnc?oc=5",
     "https://news.google.com/rss/articles/CBMitAFBVV95cUxNbWxScTJjcGJjYjdYNW5ONFRZLThtU2NzN1V2ZHowUndrYnEtVE1DN1otSjFDQ0N5Zl9ZRno1YmtwbGtZcVk1RUZzclRHNERwcjdsWjFJRnFCQ252OEM3eGFMYmdlblVGOXIxUHg3Uy1scDhoUVJoRjJ6cUFBRzhlOXZDbEpUeTNrM2VFQmotbE5RMHNhcThFb0FyaG5RclBsdHFDVjJ0Tjh3YU54dFRIOXRscHU?oc=5",
@@ -7999,22 +7985,23 @@
     "https://news.google.com/rss/articles/CBMiggFBVV95cUxQQUlNY0hsc0RWaW8zWWNNVlVGbjktVU9WLXFvV3NjcmlqWC1hMkJZclozOWhBNnRhR1lLbk1wRUtIRk5jdjk1a2s3dy1Xdl82bEhkMWNueE80Y1N2ZzVKSDBwZjlvVGF0elE3Ung1aGFNTmJUWV9DTVhFb2RsakxaLVln?oc=5",
     "https://news.google.com/rss/articles/CBMimwFBVV95cUxQYndNNHZYMnhSZy10QVVkdVg5V0t6Z0kwMGJhNksybWlHd1JMMUUwTUFQMEpWNF8yWXJJOUhwZ1VQNWE4VjF0ZXhQUnppU2w0Z1dxZmZZa0dWWXI4UTYtdlNNV1lRWm9sNXZpR3M5Ri1SR2JKR3ptNEpWdzBvWDEybFFpYmNrXy14bW16Q2IzQ3Z4bGhEVnJCLUNaZw?oc=5",
     "https://news.google.com/rss/articles/CBMiugFBVV95cUxPWWxSVWo1dWhTeHpISFF5RzNfMVhfZmRabU5WUFJSX2VvdnRDSUJNcXJiSXF3cDMtaVVnMHRFTmc4QnYxWFQ1YTdyQXctMGJDYllESkR1RHFIYVFTallvN2xtb2V0MFpIdHhhX1JaaEs1N2tCVjZLeHNoUFFNbnd3a3BFRGt0SHNDY3h5TndtYlpnQ3VNVGJ4alZ4dDN4elR3cmFPdTliVWtJVE83Nl9QQVkwUXhnZUlrUUE?oc=5",
-    "https://news.google.com/rss/articles/CBMihgFBVV95cUxONnl3Q1pPQnpTSzZiZXJQc1Flaml6aTlpSmxMbGIwTjRtWFRBNjBzdG5Nei1GTm5BYzVvWGxqYUtuWEk2ZVdmbDAxVXBZRzlmaDlFNjhVSUtGc3BieTZhcGtieDVTOFlkckJYQmN4WGQ5VXhReTkzNmpaT0xmZXNpclNCWTFQQQ?oc=5"
+    "https://news.google.com/rss/articles/CBMihgFBVV95cUxONnl3Q1pPQnpTSzZiZXJQc1Flaml6aTlpSmxMbGIwTjRtWFRBNjBzdG5Nei1GTm5BYzVvWGxqYUtuWEk2ZVdmbDAxVXBZRzlmaDlFNjhVSUtGc3BieTZhcGtieDVTOFlkckJYQmN4WGQ5VXhReTkzNmpaT0xmZXNpclNCWTFQQQ?oc=5",
+    "https://news.google.com/rss/articles/CBMicEFVX3lxTE5VMkJ5aHo2OVRyNFBfUlY2aC1kRTd6aVZwaVR1RzNOOEg3Y1ZOUkNFTWp3U1B2b3BYUXN2WXJmR05nLVlQazBKX2w3MGhqNjN3VFpJcnJKUngwdVd5UmkwVHNlTlFweE5SZ0pFeFgzdGo?oc=5",
+    "https://news.google.com/rss/articles/CBMieEFVX3lxTE9IV3pQLU9iWTJOX0l6c1llbUhQbXN3UEJTeWd5dHhFNWRYdmJNcnNYaUFlT09vUkIyM1g5Vkp3dlRuMU1DMC1XcDU0TDUxVzFrT01WMkg4bFhoWEdOeDBEcnlpcjB3MENDZ0NXY3AxREthWnpVSld6WA?oc=5",
+    "https://news.google.com/rss/articles/CBMif0FVX3lxTE9TeTFzdWVNaktPU1hQbjFVdDV5aEVfb0hwanhnMEltOU1wckxVUVk3b2hRbzlrZk5BZTVWYkZ1ZGliOFlrSFhiNzRfNlJRZkJUQUNwZ2llbG4yblhRNkN3LTFGbzZBNXZqLVY3dTcxcFc5cVIzb3JwMW1HaUVKOW8?oc=5",
+    "https://news.google.com/rss/articles/CBMiX0FVX3lxTE04ZDEzalFONV9oVzFZTzQ5R00xenFIVF9Dcnpwb1ZaMk5jU3dwb0JsekROMjBiMGdkY0NtbmMwZXN1bTlDWlBrTVJOa0JjdlRPbE5iWDRDYkJYdklfNjd3?oc=5",
+    "https://news.google.com/rss/articles/CBMixgFBVV95cUxQSlFUX0dqQkFQeF9oTDlrX0xXcUkyZGFUTlp5U1A2SjJzUHZmdk1ka3hiUnVLMVZkeGR1RUFmdGV5QzdIVW9VX1dub0ZaNzJXVlNCUTRmOVFyV285Mlh2T1ExLWZnMm5KMk5Zb05iaVExN0VPSTZtUmR5RTAzSGJ0ZGx1U01tdGNhWDJkZEIwcl94ZFR3MlVBLUhjbEZ1bWEzQ19xcExuczNVejJ1dnRuUDJPVFZXcWMySzFVQzA3SjZ3QzdLQVE?oc=5",
+    "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1IeUxDWUg2VkhTREFXN1JxRzMzRDIydENxNDdZOUhvMmJyVzRITlROSkJiTTYwQTUyRGItU2NSY1V3OVF5R2pN?oc=5",
+    "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1OT3B1akhLLU91NnR4aUdxWUh3TzVSMDNrUjJHRG5ZcXNFRnNhend2UE52YXoxWk14WWw5QUUyOFJQTy1TZWtheWV3?oc=5",
+    "https://news.google.com/rss/articles/CBMiigFBVV95cUxQN2lNWlNpa0pXN2UyRUV1R1RiWUZieFo1X3BJVy1OYlNNcHFSQ3pSdFNnWkJlX3BrNERRSXhBczdUaFFIY29DWFF0RExuYTBlU2ZraER2R2l5VXY4WWdRZ241WTN6X1NCWVlHekkwdnpVNVZpTWZob3E2SWJWeGstSTRKeUE4ZE9PQnc?oc=5",
+    "https://news.google.com/rss/articles/CBMihwFBVV95cUxOVlpBT3FuMG1ZcnFSLTBDelM2LXdZT3JQZ0dmV0lvU18zSTNsOFpDVVdOcmlUdGJHUFJEODV2N1BjNjF5dEdPLTM4czJ2NndkUWVxclpJMDFsZjVfN0Q0UTVNT01pSmh3ZzA1MnhNUk1QbWdKMEgydUJHSHFqcGxScEN4T0F0QW8?oc=5",
+    "https://news.google.com/rss/articles/CBMisAFBVV95cUxQZDlxOVI5S1pWTWtieTN6bjZfTFAtOHc5QlNpS21qMFFUQUFvZEhxOHZKdnFYRVV5cGlzWmJXczduNDJraHQtdEM4ZFZVTW1na2hMa1VvRmlvU2NvNUM2dGROLTZ0bE1QaUkwVzl6WGhISmpnTGtpMC1nRngtRmdmdVItbjUzWk5KMWFaV25kQVpNcDR4eVJMUGZsYlhyeV9na0F5NzlIMkdFTzNTdHlYTg?oc=5",
+    "https://pley.gg/valorant/riot-act-1-nerfs-neon-buffs-initiators-sentinels-controllers/",
+    "https://pley.gg/cs2/ea-boss-andrew-wilson-takes-charge-of-esl-faceit-groups-parent/",
+    "https://pley.gg/cs2/esl-brings-team-selected-seeding-to-every-iem-event-in-2027/",
+    "https://pley.gg/cs2/we-simply-cant-do-that-consistently-hally-on-spirits-form/"
   ],
   "title_hashes": [
-    "7210449248c3ccd4c1f7053c4141394e",
-    "0bfc7e3b9fb61dc2c7f0481542e8793f",
-    "9a8bf3fb376b3375920b8f1b479463a5",
-    "43acf82ccb3819da8622ef8c042c830c",
-    "f4ac4122ee48c213eec816f4d7944ea6",
-    "95bfea62d7827f340583a4f1877d22b5",
-    "5fa837b49fcfcc284714aac66bba9d08",
-    "b051580ab9fd084ef05f4a108ebc75a7",
-    "eb4d331ce91b93466e59915a8145577f",
-    "46b3931b9959c927df4fc65fdee94b07",
-    "fa73caa880179473709dbf83b8cdfee6",
-    "b754b4fcd75e5b03659ee1057ae95077",
-    "602630f6df6daa63c4447a6cd8f4ca2d",
     "b754b4fcd75e5b03659ee1057ae95077",
     "eac1e2cc7c4088719814466f381ae91b",
     "f222898b9e216d8d2ec955f961c0030d",
@@ -16001,7 +15988,20 @@
     "58955f2d0cab411745871dbc7527ad76",
     "976a7a274ea4a729379b67e3aa4d7588",
     "0f29c3bbbb47451ccf06efc5d9d64d54",
-    "4dc562587fccd05dd1bd707687e5f126"
+    "4dc562587fccd05dd1bd707687e5f126",
+    "75cf16f8c7a774cf6e80ae95888eeab1",
+    "5b0e4aee1880d985e51928ce0362b7f6",
+    "8e8c373214e51a1b21a3ea72c09b96b2",
+    "307326d6a46310353954fbbc32ae5b7c",
+    "04277f9e569931328018da7146a11820",
+    "a4e1d25ba74c2ef744c8a7a186b5ad76",
+    "539eb47f0b6aa7ee7b0004f839bf6de6",
+    "dc566092833ebb036be0526493658003",
+    "f8f1ce5a06288040af582c4e30b99302",
+    "2b1cd10748560f334138c2174a0ff808",
+    "b8f1ddce9e3d29cb3f79b9a4fbb21f23",
+    "e68e1ab1200f5dc878ee192464db5e16",
+    "b19e399e7c447d899968fc1a566c31e2"
   ],
   "transfers": {
     "pages": {
@@ -21256,6 +21256,26 @@
     {
       "t": "cup debut esports its makes nations nbsp rivals roblox sporting tribune",
       "ts": 1797460130.30616
+    },
+    {
+      "t": "2027 cup esports gamer how joins nations nbsp qualify rivals shane",
+      "ts": 1797460135.7826345
+    },
+    {
+      "t": "1 2027 96 cup enters esports global joins nations nbsp officially rivals roblox zinc",
+      "ts": 1797460139.2725263
+    },
+    {
+      "t": "esports foundation growth nbsp new partnerships phase saudi strategic strengthens usher الانباء السعوديه وكاله",
+      "ts": 1797460142.7941945
+    },
+    {
+      "t": "andrew boss ceo charge entertainment esl faceit group home join names new parent phases pif run savvy set takes wilson",
+      "ts": 1797460146.440101
+    },
+    {
+      "t": "can coach consistently event final form hally have major months once only played says simply six spirit team that through vlog well whole",
+      "ts": 1797460149.8036296
     }
   ]
 }
