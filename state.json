@@ -1,26 +1,5 @@
 {
   "urls": [
-    "https://www.invenglobal.com/articles/29018/doomsday-last-survivors-collaborates-with-dune-part-three",
-    "https://www.invenglobal.com/articles/29019/tower-of-fantasy-releases-version-65-update",
-    "https://www.invenglobal.com/articles/29009/webzen-adds-new-legendary-equipment-for-9-classes-in-mu-online",
-    "https://www.dotabuff.com/blog/2026-10-29-gameplay-mechanics-that-could-fit-dota",
-    "https://blog.counter-strike.net/2022/12/40704/",
-    "https://blog.counter-strike.net/2022/12/40708/",
-    "https://www.hltv.org/news/46035/saadzin-against-eu-teams-its-a-chess-game",
-    "https://www.hltv.org/news/46036/lynn-vision-prevail-as-9z-losing-streak-continues",
-    "https://www.hltv.org/news/46034/imperial-upset-heroic-in-singapore-major-opener",
-    "https://www.hltv.org/news/46033/on-the-ground-at-pgl-major-singapore-stage-1",
-    "https://www.hltv.org/news/46032/pgl-major-singapore-stage-1-day-1-highlights",
-    "https://insider-gaming.com/jasons-house-gta-6-what-happens-return/",
-    "https://insider-gaming.com/40-million-gta-6-players-ps5/",
-    "https://insider-gaming.com/how-to-get-the-fastest-car-in-gta-6/",
-    "https://gameriv.com/gta-6-how-to-unlock-the-secret-vice-city-portal/",
-    "https://gameriv.com/cyberpunk-2-director-jokes-game-is-canceled-after-being-blown-away-by-gta-6/",
-    "https://theloadout.com/pubg/2-release-date",
-    "https://theloadout.com/pubg/sanhok-drops",
-    "https://theloadout.com/pubg/karakin/drop",
-    "https://theloadout.com/pubg/arcade-mode-riviera",
-    "https://theloadout.com/pubg/clan-system-update",
     "https://theloadout.com/pubg/in-game-sales-all-time-high-battle-royale",
     "https://theloadout.com/pubg/the-big-score-survivor-pass-update",
     "https://theloadout.com/pubg/update-new-map-neon-6th-anniversary",
@@ -7999,24 +7978,30 @@
     "https://www.talkesport.com/news/cs2/only-0-2-of-cs2-singapore-major-pickem-players-earned-a-diamond-coin/",
     "https://www.talkesport.com/news/pubgm/pmgc-2026-viewership-peaks-at-1-64-million-up-26-5-as-hindi-streams-take-the-lead/",
     "https://esportsradar.gg/riot-games-retains-full-vct-americas-sponsor-roster-for-2027-kickoff/",
-    "https://esportsradar.gg/moonton-names-joytify-as-a-global-partner-for-mlbb-m8-world-championship/"
+    "https://esportsradar.gg/moonton-names-joytify-as-a-global-partner-for-mlbb-m8-world-championship/",
+    "https://esportsradar.gg/vct-cn-unveils-six-city-2027-tour-and-blue-chip-commercial-roster/",
+    "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1uM09uQ25kb29lWWJObWc3amhyelUxMEF3OEFoOXVPSHZZWEdJZHJFclVjamhRaUlMMEd3OVM3RS1MUEluUjRIamtLekJ0SXU0QVE?oc=5",
+    "https://news.google.com/rss/articles/CBMixAFBVV95cUxOZUpmSGZEUHpFYmNuS0ttTFNCRExmcFM0M1lEc19YVFBNSzFxbWQzSlAwbjBaemczaWl3UFJVWUE1TzBQRjlULWxWanA0cTJuTm1qLUV2d0VGOW9WLWdGcThVQkVMaWdRb0l4alM5UXVvaS1Cb01tVmxaNURVeGhIV2kzeXE3amxXbHk0eXBMZVpjWUdhcnB3OUplODl4XzNFTFJwRG5vMWpEdEhxQjUtVjdCUGpxSTI1VkhsVlF5MDhfNEp3?oc=5",
+    "https://news.google.com/rss/articles/CBMizAFBVV95cUxPMURwazFIektNeGQzcUVZTFJlbzYxWkN6Wk4wNno1cGppUzdDOENNTUxSU3ZFOWE5anl4NHhkUTd5WFVYVmpBT0JrV1lkdTFVS3JIV204NDI2QlN1eXYwWW1aeEJSMUQtQjBhcWZwRVJwajdaaUozZjNJMHJxRFV5TWswMnFjcklTZU1XVGhhUXZGUWtOYktjUC1mdGhHRnk4THBUR1QwZnROWHNoMTJ1eDVkNGlMQ2JSZ192M3dKUnVvM3J2MUlmOElxZ3I?oc=5",
+    "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBHZkRFRllyWDlOSlg5Z0VHelVfa0luaHRScDRlQjNxcEc0LW92ZV9UVTFJRlpKRlh1Mklud1JtS0VtMnVBZ25uTHZoQkx0U3MxNFpB?oc=5",
+    "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQZUxDWUZMcWVlNUgyc1U3WGgxSHcwdFhOQmhPVXFoQlJNTXpVajRDUzdVWFF0bkFIOGNLXzZyaElDZFBCX09QeDE3NmhYYTBsRUFSbzNJaVFabklnMUtfQjJ0a1Z0aGFJcG9iLS1SS09rWFdLSmxBRmowbHBqMUkyaHBXZWswV2N2dFJ5d1A1WUljQlFTa2x3a2xfS3Y1eUcwLUF6YzFCVHR3S3d0N1FlNDlzVmU2VmlwdjV5NE5ldE56Uk1HMGl5b3h6eV9iTlRUM0E1blo5aWczN0RIWU5Faktn?oc=5",
+    "https://news.google.com/rss/articles/CBMiygFBVV95cUxNc1VDTkFhWENHOFN3eGM1SnV4WHV3Z293cHNGemZRT2s1aUN3MFRTVFJoalYwdUlvUDd4bFhlSllFRjBXYVJ5aDdnOUFqdWJESlBCek14RGxSNFBQNW14ZllCU3dKTlBtdEdqWlZOdzFoajJmS0szejBLZkxKNmo0SXlCakQ3RFVIODZyV0wzTVItYndidGFsajFXYUI3eUp2ckJOdE5qcTJGcTdUY25uOXpScDdVRDd5TlczWk5yZ1BQOGh5TE9FcjR3?oc=5",
+    "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOd0Z4b1JFTkVpVW9qUVRwMVBzdGlOLWZoLTVicm02NzBuRjNaY05CR291eWNUZnRnUWVWd0dqM1Y0eklMNmV5M21Iakt1MGNReUJUY1ZOX2M3dmNCc1FOTVRSLVF3MUJtbnMxdjNxRVQwMm1qbm1qSkRmRWZWRVZMUHU3cW1Jc2RqUkM2eG93cldtaktMOTBBUW1CNTFsUWpNemVfVWU0ZGR1OXdmUlVWa3c2bXd4VVZaODExY3V6NUh4YUU?oc=5",
+    "https://news.google.com/rss/articles/CBMiywFBVV95cUxPV196dFphU1k0bHh0SkViWjg5ZkhwbU5rLXhVbEx1WGZ5THZSUUVvcGM2b1NqQXpnTkFwMFZWdW12ekhxUnUwSm1KbWV0Rkx2MFpPbnZjOU9WVExTUmhOSDZDSHk5TVk1eFRGVENPYUhpaGxmUFR2VWRVYWdCSXhUYUxkXzM2OFZwSjE5MjQwbFR4QVBnRjEwRHhxQlEzUW1jcno5Vi1oQzdXdThsV0hUaFpQS3M0RU5SbTVYM1NwWnl2RGJEVzROSTZsZw?oc=5",
+    "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1kYl9MTnVrRXlaSmt6czVaQmo3SjRxTjdCMHVNZnJ1Y1BQaTlsWkhRYV80UnlXR25kdkxwcm9tSjNMc3A5UEhEcEtLNXBZUHRjbkE?oc=5",
+    "https://news.google.com/rss/articles/CBMiU0FVX3lxTE8wWTlhTERXekxCVWhROVJ5dGdTLUhYYlRiZWNMNzhfajZNczVzaVJDT2dkUnExcEFxZHpjM2t5WHczM3oxZ0tJaGQwem02QlJJWlJF?oc=5",
+    "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBJU1lsTnNKZXhQSlY2TXJqOWdaOTN0Zm1ldWJJOV9pQVRHUkliY3M3Mld0TVdXYnpXTGNXdlB1Q1RsVzFOQ1M5eFpHWVg?oc=5",
+    "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1RUm1tVUlGbU5tQl9xaHM5cTRqbUdlV21qTUN2QXFIVVB3SWhHcGZoWG1RVmVLZUlyMGNZcXpoR1NZeEd1MjVUeWR4TEUxNVJfWGlz?oc=5",
+    "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9Td3NvTG1zT1p2dnVwVmtGWFgyVjJHSTZNVGxzOUJiOWtKOUxMTV9XVVBwQlgxdEJrMWZoS3RRZ3FlYTUwRUpTZUNEVGE?oc=5",
+    "https://news.google.com/rss/articles/CBMimgFBVV95cUxNQWl3c1RYS0ZkNFpWemZwVWszNDRfMG90TXl0bzk1VkJPN3BFRGJQVk9BbU9vT3daZENBZHdQZU5MbWN4clA5eTNGZExUdW9XaVo5bWVqbjlGSDVtYXJybnhZU2ExekdCcllwVU9IZ0JwdFRETlJZX1Rjbk1LMGVtT1FDZVJsMTdtQkJTWFVrb1R3S3JfRWJIcGdR?oc=5",
+    "https://news.google.com/rss/articles/CBMidkFVX3lxTE9hSVZVS3FUbXlLeHJVV2luTGlwS0M0ODNqbTlJZS15UGtUczk2U2RXaVQ1NEVXLW9ZVm9uNzRQU1Nkb2VLX0xoRUVXbV9vM1BPZEdUTy1NN25zOXFTSkpLMFRSM2hYbXluNWhjZUphLVkyNDFjNVE?oc=5",
+    "https://news.google.com/rss/articles/CBMicEFVX3lxTE5FZ3RaRUlHcDhxV2pEc3ZGMzRMWWFlMHNUNXUwVFRfM0pDSWE5TXZYYml0VllxbWtYTzlqUHdnMkZ3cUx4dzZiaTl5dThwWFBaekhhUWVSMXBJM0JvM1phZUZlR2IxNDRreVBjaFcwdTU?oc=5",
+    "https://europeangaming.eu/portal/latest-news/2026/12/15/219949/netherlands-cross-operator-deposit-limit/",
+    "https://europeangaming.eu/portal/press-release/2026/12/15/219943/games-global-alchemy-gaming-bass-cash-x-up-cashingo/",
+    "https://europeangaming.eu/portal/latest-news/2026/12/15/219938/norway-igaming-demand-november-2026-blask/",
+    "https://europeangaming.eu/portal/latest-news/2026/12/15/219922/spain-gambling-advertising-decree-evaluation-dgoj/"
   ],
   "title_hashes": [
-    "6de8e78a56459ab2c173182b570368b9",
-    "06d8a65bc13b08781a6289e80e449e35",
-    "3acdc3aab71352447b4b46626a3f1dd7",
-    "1a8564adb4655e96e82a7dda1e96b186",
-    "6eda878416241065230d7fbfdb0113fd",
-    "41df9e1029f69d3820d2f26c8ee48327",
-    "33266a6e31b3dea3b81714b66c88d8bc",
-    "dc566092833ebb036be0526493658003",
-    "ee032819b77d39825c673a19233bbdb7",
-    "b52662c6fcac3e4307ccea42d909a10e",
-    "ee032819b77d39825c673a19233bbdb7",
-    "951ae0e8ed61ef7c8387a793ab0d42ad",
-    "130a417c54c8425ad7af5c32249fec1d",
-    "94704b7f5022f79ba69d11bf283fdc79",
-    "39d367e0148ab37c34c0d7523d5c7a20",
     "a2c597cdd8694a489a56bb1d9f899d1f",
     "9610eb7991cf3b0b48959b6b54ac8e8a",
     "6f9c3ac1224a7c2aa3a08a15886b92b2",
@@ -16001,7 +15986,22 @@
     "d85bf18f3591dcde9947224131afe678",
     "32979f4a7b9ac349acccbf7ca30ca1f6",
     "4e0595b06bddc0f639461077ec196c10",
-    "aae81ac46c8e8429fa9797a40e7fb034"
+    "aae81ac46c8e8429fa9797a40e7fb034",
+    "dd00caa3bc1f0d6ed1fe7d3d09e4a9d2",
+    "7a834c1c99575ac144f54661a4f4a335",
+    "7a834c1c99575ac144f54661a4f4a335",
+    "8df358eebbbb64bf19235a902db73505",
+    "8df358eebbbb64bf19235a902db73505",
+    "94c959cd3ffbf83d4f2f84c1996632f0",
+    "8df358eebbbb64bf19235a902db73505",
+    "56cf1ff58891c005f3c91ef6873e21ac",
+    "d311f2c3c54cfa9d0f27013956a39882",
+    "751afa88b6e30280078f153611328c61",
+    "edc7fbd822b6ed8cc7b15dd8fa13d498",
+    "9f20846237d15946637a236cad70368d",
+    "e350f17ba0a303a6bc039233cd7c7d41",
+    "ad4a68952d7fe07cc62ce61bbe5d8fad",
+    "54ae4965bd6b549e93c981495b7566f7"
   ],
   "transfers": {
     "pages": {
@@ -20968,6 +20968,26 @@
     {
       "t": "appointed championship developer digital flagship game games gaming global has international joytify lapakgaming m8 mlbb moonton names official partner platform top tournam world",
       "ts": 1797392078.845648
+    },
+    {
+      "t": "2026 2027 ahead announced blue champions china chip city commercial concluded domestic expanded has its partner roadmap roster season six tour touring unveiling unveils valorant vct while xiamen",
+      "ts": 1797392083.9462984
+    },
+    {
+      "t": "account accounts across all apply deposit each gambling get licen licensed limit limits may netherlands now one online operators plans players point post regulator rise round says separately some them trying",
+      "ts": 1797392087.4468439
+    },
+    {
+      "t": "add adds alchemy bass bingo cas cash cashingo catch familiar features fishing franchise games gaming global grid new post prize series style such title upsizer wild winston",
+      "ts": 1797392091.0353642
+    },
+    {
+      "t": "15 2024 8 8217 ago bigger but demand falls four igaming leaves lost lowest more nearly norsk norway norwegian november one post rights rivals search share smaller than tipping which without year years",
+      "ts": 1797392094.3896382
+    },
+    {
+      "t": "2020 58 8217 about accounts affiliates below dgoj estimates expected fewer gambling level linked marketing money moved new post promotions rules sign spain stayed towards ups well",
+      "ts": 1797392097.8170447
     }
   ]
 }
