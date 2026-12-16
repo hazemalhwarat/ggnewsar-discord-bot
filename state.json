@@ -1,12 +1,5 @@
 {
   "urls": [
-    "https://news.google.com/rss/articles/CBMi3AFBVV95cUxORGdzaTVEWEEtOHkwYS1rQmFzbW93Y1M5SW93bl9kWHpBX2xVTEQtTE5XbWc5TXRUYnNuS1pwYWpKM3RsQUlkNlZtZ2U1Sm9scUxqc29xYThBTV8xemxrNG9sRVJiSk9VMGRKSmoxODR4T2laUndZV0Fza2M5eEQwb3diZzdiYkFNVWZGbVdVQV9ZV0hkZk1nemwwdlFHLWcxcktOWENUM0lNczl5eGFqYWR4WDN4MkQ0RkIwdVc1ZkJJYXJfMEhRYlZTa1FyYmlSM25ORXFtMi1HOVFR?oc=5",
-    "https://news.google.com/rss/articles/CBMijgFBVV95cUxNdzkzUUZ1U184TGV4MGN4RUx3ZGNOTmVoemtJSFRBWXhYWUFMTG91UU5GUmZkVzVZZVBacmhZcDVwdGEwdzFHQUt6ZTlyUXFoQl8xbDl0MC1QSUJ2QnVVc3NBNmx1REExa0RxNVlBc3R6SkVZaExIS2pOMGMtQ3RVS2drSFI2V1M0aDlNRmRn?oc=5",
-    "https://news.google.com/rss/articles/CBMi6gFBVV95cUxObVBJeE0tQ1VENFZRZUVlckx2Sm5MRkx4TXNtRmRxSlBRM25mUGw5WWRyUWN6WG95d1VJaENoZ3d3N1N2WnNNR3ZqcHVTUkR2cGlrTTE5SmF1bzkzRTB1TVdfcW8teU1HYWhnWkJTanJXdU9USXBjNFBFaVlhZVdyaW9Ja1lqME8ya3p6M3pJNkg2bi1QbzU0MnQycmRCdmtjNGpKU25BRkY0SUgxcThqak91Yk1tdXhHbEczUTFQS2JJLUF2em8tUFNnR3hmVFNqVDgwX2N5QjV6aThFSWIxYjZ5OUx1N2NnQkE?oc=5",
-    "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOeDYzT0k4czk4aFl1LW8xWEpjdFk5UTlyUTU5S2JYZy1EZjVFU0oxcVFhRnFENUtEeFlMXzZ2NUI2YjlMcXlKb2JPbTU1dlZSVm5pMi10eUVBWlp0Y3BDRTNVQjU0U3BBRlRqUUtlU3ZlU3R4YXQ3ZmJTNWFqdGlFWEpCSDVEZTdmRndN?oc=5",
-    "https://news.google.com/rss/articles/CBMijgFBVV95cUxQRjZYZmh1UE9GTlhiblVRTGJoSkZRWlZia3ptZ3lzc2lHSjNDRlNhTWtoNXpkUlpKUFBGRWcyeEo0V2FPNkUwOXc2aFluVUwzRUh3OTk5dXFBTHBxR2FJYXg3SUM0RjFzSTZ0QTFuYi1rb0lUakVfaUdaeWJIWEJYRWVlX1d0aThXZDZ3VnB3?oc=5",
-    "https://news.google.com/rss/articles/CBMilwFBVV95cUxPdmJJQ3VSeTNlWU5WcWZlbG96S0RGdjFlSFNYNHcyR0c2cWRBNHVYWjNwXzlTMDc0bXp0clZIU082VWQ3Q29oN3FkQkR3Nnc3cDJzWGNmRmoyMVplWjVPOUh3UGZYOVpTTnBXRnBWME9OMVlGTWJiMXVFVXFvSkVLUmo3ejdZZ1laVU1XWVphUEpva014cXVZ?oc=5",
-    "https://news.google.com/rss/articles/CBMitAFBVV95cUxPTHU2RjF3eEdPV1RnNFFaRkVDclpmb2REem5SajdFdVdQRV9tclhnVC1Pay12VUxGOV9aQjRGNzlOQkFTenBDSTFVcWx2YkI1ZDk3SnB1WmpOX1lVdWpLMXkyZ3ZlODZXeHRZQVl6OVZlcXVZNzUtTWRMUk5samZuZGY1RHVjZjUtTUZZU1gxSTh3OHVVRWJWcFlqbFRTdkVuSE9UenlrUlhWeV9FaVlBa1BSZTU?oc=5",
     "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNRjdRY05oeU5kcEhFY0JKODBDU2FwbTBRSW1QTUwxWWJmakw2WlNiZGVoQ2kyYU5aODR1WUZxU1lMMGZjUFduZnJ6SmZSOVdaQlljb2FaLVl4SmFjY3NtOVl3dEVRZlhKWnlwY3A4N1o3YUlDRThfbjhnczAyRHdIWmVxM29CdF9pU3U5VE15ZlJvNUV6U1c5bzFsNHpMSlFQdzlOd1NqcFJINThSRFppbGh6cVRZTEloT3lvSU0wenk?oc=5",
     "https://news.google.com/rss/articles/CBMifEFVX3lxTE5aSlNuaTl5eEVqYUJBaTJVSmtLeVZjZkNELVdWc1hKZURYX1docjJqRTduZnhNZ2JjOFRsUVZkc2FxVTN1QnRJcnM4T01sSzFxekE2Y0d1QTA4ZUFDY3kwZ1RuYTJlSFVDaW9Yc0VmSGhwVVVWS25BS0xqNDE?oc=5",
     "https://news.google.com/rss/articles/CBMigwFBVV95cUxQcldmd2FrX0ItTXVhWXRHaE9JYWpHV1NMYlJUMUZtbW1FNXpCMDlkMU5wcmNuNndVb2o2SlZZTGlNak5FWFhrQTB6R0prT2pIQU9sSC1uNGxlTjZIWEkzLUJkbW1mTTR2b042VDJvMEQwSUwxOGl2VnhULVZRQ0xoVDIyaw?oc=5",
@@ -7999,16 +7992,16 @@
     "https://www.invenglobal.com/articles/30028/neptunes-gunner-cat-surpasses-35-billion-won-in-cumulative-revenue",
     "https://www.invenglobal.com/articles/30025/roblox-reveals-annual-trends-with-2026-replay",
     "https://www.invenglobal.com/articles/30024/webzen-updates-mu-pocket-knights-with-training-center-content",
-    "https://www.invenglobal.com/articles/30023/building-a-year-end-gaming-desk-setup-with-the-logitech-g3-series"
+    "https://www.invenglobal.com/articles/30023/building-a-year-end-gaming-desk-setup-with-the-logitech-g3-series",
+    "https://www.invenglobal.com/articles/30022/gyeonggi-innates-yoon-young-jin-inducted-into-esports-hall-of-fame",
+    "https://www.invenglobal.com/articles/30021/tainted-grail-a-king-foretold-closes-the-series-in-spring-2027",
+    "https://www.invenglobal.com/articles/30020/starward-industries-and-11-bit-studios-release-the-invincible-on-nintendo-switch-with-30-launch-discount",
+    "https://www.invenglobal.com/articles/30019/muse-games-sets-february-18th-2027-steam-release-for-stars-of-icarus",
+    "https://www.invenglobal.com/articles/30018/kanotype-releases-free-dungeons-by-the-book-demo-on-steam-ahead-of-december-24th-early-access",
+    "https://www.invenglobal.com/articles/30015/beamngdrive-041-update-adds-snowy-north-cascades-map-on-steam-and-ps5",
+    "https://www.invenglobal.com/articles/30017/the-game-awards-2026-hits-record-peak-viewership-of-577-million"
   ],
   "title_hashes": [
-    "88e5d726f0764537ab6cf781f0ed1fcb",
-    "17a30edd501a6707c4404810c2ef3e49",
-    "338eec1de0f085f132badc0b58e7a87e",
-    "cfbf02d7742cf4219eea7977d71d7145",
-    "46a8f88c2ea1db2e77f9dded483a93fd",
-    "967ef2eb34634ba418db94dab610ba6f",
-    "469fbde1f9a12f432065ff300020c13f",
     "480c7ebd3455c541e423d5666848ddf4",
     "a79cf1357e8069ae54b3a0037d8849ea",
     "f6d5ae2136d0babea1a52410e763ff62",
@@ -16001,7 +15994,14 @@
     "367093ae192ab68835a2a2457db040e5",
     "2b15198f7c64bd5da348bb55ed19631b",
     "26dfddcd4e87313c6c39b614cdf62692",
-    "cd3de0dd4a77be79734dea4488c46955"
+    "cd3de0dd4a77be79734dea4488c46955",
+    "b2473b1125bd037a9f98159fe019bf39",
+    "1b0acdd35fb2a8f4898c656290a6e172",
+    "264d3b2a252528bc89754620da2bc195",
+    "81c774c964df9f2df514c6ab46571d3a",
+    "87ac4d48b944d9f5d53dec8dbae82ef1",
+    "f64ea8d63386efe4d8c55bb76e379c7a",
+    "cd7dd1cc6ce6ea80be7ec2027a2255a3"
   ],
   "transfers": {
     "pages": {
@@ -20768,6 +20768,26 @@
     {
       "t": "building desk end g3 gaming headset introduced keyboard logitech mouse products series setup three year",
       "ts": 1797391891.6296167
+    },
+    {
+      "t": "achievements been esports eternal fame gyeonggi hall has his including inducted innate into jin major recognition return three tournament victories yoon young zerojin",
+      "ts": 1797391896.4534001
+    },
+    {
+      "t": "2027 announced awaken big billed closes credit dark developer fantasy final foretold grail have image journey king questline realms rpg series spring standalone tainted",
+      "ts": 1797391899.9343472
+    },
+    {
+      "t": "11 30 adventure available bit discount driven eshop fiction have industries invincible launch nintendo now release released science starward story studios switch",
+      "ts": 1797391903.4642076
+    },
+    {
+      "t": "0 41 5 adds beamng body called cascades drive driving free has its map mountain new north physics playstation ps5 released simulator snowy soft steam update",
+      "ts": 1797391906.9719212
+    },
+    {
+      "t": "2026 5 77 according all awards broadcast charts concurrent esports exceeded game hits live million peak record set statistics time viewership",
+      "ts": 1797391910.5674942
     }
   ]
 }
