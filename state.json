@@ -1,13 +1,5 @@
 {
   "urls": [
-    "https://news.google.com/rss/articles/CBMitgFBVV95cUxQWEcwNjFnMkxSZHZtTmFoM1dPbGRRbFRLdjl3U1RxaXZfcFo1Tmd6VWJ1TEVmQ0RnMjZjSHpaekp4RlBCYXU4d2tPZkFzZkc4NDdJbWVJemUwQUlPRXZkYXZiQlJ3S3dzQ2hGeGNPT0Z4dG5hTXpXLTd0dFpzbjRCa2tXUHI5b1g5Nm1TQm5hTk14TV9RN3VMdHpQUHBhVWZzYTNNb2xHOGIwTGxtaVhJaWt1TEt2UQ?oc=5",
-    "https://news.google.com/rss/articles/CBMif0FVX3lxTE1tQ0k4bFNmdHY1TTE1eWZDbUc2MGZqdXBXNnFmN0tGVzRkZFpOem0xSzRTSmZjaGc2LU5mczhRYkxaYnBnUVRfVDRoaXNIV2NyaTdNcC0zN0o0SDZfb2UxTzBUc2xSNTU1c3hVeFlDVHQ5SWxobDBNR3QwRXZFbmc?oc=5",
-    "https://news.google.com/rss/articles/CBMiTEFVX3lxTFA4V1g3M1QxcXNtbEMwR3kxUlZyLThmMkNPWHFUWXRBSjd4Tl9kVVdtOFpCb0dBaXp5ZVBTRG5kSlQ0VzBJMHkzS3pqU2E?oc=5",
-    "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9NTktsRGVXWWVKMUtYM0wxN2RXRWo5ZXV2M2x6SDB1T3RVZmtRSUphTjJsS3lhcm0weVJrTWVZb3UybWx0SWZ1VHNJeWtWTVJ3UzJQZjN5M2lQczhT?oc=5",
-    "https://news.google.com/rss/articles/CBMinwFBVV95cUxPUVB6WXFNT1BjMnVGX2NqUnZ3MVJwQXhGNnhxWUMxTTV6a0pUYUNBSFBLaXJ4cDVGZzBhQXhGRTlFMUV1bTJWanFzZ09WSEhpQkQ0N25pa3dYWmdjZnA4bWpJUTl0NFJxZTNGRmxIc2hTeWpyNlhMWWpFeDJzZzdDcjZqZy1QOERKMXRDMklxTU9sR01Kd1RHMWFQV3ZDcVk?oc=5",
-    "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5LbnRURFpnZ2Z5VHRTVUtiX01JVzVXNkt2RDl2Z0kwc1RBYm55VVpQX2Uwb3VBRGNFOTNQeDdtOHRtTmt0XzdJREVaYnFESFlLTjhyY1FmZmprZw?oc=5",
-    "https://news.google.com/rss/articles/CBMijgFBVV95cUxNejVMSkVZVDhlaURfbjU0WWxFUVFFNU5yMzBWUWVmVFdOY2RWbFlZRE01OTVDOVVDN2V5TDVydmtGSkNNQnJzMnpyUjJfd2ROM21jYmVqR0J5UkdVWEh2ZzhfSzFlR05vUkl6N3JuSlQ5ZFFsM2FoYk4zc2M1a0VQd250d0RSaGFDNjlWODJR?oc=5",
-    "https://news.google.com/rss/articles/CBMitAFBVV95cUxOc1lDWDV2bXBXbTJ3cEFTbHU1TkhqLVpmSV9VbTY4T1BpNVFBcWhkOW9STWd2c1I0UkFlOUdNM2VZYzRXSkc1ZGo1bjZERHlYR3VsN2FrX0p4d2VFNzFvX3dPY0RGLWdfcUd0UHhBOEFsbGZ1MDhGNDFaMnNVcHJVdTRacGxRTDNFdGRmTUtqQmZ4ajNfU3FGNTh0TWVaekRyMXpiaTVsNTc1MU55Q1VmdGt3MEU?oc=5",
     "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQenU4M1pUVjRzMW5uUzFZMnk1MmhxbTd1SmpYZTNzRGlXcWs0Rm9JRVJYakpxWGxyc3JPSlg4LVRJVXdaSXVpaHJrUzBRTDlUZlNkTnBfdnZqbnhnZFNtdEF4ZFg3aW1HLVV4QjFIQTA5M2xFdzJIeVpKeHJ5dldKQ0FBalU0bzMyNnNNbkYyQ2RyYzV6MldWYklTNE13WnZ4T3N4ZEZsMEM1M0JjMlJiaWdQem5LeVM3Z0wwa2FtR3BzYkdTVDhHSXA2eHhTWHU1RllZTlFHTEFVelFhaDFWNGFzQVlKTVHSAewBQVVfeXFMT1l2U3JueHU0WG5IYVA3RDJMVVA5UVprbGVrT2w4YnlQYi1reFRaeTVOR0gxQ1UzR0NUVklYNjNwZjBYbkZvcnp2UWEwV2dTc05SRm1CNExfTE5GbmNiSmhKZ3pNNE1SSHJNUUFndUl4OERxNDFBRGpqUUk3TDF5X09VQlhMNTJlbFNOZzhEOUk5ZEMwNVhLRE90M01MdGVwRXZDUTROd281MWl0cG1wbUd5cDJtY2hUTzB5bDhYeVQ1MFJNNGtrUkFuMVAxSDNiRHF4YVkxNTdGTkJVMW5GYzRvU3Bxb01fN1dxLW0?oc=5",
     "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE96N21mSEhjQjc2QzRrUUFIdmlmTk5WQmNmT3E5WDBkRHNPdlVGdkpIT0pkT2JWMzF1eVFTVEJrcnA4d1Atc1lULUFPaHV4d1cxV0FpQzN3bGtlb3gtNERXUmZQZjNHbmc?oc=5",
     "https://news.google.com/rss/articles/CBMieEFVX3lxTE9iY2V2bFhOWGc1djMtWE5nU2E1TWxCSTZVWmQ4WW1faTRfYkVoUEJIMHA4dk9YX3lyOWE3ZEZ3aUg3Q0dIRndhR2RjMnJOWEdYUW1DVHh3ZHZMNW5hdjZtZHVvbktRTmdiUm9TVVVKc2NJQTh4WU9mcQ?oc=5",
@@ -7999,17 +7991,17 @@
     "https://www.invenglobal.com/articles/30059/lineage-w-introduces-quality-of-life-improvements-and-christmas-events",
     "https://www.invenglobal.com/articles/30056/splitgate-studio-1047-games-publishes-postmortem-now-down-to-about-25-staff",
     "https://www.invenglobal.com/articles/30057/com2us-holdings-opens-global-pre-registration-for-asvald-the-unseen",
-    "https://www.invenglobal.com/articles/30055/maplestory-worlds-unveils-2027-vision-for-3d-and-ai-creation"
+    "https://www.invenglobal.com/articles/30055/maplestory-worlds-unveils-2027-vision-for-3d-and-ai-creation",
+    "https://www.invenglobal.com/articles/30043/equipment-recovery-begins-sword-of-the-absolute-god-returns-sol-enchant-dec-16-patch-highlights",
+    "https://www.dotabuff.com/blog/2026-10-29-gameplay-mechanics-that-could-fit-dota",
+    "https://esportsinsider.com/2026/12/based-and-1win-expand-private-club-to-six-belgrade-lans-with-one-before-major-cutoff",
+    "https://esports-news.co.uk/2026/12/16/lithuania-down-egypt-in-33-minutes-for-third-iesf-world-championship-win/",
+    "https://thegamehaus.com/nfl-draft/nfl-draft-prospects-in-the-2026-68-ventures-bowl/2026/12/15/",
+    "https://thegamehaus.com/college-football/2026-68-ventures-bowl-preview/2026/12/15/",
+    "https://thegamehaus.com/nfl-draft/nfl-draft-prospects-in-the-2026-dukes-mayo-bowl/2026/12/15/",
+    "https://thegamehaus.com/college-football/2026-dukes-mayo-bowl-preview/2026/12/15/"
   ],
   "title_hashes": [
-    "1c4e5ae44cfd3cdd9965c6074d5c6d63",
-    "850d1d695ede7a8ff8904a779f7082ca",
-    "a31766084133beedeefacf37c151b714",
-    "850d1d695ede7a8ff8904a779f7082ca",
-    "5fc95371e60932bdcbe6d9267a78fbbd",
-    "850d1d695ede7a8ff8904a779f7082ca",
-    "850d1d695ede7a8ff8904a779f7082ca",
-    "850d1d695ede7a8ff8904a779f7082ca",
     "850d1d695ede7a8ff8904a779f7082ca",
     "e12d0b22c290ec0602eea9fd43a55666",
     "db7c5da45c10d956d3f3f660adb7d184",
@@ -16001,7 +15993,15 @@
     "69fed34dc99129603c6673387866ee2d",
     "9ded550b6d0dfb6f4d5db5271ec46c2c",
     "8b4f7b6e4be824663f5155f7013290e5",
-    "51a952c11cf0661ad52285f9b0466c55"
+    "51a952c11cf0661ad52285f9b0466c55",
+    "d8aba8e801f95395e3b5ff2a1976dd53",
+    "609c03eb03378ae43eed93792adc4322",
+    "5352e8320b095330fcfa86d6b468db6f",
+    "aa26f2087762dc6e33f39c81588fb2b6",
+    "223aee56538c389dbc0d581bb3af2619",
+    "b8ddb308b9783a766b23ca345d9e1039",
+    "1e469fe042c872b7c9f6f8fbe0f9a1a2",
+    "0e73c12f3132558f95273d4c6262a2a4"
   ],
   "transfers": {
     "pages": {
@@ -21136,6 +21136,26 @@
     {
       "t": "2027 3d announced content creation includes introduction its maplestory nexon unveils vision which worlds",
       "ts": 1797432460.5961034
+    },
+    {
+      "t": "1win 2026 2027 aires based before belgrade buenos club comes cs2 cutoff esports expand invites lans major one only partner private ranking run six them title two will",
+      "ts": 1797432465.8246462
+    },
+    {
+      "t": "0 1 2026 33 beat best championship continue down egypt first group iesf leaving lithuania minutes one reading searching still third win world",
+      "ts": 1797432469.2281096
+    },
+    {
+      "t": "2026 68 against alike all allows analyze bowl chance competition draft each eyes fans game gives here nfl prospects scheduling scouts season solid ventures",
+      "ts": 1797432472.6816072
+    },
+    {
+      "t": "2026 5 6 68 7 bowl central chippewas features herd here marshall michigan preview thundering ventures",
+      "ts": 1797432476.046606
+    },
+    {
+      "t": "2026 6 8217 bowl carolina duke features fighting heels here illini illinois mayo north preview tar",
+      "ts": 1797432479.4190743
     }
   ]
 }
