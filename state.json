@@ -1,14 +1,5 @@
 {
   "urls": [
-    "https://news.google.com/rss/articles/CBMisAFBVV95cUxOZHY0cl94czlZcmZ5S2F5MEQxaWw1Wkx6bk5BbG9qN043T3RWVjlCSUVGSHRiOTktM2dmcGJ1WEZ2VHZ2MXB6ZHp5a2h0akVVNnNBdG80eHNGS0NtSGlIbGtFVjNocl9HbUV4UUtnUkZRRXhOeVlLRHZpUmdUMFZCeWtBazN0OWlpa1lSSjc3LWhoNlBVaGRodVFyVTZIclNweHFPV0JLRFpBVDRpQzUtSA?oc=5",
-    "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNUVZJZkFOU3dNVlNrRlBzX1c5b0NudmtMX0IweWxxRy02QVNfOWI2bTRDWGFyXzVhbkU2RmU4azhpaHFXSjZuSGJDNGszTGVLTFBQWjlkYXVST3hwSGd5RWx5SG9aOEZuRjVqSmhKdWx5VC1SZWQ3R2JvRFFaeUlWNEtxMUc4YzZuaU5TNVlER3VlVlFoTnRSYkpJWUZVR2RibU1jUFZBLU51Y2lOYkZYX0hhTExGWG5wQ1pR?oc=5",
-    "https://news.google.com/rss/articles/CBMipgFBVV95cUxOTWtneEg5OVh5V2lVcVk0ZzNRTW5FQWQ3TVJyeGJBZTVzWloyLVA2U1lhVDNGb0NpVTVFUXcwUlI4YTl0NlhnR2FDMzlYNHp2VVVuWkMtNi1QUHFqaW12ZXh2WGMxVlNXX0h1Y0lnUkVGcDNIRFdjM3NjOU5HNUZfNXFFTDBFRDlLeUltNFJ2TXFzQTRzaUxuRjBwSlhXenR0TkZjalVR?oc=5",
-    "https://news.google.com/rss/articles/CBMisgFBVV95cUxQQmhIZ0FWS3U3dzJXTTQ1Qzl4TVZLaFI0Zzg0cVlNWGl3YkFGMXhSTHNMVEZZS3pkZ0g4aTdab1NYRmpwbGdqOTNEbFR4elFxc0pDZlRMeXh1clJjT0ZvTWt0dTRkTUljRDRnNjgyTkxjelVXdUR1VHZHMmc0OGI5clVVUk1HbkdFbWRHMnpZRlJaMEJUVlJ4cFZ5c2twTDFMOUNXbHpWNWZCRGRvNnhPaWZR?oc=5",
-    "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNNlZ5d1o2QVM4cTVzM1ktdVVZU3p6ZGQ5Mnh0RmpRbE9wYVZza2t0d1JERDJiRUh6T01POHlqc2VDVXJ1U1lkRXJTS0RfVXN4MktqUGh1dHhEVlk1UFAxVkNUaE12VGp3RE5qSWdvcWtZVUhXVHdYYnJEMWp3SXpmMUxfTlZBekRoM2Nid2p1T0QyazktQVlJU3prekFKbHdFUEdxZUFTUDJ4b1E?oc=5",
-    "https://news.google.com/rss/articles/CBMiYkFVX3lxTE0wTGhCeEFkSzBjRGpyTWJ6cjFWTmNXRU1tcldXZ3lDc3FydndiVzNKN2UzZF9IUzQyVFhyQjAxSXZoeTlsazl3emRWOXI0bVJfWUU5Z2tWN0lVWmE1WnJFSk1n?oc=5",
-    "https://news.google.com/rss/articles/CBMilgFBVV95cUxPejE4T2ZkSDlnUmwzMUNyc0lDV1l3TzJaLVg5RUFjTGJHbmRfektXTlU0S2ZIWVZaWmVVdTdJQ1gyYktBeldFT3FfRFZhX1FzbThZa0VYX1JoSVhuOTF0ZlVaOHg1cnRYWUFMR1R1UkxMVnNjaklLMS1QaHJDTzlGM1ZMY2I0Y1E2OVhfUHU1WEpqU0Q2WUE?oc=5",
-    "https://news.google.com/rss/articles/CBMigwFBVV95cUxOaUtia0s4OHByWHEzWUZVLVRYUjdINENCQUE1aURaWGJIZDNIanYyU3EyRkFWNWZibzc1ODVSZXRvOVBpYmh5WUJSUHZWQXhHTGs4TW90Ul9vaTRzLUxDYUxrd25sb1JtVGUzM0hpTVJYclNHR0xNZFcwSW5vcUYwNFJGUQ?oc=5",
-    "https://news.google.com/rss/articles/CBMinAFBVV95cUxQc2tEcGZ5cHl5ZjBheG9KMDJjRjB4dGRvMEpoa1JYeVJWRERVYWhTdGZ3SVNOVmFZSFloM1gwOWNLRV9HeFp5Q3BtWjJTNmhXOXF4SUpENzh5T3ZpUnpKcEl3Qk1HWU1oZnpnTGRsS21kZVlPYkk3RlozdFlvb21SVkNva1JUbnkydWsxN0RjYnNRR2tjbWgzVXVrYlk?oc=5",
     "https://news.google.com/rss/articles/CBMibkFVX3lxTE80Qjg5cm1WYkFsSDNWVFVPRTBGQ0ZwZ0x5eUpyTVM3LWYwS05TN0F4NmFsSVViZ19yUU1TRFBFcy1id0wzXy1HaWtTSC1xbUQ2SHdEVTEzcjRsTVdFREZWUDhJcWctWkh5bW82Nk1n?oc=5",
     "https://news.google.com/rss/articles/CBMijwFBVV95cUxNR2dGM1p0YzZYX181OXE5c3BybzBwQ2pjbzJrSElkdng1cVVMOUpiR0E5MHI0Vml5bWJ1SUQwSWppZzJaeU9kajhlajRfdFhUMWU3LUVFVkdLeTNsT2pjMEotZDZ2TTBjYkV0X0ZDdElfSEVvUF9Vc2J0eW45dkE5RUtGX0Zjby01c0VKOUFfWQ?oc=5",
     "https://news.google.com/rss/articles/CBMimAFBVV95cUxPVEpkZTdqQnhMLVd5RktMQ0VfZEcxMWhkT3pBbWQ3WkFKdkVOMXRyZlFVeFU2RHJaWE41d2JHNEdtaURpbVpKbVd0U2JUQUFFNjZMemZvNzFua296aHpJVUJ2ZnlNQ1BnTlc5VXhDaGR4SGVLY0hwZlk1dld4QWRTay1wb3BEX2tBUGN6MXFlQ1ZLYkVUY1RjTA?oc=5",
@@ -7999,18 +7990,18 @@
     "https://esports-news.co.uk/2026/12/15/romania-beat-mongolia-in-43-minute-opener-at-iesf-world-championship-2026/",
     "https://insider-gaming.com/riot-games-valorant-give-back-bundle-helped-50-charities/",
     "https://insider-gaming.com/rocket-league-season-25-everything-new/",
-    "https://insider-gaming.com/watch-dogs-legion-is-set-to-return-with-a-directors-cut-including-new-content/"
+    "https://insider-gaming.com/watch-dogs-legion-is-set-to-return-with-a-directors-cut-including-new-content/",
+    "https://insider-gaming.com/tainted-grail-a-king-foretold-reveal-trailer-released/",
+    "https://insider-gaming.com/1047-games-failures-multiple-games/",
+    "https://insider-gaming.com/all-gta-6-endings-explained-how-to-get-best-ending/",
+    "https://insider-gaming.com/gta-6-early-game-locations-make-money/",
+    "https://insider-gaming.com/metroid-ravenous-direct-coming-january-7/",
+    "https://insider-gaming.com/nyt-connections-hints-solutions-december-16-1284/",
+    "https://insider-gaming.com/krafton-head-of-esports-interview-pgc-2026/",
+    "https://estnn.com/palworld-update-1-1-side-by-side-patch-notes/",
+    "https://www.nerfplz.com/2026/12/best-champions-to-play-when-youre.html"
   ],
   "title_hashes": [
-    "65d926179c25f1bd2c1248fb0784329a",
-    "174caa737e28c8aee826c5b9fccce865",
-    "8d7b6f85faf19c054d60719ad866fc91",
-    "4ed50bce4b7c88a6cd6ba883afcc84f3",
-    "f925015b5ed2886a25d8f20c06f673cd",
-    "2ffd95e32a8c856f75685d95706d8e07",
-    "21a6a9234186390d8971a204fe0713d3",
-    "2c23abcac7291625aaf2146fa4041b74",
-    "2ffd95e32a8c856f75685d95706d8e07",
     "f588e7f35b78cf895759baa7b65a6f99",
     "79ef488db0c6ff3bce66a32a3f47e957",
     "c7a2457c4619de4c24ec6c1633f1e519",
@@ -16001,7 +15992,16 @@
     "58d14ee1f24f811cb117dc5baea65c96",
     "02b8a8e5de453dd7e94496215c418989",
     "0b6682e289b1123cb1fd15a6affa21e5",
-    "40e25d9dc614da8e1e0af06e2f2205c7"
+    "40e25d9dc614da8e1e0af06e2f2205c7",
+    "26f0b76885769bf082f0e922fd90400f",
+    "57aa8521fcfca36c878e3b9b8064a7ac",
+    "81c95b1a5adddc43f6f2627b50cdb84d",
+    "4c651076d800ba4e588260a27218e925",
+    "8be74a919a081fc564c7b1aee1774047",
+    "953dc0584258f0708c47970ed33bab13",
+    "0569e217d5351a3938c06db8f14720b7",
+    "56d4a6464eae7e7f9eeed019194a1cb8",
+    "b8607aad4f5fad4a2e4a4adaa6892a9e"
   ],
   "transfers": {
     "pages": {
@@ -20828,6 +20828,26 @@
     {
       "t": "8217 appeared back coming content cut director dogs first gaming including insider legion new post return set updated version watch",
       "ts": 1797391947.6805775
+    },
+    {
+      "t": "1047 addresses after appeare behind developer empulse failures games has major months more multiple post promised promises splitgate string",
+      "ts": 1797391952.592627
+    },
+    {
+      "t": "6 access advantage best cash early easy explained fast few good gta locations make making money post stack take there want you",
+      "ts": 1797391955.9919467
+    },
+    {
+      "t": "7 about appeared coming direct first game gaming hosting information insider january metroid new nintendo post ravenous show specifically",
+      "ts": 1797391959.576751
+    },
+    {
+      "t": "2026 2027 changes discuss esports exclusive gaming head insider interview krafton meta park post pubg reflects roadmap spoke suyong united",
+      "ts": 1797391963.2695737
+    },
+    {
+      "t": "10 almost anyway ask bad best can cham champions fine hands just least lost make night nothing patience pick picks play queueing row something teammates ten that these three tilted when worse you your",
+      "ts": 1797391966.6803005
     }
   ]
 }
