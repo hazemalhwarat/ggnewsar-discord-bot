@@ -1,12 +1,5 @@
 {
   "urls": [
-    "https://news.google.com/rss/articles/CBMiugFBVV95cUxQYlZuN2dIX2c0QkkwYlhodUpWb1R3Q09GN2JqOHo4U2t6NDluV0lTMWZuLWxSeXZWZVNiSzJ2ZXpuRmpYQlJ4Zkg2UWxZWVhqekVFRUNvS3lhd293d1FWS1dLY21CSFBfOWtqdE9OdjU1SVZPQUFZaHFYSGxfRVg5Y3RBSGNJSzhiVWpKTllIQllhMnJtaEJDT0N4MGFqTmZ2enM4V2VHLU9jcFpkYzl2QzBNYkdRS3ZfTUE?oc=5",
-    "https://news.google.com/rss/articles/CBMicEFVX3lxTE4wSGxySTZ5WXkwazhFYzhJd2t0bzUtTTk2ekhaWUFtNFRucVh1aUxHSDVIRnhxN1FzUGxmMTJxa2ZJM0VIUHo2a2M0S0hyVVR0RV8wWUNuQjNwSmdZWThJRTB4cTd4TDVQbzVlN1JvTHU?oc=5",
-    "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNeHllZTlHelc5WFlRNERLbUJSV1hnMllMVDNCZ1NLdURRTzhnV2J4N2hYRWxhd3V1bXo5RHdjUmlWTG50YzF6WWV6LXhpWmtMUEkzTVZwN0d4dnRnZzk0OGIza2RTNmtqU1FnV0F2TnhWQnpEYlVHOTVZQ2MtWV9lMWJMUEZOaXRZT2YxZUxGRXR2ZlZrblhDNkd1VkRRVi00Z2tWb2dhVHozV2RVNnVaeWRDelhSbUJObWtB?oc=5",
-    "https://news.google.com/rss/articles/CBMifEFVX3lxTE5MRTBVNjJNdmhFYXBtYXN0VGVPN3BuVkRlSWdzYjhCNWlWT3RWeHhBR0prVGpFZi1maU1zNHc4WHUyODBsSUhuejdjSlppREoxRkp4RmNlZ0JDXzdYdTRneEhBWEI4SFJDOVBpcklORVJ6Z1p1cWY4Q2xSY1Y?oc=5",
-    "https://news.google.com/rss/articles/CBMiogFBVV95cUxQMFFvM1Z2a210TWh3V1Jia1hhc0ZDSXluaVZqTUx6N0RoWGRzMTM0MExWV0FFTE1DQ0dXS0syWmRoZjl6ZUY3VXdEWXVETm5hUHdmdTY5U3YtM3Q2TlNnVVI4UEtXTEFqMk5fQ01BVnMtTmVFSHk1eGk4all1cXdIb3RHZjJ0T3ZGa1p0SzRHdG1YYkRKckFvekI3ZEF4YWVMa2fSAVpBVV95cUxQLWlNQVh3R1o3dHRJS0FQSHZleVM1MWFIem9kQVlUdDB5c2hFRW5CUFFoWFdkQUtNVXMyejRzcUc1SkZlenVmaEVPZWJOTDFVQUpzaEQxNFlFQnc?oc=5",
-    "https://news.google.com/rss/articles/CBMixgFBVV95cUxPRlNoZEFGYjNfYTVSU0NaY1FQaUJDS3Npa3c0S0VudGZmcXduUUxKMnFwcTY1c3dnQlQ5OEFhQUJxYzB6cF9GOVQtZDQzTld4Nk9icV9Pak9uY2xYeEFScGtCUnFjQ2x6ekQxNGFOZ0o1LW55dnltMjJPVnVUa1ZnVXdON1lBMlRGdWxNdDZMMEdQckRia2gwc0JCM1FqZ1ZJZU50U2ZVei1qXzAwMFRjZ181MHFMZXJfN0NMYnM2NEJGVHVUb2fSAVpBVV95cUxOX00yZV9oZkd0X0hBOGY1VDQzYzJySXFhVm1RR3NibW84MEVTYl9GTGpoMHNhTEZKOHg5NWJfd2kyMUM0VmdNVDE4OF9MNkxYYzFNVzFlbnhQX2c?oc=5",
-    "https://news.google.com/rss/articles/CBMipAFBVV95cUxPbHVod05XTmJKV29UcGdLNFBYYzllUGR2U3E1Sjg1OWZ3cG9oZ2Y0UUluUndHMHhnR1paN0UyMDBQekNOMkgyMGpTdnZlWTNvRUtoSWVNaHNVS0g1d0wtcDkyYnBIbVlndUxXRVJ4VThsVV9iUDZuMkJfNGlTa04tVEltVlJPcVJCTFJCSEtLTWFTVzhDNV9UYUhyb1UxaERqN2o2UdIBWkFVX3lxTE1BY2FEalhpTE5VSUZ2VVRSclhKLUpLaDVEU09qMnJnZ1pVb2NJenhPei02R3VacURBTmdxWVdndEdscVhuUmh3S3IwMFVKczcxcUEwaVNxWWliZw?oc=5",
     "https://news.google.com/rss/articles/CBMisgFBVV95cUxPZUFWRnhLY0ItMmVkNDc4RlozN3NUWFFjdnFmd2tDTUJFOEZvSmdTd2h3a2RFNTB4ZG5MdDYyLWNSQk1xaTdLY0VnTFdrYXE2Q2pIRld4TzRFTkk5TmV2dHFwWndaX0hrS3VYV042OGFWWENPaUpTUnMzajVOSkctOWRKdDJhRXVDWU9kdHdBSEhMcWlVa2wyQkFZODQ1emg1LS1Lb0NGX2VvVnJyWkdmMzZ30gFaQVVfeXFMUEdyMFpPelVJbzlkcVh2U3B2cnhXRGpTMUNpazlZY1k2T0s5aVI1WHpJR2pfb1lDaXhJSURPS0JQQ3FEVUVneDJ4andYM2VfdFd0UEtCWG1RWWNn?oc=5",
     "https://news.google.com/rss/articles/CBMiswFBVV95cUxQTjF5aG1NcEp2ZGxHWFh1dThSTkMyZ1BwRmJCWjRYTVRIaFJTSmF0VXo3c1M4dkdkMEhhWkJHdGYtZm85STdEQWFERDNFTVlOWGk1X3FfZWJHWUdNNm44cmVETHhGTnlXUlp6eXN0VEVMYlNwUkRIcURudWdmM0VRSGdNbzhTd1RhQ19PbVJNdHNaV3lXOTdlR3BjVDEtNVZ1SjJyVFNnd1VqNWx3d1l5S1RPc9IBWkFVX3lxTE5CZC1wOGh4MW55X1pGdEhvN1dnOFdUTTdSTmJFakdOZUp3eU9POG9IOU8yNXZjZkFtWTB4TUREZllLNzJ3UWoyeUxITHotU0czSjk5WjNGOHc3UQ?oc=5",
     "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOTml3RXcweGRnaHNoeThiWHg2bEo2UE5kY2k0aFJ4QUczRWU3ZVRUVndJVnJWdXExSVJjUklCaVRiU05CSWFfVk5qSFUxd2ZoX2tsR2hibm1Zem5tUktDY1R1b0xrRlZMTUF0TzBkTHpPOXpsTzBZMFhib2lPeXgxVXhoaVBmVmJpQ0NyVFAxWHNpWml2Mmo0N2hvUXBOSzJPMUxDN3RqYXJybG42RWNhb0RYalhxMy1mbGRjTXAzT0pTTlk?oc=5",
@@ -7999,16 +7992,16 @@
     "https://www.invenglobal.com/articles/30069/smilegate-suffers-data-breach-of-6953-records-emails-of-stove-users-and-partners-exposed",
     "https://www.invenglobal.com/articles/30068/la-tale-releases-first-winter-update-night-of-the-witch",
     "https://www.invenglobal.com/articles/30067/chaos-zero-nightmare-donates-to-support-children-at-risk-of-hunger",
-    "https://www.invenglobal.com/articles/30065/ncsoft-updates-aion-2-for-the-christmas-season"
+    "https://www.invenglobal.com/articles/30065/ncsoft-updates-aion-2-for-the-christmas-season",
+    "https://www.invenglobal.com/articles/30066/raven2-launches-major-update-arena-opens-dec-18",
+    "https://www.invenglobal.com/articles/30064/smilegate-launches-100-day-anniversary-update-for-eclipse",
+    "https://www.invenglobal.com/articles/30063/your-name-director-makoto-shinkais-next-film-to-be-unveiled-on-the-17th",
+    "https://www.invenglobal.com/articles/29971/every-door-is-different-inside-warrants-ready-or-nots-lone-officer-story",
+    "https://www.invenglobal.com/articles/30062/awakened-agent-and-ferrika-arrive-bdo-dec-16-patch-breakdown",
+    "https://www.invenglobal.com/articles/30061/tainted-grail-a-king-foretold-announced-as-the-series-final-game",
+    "https://www.invenglobal.com/articles/30060/lost-records-bloom-rage-tv-series-in-early-development-at-warner-bros-variety-reports"
   ],
   "title_hashes": [
-    "af2a9fc4771887300f1bc7f1a0d792af",
-    "da29a8943efca18600f592177afd863a",
-    "eedc046b469658876333234ece5ac256",
-    "d1169a2c566b21aefb4371d1c849427b",
-    "2e155e5587e247e80e4b34ab3477841b",
-    "aa608a52eacb4ca94508ce66cbd7cb38",
-    "98d415fa45226016719d33fecf1f5780",
     "8586c4c13d75fa389bd4eb7238398c93",
     "cd0f43a18da44d1b4008283168cd0b6f",
     "a314b332c48903299b63f0ad570a9a4f",
@@ -16001,7 +15994,14 @@
     "8e465b706a8dea35ec9f92ceaa592d5d",
     "037065c17ccb66b0e5f7c347923377dd",
     "d91c50b4b93c3963175a7a7f0f5ba5b7",
-    "7948e17176362e4c48620c795b6630b2"
+    "7948e17176362e4c48620c795b6630b2",
+    "cae088fa8343336b8fdbb528f40e8413",
+    "54fcf9900e9901611c03e10ccefc4bf9",
+    "9663ea847960c5dc73ae593d3d13c3b3",
+    "0f77cb9fda4fc9b24475e6583f563797",
+    "f5e557330fd22be18e460cdd753d08c3",
+    "2700982dd336e645b60f61341be68e18",
+    "cc24938e4392fab13aaf219016fbcbbf"
   ],
   "transfers": {
     "pages": {
@@ -21096,6 +21096,26 @@
     {
       "t": "16 2 adding aion attendance checkboards christmas december housing improved its mmorpg ncsoft new season seven system three titles update updated updates while",
       "ts": 1797432422.6740115
+    },
+    {
+      "t": "16 18 1v1 announced arena content dec december first has introducing its kick launches major mmorpg more netmarble off opens raven2 released season that tournament update will",
+      "ts": 1797432427.7540202
+    },
+    {
+      "t": "100 100th 16 anniversary announced awakening celebrating day december developed eclipse has hereafter launch launches major mmorpg npixel official released since smilegate that update",
+      "ts": 1797432431.266142
+    },
+    {
+      "t": "17th announcing creator director feature film makoto name new next shinkai suzume unveiled weathering you your",
+      "ts": 1797432434.6869566
+    },
+    {
+      "t": "different door every free games inside into lone memento not officer plainclothes publishing range ready sending story void warrants",
+      "ts": 1797432438.076042
+    },
+    {
+      "t": "based bloom bros development don early lost nod rage records reports series variety warner",
+      "ts": 1797432441.4599743
     }
   ]
 }
