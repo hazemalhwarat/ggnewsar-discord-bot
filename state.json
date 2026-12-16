@@ -1,10 +1,5 @@
 {
   "urls": [
-    "https://www.hltv.org/news/46043/singapore-major-stage-1-day-2-matchups-set",
-    "https://www.hltv.org/news/46044/twistzz-leads-the-way-in-fazes-drubbing-of-bcg",
-    "https://www.hltv.org/news/46041/m80-extend-9zs-woes-to-move-into-1-1-pool",
-    "https://www.hltv.org/news/46040/chr1zn-its-the-first-time-we-have-the-pieces-to-push-for-a-little-more-than-just-being-at-events",
-    "https://www.hltv.org/news/46039/faze-to-play-bcgame-as-round-1-ends",
     "https://www.hltv.org/news/46038/wildcard-send-faze-to-0-1-pool",
     "https://www.hltv.org/news/46037/liquid-annihilate-bcgame-13-1-in-singapore",
     "https://www.esports.net/news/gaming/spirits-420550-forfeit-shrinks-esls-2026-club-incentive-as-navi-tops-the-standings/",
@@ -7999,14 +7994,14 @@
     "https://news.google.com/rss/articles/CBMihgFBVV95cUxNak9YWUlzYlphVWZKTDgzTmhJeDRBcy1FMXdwdGwwRzdMQmg0VDM1RC1STW5lQThfSFFWUW5JZE9SUC1kU29scUZwMGRiLTFyb1FFaUMtMERwV2N6aWh4N3l6RnJKZFFkdkdtZHV0NlljNVlQOTlycDhPWWQyMXJHcURyY3R3Zw?oc=5",
     "https://news.google.com/rss/articles/CBMigAFBVV95cUxObHJzZ25xT19wcnZ6YVM5eXhOZ2Z0clVBWmVPM21mWTJpYWw5YWg1cjNFOTZEOHZoOFJVdE5LUWx2UmZqdTFVSU0xbkk1UlRtaU9jYm1mWWVBNmxxRHV2VE5wVzY3TWFqRG5SR3ZCdUNLaThacWlnYXZJMjU1OXZEOQ?oc=5",
     "https://www.talkesport.com/news/cs2/pgl-singapore-major-2026-most-used-mouse-keyboard/",
-    "https://www.talkesport.com/business/savvy-entertainment-ea-savvy-games-andrew-wilson-ceo/"
+    "https://www.talkesport.com/business/savvy-entertainment-ea-savvy-games-andrew-wilson-ceo/",
+    "https://www.talkesport.com/business/fnatic-administration-crowdcube-investors-no-return/",
+    "https://www.talkesport.com/news/fortnite/fortnite-crew-price-increase-turkey-306-lira/",
+    "https://www.talkesport.com/news/cs2/sinners-bench-kisserek-investors-takeover-cologne-major-stickers/",
+    "https://www.talkesport.com/genshin-impact/genshin-impact-7-3-anastasya-danica-among-us-code/",
+    "https://www.talkesport.com/streaming/mrbeast-nuketown-rainbow-road-fortnite-real-life-beast-games-react/"
   ],
   "title_hashes": [
-    "7b5e6a4a486ef9a70bd112a91d07e126",
-    "cc6eec2048d7cb7109eda17b8498e428",
-    "0802dfc7d524d6cb22ca24adaa0f65d9",
-    "a8476538fa5931b9cf3b52719c547d12",
-    "198b768daf9abd2e283e7f7b0f373d5b",
     "b5543c5967b809f624b5699d645642c9",
     "b16076947ef7e8029e1b785db33a4868",
     "a20d335071378138a0b2f43e0076c88c",
@@ -16001,7 +15996,12 @@
     "8dc2b8f0f4b3e469b4c6accb0828d0bb",
     "368e926b2f6a91d312982956b19b4d96",
     "1dc86ca6f47891666dba254225be2168",
-    "e9aae0a564c121757d9e1c588829b6b0"
+    "e9aae0a564c121757d9e1c588829b6b0",
+    "2f89d45a59a99ebf4cf956147e8bb42b",
+    "3200cc6a7facf670bae2ece28773ee9f",
+    "2650a1b0ce2338ba8fb92dbc9241eeae",
+    "d0f7a76e402261b45a9d77591c592c35",
+    "08b6b0e312c8a8872ee77b1bb873d4dd"
   ],
   "transfers": {
     "pages": {
@@ -21236,6 +21236,26 @@
     {
       "t": "andre andrew become bringing ceo entertainment esl faceit games gaming giant group has into launched one pif post savvy scopely wilson",
       "ts": 1797432556.8560395
+    },
+    {
+      "t": "administered among any back but buys crowd crowdcube everything expect fan fnatic investors lose mat mathews new not owners parent post return sam sannpa says shareholders should",
+      "ts": 1797432562.042571
+    },
+    {
+      "t": "1 15 2027 306 5 54 79 97 crew epic february fortnite lira month nearly post price quadruples raising try türkiye",
+      "ts": 1797432565.6711338
+    },
+    {
+      "t": "after bench benched blaming buyers calls ceo clubs cologne door euler face have investors kisserek major max open opened other post shift sinners slap sticker takeover talks valve",
+      "ts": 1797432569.1407654
+    },
+    {
+      "t": "3 7 among amongsnezhnaya anastasya code crossover danica genshin impact live new post redemption",
+      "ts": 1797432572.510905
+    },
+    {
+      "t": "3 beast built fortni fortnite games his life minecraft mrbeast next nuketown opened players post rainbow reactions real rebuilt road season streamer video",
+      "ts": 1797432575.8537252
     }
   ]
 }
