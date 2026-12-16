@@ -1,10 +1,5 @@
 {
   "urls": [
-    "https://news.google.com/rss/articles/CBMib0FVX3lxTFBYNGJTb1RtVi1faEtkc1VVVDh2SEcyYWFzUEhpVW5hTzROVS1tSjZKcVBTbHVObXctVGFseXo5YVpVQzZsUU1zNjFvMmNPTE1DVXpyRUI5UllITDFrcEFMZDlpZlVWQ09ZTmF1R0ZJQQ?oc=5",
-    "https://news.google.com/rss/articles/CBMihAFBVV95cUxQOUh3TXJNaGFIZnRpc3VySHNNZlk3SG5zTF9VeFQxbmQ2VFdocVM2OUVxRHAwSTc3VjF5MTFfWDNTOG5naUwyNkQyNEY2TFRvVVRWT0dsZFNBUURFUndYdkUtekx5cExiRlk2aDZiTzNsbm04LU1OMlp0VTdhQS1ZOTJSdHE?oc=5",
-    "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBlYXhnMFJmSkg3QUdINE9OMFZobFBkdXp2aTFmYXltMG9XaUFLcFpwaTFJTG1TWnoyQ1dHVU9keGgwbXNYOHpjUERNY0NhN3JzQThPbm1rRWlYS3JCdzBtdk9XUWNHbG5Q?oc=5",
-    "https://news.google.com/rss/articles/CBMiekFVX3lxTFBBblJIdF9JalVubWdSdE5OSjhzU2p0NXZaUWFPTmw2TEhjWmdaS3gxUlBUcW9RTThBMElYTGRuY0NYR2otVWlJYXktbGdQd1JQOUJFU3g0bzd4RzU4QlNWU1lFUmlJOXlfU0ZfREZsOGtFalVuSjliTF9R?oc=5",
-    "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5NRS11NFZ2RzM3c1BUajVkclFTNFpuUEp2a3AzakxGSmtYX04xbDFkRmVWVE5VQ2htNjlmYWFtSUVvd0pqUmZ2SU9ObFhTSzZGamt2RHk0S1E?oc=5",
     "https://news.google.com/rss/articles/CBMieEFVX3lxTFB5MVNxdTN3cGVPdF9wVlQyNEw4djZWdnJVSzJfendnbER5dkNBSjZhWGhIUXNZRmVpMTA4THNQd0NwRlo5RzJLbnptY0lnVGk5YlluNUtoYVNidEdVSnphajFEVmhCOWtWX1ZISDRRcFk2a05MSG9RcQ?oc=5",
     "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1oTXVvWHBoUDVXLXotVmplRkZiM01RRy1qLXJMSGFzV3k2cXVLcG9ISFptcDRVcFo2Zm5ua3lQd1YzRkdQbFZlRldiQS1JTGQzYnlNQnF2WFVaVWZSSkM1SFhaVQ?oc=5",
     "https://news.google.com/rss/articles/CBMidkFVX3lxTFBOWlVRbHV4bm9sNjIxYmJjUnFGYkUyVGVxMmI1d19RWFlMcFBpM0NEem1wUFZFSm5yOHc2TFhYd0xPS29saERLenpBRndzbVNkNGlZMXAwWkNtQS1fVWxBSHM2bEo2d3VRV2dNanltREx5a3k1ZkE?oc=5",
@@ -7999,14 +7994,14 @@
     "https://www.gamesindustry.biz/more-than-160-blackbird-interactive-workers-unionize-with-cwa-canada",
     "https://www.gamesindustry.biz/saros-star-rahul-kohli-says-harassment-of-minorities-and-women-may-stop-him-taking-more-game-roles",
     "https://www.gamesindustry.biz/electronic-arts-to-become-part-of-savvy-entertainment",
-    "https://www.talkesport.com/news/valorant/valorant-2027-plans-2-5-million-bans-neon-nerf-radiant/"
+    "https://www.talkesport.com/news/valorant/valorant-2027-plans-2-5-million-bans-neon-nerf-radiant/",
+    "https://www.talkesport.com/news/cs2/f0rest-vac-flagged-cs2-premier-cooldown/",
+    "https://www.talkesport.com/news/cs2/blast-las-vegas-cs2-major-2028-teaser/",
+    "https://www.talkesport.com/news/cs2/team-selected-seeding-esl-2027/",
+    "https://www.talkesport.com/news/esports/roblox-rivals-esports-nations-cup-2027/",
+    "https://www.talkesport.com/news/pragmata-has-sold-over-3-million-units-worldwide-capcom-confirms/"
   ],
   "title_hashes": [
-    "d23c40d4f4ae1fcc6399a98bb54a1ffd",
-    "4569a96ddf135558f13603611f66b763",
-    "0fdd8f20b9e8b48a11f090067f691d28",
-    "4fa009443ee8fa051bd393478cfd3271",
-    "bfe86079c2ca98121eb788f1b9170fa8",
     "c2d5049317f057d6c5e26359ea91ae46",
     "bfc469fa1f0ebd35263aa23c4165e262",
     "4b88cb599e2fece6db0a205cc61ddce9",
@@ -16001,7 +15996,12 @@
     "8b2da2ed01e13f6c55d1c0a0c5af3ce1",
     "679a8dbb626d51c5c4393e7f58213238",
     "24641a398f791b3f410ed17a15c2f6ff",
-    "2111105a1ace99e849f38b1a6f38c9da"
+    "2111105a1ace99e849f38b1a6f38c9da",
+    "1b650b1f166f631c264160773f73fd59",
+    "6ff443a9e38692e8d62e1c1eb7cb936b",
+    "4b00054c02f7d02b85cbcf752df55cc9",
+    "108bbd418744d0b9dac91b164e389d62",
+    "87e784381e0edd27e7a10221c11c98ca"
   ],
   "transfers": {
     "pages": {
@@ -21196,6 +21196,26 @@
     {
       "t": "2 2026 2027 5 about accounts banned competitive flex include its million neon nerfs plans post radiant riot says updates valorant",
       "ts": 1797460073.4241974
+    },
+    {
+      "t": "20 8220 8221 after cooldown cs2 f0rest first flagged gameplay gets got his hour irregular legend lindberg match patrik post premier season vac",
+      "ts": 1797460078.4795005
+    },
+    {
+      "t": "2 2028 2mn after approved austin blast cards counter cs2 deal has its las major maybe million next pool post road strike teased trip vegas",
+      "ts": 1797460081.9207199
+    },
+    {
+      "t": "1 16 2026 2027 all announced change covers cs2 december each esl event events every how iem league pro seeding seeds selected set system team tier under vrs will works",
+      "ts": 1797460085.3627405
+    },
+    {
+      "t": "2027 announced compete cup enc esports feature first foundation inaugural nations november official person plans rivals roblox shooter will",
+      "ts": 1797460088.8641572
+    },
+    {
+      "t": "3 8 again another being capcom confirms evil following hands has hit incredible its major million over pragmata requiem resident saw sci sold success units which worldwide yet",
+      "ts": 1797460092.2974637
     }
   ]
 }
