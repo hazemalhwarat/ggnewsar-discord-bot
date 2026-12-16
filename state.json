@@ -1,12 +1,5 @@
 {
   "urls": [
-    "https://news.google.com/rss/articles/CBMisgFBVV95cUxQSklOOWlwVVkzUC1aOFJZa1RhZ0Jpbl9wZnhZNzFpNHZJa0J5RDM0SURwR3JhNFVkREdNNGdjOVFka0hTVjNlaGk2b1ZYOXpRVUhJaWlXaDVwaWh4UWljWk9tTzdmNnM4TEdZZWp2TjcwQTBaemRCQ0RLNk1HakxnTkhCZGc1VGY5T0taUjd5Y1pPdjg0bXlSTWVERWgwX3ZXY0lPV1k3Y1FhOFJBeHlsZ0FR?oc=5",
-    "https://news.google.com/rss/articles/CBMigAFBVV95cUxNcWFsbzV6Vm1UUU1iLTY4TkJUYUZqampWZl9HQXVVZk1IWlB1RGdWN3A0cHNab05vcUF2UlJjMjJWanFoNHNvdVVFblY5SUFaVlRfUWxYdWNBTUt5Tm55cnV6VDEwNnktZlFXQm9DakNuUHdwX1dqVXRQY0liOVd0WA?oc=5",
-    "https://news.google.com/rss/articles/CBMieEFVX3lxTE85ME0td3lHWHg2MldQSFA2MFlZZTZXc201a0lyRjl6Y0NFVmJfZ3pValNpNDNnX3JfWWVyb3FyRmZpc3FKNlllVk5ibnF3X3BuOVJ3c0hQeTJud0I2WU54WnltYThrQlJ4cUNzZFY0cEY4NGdEQnJzVA?oc=5",
-    "https://news.google.com/rss/articles/CBMilAFBVV95cUxNM1E1b05jUXBaMHh4blZSb21QMlNVNlZiQW1jb1hGLU9tNDVUZW1GczQzbGtsaWlJdWVpVjNnY1M1emZyd0VLdTZlMmZLbDl6dU9DSldTeWh0NDJGNzlRdDdMckVvdkZ2dWRKRDYxNkV3aHNsZnlLZlQ5emQyVkpvTGUtTDBic1hhakNtcDhYUlhUSWJu?oc=5",
-    "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNOUhTaFd2V0UxeUdRSWROaXF5WlBYYUhuc2hqc1hkcjhPcTlsMndHN1BHemNGb2JwcFVrQ21DYTJfTm1jTVlsbUxrZG5uY0NBYWEyRVRORkdqeEg5MVBQMGh5OTg1VXZvRHZHMHlSdmJvTWNuRFJLWFpVYTRvYTJKQko4RjVCZkxCdXBfb3RURzhWVGhNVkZTWF9xUk8yY1ZNb0wtRms4MmkyNlB2NldlSEpqS2Vqc0tl?oc=5",
-    "https://news.google.com/rss/articles/CBMiwAFBVV95cUxObk9Ja3hLdi1yN3BpZk1TaFNvcVhiX19rX1NyNHZiS1c5MTktLXhWMEQ2SDAzVk1HWXFRQjk2U2dRUnVOUWRDVmVOWFBSM1QyQWV4b0tFRUUxTjllUHJHNVBPOV9aTGZhajl2dVpPNEc4NTJ0TWlkdVNwTGRTNElIMVdlbll4enRLN1BWZHI0OVVCSzM5dU1mUHhpdDJrM01KazZBZ1o4b0JvSmh0Sm5UeWpSLU5rN3hoZnpoX0pXM04?oc=5",
-    "https://news.google.com/rss/articles/CBMipAFBVV95cUxPdG52c3pLTDBqLS1SeFNXTnlPVTMzNmg0VTgySGNMSHpnWTJwQkR3UXRQY094LU9TVk1WTHlXYWdPWGV2aEJHcnVvWmJmVzlwV09kWHc4V2ZuRDRPZlFaUVpXUFN0SG9RaUFlazBfUEFnd1JScUJEZk94ckFmd21FZEMyZ0pRRnhMVUNlb2FCUnB1b21iZGcwM3dYWXB6WlZHVUxrMQ?oc=5",
     "https://news.google.com/rss/articles/CBMiigFBVV95cUxNd2tjaDFnSmhXVVhUSVNlZWlTT2VBdnRuQ3gxamE5UHh5NHJKdnhDOXRHX2Nudktqcjd0VHQwVnV5eFZiaV9heno2a2d2bERKVmp5SWdNWWs0cmV5aUhvTmlhMExTQW9qMnZTMHNia3RGNGZORjFSeVh2Q01zOVVYeW5hakFjNkNVSHc?oc=5",
     "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaW16cm9wTXRFRkFHR19oVGMyTUhiVGo1eVRVTGEycURJUGZkMnZ5QkFiWkNhSUktcF9vRU1USElyaU5JaVdQbmVjZjZ2N0JVX1hrWHVHNG0zeDN3cHdtOFdGQUxNTE1abnN2WTduYVpXbnZXR01yTU9WTkRJeGdrSlY4WVBKS1NqeHdkN01INkJZOG11RUFZUU1YbFUxUHczOV9EWlUyQUc?oc=5",
     "https://news.google.com/rss/articles/CBMiugFBVV95cUxNaEtuVF9DWEVmbkhkLVZULWVBVjNHM0Q5TlpzY3pPN0oyazVJSURJWTRKNVpYSmd1NFk4Wkc2N0FkTDllZklTUWlRbkR1Z3JhcE5udHpMRkFySThGcWNuUU5RUTZFVHRteXBwRFhYUXBxVGhZUFMyQ2h0SDBjMkh6ZzBRenMtX1o5RTVXVWlZelNSSW9sbmV0Y1N6VzdQdWdCUDJ4eDhpdUg1blh5UWE3OGZObF9JOTZfSEE?oc=5",
@@ -7999,16 +7992,16 @@
     "https://www.invenglobal.com/articles/30038/rusheight-unveils-official-teaser-site-for-crazy-park",
     "https://www.invenglobal.com/articles/30036/ragnarok-online-plus-begins-pre-registration-in-south-korea",
     "https://www.invenglobal.com/articles/30037/horizon-walker-adds-two-imperial-maids-on-dec-17",
-    "https://www.invenglobal.com/articles/30034/three-kingdoms-tactics-introduces-season-s0-with-new-year-project-s"
+    "https://www.invenglobal.com/articles/30034/three-kingdoms-tactics-introduces-season-s0-with-new-year-project-s",
+    "https://www.invenglobal.com/articles/30035/black-desert-launches-awakened-agent-globally-on-pc",
+    "https://www.invenglobal.com/articles/30033/ncs-aion-launches-two-year-end-events-including-daeva-alumni-reunion",
+    "https://www.invenglobal.com/articles/30032/max-aoe-targets-reduced-tl-nerfs-gauntlets-and-adds-level-93-unique-gear",
+    "https://www.invenglobal.com/articles/30030/esports-hall-of-fame-inducts-25-new-heroes",
+    "https://www.invenglobal.com/articles/30031/the-world-of-dokkaebi-expands-maximum-enhancement-to-100-in-year-end-update",
+    "https://www.invenglobal.com/articles/30029/pubg-united-2026-concludes-attracting-around-30000-spectators",
+    "https://www.invenglobal.com/articles/30026/seorin-ci-releases-two-agi-ud238-memory-modules"
   ],
   "title_hashes": [
-    "d14c8f75c68c3a44b97aca9e17fcc1e5",
-    "99baa75b5b511a30d5ed7e3617fd4f00",
-    "2f4997418ecf12500fa8d49fe6562c14",
-    "be139f760897660ad6d0782331708a5d",
-    "4d1ba640ffb7db8619af4cdede74f0bc",
-    "8fd5cf0ade53b61031c1dbe2d1aa96b6",
-    "7950e60634730a2e4d74246f27fcafc5",
     "0bde90144af5a7c34aec1faa5c48fa93",
     "93648f2967b24930eb6f9e3597ead700",
     "45e77b517f82db16573513f4c3596fce",
@@ -16001,7 +15994,14 @@
     "1b462f2e677acb4260cf5021631b7453",
     "bf2b80f1e5fe6c8ae7fcb48a72fe678b",
     "de59e4a004a5b0c7552d07c860e93306",
-    "ca7ee0a8e003285302b7b11c4fbc3af0"
+    "ca7ee0a8e003285302b7b11c4fbc3af0",
+    "f60342101066e452f70c7f37f379b87a",
+    "c08d18e023454cfc4ccbef7058666563",
+    "0dae6f23ef29e3efcc64bed07e432740",
+    "e9750931622afa9163903b5884ac46c6",
+    "d8e3da0584d5f5f199a439c111097613",
+    "fe67f2949121f856cbaa45caf7afec5f",
+    "07a2d8950a818497e21edc44325556db"
   ],
   "transfers": {
     "pages": {
@@ -20728,6 +20728,26 @@
     {
       "t": "16 announced december games introduces kingdoms launching new project qookka s0 season tactics that three year",
       "ts": 1797391853.4797914
+    },
+    {
+      "t": "16 24 abyss agent awakened black class console december desert globally launches new pearl released scheduled update",
+      "ts": 1797391858.5529583
+    },
+    {
+      "t": "13 2027 across activity aion all alumni daeva end events growth holding including january launches mmorpg ncsoft player report reunion run servers support two until will year",
+      "ts": 1797391861.9490123
+    },
+    {
+      "t": "100 16 2 50 5d adding comm corp december dokkaebi end enhancement expands games its kakao level major maximum mmorpg out rolled update user while world year",
+      "ts": 1797391865.3894904
+    },
+    {
+      "t": "000 13 2026 30 approximately around attracting concluded concludes days december drawing finals grand istanbul over pubg spectators three türkiye united",
+      "ts": 1797391869.112635
+    },
+    {
+      "t": "5600 agi amp cl46 consists ddr5 desktop has korea lineup memory modules new officially released releases seorin single south two ud238",
+      "ts": 1797391872.5068867
     }
   ]
 }
