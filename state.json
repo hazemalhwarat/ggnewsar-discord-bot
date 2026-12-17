@@ -1,13 +1,5 @@
 {
   "urls": [
-    "https://news.google.com/rss/articles/CBMiigFBVV95cUxPLVBabDdFSHlHSXMtTENYRXNuZ1FLUWZiV0xWYmc2YVlHY3dMQ21icTFsSHp6cHQteFFjSDRldDlTTmRYZE9jNUNMb3doUlJnV0E2VE1qVlBkUEozSzJFYlhUWVpRVmV6NFRyY1p3WjJ3dFppWWxWUjNNZ2JIMk1IZE1fVGxMemtjYXc?oc=5",
-    "https://news.google.com/rss/articles/CBMikAFBVV95cUxOVGRwSzk1SThueUQwTjNWNVYyNDJ2RGppeXpvNVdWbmlRaEtSdlBHUDB3UkFNVnFsREtZNmtEeTVsa2lqSHFLSGdyeW9WVGo3R1VEU2pTcGlKdjBwNmNFS2R0TEFyZmZ2dFVGd2s5djkwM3FIZm8tSDNyTFlKYnhyMVRMclEzakhZbDFyMmtXR0I?oc=5",
-    "https://news.google.com/rss/articles/CBMitgFBVV95cUxNOVNfVVd4M1A4VWZ2c3V2YmZUU1dGeDlkVnVablFwMlMyMmdoZmpfdDVmM2ppVklJRUQ4VTZOOXRzYUFMV1J2b2pVa25wbngyOTRNSWJ0SFhjcUtUandkaVh0Q0FMUHBJb2kzLVRsY1JoVEpJWi1WZEtCOFpndi1mNElGV0djUm5CSDRjNFk4YTdfWVhjbzdiV1RkZDQ4TnNYTFE5RjdvLVJyYi1VTTlubkxGUDRhUQ?oc=5",
-    "https://news.google.com/rss/articles/CBMiowFBVV95cUxObmtka0lUSmgxSjFBaVl0bmR6NngwY2QxQUR0QWVsUG1SY1VfbHdMLUQwajY0bVNsWGtDZG5tZF9Fckx5UlNsdDlhVXN2RFNVLVJhVkVLblRSUGllRWxhOVVJaWtEcWxQYXRDSjZ4UUlDZE42TjlxMnVIeEo3dGFiNmV2TG1sNHNyZ3lQVUYtT3VrODlNRW4tRTBPaUF1ZEdEMm44?oc=5",
-    "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNbGd2QkQtM3FxdDhtTk1RdHhDVUFvY2xlQmxySG8zblFsdk1obzBPS1gydUxsbU5CMHphTmI5UUJvWE5zVjNodWVuRVVTaVVoR0oza3hyT3R4RzFvV2pHbWJoMHZMX1VGUkJzaFNmWjczQ1lCTEM0U3dUZmdqWTdvSjZRX1pvdTFqN0t4ZXBpbTlralJ1ZnZuM2ltWV9kZmNTeFZwelNReHJTZzhKcGhlUXJSY0JQNGtm?oc=5",
-    "https://news.google.com/rss/articles/CBMikAFBVV95cUxPdmxHVzJGeVdsa3NEMWdIbkRWdFJmckRxMktKOVJZYTFpeVFqSUd3SjNwaVNTR0o3RU1tX3NNRlpzeWQxSnE1QWJ3WmdMTGhNNHd3YkwzSXhOdmY4TTdOMHltVDAxQVFsVFk1cjBWbnpLTlprdDN0amNFcVNPRk13S1IyeUxuNlBBeExzRWNUMXo?oc=5",
-    "https://news.google.com/rss/articles/CBMiswFBVV95cUxOV3hXYTQwWW9GNjFUOUZIbF8tck8zZjlMcU14d0RueFJHUUV0X2xsSDRtd1MtMjd4T1E2bnZKNnRnRVNJM1dPWldXUzZKaDdfSV9uZDdmUk56M2NsS3F3eHBxSzFDaEt5VmRIeE9IM3REU1FQOTBLQTJTZTlSREdyaDA2SWd4RjRHTWE3d3gtaXNIb2JERVFLNXpRUUFaQXg1Tk5KeWNUY1p5YUp4aGlxREpCMA?oc=5",
-    "https://news.google.com/rss/articles/CBMib0FVX3lxTE96Vk1zY19kZXlOOUhKVEtzSlhfODgyX2h6eUFVaEJQSUY1dVRyUmROM0tJdDYzZTlhYl92YlZFME9sM1V4OE5HbHBBMjlickZ6ckV0UXdvNG9aS1EtcGVBcWtxc3RjVlZ4SVBkTld5dw?oc=5",
     "https://news.google.com/rss/articles/CBMia0FVX3lxTFAwNGNtQ2pfUGVQVjRwWm5SYTQ4dm9fNGU4SDczcld4TEY1QkJIODlBUXFlTVZSMk5JVWZQVTZ6aFB3R3NtSjdSM3FINVFvNWdtMlVnUEU2V1NYTGtUWlNkLXdMX2VLUklpR1Z3?oc=5",
     "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQUjRjWFdldEY5NEZObjh0ZFU0NHhmSU5ibENPUUc0YkdnN3pSWG9memsxSzVXU2JoRkFFMno2QmEzV05GVGZ2azJxRHJEVndiMllHYkphNWZ1RFNKX29GVEFyM09DbW5qRWNCbkVSdGNDWEsxZW91Q1RQWklGcEVsUm5KUzV4bFhq?oc=5",
     "https://news.google.com/rss/articles/CBMidkFVX3lxTE0yUW5nVkNiakZqZjBCSHVhWktvcEd1MUsyZ1IwOTNUenh1YmxFbVpnaWh3eVl6WHctOTVrMWtsSUJCeUVLZk1heHQyQUlOa1MwY1lkYWNibko0ckZBTVZwbkU3c3ozLXRpN1Z1UFp1WXVYQ29mVkE?oc=5",
@@ -7999,17 +7991,17 @@
     "https://www.hotspawn.com/mlbb/news/m8-wildcard-2026-overview-teams-format-schedule-and-more",
     "https://www.hotspawn.com/fortnite/news/fortnite-winterfest-patch-notes",
     "https://www.talkesport.com/news/valorant/team-heretics-valorant-roster-hiro-chloric-jamelinho213-vct-2027/",
-    "https://www.talkesport.com/news/fortnite/fortnite-item-shop-adds-doctor-doom-and-depresso-with-family-guy-confirmed-for-20-december/"
+    "https://www.talkesport.com/news/fortnite/fortnite-item-shop-adds-doctor-doom-and-depresso-with-family-guy-confirmed-for-20-december/",
+    "https://www.talkesport.com/news/fortnite/fortnite-winterfest-2026-quests-ask-players-to-pick-team-gingerbread-or-team-chocolate-bark/",
+    "https://www.talkesport.com/mobile-gaming/clash-royale-snitch-to-get-rich-rewards/",
+    "https://www.talkesport.com/news/gaming/eu-state-aid-rules-now-cover-video-games-capping-game-funds-at-e22-million/",
+    "https://www.talkesport.com/business/gamemaker-layoffs-restructure-business-model/",
+    "https://news.google.com/rss/articles/CBMingFBVV95cUxQZjZDYXZ0WldLNi1GVC1nNnpDM3o2UmtkRlVUeU92dHZYX21POU9seTRZYzlvZ1FYZkRjSzJ4eDNJd25IWnZhNDRWY0JqNjcyV0JIM2tzY0JPUTBIdVdheTg4UDlGWUpOUXBxdm9DQ3JZdDVRVU1saGRiVVUwZ2NrNXpmbm9VdzZLMVlZOFdTeFdVNW9yNFBkMjk3ZWlfUQ?oc=5",
+    "https://news.google.com/rss/articles/CBMihwFBVV95cUxPeXpoaFo4amdGQjc1UEI2S0pDMTV2S2dYbm5kcUFXYWx5UkZTQkx1aEVWWk1pM3FBcWpXdlM5WGpVLXFyS0RqOWNaYjN2N25tWEtUX25XMWFsVkczUUtMSENZRk9USEVrUXJuS2RpOWNCNTNEdzBwVk1CTVRPQmRyN2lHalZYeWs?oc=5",
+    "https://news.google.com/rss/articles/CBMivAFBVV95cUxQSXlqekJRT3paU25HUUNtVDh5cFZhaWY4T3lNYVRtTjVFWUxrQlB0M0ltMnM1bHd2LVIzR0I3YnpIZmpCNGxxTi1sRGtMcU1HOTFRVU9BVFlHbmFRSFZWRUF6dmQwY2pNOE56Zzl4Sk9IdFNzQWVzY3lqN1pCQy11T3k0alBLVGJoQmxiU0JUa21HeGdlN1l3NHkwRzF3WExxOUVoNlh5SWk4VmJwellMZEQ3WjctUFoyRG5GYw?oc=5",
+    "https://esportsadvocate.net/2026/12/pif-savvy-entertainment-ea-andrew-wilson-ceo/"
   ],
   "title_hashes": [
-    "125ea8548b17c04f4c03fcb54d30291c",
-    "2efa117abec3f27c9f1bc806b0458dfe",
-    "77706b2c3f68e775a3d31298c291e7d7",
-    "a428d2af53f0a715e4e33a23abdbeaf4",
-    "e5e4bf9ecfe9c375007bb0ff439d3e7d",
-    "b3cade7545217a741e3f01c9a2ae3ca5",
-    "f947c44e48ca5b3f8a1830b84db5c032",
-    "7c634fc3460d42972d3251b0d128d76c",
     "346fe2ba80ebd6226d8765a5fb411bc5",
     "072935a75c818ad12904f5ecfec85c39",
     "1b5a0a00d02861dc148f5b694b40238a",
@@ -16001,7 +15993,15 @@
     "8f16ac30da5d9bc3f21d995d5f19f94c",
     "08b97d3f69811b47f03a3f09c75fe3bd",
     "40e78c2f9831e3c21668bb11477897b3",
-    "ef81c6231987a9115c93574bc8ba447f"
+    "ef81c6231987a9115c93574bc8ba447f",
+    "953b4fabc6b14ddbe0ce6056a72ac699",
+    "84f26d116fbb1cffb9aa3630d52310d8",
+    "8178b4fccb9dc7be2f75aa4099d79c7f",
+    "c16e978feb85a66e1422e6f323bc53cc",
+    "c62c72acb59793e9f7f062c6d02fdbd7",
+    "dd95a779409ecb5a1ffef72902b908f2",
+    "7d546fff289359f17a2929cdd201c6ea",
+    "8f20b18a4bf51d4900ac28dcdcba9f90"
   ],
   "transfers": {
     "pages": {
@@ -21288,6 +21288,26 @@
     {
       "t": "20 adds angry birds come confirmed cyclops dates december depresso doctor doom dune epic family fortnite guy has item leaks lightning mcqueen only pocketpair shop tfue",
       "ts": 1797537684.7501698
+    },
+    {
+      "t": "17 202 2026 ask bark chocolate december every five fortnite four gingerbread joins more pick player players post quests shared starts team then unlocked winterfest",
+      "ts": 1797537690.3077116
+    },
+    {
+      "t": "2027 31 accounts badges bot bots campaign clash emote get gold january pays players post reporting rewards rich royale runs snitch supercell until",
+      "ts": 1797537693.7303624
+    },
+    {
+      "t": "1 2027 22 aid but capped capping commission cov cover egdf european first funds game games january million new now post rules says schemes state time video year",
+      "ts": 1797537697.1655738
+    },
+    {
+      "t": "8220 business change engine gamemaker has head its kay laid lays model must off post russell says several staff",
+      "ts": 1797537700.5864727
+    },
+    {
+      "t": "8217 andrew arabia arts ceo charge company electronic entertainment esl esports faceit fund games group has head investment named one parent pif public puts putting run saudi savvy successor wilson",
+      "ts": 1797537704.0420094
     }
   ]
 }
