@@ -1,11 +1,5 @@
 {
   "urls": [
-    "https://news.google.com/rss/articles/CBMipwFBVV95cUxNRzVhUTJJUEI4LUZDRjA4ODFCX3dfRzVEOEF4STRsTThLQkI1UVh6LTJ2akhicE9SSVk0UzRBTHA1VVVSM0c0WFJqVVpBcDlXeEVqMU5nSWw3V2lhV1N4WF9YZ1ZtUXJ1LTJ6MUwta3lxMnE4Ukc1c3AzSUJvTmExc1NpcU5HdzIwdU1tVWNjNTBpUDdSeFQxSml6MzZJYlQzaWFwd0dzcw?oc=5",
-    "https://news.google.com/rss/articles/CBMinAFBVV95cUxQY0lkYjNlUm13cEoxRkJ4U0hTeTdnMFdzQlVUUFo3VXc1S1dxS1I5MWJVeEx6MHdacjlpUXRZOUN5SjRfRXFrS1d6SEZSTHBieVJSaUZLUGZTRjJNSDBFZ250NEZaRmFHcDAzTzVvMllKeXl5TkctOEhSVDNKb1RValR6YmRTSWtldHhudHRXZHZiM09TSy1JTjQydDc?oc=5",
-    "https://news.google.com/rss/articles/CBMikwFBVV95cUxOWEN6SGN0M05mdWlfb3JrN2l4TlZMVF9IOFc1dlpyenhhWENXVVNCV2FWRFRDbWFNRl9SdThGN09tUkNKT1ZPVWtGSzRtOEktSkdaWTltLVBVakttNFE4OEFYTF83Y0gzUEhfQ3huTGI4VTZhN3BDalNEbTdvZGh2OXdCOUZkdm14QUJLUFE1TWxnTTTSAZgBQVVfeXFMT294QnNoalVRNVdFd2NHMkszZFlZOVBJY3JpLU9xNWd1MGdrdVBqc0tzbzU2aDFkSnVDcTROXzk0d2N4LW9DcGlmSndNSUpLeDBXYXRpQ0gzWTNTcjBMRGE1dEFUMjlQcnNWY1BZQWQxYW14UG5kNGgzNTgzUnh5eDh3NmFHV2hFSUxhS3pia2MtRV90dDhiRVg?oc=5",
-    "https://news.google.com/rss/articles/CBMipAFBVV95cUxPSmlITFhVTEM5ZTdYQzE4OUZPdlNjVHRtWHhLUVlaTmRqVlJ2SjdWT2FuQ21xVWlld0RfQTFRVnFsTjhFNUtrS1NZeEFuUVFDUTVRbWdrdm1raGJZeDMwVHZ2QXo4VXRNcEJKZHlyckY1XzlLSzcxdjBRcTJRd1BKRnFQMVN1aWZ4emk4MXJOZmRDVDVhUTdlSXZLdkRyODVXNU11Rg?oc=5",
-    "https://news.google.com/rss/articles/CBMilwFBVV95cUxPbmF3V0xJMzNwbC1ncmhYRTV1NF96OE4xc1p6U09LajVXWEYtd2cwcEltNzZaZnFwSThmcGxxZi1aVzRrWndzYnRxakZlTmp2SUpoS3JhMGtSdTZyNGNnbzVmODdTdU13YVozWkE4SjRhTEVSODNEYVVEemdrWWZlcU5uSmc3NjVMN3dPXy0tNUk2ZnVYcnhJ?oc=5",
-    "https://news.google.com/rss/articles/CBMioAFBVV95cUxObGZVOGhTcGxkVzFhUFo5VndWUmxXLXdzOWJ4S01ua0xaWVJWWHRNWlNZa1JfZjRPYW5SYWNyNEZ4VXo2V2M3M3B2THp2ak03RVg1V3hBaEplV2V4ZV9JQUV0MkFqUEU2V2syVjRJMTYtQ2UxOXRRTnJ0YlEyNXpkX0hwVVBRcGRBQmxhUElMSkJHc3drdTJzaW1PV0ItRkhM?oc=5",
     "https://news.google.com/rss/articles/CBMiogFBVV95cUxQMWZwSU43UFk4d3M3M0tKVkdDUWppdW9LSWNWNnA3dllxeWRtcFV4ajRibU9KSGRRRVp4MGV2eTMta1Q5MkwxbVY4Nlp3NW5QZHRZczJLWnR6SlREbW10SlpyeElJTUJqQUxLZFRWVkRqUlJXSGdaVkZBSnJBcTRQTXZITXVSajR2bWRsWVJtYmdDZ0FxZW43SVNXYXZBZmJMNFE?oc=5",
     "https://news.google.com/rss/articles/CBMiowFBVV95cUxOVUgtalEwcFpWbEpBVVo0MjFRdUtuUE5aUHIwVDREN1JsVVN3NkxManctcEFseXVBdXBEZ2xaWXB2ams1dmdla2twcWxlbXRlS1hwV1dmUmJzbkdYSTVzZDUyby03S3hBSzRyV1QtM0UyQnAtcXRfV1o1SmZtMlBhZlV6N0k4MXFHT1lNQnpTeUJnSXN0bm4tUDFmOGdrSVhfX2NV?oc=5",
     "https://news.google.com/rss/articles/CBMirgFBVV95cUxOSU5meExPalZlSkE3dDlYaDd4R2d1MFQ3WFdld1RybHlpM0UxdXJZNGxrODd1VlVHdWFyaGo4X2dwUk56UDFNZ1FZVEs2cTd6THFWUEM0ZzdFOFNoc3YxdXR5R2dISmFGLTZaZm5VXzlsMjhFWVkza1kydkRnWUpSa0x2RDZfNDBrS0lfOURaaTZtYUk2Tm0xOHBINGR0QUo0UEdKZERJQjl2ZFVncUE?oc=5",
@@ -7999,15 +7993,15 @@
     "https://insider-gaming.com/project-blender-2026-phase-3-schedule-format-and-teams/",
     "https://insider-gaming.com/preview-stage-fright/",
     "https://insider-gaming.com/nba-2k27-locker-codes-all-active-codes/",
-    "https://insider-gaming.com/aurora-valorant-testing-mepeezy-d3nz-and-rarga/"
+    "https://insider-gaming.com/aurora-valorant-testing-mepeezy-d3nz-and-rarga/",
+    "https://insider-gaming.com/nyt-connections-hints-solutions-december-17-1285/",
+    "https://insider-gaming.com/gta-6-speedrun-under-24-hours/",
+    "https://insider-gaming.com/gta-6-nsfw-real-dimez-song-out-now-true-lyrics-confirmed/",
+    "https://insider-gaming.com/contexto-hints-answer-for-december-17-2026/",
+    "https://gameriv.com/overwatch-6v6-modes-30-percent-playtime/",
+    "https://gameriv.com/path-of-exile-2-first-level-100-martyr-free-passive-point/"
   ],
   "title_hashes": [
-    "a533037b6785b7cdbe16fe5cc5ae8fe3",
-    "1c18125d4dae5b15398eca63039ab67b",
-    "e2f97bfd463de04aea77532ccc9e1861",
-    "850d1d695ede7a8ff8904a779f7082ca",
-    "74466be53fefec038d68bc1d007530bd",
-    "a375a5f69494c3668cd475713799e0b5",
     "8e188db64f79724d4d0bc87beb492b3d",
     "850d1d695ede7a8ff8904a779f7082ca",
     "850d1d695ede7a8ff8904a779f7082ca",
@@ -16001,7 +15995,13 @@
     "7f111dfcec7ac3d8b80dca2fbc5fbfa6",
     "573cbbf948f2cd2d416000f8dc10cfa1",
     "3d73160f59cf10b798f9e796190138ae",
-    "24c82cf3d5ad3e3d4b0e1d6cafc7b545"
+    "24c82cf3d5ad3e3d4b0e1d6cafc7b545",
+    "c059730d3ce3c9eb16525c222d62e20e",
+    "cb64be535328dd12691671e1d0cbfefd",
+    "d155a97f7459f431b0584801e84e2e93",
+    "64da98127abb7169ad435986d601d14a",
+    "f02ca09c30a1ee4bb1402c2f27dd884a",
+    "097525d5ce7bd50110a5e77caedcbd34"
   ],
   "transfers": {
     "pages": {
@@ -21304,6 +21304,26 @@
     {
       "t": "2027 appe attempts aurora d3nz define its mepeezy new players post process rarga roster season testing three valorant",
       "ts": 1797521652.6409461
+    },
+    {
+      "t": "22 24 5 6 completed epic gta has hour hours open playstation post record securing someone speedrun under user world",
+      "ts": 1797521658.170137
+    },
+    {
+      "t": "6 8216 8217 actual canonical confirmed confirming dimez game gta has lyrics now nsfw out post real release rockstar song track true which",
+      "ts": 1797521661.6461165
+    },
+    {
+      "t": "17 2026 amp answer appeared contexto december first full gam get guess hints insider post stuck today trying you",
+      "ts": 1797521665.9069808
+    },
+    {
+      "t": "30 6v6 8217 aaron account all competitive director game has keller modes more now off over overwatch players playtime queue return revealed role spending start strong than that their various",
+      "ts": 1797521669.2902853
+    },
+    {
+      "t": "100 2 8217 92 becoming character done exactly exile first free get give grinding has hours imagine level only passive path player point resurrectendlessflame sacrifices skill soon spending that there unlock way what you your",
+      "ts": 1797521672.7341673
     }
   ]
 }
