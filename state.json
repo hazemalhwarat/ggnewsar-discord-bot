@@ -1,21 +1,5 @@
 {
   "urls": [
-    "https://news.google.com/rss/articles/CBMilwFBVV95cUxOYVItUlNfbV9FUXRqMkpWT0JUamZ3MkZRNzJzU0JKYkZuSHJUT0JvaG9GU0pFRUdMQjZOb2dtNUZYcXY3bTl1SjVfTzBnb2kzeEtnZjRiRTJPVFgtNEFwYTBBeEpFMWR0MWRCNTA1Tk14dm5TNGVtQTVDaG1meTc3bDNpWkdNSE1fbHdhUG1qeGZfNVZ5SVZz?oc=5",
-    "https://news.google.com/rss/articles/CBMijwFBVV95cUxORUdMb0RLaXkwZ0xjVE9TdEQwdzNsUlJqYThpbGU1Sk5FNURha3pELVl4WDE5eVcxMmZOLU9qdkRpSV8tcHJKYlZiWmNPWHRrU2lBT0haVDI3VUhKZ0VWNUpYUjdlZ0Y5bVF5Ql9Ma0NEekpxVXhUTjVwRXNCTTktWlVGRllnOVpOLWhFRU9ycw?oc=5",
-    "https://news.google.com/rss/articles/CBMioAFBVV95cUxQd2FKRDBlSFNia2piVmhpQlViQ2d1NDdSRnQxdklBcGNwYm5VdklkT3RGNXFSMEp5QUE2SVVIa2d3NVZyb2g3dWJ0dDlDN2I3VDB6QXB6emxDeDRwNTlJTktMSkJnT2JGcFk3UTAyZVhMOWp0UFRuMnVfazQyRFphazJtNF90d0lkZjlOcnoyZ2hfNEJzMHpyckdKcFh0SUlu?oc=5",
-    "https://news.google.com/rss/articles/CBMixAFBVV95cUxOVVozTUZ3UmlaY3o5TFRBdXhlNjNVZThLUW50Uks4bFFCelh1QXFEZXYxd2lXQTVpeWl3YnhmbjlRRWpKR0VBNE8teGhlN2dYb2ZCS2pCZWR0Qi05WUVveG5QYlNhcFRmOHFhVUlJWjhmaUdoeFJhMG5PRU5GNm94MS11UjR1dG43YmJocktTMlR4N0kzdnBMRXRVZkE1RGVuSEtRb1A0U3ZSc0FUMkZLSUhhMVBnRjhjVDlGMnNNZXFDUllo?oc=5",
-    "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPQUdLLUVnYU5ueUFsNURpa1FxUWRQNlJLSGgzbGVkaVh6NWxPTlk4a1N6aHgwUkxCT2ZFQVI0NldjQlJCTUo3bkNuTzVjMzNtTTZpeWI1cWs0dHMwUXM2THBySk5MTkNqQnlOYW9RaXpURm1FZE5VOWt4czFKX2ducWpReUF2TWg5UHd0cVFTTWJFbHdHV25iQzl2M1A3QmpRVUtQS2tPV2l0UDUtQjJyUmJNcXJqTXVzQUZndDMzWDdaMWVVYlRrck12WlFwdlNqZnU4OVNSOA?oc=5",
-    "https://news.google.com/rss/articles/CBMizAFBVV95cUxQM3VtN0txTl9oV0I3aWdqc0xnZ3hudmZxRTQtWVZGYUc3OVZySWlyYUNNV09qeGo2Wl9VWDk5aUdoczN0RGtrekFwNERsTzFvZ3BjdjdkNnB2N2RtcnF6Wlh4WW5RVlNVeVlGUHkwYkZiQ2lRN0V3bTJtUjRyYlBwQThWQWdUYmRjSVhGRmJJYXJJYzJIaWFkcnlkT2RxWmswa2lyXzNaTWJnMmJ3dDBCcFlCS3RYUEd6YnctVE5xdlVERTdGcldZcElQalQ?oc=5",
-    "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQamh3Mlp5dVZVcGwxbHBkOWM4RmFyM3QyZGxhLXJ1RkxlUk1xMFZ3UDMxODFRbkdnVGJLMkc0VUdKLVlpMG9Xb09idGhjSFVabHl2U2RTdkdiOGJBN1R3WHpIYml5X0dzeEJMRU9IYkozMDlKNHMyN3NKa0liNi11TUtMbkp2QjdXZ0dVNFZVVkZZX1UtdEFOdWdUWTNkcjRsVDdIQTltemtjSlV3MWZRRzdnbXVHTklaQlJ2Y3NNVXpwYzU5TEZjM1h0bXZTdWQyMmE1Nk1TX1NMckhVZUU3T2pNT1o3VzYwQW1CVkZLajc?oc=5",
-    "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOWFYzTk5fVURqZktXc0JWVmY3RzJZQmd2bDE4TzdNQnNtSlFST3NMZmtkcWRrWFZGekMwdGVrTEpwc3NNOWIteDVtbFkyUU5DeHpjbmY1RENRUF9KQWR1bUNYZVVwOVcyNi1xUkdVNDdVN3B0N1hnZE94cTY5NzUxU2s1djA0YlUtc1pENl92VW5FS1RMZHF4YnI2Q3BOUHRLZFVjSjRRa3h3WmVlWFAzdWc3LWYxVHQ5N1FoOUM2N1pOSDRSTXhrakVuSnNteFBE?oc=5",
-    "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5mZGw4M1FqTFpSdGFtNlplNzBrLXBmakJzWWhkMjBVRmJrX01JUkpIY1pkWTlyTllVV3hFOUxMajd5RGdDZVVjN0k5bkVsbFJmenJBWA?oc=5",
-    "https://news.google.com/rss/articles/CBMimAFBVV95cUxPMjlnNkt0b2lwYTBWeHdPbnM0SHVJcS13YTZZTU5HVkhFNzl2Vkw3a0tkT001STBfbExIaHZaMWs1alM0Y1NFNGI3bktXcE1yYVlHYm1UYmx2SWFaUTNSZDluWFY2NGZvUldFSVZkQVJ2dVk4NHJYdG9KOWNWUmV1YkVOcUppUGlCQ0pZckUzMHV4MUR3Smh3Mg?oc=5",
-    "https://news.google.com/rss/articles/CBMitgFBVV95cUxNSTA1cWNCMmVhb1JPLUViQ3huTkVER2RfNXVKWjNvLTRWVG8wMTlxTnJWVU9QWVM4RnNIU1ZaZWNEV2ZmT21aZG9FZ1hZdmo5Y3NmZUUtZDZuT0lfWTdKY2xReXozVTk2eXhJYkVHRzlBLTVzZnBCTndzUFp5dTU4UkM5MlRHR0ZmZTgxaEpIQ1NWR0xEUnA3Q3JIQlZPLVRfdTlrbFhmc2Z2YTJxcHRGUTJaT2ljZw?oc=5",
-    "https://news.google.com/rss/articles/CBMihwFBVV95cUxPaWxnaFQwMzZNOHVJX1Z3ZTFYZ1liV0xrNWRwLWx1QVI1YnNxWFI0N0NESWtWMVlpTFlOVGRNUGI0WDlCazQzS25Na2NxdnZDUUI5bm9IQVgwQ2c2QnR2d1JQYnRGT1JmVW1Vam5kX1g0U0t0Z0ljWjU3eEJBcEpjXzZqR19NdUE?oc=5",
-    "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQWVJ3U3pvOEs1VkFhX2FYT1d0Ykp0V2tYQmFTQktyYUN4dG5TRzBsSWRTSi1RTW9sRm1aY211OEE1YW9hWEx2MlBwTTR2ZTBHdHRjUjZkYjJXYUs5Ujd0NzBGV3JFTURvd1hUbnZiWVN1Q1g3SVRWczhzQ3gtOXBIM2tuaWJONjJmc2FlOVh6QzRUTGo4bjVETnNzdlNubzhWc1pyYzJ5ZlBSTHNHVFB3OFNtOVZRaUpSbnhBZ3lEUW1DRlhKTVg1Q1JVUThGYlFiaHd1TjJ3?oc=5",
-    "https://news.google.com/rss/articles/CBMipgFBVV95cUxPMFNqZU5OVXItcnRsektEeF9fT0dXOGFsUENOWWdza3c3bURiMG5sZ0twLTA5SlVSUHFPMHNpTmxhcTFNMm01c1d5RUF4ZWhzcFB6ek5veVl1dmhHZ0NJZ3BkLWRib0dqMndERnJmMHlXQTUxSWVsVjdSS21Nb3lXMTFzbzN0TWllVlhjMUh5dkQ3bGdqUUJmNEJHM2x1SGl3NjdZcmJ3?oc=5",
-    "https://news.google.com/rss/articles/CBMirwFBVV95cUxPTUVOeFl3TEY5LUpTb04tcjJ4Rzh4MF9nMEZJV0EyaTdYbmlnRXFVM2JScjFjQ1pfZXNqSmRKNEVSNl9EdnFsRWpMRkdlNHVGUW5kdmZQOTFJZmhXT1o1Mk4zNmxPNFFTUEJZQXQ3N2tBNFdaZ0hZeFRyZm5QWmdIUkFMN2VTZ2xmV21yWWVnY1l6Wm16SGNfUjZUUmZ1NUtheV9RTnkwdWtIWmxCZDNV0gG0AUFVX3lxTE1CZHVjenFkdW5VS0VMam0tR1hrUkdJZHAxWmFJQTlrZWpYcWkwN1poTUJaOElxaC1oa2luUUZiSGxfMzk4RFdtcmRlR21XYk9FX3JZSEM3dDZMZm1DOTZEcnVSLTJweW0wVUs3VnJScGNpSUt6ODkwZEN6cjNTOXpFQnAzMnlzSmxnaHhZd1BHSm9tdUpRT3p1dVJUTE5CWGp5T0hhYllrdlc1Y2lCYkR3UTktNA?oc=5",
-    "https://news.google.com/rss/articles/CBMiywFBVV95cUxPQ25sa3NCcHQ3YjhtUEFfbDF4UExIWTdSMl9JMGxyN0dJMUM0VkduMDZRS2tuOVdKWU9MS1NHUVZTdmNlYWZFUTgtSjJBY0NFajJ6bmI2d3B2TTl4dHUxQ1RVTWZhVm5sYlh4SEU1RnhTWGw0MjdGaUpodTF1XzVROVdRNnVsbHlNWlVORTM0WDRiVTBvTmZnQzBOQzBMMVhfNEdTa1diYl96a01teUhFYWtQNkVsR0JVbVVURjRYbk9lZ2dnRThlRzVYNNIB0AFBVV95cUxNTms0YUlucS1ndWF0UjZTZlB2Nm1SbVlZTlZ4aE5MUGNYQzBIcnBlcU5hcFdUejd3UGVHVFNHc2lvWS1ocURfanhhMXFqRVUteE1NQU1BTXlMcXhuaUU0MTdoMVN1Y2JScmtZRHlpbTZTdURfeU4wYk9WaFJlRkNlNGQ2aW55VVFrd0JRS25xZXZpODR5SjQyWnhrdjFpa183YkFyWHBCOFFkaDM5YllRbFVhSkFMMEZTTEkwVW41MFFSajdGMHBEWnkzWTlYM0dt?oc=5",
     "https://news.google.com/rss/articles/CBMilAFBVV95cUxOYVBDNS1VN05GaENUczZZLVZVM21DSXhPdHN0cUhPNXJTNmkwMkg1SUhGYXVyRkR1VW4yTm41M2RMcXpTdEkyUnVBOUN4UDVWNzdmOXpKVVBUQ3ZQOFpaeVAxa2hLem9TSUdNM0JGTlJsOEZfbXI3d2FFOWpxWjJTV2J3WjZETFVyX3FwNEt6UER0bHp3?oc=5",
     "https://news.google.com/rss/articles/CBMimAFBVV95cUxQLW8yd1pFOWo0bVdja0RqNTNWdEQ2RW5td05rWHZYbXRzZDIwX0ROT2RfS1c0YzMzUjFPa1BJSDNMVUY5OEpXWThyNThQc0ZrYldkZlZMSTNjOEkxdmhNX2JsVHRKd0E2ajBCRk04TGdxdzBoQ1Q4RTl1cFFMbFVYb3FIWVJjdFB6bjBZTVFlWnFodEx5aGVERA?oc=5",
     "https://news.google.com/rss/articles/CBMiakFVX3lxTE1WMEEwWC1MRGstNFNtOVFyOUhBODIxQWVYTzdmZk5nQjVMM3BrSi0zbWdHZ003UWpyRHFQRGVpZ1hfT2VQRTAwSzd2Mm1XOWVXY3lndlVzbWNLdU9sZlN0NDVrYnl0QUZ6MlE?oc=5",
@@ -7999,25 +7983,25 @@
     "https://estnn.com/fortnite-winterfest-2026-crackshots-cabin-presents-dates/",
     "https://www.hotspawn.com/counter-strike/news/cs2-skins-armory-expiring-january-2027",
     "https://www.hotspawn.com/valorant/news/saadhak-yfp-vct-americas-kickoff-lcq",
-    "https://www.hotspawn.com/league-of-legends/news/melzhet-offseason-2027-interview"
+    "https://www.hotspawn.com/league-of-legends/news/melzhet-offseason-2027-interview",
+    "https://news.google.com/rss/articles/CBMijwFBVV95cUxNWFNodGZCY1VxOGZrczluQ1VoVm5jSnRKdDZZME0xOUg0ZVJSMUw0MDNKZ2RicHY0REFEMGs0dlI1dkx6RTFuODg1eF96dDhuVWdSd3ViZ2RhbTJPdk9ERlZBbUJBYjBGcF93d0dteEpTTUszemo5YUNMWnptSUZxLWFMd1dMcXo5WFhrVnAwQQ?oc=5",
+    "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOYjV0UFJnZkNVTHZUaEhhWU5IVVpnMmVqenNBNlptUFIyWk1EdGhVejBrNV8tU2dXNWNkVVM5MV93ZHhPYk1XcHNMdGFtTXdjT2RGWVZMOHdVYjlGSUpZWUxGVl9xX04zdmIyU3h5NWkwTGlqODA2SnY3XzVDeHUtTU5yZ0Z2Q2txTTJQUkN6VXpsU2VjdGVaYTd3ZjZaRWw0LUlvYW9NZ0RCT1k?oc=5",
+    "https://news.google.com/rss/articles/CBMidEFVX3lxTE5rQ2c1aWpfbS1pVGlSOFpDamtXTFZkQ3NFTW00S0d3bGRSSW9QSzE3RmJtdEFJVzJQb1llMnI0MmM0UWZYQjZGMWI3NWw3VlRYaHRRMkJBVnBoLWZPOGFTYTc3SG5RUjBTX2Judkx2dGdqa2RP?oc=5",
+    "https://news.google.com/rss/articles/CBMigwFBVV95cUxOZ05yeXpaUk1kQXhvS0hiUEV5R2g2RzhuQnFhdXplZ1hyS0FyaWxscnd2TTFzbWV3WmlGd1RhRkcxa2tCTGJOY1A5cHNMVjRpYVNmd0I0Sm1oNFB4M1pqXzlEVzdJdllXZklUM29sQ1JRMjNpWF96T28wRGtsWW9zX3hwMA?oc=5",
+    "https://news.google.com/rss/articles/CBMiiwFBVV95cUxONmNlQzZsVjRxNDFrdnFFcy0zZkQ0ZlhzTjRXYVlIRXJNQklxMkFwd2JmeklaUjFlRGlqb3FfVVo3R1BKbElRWFVvRE9RbU9kV2tfLUdweWhScDBTY0JWYTAzS3UzUE1LWHlMcVNwTnYxZkQ0ZmhGdnRrTWdjbVF6TUVhR0dFeG1LUEgw?oc=5",
+    "https://news.google.com/rss/articles/CBMicEFVX3lxTE5NaWVqRjRKNmxFMEhubGZ4N3B1Xzc1V3ZxRDJlREx0dGtJcnhySDJCUXJBQkhtY3pnMTQtOXV6U0VJMV9lbkJabzhWdDUyekRjZmVFSzZmRlM5MW5NQXNGQjcxd25paFBzVncwX2lMZ2U?oc=5",
+    "https://news.google.com/rss/articles/CBMia0FVX3lxTFBkYlNaamdtNzV0TjRwOWlWZE9zVDNuMDJHTnE2NGVpbjVhaWRCWGpReWRjcDdVOGQwVEcybXM0NjZrdHZqaEg0dFJNRmpvNk1oWEdXb0plbVpFQngzcV9kdEw0RWF5R2ExTmZn?oc=5",
+    "https://news.google.com/rss/articles/CBMigwFBVV95cUxQUFlPaVF6YjRKVzdYTTJqODNlLWNtVVNtdHdzcHJkOFJZb3MwalRjSUVNLXdveUY4UkNlTUdVT294NExBUXZuS09uQnJTR1lZd2ZwUExXTk1HM2tzWWZCWl9tUFZIeWE5WFFSbEp3S2NvZzRsODlnakV0SVJkVEc5SGMybw?oc=5",
+    "https://news.google.com/rss/articles/CBMiogFBVV95cUxOTTNtcXBNaE9FWHlEb1FYZDN2cXhpSmh3TEdxdlZ1dzhyNnVEOW96TDFqa2xWTjF3dG54Y2pienVoNlBnNFl2XzZnU1ZWS2l5MVdiZHp0S3RBeDBhX2cyWGZrR3pBQVh5RE9vZzI1REhaX0NQa3FRYk5MVmtuN1JsLTRtYkxQLVN1UjM0SXpybTBfSU1MemxFY3Z2eDRUV2VBTmc?oc=5",
+    "https://news.google.com/rss/articles/CBMif0FVX3lxTE4wY3drNjlpNURTZE1XV2N1S3dsNUFYZXc1ZGJTMlVpZFhrckRSbTF2VmJpVWROUUZhYktoQUg2YmdMNFFoVkhjRHUzanFEWWFHYkNiRzdvUkpfSE1ZS242aF9GZzE3b3B4SGtmYlp2WkJ0MjJaY0tnRlpPS2dzaHc?oc=5",
+    "https://news.google.com/rss/articles/CBMilgFBVV95cUxQdklZTjR6X09Ya09WeHBNN0p1b2d5U3ZVWlFYRElFNXRvVUdmbm4wTlpuWlhnU3RXZExWaFJBUXYxX3lFZmNxdWhrTXNfaWdDb2t6T1Q4R3Z5RjlILW5hWWYwUGk0YTMtelphLUIzbWwwWEd0amNSdWg2MGxuYm5raWxid0xRWXlCSWo1eUNJT0gyRFBOMFE?oc=5",
+    "https://www.nerfplz.com/2026/12/best-winter-skins-in-lol-10-snowdown.html",
+    "https://www.talkesport.com/news/gaming/gta-6-biggest-video-game-launch-us-history-circana/",
+    "https://www.talkesport.com/news/pubgm/pubg-mobile-cryoveil-witch-gilt-set-release-date-groza/",
+    "https://www.talkesport.com/news/cs2/aurora-woxic-replacement-overdrive-rumour/",
+    "https://www.talkesport.com/news/riot-games-3-4-new-games-2xko-mmo-hasan-colakoglu/"
   ],
   "title_hashes": [
-    "8d995e78d9ff26fce3758112b9d179b6",
-    "2b6345da99ca40347f3f810ba9d85440",
-    "8e3467e98b6eaec58a9d156ac21e9d36",
-    "00d8aa14159dc13e8c1df0226178b49a",
-    "bfe9e2ca692c59bda9c66d172dcabcc8",
-    "11e93ced189c516d3afce0d65085f2df",
-    "8f64a3d6ac4d13293964bf5590540984",
-    "23b26660e83207864b1cc7c35c92a98f",
-    "97332c2640c32a956a5004e6c4dd9746",
-    "6e52d6d8b1d86edb343b92345ed251a5",
-    "4341e9ece728560fa4979b1be019a7f6",
-    "16b6602534f31a24b3a50090a20dff3a",
-    "e8a586e9281850246dd0fa2db66578ef",
-    "691aad945072564cb32edc8d4a09497a",
-    "3043a1b6a4cd8b29b589f3c9cb8f22b8",
-    "6176b878f83d2e879cb7572c71cdf27c",
     "ec21c3c9e90ea865c1f0deedeb79d17b",
     "073da2428e43c4504d7402aa06284934",
     "9d9f5d72e87f7d4fc15266584f93eedf",
@@ -16001,7 +15985,23 @@
     "67d605213d6e14e09809fd3f45115dd5",
     "2ccecf44710b2b28e31ca1185ea846b7",
     "59b40d6c57bd0750dbddc6a9591ed05a",
-    "3d397ac08bc87576da36f8aa729ae9bc"
+    "3d397ac08bc87576da36f8aa729ae9bc",
+    "a4953d5179186cb566d8d91932568748",
+    "da1bc89a2299492b584d862b32640db6",
+    "17c1ecfd750dbe73f5726e85132f8858",
+    "322c784721e2f7d88f3a54bd2ae4f7a2",
+    "6a572faa2eb2fdc9b5ae868b64e13f17",
+    "382e6d034e39e844f10cca9cd516a9cb",
+    "ab88098a769cba4dff69489280203bc3",
+    "4a32d0d21055145317379ecec4f0436a",
+    "2b32ff34d768db1a37d3021b4bae0313",
+    "aade2b044c98c3745d38dbb6481fa6fd",
+    "dd6c8af40f776b44064f3e64c9d92a34",
+    "c640ecac60a09e1fe18f2332e1f82155",
+    "45198fcf4e61a4799d4fd917533dd0f0",
+    "a09484f165f75bde06f03506ffc2afaa",
+    "34b1b8eab5232b184e2ee9312ba9ed8c",
+    "18a8b4b9325b95dde4a6cfd359874edb"
   ],
   "transfers": {
     "pages": {
@@ -21344,6 +21344,26 @@
     {
       "t": "2027 8217 after bootcamping cost esports get getting inside its let like lineup lol melzhet mkoi never new offseason read rebuild revealing season stopping team teams things time whatever while",
       "ts": 1797521691.7361426
+    },
+    {
+      "t": "10 actually become best champion definitive few game good hat have how lol look one puts ranked skins snowdown ten their these they time version whole winter year",
+      "ts": 1797521696.9918497
+    },
+    {
+      "t": "14 6 7 according biggest billion circana data dollar game gta history hit launch november post record sales shows spending video",
+      "ts": 1797521700.367759
+    },
+    {
+      "t": "18 arrives cryoveil december gilt glacier groza ice m416 mobile post pubg series set three upgradab upgradable weapons witch",
+      "ts": 1797521703.8056407
+    },
+    {
+      "t": "8216 8217 according aurora awper claims could discussing fans insider name out overdrive post replacement says shock talks who would woxic",
+      "ts": 1797521707.2173293
+    },
+    {
+      "t": "2xko 3 4 after all but development four games has hasan making may new not post riot says ship them three will çolakoğlu",
+      "ts": 1797521710.671592
     }
   ]
 }
