@@ -1,11 +1,5 @@
 {
   "urls": [
-    "https://www.hltv.org/news/46046/lake-we-play-best-when-were-most-energetic",
-    "https://www.hltv.org/news/46045/jba-comes-up-clutch-in-m80-win-over-heroic",
-    "https://www.hltv.org/news/46042/soulfly-full-of-praise-for-fabre-as-you-can-see-he-arrived-and-we-qualified-for-the-major",
-    "https://www.hltv.org/news/46032/pgl-major-singapore-stage-1-highlights",
-    "https://blog.counter-strike.net/2022/12/40705/",
-    "https://blog.counter-strike.net/2022/12/40706/",
     "https://blog.counter-strike.net/2022/12/40649/",
     "https://www.vlr.gg/794166/sato-and-leviat-n-close-a-chapter-part-ways-ahead-of-2027",
     "https://insider-gaming.com/faze-pgl-singapore-major-2026/",
@@ -7999,15 +7993,15 @@
     "https://www.invenglobal.com/articles/30116/chasing-kaleidorider-launches-global-test-on-dec-17",
     "https://www.invenglobal.com/articles/30115/micronics-launches-customer-appreciation-event-celebrating-cl-360-hit-brand-selection",
     "https://www.invenglobal.com/articles/30112/nc-supports-local-community-by-donating-employee-items-and-it-equipment",
-    "https://www.invenglobal.com/articles/30113/r2-origin-opens-limited-time-winter-dungeon-on-dec-17"
+    "https://www.invenglobal.com/articles/30113/r2-origin-opens-limited-time-winter-dungeon-on-dec-17",
+    "https://www.invenglobal.com/articles/30114/pok%C3%A9mon-unite-aeos-crown-2027-korea-qualifier-registration-extended-to-dec-18",
+    "https://www.invenglobal.com/articles/30111/soulframe-releases-holiday-season-update-thawtide",
+    "https://www.invenglobal.com/articles/30109/anipang-3-launches-season-4-after-6-years-overhauls-puzzle-engine",
+    "https://www.invenglobal.com/articles/30110/seal-m2-adds-choco-forest-and-expands-level-cap-to-90",
+    "https://www.invenglobal.com/articles/30108/seorin-ci-launches-4-models-of-thermalright-axp120-x77-cpu-coolers",
+    "https://www.invenglobal.com/articles/30107/ensemble-stars-host-online-and-offline-festival-to-celebrate-6th-anniversary"
   ],
   "title_hashes": [
-    "fd8b3fcc57fb06ea49c997931f45adc4",
-    "b0461794ccdf76485c054e2711db223b",
-    "3f05faf808d615d53afb39aafabca82d",
-    "29a249832e473c7cd5986d49df71140f",
-    "575c1bf70afe60c5d89c8e429d988bd2",
-    "c157903bdf4682d8a1884b42ea69cd9b",
     "96867c4a097838cdeb0109053fa22475",
     "1e74c7706ad9ffe8425b80677546121c",
     "492cb3fb5e17d146bf5cc1733f8067c0",
@@ -16001,7 +15995,13 @@
     "d9769352a555f3b4230097b665252fbd",
     "3d4775369f7c8622e5ac29a1c41c47b1",
     "0cf94914b3ad173741ba18c3f8a797dc",
-    "34bd62b542896c41f5d7e125bf96bfcc"
+    "34bd62b542896c41f5d7e125bf96bfcc",
+    "f050e3d546af095520def6c92d894d22",
+    "c3a8a74b1cecbbf61c44d0999083c444",
+    "154c907a0c4fa47d5fa338a33b3f14d5",
+    "21c9339a5c4f2086e397a09197705d9d",
+    "d43d744b81ad7f905d0c68a41f6e3b1f",
+    "0d8d97c84d5f49be2b02bca3ae4654b5"
   ],
   "transfers": {
     "pages": {
@@ -21348,6 +21348,26 @@
     {
       "t": "17 2027 7 dec december dungeon event garden january limited mmorpg opening opens origin r2 reign revolution secret snow time webzen winter",
       "ts": 1797475238.7046292
+    },
+    {
+      "t": "18 2027 6 aeos been crown deadline dec extended has international korea pokémon qualifier registration tokyo tournament unite",
+      "ts": 1797475243.6350594
+    },
+    {
+      "t": "17 3 4 6 after alo anipang announced calculation december engine first game has introduces its launched launches mobile new overhauls play puzzle season six that update wemade years",
+      "ts": 1797475246.9316025
+    },
+    {
+      "t": "17 80 90 added adds also been boss cap character choco content december expanded expands forest has its korea level m2 mmorpg mobile new playwith region seal this update world",
+      "ts": 1797475250.29341
+    },
+    {
+      "t": "4 air amp available axp120 color coolers cpu direct each exhaust four has includes korea launches lineup models released reverse seorin series standard thermalright x77",
+      "ts": 1797475253.7346635
+    },
+    {
+      "t": "17th 6th anniversary announced celebrate elements ensemble festival happy held host offline online stars that",
+      "ts": 1797475257.0479307
     }
   ]
 }
