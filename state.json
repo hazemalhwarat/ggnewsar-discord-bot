@@ -1,12 +1,5 @@
 {
   "urls": [
-    "https://news.google.com/rss/articles/CBMiggFBVV95cUxNZjg2MjJmOFZPX2ZxMGpncGZ2X3BYOG85SF8tUnRQZC1vTWdYckd2R2dzTE1lZTFWZ3dfVlk3c0VUWEhwYUJTVURDR19FVEZaTmxWblkwWWdndXhQMk10cFVIbjVDNnJCWHBaYkQzSzhPRkRlODQwaFJZY3Q2SHJQRjJn?oc=5",
-    "https://news.google.com/rss/articles/CBMickFVX3lxTE96ZEJ1cTU5dUlaWkpsUTB5aEJhb3ZtWWVvLVlMcXFiMkZQZjFpT2hNdjFFVnhyMEZtV0R3ek9JUEJZaW9EWXdVRU1ZalowR0s0NlI3amp0Sk03U2pNbzJjZ2hiOWNQbEs5X1JieDM4aHFGQQ?oc=5",
-    "https://news.google.com/rss/articles/CBMigwFBVV95cUxOUjJpNlRyMWt4Rjc5b2tQZDZyZjliV19Bd3c2Qi04aGsxR1ZfeTlKSC1Sbk9QcjRiMEp3SkJiNEFaaG1FdVpnTkg1NWdVUzRQeEJRczZaQnEzTUxiTGVxeGNfaHdzQ2JmdER5c2JOVEtPRDVwUy1Hc25uNTdaVnU4cVR5Zw?oc=5",
-    "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5jNE1GV1hwYzdhd1UzVWtMMjNxX2dHZURlLUFTWTVJdTNfSFZ4UVBORG5kQ2Z4WkFBTzdDeUU0TkUybmZ0ZFpZdnB1Nk1kUQ?oc=5",
-    "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1oT2xmMWFJc296THBJVUNCdmtTNjBYcWktTlZLQWxBb3RTZG9ncF9Xa2E0XzltSFdRQ21RTDIyZkJtckx1TzhuSWw1YnZSVUhqQlcybU95dw?oc=5",
-    "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOOEhtOEVGSkVBSXl5bzh3TU13SE1RQTBtRFlBWXpzdVgxSVJUQkpGUDBOZVdQOTZtN0VSd3NVN2RXbmQ2dklVMjVGaHlkaDlHa3hyUnkxUnZvcF80NWFZSGtNNV91ZDV4Q2dLUjdZckg5UWxnRnVnZjBvanRhd0RzTzFETGFBQlVDUWxYdGZXZ0owTlA4WUw2TUFfQW0tY29Hb0p2aEJoTG9oX1k?oc=5",
-    "https://news.google.com/rss/articles/CBMi7wJBVV95cUxPczJkV0E0emdqWG5yMjYyM1lhcDdKdHNYN29zZldLR3dneW9JempCMU51UlpSOWt5eGtPc0ZwcFpyWUpwZU00eDh2RWU0WWhHZHhxbDA2Z00wb1EtYVZkdlFONDJVUU5aRVhpczZiSFVubF9mSDdUN0xadkFyWjluc3hVOFVMSnZjeHdaRmtHVnR1dEdNVFY0N3dtZTBXRUhETGNRb0NmY3FtMDNQZWh1aXJQZ0dxeEc5eEMyc29tWDhSOERaTGVjWnF6Z01iSVlERmJfd3NRSmJzTzhoenpaaEZvck5SMWw5ZmlVWGw0cnREWDNsZGsyNmhpUXk1S3VSNzFPVGhhY0NRTlJlY3Jkak1obVdjNkFuNnhLcTc4bldXM0VCM2xqVE14a2JmWDJlemI0dXllUXZEZ2V2Nzl1cUZBSkpvYjNPYkg2TFZPUDA3Z0ItVU9iNmZBN2tQRXh2ckV5RXdKQTVmUWNXNGQ4?oc=5",
     "https://news.google.com/rss/articles/CBMic0FVX3lxTE9wTDhncnVNZk11QllPTmVlVEVRc1BEZGVkOE5iSGVobzN5NVM1al92NmFtaWNsbTVCTVktZkw1cTNwMF9PdmdNUzg4OFJrWDhmb3BqYTdwclNFTTdWTWJLNDk1ZUhsWkwtRWZxUGVtaGRuaEE?oc=5",
     "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1vd2gtbTR4bWVJVjZ4dUJiYTNtZTZlN3VtaHFLa25rSXVFWnd3dzk0TTUyX0wxWTRtUGx0UG5vYkZZemo4SXRJcGo1cUNlR29qam9Va3VaSVEwa0U?oc=5",
     "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA0U3ZPdnlzdHVyV2cyckRTeFhaNC1CWFluX0lhY01saXJiVjlPNm9rVHNkSGVqYWFzVHktNDYzMHNuVXNEWjI5ejlJUG1XYmVxYTdpTDU1MmMwa25zdGdhaVhuMHBHWjA?oc=5",
@@ -7999,16 +7992,16 @@
     "https://news.google.com/rss/articles/CBMimgFBVV95cUxNaGZMYUpOeF9tTUM4dmFnWEhhYmg1aS1HN1p4Z0hBdHh6OE1hNkhZR1diSXI5aFdDZi00cmFjbVlGVWUzZEhDMkI5MTEwekJoN3RhRTNGcHpjUnFpc3pNX1lmVFdDRHhZQno3dmE1N01sa0Z2LXRoZGJubkdubFctT2FCR1l1RC1KeGRiRHF1S21kQ0ljSy1zdmJR?oc=5",
     "https://news.google.com/rss/articles/CBMihAFBVV95cUxOLWFTeU5UVWxvMmdsUVJ0dUgwMDNlelQ5dGdoOGNubEJHbDRlVXJ4R2p1aVVhamdIWE5jQ0NCZVd1a2gwLTVhZE1GcEZ4RERBSm9Rb0Rpd2hBRWVYcnRsbUliUjJCNEZfX2ozZldIWnFrQXRqdTFiNnF2bUdYWXR3cXJTY0I?oc=5",
     "https://news.google.com/rss/articles/CBMigwFBVV95cUxNZFVmWi1CQW9wMEx2SWx0aTlDLUFhYUdFYjYxdlpoMmNSREFmSVZTVmI3TGJ4MmZRcVlBZWYxS3BSc2l0YzBJb1FTMktZdnlySE9WTE1JMlNLUnFDMXEyUHc2bFJFdU5pWGRfSUZ2UmxVblpjekNVX0dhdWxXYS1aWjB2VQ?oc=5",
-    "https://news.google.com/rss/articles/CBMilgFBVV95cUxPUmQzZUZCdGpNenNTQ2JHbGw0Z2JPNzRoc1E4OC1pMnFoZGdobGp6cmhOcGhEVFVoR3h0ZnZiUTF1M1ZNR01PMnViYkEySFVtcTF0dHpnODVOZ2FJV3QwRDVDRWJDaEI2RVNvNjhtZUh2N3UtNFBsaENuS19XakR1UjVoYm4wR3FrLUNLUWhKTlh4V3FudFE?oc=5"
+    "https://news.google.com/rss/articles/CBMilgFBVV95cUxPUmQzZUZCdGpNenNTQ2JHbGw0Z2JPNzRoc1E4OC1pMnFoZGdobGp6cmhOcGhEVFVoR3h0ZnZiUTF1M1ZNR01PMnViYkEySFVtcTF0dHpnODVOZ2FJV3QwRDVDRWJDaEI2RVNvNjhtZUh2N3UtNFBsaENuS19XakR1UjVoYm4wR3FrLUNLUWhKTlh4V3FudFE?oc=5",
+    "https://news.google.com/rss/articles/CBMiakFVX3lxTFBScGVSS21GVTlveVpKVVM4RjNtR2xYbUktdXo5WUJramxQUnNzSU82N215b3pDbURZXzJqeWkzNDhfOUxlVGVGOVhrUmZBQl9oRzlKR04zS2ZpZFFYSG5aa3lMdUkzUWxTZmc?oc=5",
+    "https://www.invenglobal.com/articles/30165/bioshock-remake-passes-1-million-wishlists-less-than-a-week-after-reveal",
+    "https://www.invenglobal.com/articles/30164/team-heretics-signs-chloric-hiro-and-jamelinho213-for-valorant-2027",
+    "https://www.invenglobal.com/articles/30163/neon-is-making-a-live-action-outlast-film-with-series-writer-jt-petty-on-script",
+    "https://www.invenglobal.com/articles/30162/jumanji-open-world-takes-over-roblox-and-fortnite-brainrot-games",
+    "https://www.dotabuff.com/blog/2026-11-26-one-week-of-742",
+    "https://insider-gaming.com/dwayne-johnson-would-run-towards-a-gta-movie-role/"
   ],
   "title_hashes": [
-    "5f177ac5e4c83bbe2ea3b650243d40d9",
-    "70c4ce1a07f9e59e276b841a7399c551",
-    "927fb570602d4a84717ec31ef59b5588",
-    "7f466fe56d70559ec7aabf298760be7f",
-    "91974ba07b5e8a6d00e0e212c2d7a880",
-    "6c5d9970dd08e15a9b6ba6c2df0ff0b8",
-    "018812e502657ccc38551276fb68aded",
     "61a33cbfb777e13d22590e7a2325a149",
     "29edcd2bed9f2ba4dd81bf1ab5150d0a",
     "a1d21329a0b890a331d003ee486d608c",
@@ -16001,7 +15994,14 @@
     "00b7402c28da534fba9776dc5a7c5bba",
     "2a5d0f1babfa3640590bf9cec1ca590f",
     "e8354783336d54941ce8c2056dbc3e83",
-    "1cad03b8f13bcd7cbd7acd94935a3430"
+    "1cad03b8f13bcd7cbd7acd94935a3430",
+    "25c5f93944d1d701e213325cf7d6ed38",
+    "c9b5c57440fd68e368e9f0e72abc9c97",
+    "fdeecac3715d77c6d06c6e1b388e7298",
+    "b17b57aedc5ac5483abefae16542d210",
+    "ccabbaafc8fb11faf3f2368c83ae557c",
+    "d4c88586c74387908b1483c16e30611c",
+    "cf762f3239ce4f9a63b52d55c6bc9270"
   ],
   "transfers": {
     "pages": {
@@ -20710,106 +20710,6 @@
   ],
   "recent_fingerprints": [
     {
-      "t": "2026 absence adventurer again apostle awaits dnf during empire era face festival her his left life lost luke never players rennie save saying see sword they trying vaughn wanted while who winter",
-      "ts": 1797475188.375908
-    },
-    {
-      "t": "2027 about answered business chris commerce developers game games global hewish holds how including infrastructure inven know matter more players president provides questions says studios their web well what will written xsolla",
-      "ts": 1797475191.7205505
-    },
-    {
-      "t": "17 2026 announced beaver code corporation december demo exit games its latest line rocks showcase that title unveils upcoming will",
-      "ts": 1797475195.047865
-    },
-    {
-      "t": "17 appreciation check december end event events hosting includes kicks mir4 mmorpg new off player starting two types wemade year",
-      "ts": 1797475198.3974571
-    },
-    {
-      "t": "17 31 56 brand commemorate components december emtek event featuring hello hereinafter hosting hosts inc launch products promotion quiet runs",
-      "ts": 1797475201.77435
-    },
-    {
-      "t": "19 2026 chicken competition december finals hold inc krafton mobile pubg school skirmish will",
-      "ts": 1797475207.1103323
-    },
-    {
-      "t": "17 agreement announced chrono deal december deckbuilding developed game global has hereafter pixelian publishing roguelike seoul signed signs smilegate stove that",
-      "ts": 1797475210.4428368
-    },
-    {
-      "t": "2027 5 blizzard cannot characters deceased entertainment february forever given hardcore introduce kst life only players resurrected rules ruleset single warcraft will world",
-      "ts": 1797475213.7966242
-    },
-    {
-      "t": "17 2026 announced coex collaboration collection corp craft culture december dokkaebi exhibiting fair games hall held its kakao showcased that traditional trend world",
-      "ts": 1797475217.1141214
-    },
-    {
-      "t": "17th applied collaboration featuring first launches maplestory mechanic nexon overwatch remaster update winter",
-      "ts": 1797475220.4035375
-    },
-    {
-      "t": "16 announced december enter esports formed foundation has local partnership roblox strategic that time",
-      "ts": 1797475225.3072693
-    },
-    {
-      "t": "00 11 17 3d 9 announced bike chasing dec december doki fizzglee girl global hold its january kaleidorider launches mobile players rpg studio test that through utc will worldwide",
-      "ts": 1797475228.6656673
-    },
-    {
-      "t": "17th 2027 31 360 all appreciation brand celebrate celebrating customer event hanmi hereinafter hit holding icerock its january launches micronics selection through",
-      "ts": 1797475232.010375
-    },
-    {
-      "t": "1 161 706 beautiful community corporate devices donated donating employee employees equipment has items local personal store supports",
-      "ts": 1797475235.3401895
-    },
-    {
-      "t": "17 2027 7 dec december dungeon event garden january limited mmorpg opening opens origin r2 reign revolution secret snow time webzen winter",
-      "ts": 1797475238.7046292
-    },
-    {
-      "t": "18 2027 6 aeos been crown deadline dec extended has international korea pokémon qualifier registration tokyo tournament unite",
-      "ts": 1797475243.6350594
-    },
-    {
-      "t": "17 3 4 6 after alo anipang announced calculation december engine first game has introduces its launched launches mobile new overhauls play puzzle season six that update wemade years",
-      "ts": 1797475246.9316025
-    },
-    {
-      "t": "17 80 90 added adds also been boss cap character choco content december expanded expands forest has its korea level m2 mmorpg mobile new playwith region seal this update world",
-      "ts": 1797475250.29341
-    },
-    {
-      "t": "4 air amp available axp120 color coolers cpu direct each exhaust four has includes korea launches lineup models released reverse seorin series standard thermalright x77",
-      "ts": 1797475253.7346635
-    },
-    {
-      "t": "17th 6th anniversary announced celebrate elements ensemble festival happy held host offline online stars that",
-      "ts": 1797475257.0479307
-    },
-    {
-      "t": "6 also appeared can cars city cuban find found gta here hermes how iconic locate most one post vice where yourself",
-      "ts": 1797475261.9309595
-    },
-    {
-      "t": "2027 4 8217 8220 after coming death drops duels early february first forever found goes hardcore knew live major one permadeath raids release roadmap self thanks way wow your",
-      "ts": 1797475265.208406
-    },
-    {
-      "t": "8217 batch celebrating champions cs2 dropped each furia gets has major navi new officially over player released roster singapore special sticke stickers update valve victory",
-      "ts": 1797475268.643659
-    },
-    {
-      "t": "arts electronic entertainment gaming join nbsp pif plan saudi savepoint savvy set under",
-      "ts": 1797475271.9932716
-    },
-    {
-      "t": "17 adds champion cs2 december furia stickers update",
-      "ts": 1797475276.6165822
-    },
-    {
       "t": "2027 animated between director feature film films has his makoto name new release renowned set shinkai such suzume unveiled unveils weathering window you your",
       "ts": 1797497666.3564024
     },
@@ -21332,6 +21232,26 @@
     {
       "t": "club community cs2 fokus nbsp offers open players reportedly skin",
       "ts": 1797537728.8261855
+    },
+    {
+      "t": "1 2028 2k after awards bioshock due game ground has less lightkeeper million passed passes remake reveal revealed said since than week wishlists",
+      "ts": 1797549808.4435472
+    },
+    {
+      "t": "2027 chloric has heretics hiro its jamelinho213 named new roster signed signs team valorant",
+      "ts": 1797549811.8698416
+    },
+    {
+      "t": "action adaptation film has live making neon outlast petty picked produce rights script series will worldwide writer",
+      "ts": 1797549815.2809587
+    },
+    {
+      "t": "19th 24 25th ahead brainrot december film fortnite games hours its jumanji open over release roblox steal take takes theatres will world",
+      "ts": 1797549818.6374192
+    },
+    {
+      "t": "8216 8217 adaptation auto badass calling chance cool dwayne film grand gta johnson movie post role run says star theft toward towards would",
+      "ts": 1797549822.021478
     }
   ]
 }
