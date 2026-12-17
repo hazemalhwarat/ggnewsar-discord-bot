@@ -1,12 +1,5 @@
 {
   "urls": [
-    "https://news.google.com/rss/articles/CBMidkFVX3lxTE9SRlY1U3pVb09UTVJoSzREMVpFblB1RENyY0tQM2hDeEVBSzRrNS1nRHFmX0lCa1Jqb1JyYWE3MnFCRlllZmIybll1aTh2T21aTXdGdndJeUk3SEFHSjNpZkZ1TDBBUjZfUUxkYWp5NFNHRERlZ0E?oc=5",
-    "https://news.google.com/rss/articles/CBMijAFBVV95cUxQbmwwVzV5TzBhZ1FBcnZ0azNXMnoyNlh3eFcyT3pZWWU3cmJLMTFTTC1XYkdDd2VFanlKWm16a09QU2JmQW1henVacDRqeUpQNUR6SXVJeHNKTzlZQnBJNzh5VjIybDlOMUg3VGxjUldDNXBsUnZNVkhDb1kxTmZIR2tfZHo3MUEyZ3lzRw?oc=5",
-    "https://news.google.com/rss/articles/CBMipAFBVV95cUxQZDZodWx3am1yVmZIVG1KbnFybGZKMVQwZXZPcU9KRkg4V20zVlRiUnFfNU5LUFpfZHE5VVpvTGc1REtONTNuR0FON3hkWlV0dlY0RkllUzBYQmhZMkg2OGRFYXBQQl9ZWmxLbXBVRU8wTklYVnd2NVlvd1NwNjB3UldXdGtqaGNFU19DWWREVlE3bTN2SGlLWWpjNk5TU3JzajJQTw?oc=5",
-    "https://news.google.com/rss/articles/CBMikAFBVV95cUxNSW1LWjZyV3cwcGc5dXJOaWNvQzlIbldHY2VNcUxKTGVIVXlacFJBeF9HTEI3Ym9pNFEwb01OZmFOUG1BOXpWRkpGc1Q4QmZwemIyWEJlLUFzN01kSWhaUjIzS0RocHZGVG1OT3U5Ry1qNS0wWXBfcmowdnR5S0lhNTBlTFRtSWxLTUV0WW0yUFY?oc=5",
-    "https://news.google.com/rss/articles/CBMilwFBVV95cUxOTlRCSVcyWUVmMmxHVkNGMFNHUG1OMFExbklUMF96ckpINm9xbm5ZSlJkRVZYMmZYOHM5ZGc5MlEzdnNwUXVoNVYtM1liaF9ONm5aM2YyMnhueXZwX0YySWNjT01SdHZDYXhTdURLRldKdFBMaVVWYjc2bDhMbWwwRGpsUV82X2l1NGhjZ1BONk02Qk5QeUZz?oc=5",
-    "https://news.google.com/rss/articles/CBMipgFBVV95cUxPWWRCckpxS0F1SEh3aTluQlRXZmVhU1VVQ2Q3MmxSclRfc09QMUVVWFprOHpGUlI3aUdTaWs2bTM0dnlTeVpjeXF6aWhXNnBpTDd3U2cxTXg2eTVFOXV2Znk3cDM1VV9PRnlTUGtKaDFHTWFsQWFWZTFpdnBYNXhvOFNUOFQxTmlkTGc2THBOZTlGN1ltRjhMcVNIV1dmb2tBTDRUVU93?oc=5",
-    "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9yTWlVb0Q3b2Z1eFRPM29WbThwVHQyNDFjTm41b2phbjRtZGxoYUJiQmI0QWhCVkJtemc0Y0tCWTdDRy01V3JMc1JIYUsyZDVsa3gtQTVoRGQ4Zmtj?oc=5",
     "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNS2NFbVY0TzVOdTR1RFhpQmRqbi1IQ0dCQi1feDR3WTljVEFKWmxkQWE2eDA0ZGxvS2lmZGRSZE9tVlg2Ti1DTWJ2clRwX0xKV1lFMHlmNTk4UDVRb2hNOVFMY1hvaHZXS3pDbXpiVWl4eXM1RnhDbWx1Tm5LMUM4ZzhCM2pXUDN2M19VUVozeUk0UjBQYzdNWEx5NHBzQ2o2Yk1CcjBuWW02Y3QzOVY0OG5Ob3NKOC0tMEJhNGJULVM?oc=5",
     "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNME5wQnEyZUFwSU51aktheHVVcGxjcFY2Q2YzWHpaVzV2c0ZGb1RtTmNuVFNkYVhLYUFfb2dyOU9fZ0tUdVpQTWZqNXJ4ZnZPWGFsbWI2d3U4ZC16bXFuNjJwWDVScGJFbTVHU09ZZ1kxekFZd0IwZTB6VFo4QTJwVDdMbkJtS2JUd0YwOVFuT0RER3F5a1VDdElOdEJ5cU1CMkxrbmhySHQwQQ?oc=5",
     "https://news.google.com/rss/articles/CBMijgFBVV95cUxQekxoRUlHM25NUWMxWVlFN2Q3WFlxOVFZUUZPVElLWmwyY3p1Uk1ZYVJCek5mVUEyUzJRQnQ5QjkxSVplVk9wTFZLYngyalVZdk5UUXZJTnhRTXFvQXBoekdBRkYwY0taemw5cXB2SHBfRTNDZEtyVkU2SzdEc3hKQ2VKdl9LenBrOFhzZGJB?oc=5",
@@ -7999,16 +7992,16 @@
     "https://theloadout.com/gta-6-achievement-got-xbox-players-suspended-for-two-days",
     "https://esports-news.co.uk/2026/12/17/belarus-beat-higher-rated-greece-in-33-minutes-at-iesf-world-championship/",
     "https://thegamehaus.com/nba/nuggets-trade-aaron-gordon-to-clippers-in-five-player-deal/2026/12/16/",
-    "https://thegamehaus.com/nfl-draft/nfl-draft-prospects-in-the-2026-alamo-bowl/2026/12/16/"
+    "https://thegamehaus.com/nfl-draft/nfl-draft-prospects-in-the-2026-alamo-bowl/2026/12/16/",
+    "https://thegamehaus.com/college-football/2026-valero-alamo-bowl-preview/2026/12/16/",
+    "https://thegamehaus.com/nfl-draft/nfl-draft-prospects-in-the-2026-pop-tarts-bowl/2026/12/16/",
+    "https://thegamehaus.com/college-football/2026-pop-tarts-bowl-preview/2026/12/16/",
+    "https://thegamehaus.com/nfl-draft/nfl-draft-prospects-in-the-2026-birmingham-bowl/2026/12/16/",
+    "https://thegamehaus.com/college-football/2026-jlab-birmingham-bowl-preview/2026/12/16/",
+    "https://thegamehaus.com/deals/pokemon-card-stocking-stuffers-under-25-2026/2026/12/16/",
+    "https://thegamehaus.com/nfl/nfl-week-14-overreactions/2026/12/16/"
   ],
   "title_hashes": [
-    "bb82dff7dde4ed1636141a124cce3bfa",
-    "629d6c11413fc20a6dbc1f8408308c77",
-    "228f05a774f341898bedff46c2f26ad7",
-    "629ed01be02a340f592696dbe59f3328",
-    "a05f8bed1d94c737ba9123f37629d91c",
-    "a276309d6f661f17dd98ec76f7960711",
-    "3e46610919dda5ea3b6a91678c5773a9",
     "1ebb6b9c69d34b61b8eac86e8c5022c9",
     "9450822340f282ac219fb97a5288c878",
     "f6e5e20d446ebf5f563346ee3e95f9b9",
@@ -16001,7 +15994,14 @@
     "580b61e8b4bee62f883f7016b8046971",
     "d60d181036852c03f20da80002aa5e0e",
     "bb461cc26d04ac3077804b50a37c6eab",
-    "fbabc9512c610f2cec1587178f2e0198"
+    "fbabc9512c610f2cec1587178f2e0198",
+    "08db882094d34c018e76f677afa7386d",
+    "7e892a7c9da7d2a07fcbb278a69b7be2",
+    "3d8f36d4e2f10b7e277cab93e73e196e",
+    "0eccd2bc1bb792b27ace5b14497cb272",
+    "e47fb8f6f0e7c2741eb76e876e77b482",
+    "05a8b58de36da4857386fb9236698848",
+    "490783302538e30fc54f79c6d15d8c03"
   ],
   "transfers": {
     "pages": {
@@ -21264,6 +21264,26 @@
     {
       "t": "2026 against alamo alike all allows analyze bowl chance competition draft each eyes fans game gives here nfl prospects scheduling scouts season solid",
       "ts": 1797521614.7347906
+    },
+    {
+      "t": "2026 3 4 8 9 alamo bowl cougars ducks features games here houston make nine oregon preview second their valero won",
+      "ts": 1797521619.9258995
+    },
+    {
+      "t": "2026 4 8 bowl clemson cowboys eight features games here make oklahoma pop preview state tarts tigers won",
+      "ts": 1797521623.3530514
+    },
+    {
+      "t": "2026 5 6 7 birmingham bowl carolina east features gamecocks here jlab pirates preview south",
+      "ts": 1797521626.8728282
+    },
+    {
+      "t": "2026 25 best can card cards celebrate christmas fit gifts here hold into many neatly often perfect pokémon products some stocki stocking stockings stuffers those under who",
+      "ts": 1797521630.2109876
+    },
+    {
+      "t": "14 14th carrying clear close coaching come cover defensive favorites football has have headline hot nfl overreactions plenty seats storylines week weekend wrap",
+      "ts": 1797521633.591163
     }
   ]
 }
