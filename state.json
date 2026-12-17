@@ -1,10 +1,5 @@
 {
   "urls": [
-    "https://www.invenglobal.com/articles/29091/tower-of-god-new-world-adds-fug-grade-teammate-v",
-    "https://www.invenglobal.com/articles/29090/lancer-debut-legendary-gear-at-level-70-nov-25-patch-recap",
-    "https://www.invenglobal.com/articles/29089/cheonma-the-avengers-unveils-teaser-site-and-first-cg-trailer",
-    "https://www.hltv.org/news/46048/9z-snap-losing-streak-to-send-dendele-packing-in-singapore",
-    "https://www.hltv.org/news/46047/tyloo-bench-moseyuh",
     "https://www.hltv.org/news/46046/lake-we-play-best-when-were-most-energetic",
     "https://www.hltv.org/news/46045/jba-comes-up-clutch-in-m80-win-over-heroic",
     "https://www.hltv.org/news/46042/soulfly-full-of-praise-for-fabre-as-you-can-see-he-arrived-and-we-qualified-for-the-major",
@@ -7999,14 +7994,14 @@
     "https://www.invenglobal.com/articles/30121/smilegate-stove-signs-global-publishing-deal-for-chrono-seoul",
     "https://www.invenglobal.com/articles/30120/world-of-warcraft-forever-to-introduce-hardcore-ruleset-in-february",
     "https://www.invenglobal.com/articles/30119/world-of-dokkaebi-traditional-culture-collaboration-collection-showcased-at-craft-trend-fair",
-    "https://www.invenglobal.com/articles/30118/maplestory-launches-mechanic-remaster-and-overwatch-collaboration"
+    "https://www.invenglobal.com/articles/30118/maplestory-launches-mechanic-remaster-and-overwatch-collaboration",
+    "https://www.invenglobal.com/articles/30117/roblox-the-esports-foundation-enter-strategic-partnership",
+    "https://www.invenglobal.com/articles/30116/chasing-kaleidorider-launches-global-test-on-dec-17",
+    "https://www.invenglobal.com/articles/30115/micronics-launches-customer-appreciation-event-celebrating-cl-360-hit-brand-selection",
+    "https://www.invenglobal.com/articles/30112/nc-supports-local-community-by-donating-employee-items-and-it-equipment",
+    "https://www.invenglobal.com/articles/30113/r2-origin-opens-limited-time-winter-dungeon-on-dec-17"
   ],
   "title_hashes": [
-    "f8a7d5ad8d82d9ce3b505db19d58dace",
-    "c10437e1d7dfacc627c838a20a3c45bc",
-    "807da1e2658da95908635721ea2c96c7",
-    "41e8939e0286f3354aedf44cc292cb4e",
-    "d96ab41d3ee39fdc06583e5171ccfc16",
     "fd8b3fcc57fb06ea49c997931f45adc4",
     "b0461794ccdf76485c054e2711db223b",
     "3f05faf808d615d53afb39aafabca82d",
@@ -16001,7 +15996,12 @@
     "17a815df5c7fb43aa8564fb6e74940c7",
     "0defce7a4f65d991e71131648d1214ac",
     "c6584dc795f874cacc48c84933e77aa4",
-    "295371c52eeb3f8cb6a63594acf17be2"
+    "295371c52eeb3f8cb6a63594acf17be2",
+    "2c2f28e802b4f213bb83e8973da0b981",
+    "d9769352a555f3b4230097b665252fbd",
+    "3d4775369f7c8622e5ac29a1c41c47b1",
+    "0cf94914b3ad173741ba18c3f8a797dc",
+    "34bd62b542896c41f5d7e125bf96bfcc"
   ],
   "transfers": {
     "pages": {
@@ -21328,6 +21328,26 @@
     {
       "t": "17th applied collaboration featuring first launches maplestory mechanic nexon overwatch remaster update winter",
       "ts": 1797475220.4035375
+    },
+    {
+      "t": "16 announced december enter esports formed foundation has local partnership roblox strategic that time",
+      "ts": 1797475225.3072693
+    },
+    {
+      "t": "00 11 17 3d 9 announced bike chasing dec december doki fizzglee girl global hold its january kaleidorider launches mobile players rpg studio test that through utc will worldwide",
+      "ts": 1797475228.6656673
+    },
+    {
+      "t": "17th 2027 31 360 all appreciation brand celebrate celebrating customer event hanmi hereinafter hit holding icerock its january launches micronics selection through",
+      "ts": 1797475232.010375
+    },
+    {
+      "t": "1 161 706 beautiful community corporate devices donated donating employee employees equipment has items local personal store supports",
+      "ts": 1797475235.3401895
+    },
+    {
+      "t": "17 2027 7 dec december dungeon event garden january limited mmorpg opening opens origin r2 reign revolution secret snow time webzen winter",
+      "ts": 1797475238.7046292
     }
   ]
 }
