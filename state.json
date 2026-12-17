@@ -1,10 +1,5 @@
 {
   "urls": [
-    "https://www.invenglobal.com/articles/29095/krafton-officially-launches-in-house-llm-raon-1-mini",
-    "https://www.invenglobal.com/articles/29094/odin-valhalla-rising-overhauls-tower-of-infinity",
-    "https://www.invenglobal.com/articles/29104/azur-promilia-reaches-no-2-on-app-store-one-day-ahead-of-launch",
-    "https://www.invenglobal.com/articles/29092/eos-red-opens-siege-warfare-focused-server-vepar",
-    "https://www.invenglobal.com/articles/29093/astrae-oratio-opens-special-webpage-for-agf-2026",
     "https://www.invenglobal.com/articles/29091/tower-of-god-new-world-adds-fug-grade-teammate-v",
     "https://www.invenglobal.com/articles/29090/lancer-debut-legendary-gear-at-level-70-nov-25-patch-recap",
     "https://www.invenglobal.com/articles/29089/cheonma-the-avengers-unveils-teaser-site-and-first-cg-trailer",
@@ -7999,14 +7994,14 @@
     "https://www.invenglobal.com/articles/30126/gearing-up-to-start-again-crazyracing-kartrider-cbt-begins-jan-14",
     "https://www.invenglobal.com/articles/30125/code-exit-unveils-latest-demo-at-beaver-rocks-2026",
     "https://www.invenglobal.com/articles/30124/wemades-mir4-kicks-off-year-end-and-new-year-player-appreciation-events",
-    "https://www.invenglobal.com/articles/30123/emtek-hosts-launch-promotion-for-56-be-quiet-products"
+    "https://www.invenglobal.com/articles/30123/emtek-hosts-launch-promotion-for-56-be-quiet-products",
+    "https://www.invenglobal.com/articles/30122/pubg-mobile-to-hold-chicken-skirmish-finals-on-december-19",
+    "https://www.invenglobal.com/articles/30121/smilegate-stove-signs-global-publishing-deal-for-chrono-seoul",
+    "https://www.invenglobal.com/articles/30120/world-of-warcraft-forever-to-introduce-hardcore-ruleset-in-february",
+    "https://www.invenglobal.com/articles/30119/world-of-dokkaebi-traditional-culture-collaboration-collection-showcased-at-craft-trend-fair",
+    "https://www.invenglobal.com/articles/30118/maplestory-launches-mechanic-remaster-and-overwatch-collaboration"
   ],
   "title_hashes": [
-    "b8b48da70bfbfe54fac8156eda60db9f",
-    "b6dc5a8f1a851827a2c0ca8b3965c83e",
-    "e4c7ebf9b1b6fc190af35e6f5c3768b3",
-    "592593e1b2516347453704498641494b",
-    "86b26f9cf7010cbffb610f474f5abfcb",
     "f8a7d5ad8d82d9ce3b505db19d58dace",
     "c10437e1d7dfacc627c838a20a3c45bc",
     "807da1e2658da95908635721ea2c96c7",
@@ -16001,7 +15996,12 @@
     "c066a03fb1f1056deade38b0d40a60f8",
     "b764b253cea0a11ba8f8e93196dc7718",
     "1f80300be2cb34d8ee5e7983a198885f",
-    "e21703fa35f6142c7ca97b9381d4bb02"
+    "e21703fa35f6142c7ca97b9381d4bb02",
+    "06d54d46602272fe387cee3aaed17d1f",
+    "17a815df5c7fb43aa8564fb6e74940c7",
+    "0defce7a4f65d991e71131648d1214ac",
+    "c6584dc795f874cacc48c84933e77aa4",
+    "295371c52eeb3f8cb6a63594acf17be2"
   ],
   "transfers": {
     "pages": {
@@ -21308,6 +21308,26 @@
     {
       "t": "17 31 56 brand commemorate components december emtek event featuring hello hereinafter hosting hosts inc launch products promotion quiet runs",
       "ts": 1797475201.77435
+    },
+    {
+      "t": "19 2026 chicken competition december finals hold inc krafton mobile pubg school skirmish will",
+      "ts": 1797475207.1103323
+    },
+    {
+      "t": "17 agreement announced chrono deal december deckbuilding developed game global has hereafter pixelian publishing roguelike seoul signed signs smilegate stove that",
+      "ts": 1797475210.4428368
+    },
+    {
+      "t": "2027 5 blizzard cannot characters deceased entertainment february forever given hardcore introduce kst life only players resurrected rules ruleset single warcraft will world",
+      "ts": 1797475213.7966242
+    },
+    {
+      "t": "17 2026 announced coex collaboration collection corp craft culture december dokkaebi exhibiting fair games hall held its kakao showcased that traditional trend world",
+      "ts": 1797475217.1141214
+    },
+    {
+      "t": "17th applied collaboration featuring first launches maplestory mechanic nexon overwatch remaster update winter",
+      "ts": 1797475220.4035375
     }
   ]
 }
