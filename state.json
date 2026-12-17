@@ -1,10 +1,5 @@
 {
   "urls": [
-    "https://news.google.com/rss/articles/CBMikwFBVV95cUxPRGxqdy1Qdjl3MkNMSGRGOWVvcnV6UHY4blltb05kVF9FWGMzaElfQjBtYVlsSjRrWDhnel84X20wZm1uSTk3UUJ6SmVMMk5PN0xrZXFBVk5RTU4ySzB3M180YmUzcGx4bFFGeVZKV0s0UjFzMEludlNoQUpZcHNQMVF5SGQxNG9fVnlTZThOWDJnUk0?oc=5",
-    "https://news.google.com/rss/articles/CBMimgFBVV95cUxNaGZMYUpOeF9tTUM4dmFnWEhhYmg1aS1HN1p4Z0hBdHh6OE1hNkhZR1diSXI5aFdDZi00cmFjbVlGVWUzZEhDMkI5MTEwekJoN3RhRTNGcHpjUnFpc3pNX1lmVFdDRHhZQno3dmE1N01sa0Z2LXRoZGJubkdubFctT2FCR1l1RC1KeGRiRHF1S21kQ0ljSy1zdmJR?oc=5",
-    "https://news.google.com/rss/articles/CBMijAJBVV95cUxOWnhIVXo2RjF0M3ZUeml5NG8yTnVqUkF3MGJTS1VlRXJzdHVtd3RyRlRwVnRwTGpnTFc2RXdUaVF3aHhtZnVPak5zdXVkOGJYaVd5N2JPaktIekxGU01XSjdxdVMzQVNwRmFGcVh0aEhhODlPVXBTdzdZUDM5ZHV0ZHRHRjFTQ1ZITnRyM3QwNWtnVmM3MjhYbEFkUVhuSnNBVkhxSlpZWXd4YkUwMHQzc21oX0Q2Tl9JWU9McG1wRXl4WVBSS3lMT0JTWjV1OVpkeDc5ZF9JLTFHaC0wajhsQ3lzbjNhbm02NEp5SDlrem1NRzAwV3lIaWNIY3F1ZjRlNTFiWXB2QmFDRkx60gGSAkFVX3lxTE9wd2dlU0pDeVRlWEl0SG5qOE5DNTVWenk1Z095LTlCQTF1S1FDcXdBdkpVeHNDb2ZMNl9jbDZTZHhGdW10U25EYXgzYUx2VnlfY2dDUkFpc3h6bS1KSHdiV1hDcllLemdEdk1ycy11SUdNNUZkSlZHeC0yS2pmVUltZnhGT195bFFMQUk4SGhHaXk2S0dleU1TU2pzczNpMFN3czhrUmVtRHpVSElMUjE3b1dPTmxmSUNCR01sUmxEZ2V1NEVtYk5iRTMzb05KYWdnZnQ5SzZweEJTUEFwYzVmTzBnVk1scG1OSUlPeElLYjlkOE11blBZWUI2b25FS0U2dGYybFY5OUZINklBNjF4Tmc?oc=5",
-    "https://news.google.com/rss/articles/CBMilgFBVV95cUxQTUFJTVlwNUc3TFdIQ2xUMmRwYUM4TzV2MFMyTjZ1WDFPckdIaEpTRkl0b1A1TDdWeWZaeFpiRmd2MHVqRjFGMWVVckJwWkYtSjQtTEJhNk5lUnA4Q1RZdGFfdElCWTFWNzBlRnk3TnNYdHkzSzRLRE9JMlNQN0RDRnI5Q0x2UXBzR2pwNTZldVdfMVE4MGc?oc=5",
-    "https://news.google.com/rss/articles/CBMigwFBVV95cUxNZFVmWi1CQW9wMEx2SWx0aTlDLUFhYUdFYjYxdlpoMmNSREFmSVZTVmI3TGJ4MmZRcVlBZWYxS3BSc2l0YzBJb1FTMktZdnlySE9WTE1JMlNLUnFDMXEyUHc2bFJFdU5pWGRfSUZ2UmxVblpjekNVX0dhdWxXYS1aWjB2VQ?oc=5",
     "https://news.google.com/rss/articles/CBMikgFBVV95cUxOXzA1c2dHLW54Q29Tc2NzU05haURXN19VMUh3Y2pwZ24wcDJGYU0xRnlyeTZsTmdFSUNJYll5WVBKVlExS2licElHZlV6Mk83d0hGM0diNkxHVjIzbG1Tc2I4QWVFa1BRX2FidXJPc1l1cmw1TnhLZlRDVkNzYXoxTHJOR2hfWDBJWVlhSW5XRmYwdw?oc=5",
     "https://news.google.com/rss/articles/CBMivAFBVV95cUxORm9OVUdwNzJfUXotWGZpNDBHc0JiM1ZnUERnUWtJVnFnUUZhOXVDQmRrcEZvMW55bmpMVTdTMlpFM1d4UUJrYnVveTNvMnJEajhPMXVQOHNqcm9aT0RuWGhnM3ZIY2gzRjFYaDNMMVBhOThnZFRLeWZZeG95NUIxTERBeDFOY0xmVUNlaklxelpPOUVGNWtxWjNDX2FYYTRvUVd0V0tvS1ZjREJjZkdzS1Y3Y0lMUDFvZUs4Rg?oc=5",
     "https://news.google.com/rss/articles/CBMilgFBVV95cUxPUmQzZUZCdGpNenNTQ2JHbGw0Z2JPNzRoc1E4OC1pMnFoZGdobGp6cmhOcGhEVFVoR3h0ZnZiUTF1M1ZNR01PMnViYkEySFVtcTF0dHpnODVOZ2FJV3QwRDVDRWJDaEI2RVNvNjhtZUh2N3UtNFBsaENuS19XakR1UjVoYm4wR3FrLUNLUWhKTlh4V3FudFE?oc=5",
@@ -7999,14 +7994,14 @@
     "https://www.talkesport.com/mobile-gaming/mlbb/realme-launches-acefps-gaming-tech-claims-185-fps-on-realme-17-ultra/",
     "https://www.talkesport.com/news/fortnite/fortnite-v44-10-patch-notes-bring-winterfest-2026-post-malone-boss-and-infinite-royale-changes/",
     "https://www.talkesport.com/news/cs2/esports-prize-money-2026/",
-    "https://www.talkesport.com/news/gaming/sandfall-interactive-next-game-midnight-teaser/"
+    "https://www.talkesport.com/news/gaming/sandfall-interactive-next-game-midnight-teaser/",
+    "https://esportsradar.gg/desimpedidos-and-pain-gaming-end-kings-league-partnership/",
+    "https://esportsradar.gg/heat-map-inside-cs2s-2027-economic-reset/",
+    "https://esportsradar.gg/riot-games-and-it-park-uzbekistan-to-explore-central-asian-gaming-hub/",
+    "https://www.gamesindustry.biz/gta-6-tops-newzoos-november-console-revenue-and-mau-charts-after-12-days-on-sale",
+    "https://www.gamesindustry.biz/gta-6-and-ocarina-of-time-boost-us-video-game-spending-31-to-714bn-in-november-2026"
   ],
   "title_hashes": [
-    "c439fc20570873e64ca7eac075ef8684",
-    "8d8ec5ad305be96ae4da052fbafe3586",
-    "4c47381895f089b3b569bad228e6812e",
-    "b690847458ee564c98a6597c39c809ec",
-    "3e23f2652cad926b92446d92feda05ad",
     "12610ed7e14bdf9994e19b5263e3ab81",
     "ac60d44918d7aabbc589efc9a6209899",
     "7163e4dbe38008d84996feb2933b333a",
@@ -16001,7 +15996,12 @@
     "7c9f27923147abf42ecb06bc15f7008d",
     "132eeeaa008d87a41f7d627f605a0ce9",
     "5ce510cd7d07c3699ec6ffed7cbe0cf9",
-    "4d356e5d7c3df2cdb219e14ec4774266"
+    "4d356e5d7c3df2cdb219e14ec4774266",
+    "516574852aa54e458c7b441d02d03b37",
+    "ecaf7adef27ad44a30882c9e1e6d28ff",
+    "c489c5e8cc3811fa22728798db4c7d36",
+    "02eef0efc1c14c2c6705a6d4b507b5cf",
+    "08d8d7ff62ec316f2384ee32abdd1d85"
   ],
   "transfers": {
     "pages": {
@@ -21384,6 +21384,26 @@
     {
       "t": "33 after clues coden codenamed concert could expecting expedition fans file game have hidden interactive midnight moon new next official post red sandfall site trailer video",
       "ts": 1797521729.7728276
+    },
+    {
+      "t": "after announced brazil brazilian desimpain desimpedidos digital end ended esports formally gaming have joint kings league network organisation pain partnership season single sports stateme their venture via",
+      "ts": 1797521734.9911015
+    },
+    {
+      "t": "2023 2027 acted counter cs2 economic esports financial generated have heat huge inside lifeline major map organisations paris reset significant some stickers strike such sums times vital years",
+      "ts": 1797521738.44148
+    },
+    {
+      "t": "across agreed announced asia asian backed central cooperate developing development during esports explore following game games gaming have held hub infrastructure meeting park riot state uzbekistan",
+      "ts": 1797521741.8466473
+    },
+    {
+      "t": "12 6 after auto charts console days grand gta just mau more newzoo november read revenue sale theft topped tops",
+      "ts": 1797521745.3108373
+    },
+    {
+      "t": "14 14bn 2026 31 6 7 auto billion boost drove game grand gta legend more november ocarina read record remake rising spending theft time video zelda",
+      "ts": 1797521748.8598285
     }
   ]
 }
