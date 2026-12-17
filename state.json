@@ -1,15 +1,5 @@
 {
   "urls": [
-    "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5PTURPSng2dUhEU0d1dkVLVWVGblVMUGhLRExHb2I1c0xadmV5Y3d4UGIyYmZqT3ROOXp1SkllSmc5QWlFSEdnNV94RlN6NHZVemE0?oc=5",
-    "https://news.google.com/rss/articles/CBMiTEFVX3lxTE8xcDZOSVVUdm5FaG9hNkh3M05EcWFUclJ2ZlFFcFpaSTk2WnRUblJDSDVpUVlMOWg1ZmFGUlRneXFuUzF3MHdJZjktWks?oc=5",
-    "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5qcjFIMVdScDN2aHMwdHI1MnVQcHBjMEpFenBtckJwaTNKY2xqX2pqam04ZndCY1NKUlZvUXFEazBNZFdEZ0p6R2x5Q29RMjJRZVE?oc=5",
-    "https://news.google.com/rss/articles/CBMiTEFVX3lxTE93QlpqZUV4RG1TaG9iRGtZWVdadmFScXMzR0sydDZxLUFnTGlIMVFTeTk0cllycjdoUUpwU3VVNHRNZDJSenBzek91RE4?oc=5",
-    "https://news.google.com/rss/articles/CBMiTkFVX3lxTE42OUFKd1dEZmozZ25XcUpERjczcVZxXzlaWG5SNmJUSjQ4UXM2aE9JMDlxaWE2VllRUVIzTHY5WWdfalhXU1dVcjEzQlVMZw?oc=5",
-    "https://news.google.com/rss/articles/CBMiTkFVX3lxTE03d2hwUGNPRVFDZEN4UFRsazVBR3RLeXpUbS01U3pnVnh3N2JwV09YQXIyVGM5eU5DVFZmVGpTU2pCY1BBNlRVemVjVXEtZw?oc=5",
-    "https://news.google.com/rss/articles/CBMid0FVX3lxTFA1NWNXWDJUWkpZbXNtUUlaMnZCQWFMUFdMZ2QxZ3BvOXlJb3pINzNiaDZ2akZWMmRINExULVo2aWFOc25zVks1Wk9nV25UbXJ5ZUwydVB6R2Nxb0hkTEVGVTN4ZDFJTmFtOEs4eDRYd085bEZwQ3Vv?oc=5",
-    "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPNDlYeFh5Um12SlI3bjltSHNYR3BNLWdnWnNhblBIQ1p6elNZVWRjelhWTkNBdW92TlZGNW5zc0kzQW1ENUFjeG1YSHhpOGRkNEVIUjV4OHBGeVpMNWlSczZTSjZsQkV1RzRGOXQxekx2QVNBMmxxU0JnYjA1b1ZWaURVaWZEWVg2MUxQbl9KYlM0SmIxNTNuUGZkZzRsVXRhQUs5d0FZNnQySkFtdGNKZDN3WlBRdTJRZ1ZfcTYzLVFlQQ?oc=5",
-    "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOMFlkTUxpQ2hFQno4MTJPV3lpendzMFZvRU5TTHJIeTk0SXI1Y1FMUmNYdWl3RTRaOXd2cFBIV0ZVVmROR20xUmNObDJUYkRrb3pqT2RnMXVCMUtveUM0QTlLU0xoUGE2bExCTWp3MGVwWFc1Z3dNTjZZSXdDQmRROUZXbjFGRVJCSHdreFFHdVJreFY1aWdqM3VFOHREMUtQbTJmdzZWdjJrZFdva1o3Vk5vMGdGU0ZYOVBEZDViVWpFVlRZdlRMRHIxX1hKQm1u?oc=5",
-    "https://news.google.com/rss/articles/CBMicEFVX3lxTE1EU2pZUDVpdnJlc1ZXcG0zSURWbTRoWmpiUXppSjRJTHI4dDhuczFxVkR0YmhVQjE3NmNlclc2WWtOUFQ2VjRZeUJkdGU2dUpvMU1jbExEb0R4a2doOU9vZzhheEcyUkZFcExod2ozQ08?oc=5",
     "https://news.google.com/rss/articles/CBMiigFBVV95cUxPLVBabDdFSHlHSXMtTENYRXNuZ1FLUWZiV0xWYmc2YVlHY3dMQ21icTFsSHp6cHQteFFjSDRldDlTTmRYZE9jNUNMb3doUlJnV0E2VE1qVlBkUEozSzJFYlhUWVpRVmV6NFRyY1p3WjJ3dFppWWxWUjNNZ2JIMk1IZE1fVGxMemtjYXc?oc=5",
     "https://news.google.com/rss/articles/CBMikAFBVV95cUxOVGRwSzk1SThueUQwTjNWNVYyNDJ2RGppeXpvNVdWbmlRaEtSdlBHUDB3UkFNVnFsREtZNmtEeTVsa2lqSHFLSGdyeW9WVGo3R1VEU2pTcGlKdjBwNmNFS2R0TEFyZmZ2dFVGd2s5djkwM3FIZm8tSDNyTFlKYnhyMVRMclEzakhZbDFyMmtXR0I?oc=5",
     "https://news.google.com/rss/articles/CBMitgFBVV95cUxNOVNfVVd4M1A4VWZ2c3V2YmZUU1dGeDlkVnVablFwMlMyMmdoZmpfdDVmM2ppVklJRUQ4VTZOOXRzYUFMV1J2b2pVa25wbngyOTRNSWJ0SFhjcUtUandkaVh0Q0FMUHBJb2kzLVRsY1JoVEpJWi1WZEtCOFpndi1mNElGV0djUm5CSDRjNFk4YTdfWVhjbzdiV1RkZDQ4TnNYTFE5RjdvLVJyYi1VTTlubkxGUDRhUQ?oc=5",
@@ -7999,19 +7989,19 @@
     "https://www.hltv.org/news/46275/gamerlegion-bid-farewell-to-snax",
     "https://www.hltv.org/news/46270/rostermania-tracker-winter-2026",
     "https://www.hltv.org/news/46274/ksloks-stand-in-stint-with-legacy-concludes",
-    "https://gameriv.com/valorant-sick-riot-manual-ban/"
+    "https://gameriv.com/valorant-sick-riot-manual-ban/",
+    "https://gameriv.com/valorant-2027-roadmap-neon-nerfs-agent-buffs/",
+    "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9PTzI2ZlhnSzlXYkFxT2ROaXBlejZCRWRBRVVUSmJyTnJvX3JFbm05YXlpZXUwcDN5XzQ3Q1h6M1BxU3l6cEhB?oc=5",
+    "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPbGtkbTR6NDhXUTdrT2sxZDBzRXVKbTV0US1NNVJIS21LUW9HemRfMFU5b3B6VENwZEs1aUdCY21lX2IzbFJVMm4zTEhYelEtXzNpeFlFQ3hwTXdwRkdsa3g5V25DTGRRc0dSbnZMaXIxb1lRQVUtcTdJZ2JRX0Qxd0pFcGwzZUZtaDkw?oc=5",
+    "https://news.google.com/rss/articles/CBMickFVX3lxTE5yTXNzY2p6ODZ1emlWd3ZpZzUydmJxaU9UNWRoRVlDNDB1VXFIbEM5MzFRSzVUNDUtRTNZeXBQYzdpQkR5VV93VDQyVEZWX29YR2JEMGg3R2dtdGFJMnJvUkMwVkdIeXJSZmtmbG5scHBhUQ?oc=5",
+    "https://news.google.com/rss/articles/CBMifEFVX3lxTFBpYWlIUUIzOEZGTWJDMlJqQmFPckNTUmZ0Tkc0NXp2S3hKNGFDSUdhTnNTNVJVWmtHTllOSWo1VGpmZXF2V05mT3l5NXU4NmRWUWRVV2tfNVNZcnAxMERGUXpSME5NMTA1RjI4cFBKSUM0ZXc3MkVPQjBITmY?oc=5",
+    "https://news.google.com/rss/articles/CBMihwFBVV95cUxPMFVPXy1nRWVpZEZ4VC1UZ0RlMkpUZHBQNTRPbFNwRWs1eEpzaGJxS0c4OXdBNUJZVnZqcTlSZThNZFFmczVsbjBBZS1nUnd4Q2o4VmJRWEg0ZnlBaElqcWhEMzBmdmo1SU16QVAwaVN2VkxVcFctYXVkUUE5SEg0d21jdi1FbFk?oc=5",
+    "https://www.hotspawn.com/mlbb/news/m8-wildcard-2026-overview-teams-format-schedule-and-more",
+    "https://www.hotspawn.com/fortnite/news/fortnite-winterfest-patch-notes",
+    "https://www.talkesport.com/news/valorant/team-heretics-valorant-roster-hiro-chloric-jamelinho213-vct-2027/",
+    "https://www.talkesport.com/news/fortnite/fortnite-item-shop-adds-doctor-doom-and-depresso-with-family-guy-confirmed-for-20-december/"
   ],
   "title_hashes": [
-    "d195e5c82db573a301d5a65fd9510ffb",
-    "87e8aada3bcbb3888af8e5f789017db9",
-    "63d97645e3e8d85aa24cdcbe5d38a313",
-    "878b755cecfd2942bdff7487fb70a59e",
-    "01243c6c118e7356900e33ae9b49578f",
-    "582cca2ad4bb25cef5b673a63b7ff48f",
-    "78ad42eee0c879a837e43c8e18e590ea",
-    "f14f900de6f4907516f743f4613b0642",
-    "e7536057723ca7fca2896ca680cf2d37",
-    "0ecd0127277448ab6ca130105e804a18",
     "125ea8548b17c04f4c03fcb54d30291c",
     "2efa117abec3f27c9f1bc806b0458dfe",
     "77706b2c3f68e775a3d31298c291e7d7",
@@ -16001,7 +15991,17 @@
     "f461d58a9131dee78722773794f0fdf7",
     "8e7e2d5813e40f53b5a7bd9ed33170a8",
     "63363d1909eb38000e80fe4f43852caa",
-    "6742af6c161bbe68bed790b545a7f603"
+    "6742af6c161bbe68bed790b545a7f603",
+    "91b6325f83c1e1c08af374d8082100d6",
+    "ca3ed2269f0e48c1ff91b418c07dcee6",
+    "cfb0dbde475c7947211d5ea4a1e7ef07",
+    "41a42891ddcf4feb24765a35026087f0",
+    "3493e53e9a4ed2ff938721c195ca25d1",
+    "b29f9a6e8fc8ad39edf3afef16fbc3fb",
+    "8f16ac30da5d9bc3f21d995d5f19f94c",
+    "08b97d3f69811b47f03a3f09c75fe3bd",
+    "40e78c2f9831e3c21668bb11477897b3",
+    "ef81c6231987a9115c93574bc8ba447f"
   ],
   "transfers": {
     "pages": {
@@ -21268,6 +21268,26 @@
     {
       "t": "2026 9 account against appease ban banned certain claims december former games hand has him his hunter issued manual manually mims player pro professional revealed riot sentinels sick someone suspension that valorant",
       "ts": 1797537665.3194602
+    },
+    {
+      "t": "2027 agent alongside another brace buffs changes developer duelist games has its mains major might neon nerfs planning plans ranked reveals riot roadmap round selecte shared speedy themselves valorant want",
+      "ts": 1797537670.8352416
+    },
+    {
+      "t": "2026 bangkok competing first format held largest last m8 mlbb more overview participate play schedule spots step teams ten thailand tournament wildcard will year",
+      "ts": 1797537674.29654
+    },
+    {
+      "t": "2026 battle changed christmas event first fortnite free had has its major notes patch presents royale today update what which winterfest wraps year",
+      "ts": 1797537677.692598
+    },
+    {
+      "t": "17 2027 chloric complete completed eintracht frankfurt have heretics hiro igl jam jamelinho213 navi old post roster sign team their valorant vct year",
+      "ts": 1797537681.213436
+    },
+    {
+      "t": "20 adds angry birds come confirmed cyclops dates december depresso doctor doom dune epic family fortnite guy has item leaks lightning mcqueen only pocketpair shop tfue",
+      "ts": 1797537684.7501698
     }
   ]
 }
