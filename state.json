@@ -1,15 +1,5 @@
 {
   "urls": [
-    "https://news.google.com/rss/articles/CBMitgFBVV95cUxQWTlRRmFISFo1c05scV9fb3VuRUV6NHJfRHBiMzdCb1FqeHE2NVhSNUE3MDJxNERMazMtSFR6d1NzdndINmVSV3JqaVFjclY4alBUQkd0X1hHOEN5R2RtSjhjc2xGYXBEWmZULWZrSHR4X1otNHJ3OUhyLXBSYVdjT0VwNjBWN0ZMaUo2cmpXN1c2VVJwUVkzdnNZNkU0ZU1wLUlOemh1ZVNTMmhDc3pZRkZiN2Rndw?oc=5",
-    "https://news.google.com/rss/articles/CBMitAFBVV95cUxNRnA2MXUwUUlyRlhiNXRDTklsTlJjMklSMy0wSTJSLXdjMlhwWnE0bFF6WWxzRTlpOGF4QWVPVUNfWnFuRUh4XzhhdW5qQWtwcG1FVFdFYVZUOS1zS1paaGV6OGV4NFB2bFppVG1FUXlEQVhHai03enhFU2RMcmFONk5lYThpVzJwWWdGOVZWaW5IRU5qelJFY3dkcUNjNjRfNDV3X01hTllLeFRMUlRONE1XSHE?oc=5",
-    "https://news.google.com/rss/articles/CBMigwFBVV95cUxNY0dNSFFxSVp4ZWlwZFYxeHhZNDRSVnJPZExNOWtCZ29raS1INFNmNF9yamFYRGdyVldwV2VNQ256cURBZzNISnpUckNRbWt5a05melRwY0plbW9sQ2dZYU9pSFFjMUhacS1uNjczX0xuY0VFTkc5UXhqck1GdXZzSEZjMA?oc=5",
-    "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBqbHpNUklXQkwzV1lSa051VGgzQXJZRmNDM2R3bnIzWHVCUkRockx5MFREaUhiVzBJUDNreFg5bFNpUjV6VlJjOFc5amdBOVdNMWxfcXRMdDlvSjFRcVpCX25ERm12dw?oc=5",
-    "https://news.google.com/rss/articles/CBMiogFBVV95cUxQRklYNGNkYU9TZ0ZsRld3aDlESjVlX3hfaGJpWV9Zb3dDSFZsZlRTdDZ5V1pIY0N3aExkcTJqN2phM20tSFZ5ODk1OW5QVnZvSzN5Z1R3MjlIQnBuUkxtb3RISVNhRzZBS0pNM2NLd3FXTVk3SGYza3dXOWtsOVpwOUVzTks2c1FYNmFSQU1FX2QzS29mczZKN2ZObnBrd3M3SUE?oc=5",
-    "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQcmhFdlpBVTdWampaM3BEREg4dkFmZ25DYmF0ZnI2S3BKQlBiZ0dyNHhwa3RJWk53QTZCbUk0NzZSX0tlZl9xbmhneVhLbXVqbjAxOXQ1cEJSQm1oRU5rdXd3VzFZal9ZdzZvMi15VVdiUmRfVHRic0xKQTBzSE5xb2lXeWlLRDRveGFXWkxBaG1kMGpJalRxdDdGZlg1MlRtVFhHU3ducEdSV28?oc=5",
-    "https://news.google.com/rss/articles/CBMipAFBVV95cUxQNHRnWkI0YW50d1ZDZjNCLWRQdjF5NFMyMVhEeGxZWGJMZXVzT2ZxQjQ1MkVmRV9HVi0xZWlfYmZEQ3ROV2N1X05kUTJGNm9MLXdxV2pySk9tdktSTmFBdHItQUYyYzhzTEtZU29mdVRKZmtlamFjbkN5MWcwT3JBTVdOU1ItN3RlZkJhWTRhRklRTGpzY01BeGVUQXZ5UW5fT0RRVQ?oc=5",
-    "https://news.google.com/rss/articles/CBMilgFBVV95cUxQbUpTajlHMl9qT2RiXzN4S054eWpTb3BSY3Z0Q25FYjBzOEVNTThHLWd4a09rZVZzS2hrWE1HcjNaTjJybU1jcmlCb0tZdUpIS25TbDVOeWlTUnBTcTBrX0dKb2xxeVdHb1J0M1JpNENxSWFIYkpBZzdCNXVlM0dpcUV0WThWQUVSd1JqVl9FSHN2TjlMNGc?oc=5",
-    "https://news.google.com/rss/articles/CBMinwFBVV95cUxQZm5sdzhiZzVSVF9hclZwTHE0aW5MaVRUT3FLdTE5Vm52NmlfZ0htWXJjX3cwbGNZRVNOUllPanZyemtqUC1Wclc5Rnd4djh0eVkzOFpZVEhEMWxsNHVPOHZpcXhGR05rTzh6LXBOMHRIQ0dVTXVSS1docjI0Mk1rajRIZG0zQXZaQnNXMC1Sa3VjbEpIVHNySDJJZU12MUU?oc=5",
-    "https://news.google.com/rss/articles/CBMingFBVV95cUxOOVI4WTJsU0czWFZxekZFQTI3SnpydmZtS0ROYnVCNUJSaWx5SzM2bWl1OS1FdGRBdzd6bVJiZWhuZ0JPdnl0QS1ZRlZwdDhyQnhicVl1ak8wREZaaEQ0bGg4aVRXUExzNGJtdzBiS3lveVBEYVpzLXFZS081NEdfTTVNUU5mX2ZSdURKOVMyVUY0R3ZuTk9NZUdBV0VvQQ?oc=5",
     "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5XdmRZSXdrQnUxckxOVnFlalRoeFZlbW90VkF3MFRqU2dGcTlxVmtKQlZvQUNJTV9JNXV6U0RMRGFwRFpmWGlxUEJOTEhpRGNmTk83VGxfc2x1NUhJT21zRl9IRWFoTjQ?oc=5",
     "https://news.google.com/rss/articles/CBMixwFBVV95cUxOMXROTlRqTGpsSDhlQ092SFRMUUh5MmdaZS1HdEk1S1dMWW1zcElJbmRUVVlvd2l2Q3BPa0ZLVlZMeUN3VkFxZmk2UEV4WXplRGlFeVE1cWNHYjk2SXI4cjluRmVBYmt2YkozWGkwcmhPckJ0Wm05ZG5jbWJUTVJLd3JGN3dDdnBmaTRLc2VDQkM2V2ZQT3FnRlJ3eExMYlNrbjhfWXV4VHQ5cWV4ZHlxSDRjNjRxM0RQS1FpT2UwMzR4Ny1Bdno40gHMAUFVX3lxTFB6dGRWS2Y3em1UNWJsZFVqbzdBRU1aSl91eEQ2ZmNjMkFJVGpuUDY0RjhxeGlwN2E0OFJleDU5ZWlzcHd3NHBpalRFSE9PbXR6Z0tyVW5UZ3NFZkhyRE1ETnpnb3NsN3BkXzNtZ1poeWdLVmJjTjVvQUdOMEhRekFMNTFuNmdhV2I2ekV4ejBSY1MwbGNxVm9rdnR5WmRrb1RIanlXSF9Dd29BUDJ6UDRDdkNlQnJrVVY2RWtkdHpqd0MxeDN4aUlISkJLMA?oc=5",
     "https://news.google.com/rss/articles/CBMifkFVX3lxTE5vOFVpc0JLMWFhYzVoOXhSdFJrSmU2REVxUnNQeFJaWW1NbURCdmFUdHdtTC1QWVlzeUNpcTI0U3JjSDJfUjZoOXJIemJ1R2pjQ1hXeGcwaGJaeE14R1IzRjQ1bV9TTnJzazRPVVl1Wjk1VGVNcGxnZVBZOHNsdw?oc=5",
@@ -7999,19 +7989,19 @@
     "https://www.dexerto.com/league-of-legends/g2-caps-determined-to-make-worlds-dream-a-reality-with-rebuilt-roster-3437976/",
     "https://esports-news.co.uk/2026/12/18/meatzn-sweep-sharper-esport-to-win-vct-pacific-last-chance-qualifier-upper-final/",
     "https://www.nerfplz.com/2026/12/champions-that-only-work-with-team-10.html",
-    "https://thegamehaus.com/nfl-draft/nfl-draft-prospects-in-the-2026-sun-bowl/2026/12/17/"
+    "https://thegamehaus.com/nfl-draft/nfl-draft-prospects-in-the-2026-sun-bowl/2026/12/17/",
+    "https://thegamehaus.com/college-football/2026-old-el-paso-sun-bowl-preview/2026/12/17/",
+    "https://thegamehaus.com/nfl-draft/nfl-draft-prospects-in-the-2026-reliaquest-bowl/2026/12/17/",
+    "https://thegamehaus.com/college-football/2026-reliaquest-bowl-preview/2026/12/17/",
+    "https://thegamehaus.com/nfl-draft/nfl-draft-prospects-in-the-2026-music-city-bowl/2026/12/17/",
+    "https://thegamehaus.com/college-football/2026-liberty-mutual-music-city-bowl-preview/2026/12/17/",
+    "https://thegamehaus.com/nfl-draft/nfl-draft-prospects-in-the-2026-gator-bowl/2026/12/17/",
+    "https://thegamehaus.com/college-football/2026-taxslayer-gator-bowl-preview/2026/12/17/",
+    "https://insider-gaming.com/gg-for-og-ogs-cs-division-files-for-bankruptcy/",
+    "https://insider-gaming.com/gta-6-exploit-allows-players-to-register-a-tank/",
+    "https://insider-gaming.com/gta-5s-story-not-as-good-as-gta-6s-michaels-actor-says/"
   ],
   "title_hashes": [
-    "b86765804be64d88f9beb593875ee176",
-    "a150eb1877c36d6aaa417e83cf2d48e9",
-    "aba7fdb60573a4e062a501da848c1320",
-    "a8b19c60bdada22fa6a01e3089230424",
-    "98c400d91f4cfe2f01344a3291bbc72b",
-    "2bd13e2a5a849e76aa25b138db0c3819",
-    "ef95b6ff96b3ea03bdbb46774b5c60cd",
-    "c538b420b500db4535967141c09e2566",
-    "860ff09c12f714e87faacce33ebe1a76",
-    "d9029414f6a9ebdc9e81de97b5e27a2a",
     "ec8c38897ddb640bfde26e380d161f99",
     "7515a5a966efc2c4eb8543a31dfe5f3f",
     "632b98693e0a81bca09cdc8a47554a6e",
@@ -16001,7 +15991,17 @@
     "01b9e5bfda9cc8906d2d7b7b437c51c9",
     "ee1fe83d5f331acd5eec8dc28f6e14d2",
     "160b067e735460a934ce795eb2af026e",
-    "15e4495fcb23a470ddb5ec9f82d0cac6"
+    "15e4495fcb23a470ddb5ec9f82d0cac6",
+    "c84a840f01b40be7300ac10b10ce287e",
+    "0fd057efaf058f68cad83fe08b4f8ae9",
+    "c8a5b94d2fe1e39da6f55f52c1cfee9b",
+    "22c16824b632ec232b12732fb4aed28a",
+    "58fe1a342726e47d7ddcd07c697200c4",
+    "d56a252f80e3687b423633ff3e9d3c4c",
+    "bcc66366a2dd80a75a83a19fb3f39f9a",
+    "7c832316bbee0292c3055ccc68db12d2",
+    "fd349b76a314a314d134dfb58b085b02",
+    "ca737f2fdbbbb399db4d4f676fe7b208"
   ],
   "transfers": {
     "pages": {
@@ -21040,6 +21040,26 @@
     {
       "t": "2026 against alike all allows analyze bowl chance competition draft each eyes fans game gives here nfl prospects scheduling scouts season solid sun",
       "ts": 1797608028.2804894
+    },
+    {
+      "t": "10 2026 3 5 7 bowl bruins features fifth games here make mustangs old paso preview seven smu sun their ucla won",
+      "ts": 1797608033.61344
+    },
+    {
+      "t": "2026 4 5 7 8 bowl cornhuskers eight features first florida games gators here make nebraska preview reliaquest their won",
+      "ts": 1797608037.0118809
+    },
+    {
+      "t": "8217 appeared bankruptcy counter court danish division documentation entity filed files first has legal post revealed strike",
+      "ts": 1797608040.4349394
+    },
+    {
+      "t": "6 allows any appeared details exploit first found gta have here lets more other players post register restricted tank that vehicles you",
+      "ts": 1797608043.894492
+    },
+    {
+      "t": "5 6 8217 actor details good gta has here michael more not plays post says stated story that their who",
+      "ts": 1797608047.3690069
     }
   ]
 }
