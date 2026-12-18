@@ -1,10 +1,5 @@
 {
   "urls": [
-    "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5XdmRZSXdrQnUxckxOVnFlalRoeFZlbW90VkF3MFRqU2dGcTlxVmtKQlZvQUNJTV9JNXV6U0RMRGFwRFpmWGlxUEJOTEhpRGNmTk83VGxfc2x1NUhJT21zRl9IRWFoTjQ?oc=5",
-    "https://news.google.com/rss/articles/CBMixwFBVV95cUxOMXROTlRqTGpsSDhlQ092SFRMUUh5MmdaZS1HdEk1S1dMWW1zcElJbmRUVVlvd2l2Q3BPa0ZLVlZMeUN3VkFxZmk2UEV4WXplRGlFeVE1cWNHYjk2SXI4cjluRmVBYmt2YkozWGkwcmhPckJ0Wm05ZG5jbWJUTVJLd3JGN3dDdnBmaTRLc2VDQkM2V2ZQT3FnRlJ3eExMYlNrbjhfWXV4VHQ5cWV4ZHlxSDRjNjRxM0RQS1FpT2UwMzR4Ny1Bdno40gHMAUFVX3lxTFB6dGRWS2Y3em1UNWJsZFVqbzdBRU1aSl91eEQ2ZmNjMkFJVGpuUDY0RjhxeGlwN2E0OFJleDU5ZWlzcHd3NHBpalRFSE9PbXR6Z0tyVW5UZ3NFZkhyRE1ETnpnb3NsN3BkXzNtZ1poeWdLVmJjTjVvQUdOMEhRekFMNTFuNmdhV2I2ekV4ejBSY1MwbGNxVm9rdnR5WmRrb1RIanlXSF9Dd29BUDJ6UDRDdkNlQnJrVVY2RWtkdHpqd0MxeDN4aUlISkJLMA?oc=5",
-    "https://news.google.com/rss/articles/CBMifkFVX3lxTE5vOFVpc0JLMWFhYzVoOXhSdFJrSmU2REVxUnNQeFJaWW1NbURCdmFUdHdtTC1QWVlzeUNpcTI0U3JjSDJfUjZoOXJIemJ1R2pjQ1hXeGcwaGJaeE14R1IzRjQ1bV9TTnJzazRPVVl1Wjk1VGVNcGxnZVBZOHNsdw?oc=5",
-    "https://news.google.com/rss/articles/CBMimgFBVV95cUxObXRXUGxXNzFPY3NkODdwWVlHMjZpV21iekg5WTRoY1VTRll1VDZvMUxTeDFiUGpDWlZsUVF0RXhFNHFrZHNreHlmSks0M1JvQ0hsZEZObGpuUFlXSzNxWnFsR2liOTdEYl9pc1pqZ1JlNDFWVGp6UmwyVURKME9kN2R0M09jcE9Kd1VsUExINmpqTy1EQ2lydG1R?oc=5",
-    "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOWG5rRTZTa19XQ2RuclA4WDUwM3k2dUNnRVd2MnZyYVhrT2dlWkl3dFpkUk1BTlZUR1M0cUljWnZoMlJuNFVxQUo2eUN0ME5fQmljQk1kcTBiekI4WHV2WmpTY3FyZXRHSTdTMGdmdDVnVm9lLWJIQlVscjdJa1dyTjVHSnVWUVh2akY5eEUwWktYamFrTzVYelZaZ0ZqcTNjV2pRN0YwYy1WUjE1dm5VNXFESldHcF9IcEdfdzJLeDJYSkJxV21qTzhIWXJYRUFleHlVUmlqNUtYTHhXTVRfMEN6QQ?oc=5",
     "https://news.google.com/rss/articles/CBMitwFBVV95cUxQQWJrb2FjclIxQUlhTjd1UnZhNlQxb2x3V2ZNTnN1WnBtRDhEelpZTTVjSmhLSEIzRGxPbGV0azQwZjFBaTRtbVQ5bVBNeUU4a1hkMUVlelRHQWV3Y1E3eFBYY0FZUlpfR2w5MGNkM2lhMVNfYjEyemVGZ21jamV1WGhYWVZTTXRHcmViblJZcnhrTHFObjN0QkhtWVFEeFU5Ukg4NjY3d2VHN0hwMFlWMVR3WThlX2_SAbwBQVVfeXFMTkdJOThXSkxUVWp6Zmc1MTRSTi1IR2dtektMWW9nNHI1NzRsSFZlOEJEdzQyaWVqWDBkYjV5ZEFDX0RBVng5bnhwRmpScUJQcmhNdy1kd3lOQnJZVlRMYWpLWk96UzlFeGJqS0pfN0s1V1VPUkFPS21LOG5DbzBrazBCWVhMV2R0S3p5czhnbV9TV0lpcEtQNFRtcW44Qy1XdDhDZlNxbEh3WU9nQzlvc1pJbXR2WlhteFluREo?oc=5",
     "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPNUVNSzVlM3NEZVRLVm12bk5hdlRvZzdjSlYtRF9ZMkVSZzI1eW1HYVZlZDBSRnZDVUdtLWU1dXpickp4MW94QlRCUW56bklMdFJBLS1PSjh2ZmlsVXJ3X0NPb25ucnZkZzRZWHkzczRULVJrWkp6REk4dkhDemJMOTNpTXJzS1dld2FhTVpzYnRKRU01SGE5Q0VLU243NUhPUzF2SGpkNzNiRXRtbmxQX3NaamVBWlFyMDRr0gHAAUFVX3lxTE1lVlFYeDJ1bUlXMFJmWnNGaXozSGJxdTBCV0F1RzFxb0VkX1dVYVlaS3BMUUZnZVVfNGYzcEhMSDNzNjg1Nmdta1o4RDNycjRFYWx5enBOZTVSblBFLW90S3NZWXpCSjQ4MWpsaGg0d2FsV3VnOW4yc3FaNFUxdG9GcW1ZbjBSbGQ5NTdsNG9jbWswX3NaMGh6Z1hYYlhhM2xhbVFGeHpubm5rNkxhREJGN3ZNSWVnNlZCaVcxRnBzOA?oc=5",
     "https://news.google.com/rss/articles/CBMiakFVX3lxTFBBcEFKM0JQLXE3djkyeF85bWhfR19pdmtyZVZyWUFPZFgwVWNURlMxVHFrcUpkMGV2RU9tZHIyb1RNRmozVUpENTA0dDZkTUNMUDdmTGdOampTNWc5MUp4eXVuMnZtY2NOWWc?oc=5",
@@ -7999,14 +7994,14 @@
     "https://thegamehaus.com/college-football/2026-taxslayer-gator-bowl-preview/2026/12/17/",
     "https://insider-gaming.com/gg-for-og-ogs-cs-division-files-for-bankruptcy/",
     "https://insider-gaming.com/gta-6-exploit-allows-players-to-register-a-tank/",
-    "https://insider-gaming.com/gta-5s-story-not-as-good-as-gta-6s-michaels-actor-says/"
+    "https://insider-gaming.com/gta-5s-story-not-as-good-as-gta-6s-michaels-actor-says/",
+    "https://insider-gaming.com/007-first-light-sequel-confirmed-to-be-in-development/",
+    "https://insider-gaming.com/best-mobile-games-like-gta-6-explained/",
+    "https://insider-gaming.com/best-mobile-esports-games-ranked/",
+    "https://insider-gaming.com/blast-confirms-las-vegas-counter-strike-2028-major-playoffs-at-33000-capacity-ballpark/",
+    "https://insider-gaming.com/contexto-hints-answer-for-december-18-2026/"
   ],
   "title_hashes": [
-    "ec8c38897ddb640bfde26e380d161f99",
-    "7515a5a966efc2c4eb8543a31dfe5f3f",
-    "632b98693e0a81bca09cdc8a47554a6e",
-    "886bb73b3156b0aa24aac99d2de0b238",
-    "2ff82382fcd3616bbb6f93a8630c5d4b",
     "0530dc71f4ace6387dc608ace51c0bed",
     "f621ae7869b68554c4aaaa7fa8b1381b",
     "29c518a91a52db51108e5244f7b2782b",
@@ -16001,7 +15996,12 @@
     "bcc66366a2dd80a75a83a19fb3f39f9a",
     "7c832316bbee0292c3055ccc68db12d2",
     "fd349b76a314a314d134dfb58b085b02",
-    "ca737f2fdbbbb399db4d4f676fe7b208"
+    "ca737f2fdbbbb399db4d4f676fe7b208",
+    "62615de6f51f42dfe1ffbf93f1e5b71c",
+    "4b9e0c17ca681dd7e8f187e59fdb09c6",
+    "78e25c13b923ad3374f22e6f9bac5d25",
+    "a5a3d971d66f53508bc5221b8af6f76a",
+    "4563619127f79aeba6910c23adab81da"
   ],
   "transfers": {
     "pages": {
@@ -21060,6 +21060,26 @@
     {
       "t": "5 6 8217 actor details good gta has here michael more not plays post says stated story that their who",
       "ts": 1797608047.3690069
+    },
+    {
+      "t": "007 already amazon announced appeared confirmed development first have interactive light mgm officially post sequel studios",
+      "ts": 1797608052.2969882
+    },
+    {
+      "t": "6 any auto best crime everything explained find games grand gta here like mobile need open out post theft there what world you",
+      "ts": 1797608056.0070682
+    },
+    {
+      "t": "best esports find game games has made mobile money most out post ranked there time valuable what which",
+      "ts": 1797608059.4642
+    },
+    {
+      "t": "000 2028 33 ballpark blast calendar capacity confirmed confirms counter has host las major playoffs post second strike that vegas will",
+      "ts": 1797608062.9685616
+    },
+    {
+      "t": "18 2026 amp answer appeared contexto december first full gam get guess hints insider post stuck today trying you",
+      "ts": 1797608066.3624542
     }
   ]
 }
