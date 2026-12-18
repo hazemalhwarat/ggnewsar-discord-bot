@@ -1,10 +1,5 @@
 {
   "urls": [
-    "https://www.invenglobal.com/articles/29182/hitman-world-of-assassination-adds-lenny-kravitz-as-007-first-lights-bawma-in-new-elusive-target",
-    "https://www.invenglobal.com/articles/29137/dxracer-releases-limited-edition-stalker-2-gaming-chair",
-    "https://www.invenglobal.com/articles/29136/toei-animation-releases-expelled-from-paradise-the-stellar-angel-visual-novel-on-steam-and-switch",
-    "https://www.invenglobal.com/articles/29135/nvidia-agrees-to-290m-settlement-over-crypto-mining-gpu-sales",
-    "https://www.invenglobal.com/articles/29134/corejj-parts-ways-with-team-liquid-after-eight-years",
     "https://g2esports.com/blogs/news/g2-talks-skins-things-get-heated",
     "https://www.vlr.gg/794813/fnatic-finds-its-igl-signs-valyn",
     "https://www.vlr.gg/794801/all-gamers-introduces-jinggg-and-spring",
@@ -7999,14 +7994,14 @@
     "https://www.invenglobal.com/articles/30179/seorin-ci-launches-6-models-of-torrent-2-pc-case",
     "https://www.invenglobal.com/articles/30177/r2-resets-open-reboot-server-hosts-accelerated-growth-support-events",
     "https://www.invenglobal.com/articles/30178/philips-launches-triple-mode-27m4n5500pt",
-    "https://www.invenglobal.com/articles/30176/joycitys-freestyle-football-2-adds-son-heung-min-as-forward"
+    "https://www.invenglobal.com/articles/30176/joycitys-freestyle-football-2-adds-son-heung-min-as-forward",
+    "https://www.invenglobal.com/articles/30175/racing-master-collaborates-with-japanese-tuning-brand-top-secret",
+    "https://www.invenglobal.com/articles/30174/wuthering-waves-comes-to-the-theater-as-wuwa-hideout-opens-dec-24",
+    "https://www.invenglobal.com/articles/30173/nibel-arena-marks-2nd-anniversary-with-launch-of-browndust-2-special-booster-pack-2026sb03",
+    "https://www.invenglobal.com/articles/30166/bexter-and-the-long-road-that-brought-djmax-to-miracle-2026",
+    "https://www.invenglobal.com/articles/30172/nc-returns-to-sole-ceo-system-under-kim-taek-jin"
   ],
   "title_hashes": [
-    "85868de4be3f0fa6fd6a1db84c502e44",
-    "99f6839a1d0602ca47d59207868b3d61",
-    "7f66c6991aed83de70eaf9367b256d8c",
-    "c4950a32a5e110a87d53cc53cd46f6d8",
-    "49f4fdc64da08e0cbac132fa06062d2d",
     "ff3567ed08af50c463bc4cf1d97734dd",
     "2e47d4aa245191c371cf0d09a772320d",
     "6758e72b80d36d291dd96488802ea276",
@@ -16001,7 +15996,12 @@
     "350a28f566ee20077770384a4f808ec0",
     "e9a45a0b32a176dd0e92062414f76cb4",
     "ffb9cb65bcbc63d8367f24ef20176d9c",
-    "3a649c3e89828cade1220e71c6963397"
+    "3a649c3e89828cade1220e71c6963397",
+    "998207e3cd45a0395b25ddd310efdb14",
+    "8e127ee7108dcbcc2b13ecc79ef9eb43",
+    "5aae5c730430b256ddf206e556f5316f",
+    "5937e22127fbaffdc4cc848a142a0748",
+    "ebd5a13472fb651da6549dd1d5a012b6"
   ],
   "transfers": {
     "pages": {
@@ -21340,6 +21340,26 @@
     {
       "t": "18th 2 adds association ceo character cho dev featuring football forward freestyle game heung joycity league major min mlspa online player players released soccer son sung update won",
       "ts": 1797561331.553343
+    },
+    {
+      "t": "brand car collaborates collaboration content customization driving features founder game games has introduce japanese master mobile nagata netease new partnered racing secret smokey top tuning",
+      "ts": 1797561336.3770094
+    },
+    {
+      "t": "24 24th cafe characters comes dec featuring games gangnam hideout interactive kuro music opens play present seoul special starting theater theatrical waves will wuthering wuwa",
+      "ts": 1797561339.6302469
+    },
+    {
+      "t": "18 2 2026sb03 2nd actors also anniversary arena booster browndust cards company december featuring first gemblo launch marks nibel pack releasing signed special third time voice will",
+      "ts": 1797561342.9804544
+    },
+    {
+      "t": "2026 bassist best bexter bring brought build concert djmax game helped how known korea long miracle reluctant rhythm road seoul stage that",
+      "ts": 1797561346.218461
+    },
+    {
+      "t": "2024 after byung ceo comes company end established jin kim lead leadership march moo park returns sole system taek three under will years",
+      "ts": 1797561349.5777392
     }
   ]
 }
