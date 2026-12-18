@@ -1,12 +1,5 @@
 {
   "urls": [
-    "https://news.google.com/rss/articles/CBMijAFBVV95cUxPSXBLOG9SNVJfOUNqUlNuMnNwNkhfY1hFUUJyZWtMTE0tNVdHNWpzRHBKRFVKMEo4R2EtQUdQX1NRbVoyeHdDMll4ZkdoaGxBQ1V4UkRRQ3V3em9PRExVZVQ5VFdjMmlQRHRMWFF2Rl8wMU0zWFFJVmprcWFHaUJtOEdWREJhSDJqUTlaXw?oc=5",
-    "https://news.google.com/rss/articles/CBMigwFBVV95cUxQWHNKSmhfMkl2NkdJSWExMEtQU1JPMTVDaUhKRG1GTlUtRDNBalFsYWJtU2xIQm10LXZyakRUbzZTVzhQSmNOVkI2cTg2Z1dJal9RMm5CdDlCSEJMVHN5QjVjQ0h1X3hnRlJNbTJEam9tMlVwaENSZlFyaHBudGI4ampUd9IBiAFBVV95cUxPczJnaFBMOWJkM01MRldsR1ZIRHhLckV1c0N5RVhUVXhNdDFybXhZWU1KUTE1SXZYeGhfYjFub3RBaUROV3N3bFktRS1GODhaOGlBNFVjX0w4a2hCZGtwSHlEVHg1YlVTZ3BZZWd6QnlKNGdtZ1AzWFhyYUFIX3poWmNCZDJWTVcw?oc=5",
-    "https://news.google.com/rss/articles/CBMitAFBVV95cUxOalpRVmNQckVsZTlNNEJkSmU1MlhKeVhaMVVlVzRZTGhxMDZxbEJvanRhd196TDFuaFNIWWVHVHQ0dU1FNWZyNTRtTzBTbUM0S1FERHN5b0N5TTRKbEpsMV9kM0NfeFY1OHhucE02RW5wYk4yMkI2NDctdmFwZzJ6aWNZME02VE1NTUdyek1HNVotaVFlY3drU0ZvOHFlZUh2cHRTcTNHYUd3MEtCeVB5U1NjNHg?oc=5",
-    "https://news.google.com/rss/articles/CBMigwFBVV95cUxQTjJzOThRVnc1d2w2SENRRTBlbGhKTkVxS1B2Q1QtOXRuV1VDZ1dVanUxXzl1YkJrUFgzMXNCR0w2c2N4UTA2dVVGTWNfWWpLRVh2ZnROWHZoWWNfN1hLMzNsVV9KUE9CeWRNTzFGOWxwS2R0Y3VsLVZoOXp2YndpZ3JRdw?oc=5",
-    "https://news.google.com/rss/articles/CBMisgFBVV95cUxNSkdPS1pRVS1xeE9KekQweVR1NWtiZjlId05GdU1mNlhBcUI0SmZRTUpTYWdYNlNHVXY2YXVMbDh3ZnlvSEx2VThoZTl0SWpuVS1HUm0ySk8yU1FlaU10OXBxMlFVaDk5Y24wTzZBbDJrQzIxUmVHbVhwZXdrQjZtYWlrY0xYY09vTHNMeXVKQXpsS0pHN1E3YU1KNkE0cnhHUDBMLUVVdXRzTW9FdjNOcFZ3?oc=5",
-    "https://news.google.com/rss/articles/CBMiogFBVV95cUxPTFloRGxsb3VpMDVyY3Q0S2RrWkVCdS1ueUJ5d3lyY1o0QnExVlNTRndTWDZaS1dZLUpGSU5HVWlkdFRuRU9YWUx5b2o1US02VU1ydjAtYkpkcjAzdWxmTmdzNzdKajgzWVBwakIzdEJWaVlrN3ZjUE1nVDlJajliWjZrOG1hRnZpRmlOTGVRUU9DVUJ2QlZYNGdvSkVCQmZpWFE?oc=5",
-    "https://news.google.com/rss/articles/CBMikAFBVV95cUxOOU1aT25jTWZ0WUxWUzZtUndfS1pwM1NKSFoxSklPZS14MDA5dmdCTFpRd3RVZEFrdWJqQ1dEN1UwUFp3eXNGaE84aDh2LXV4RW1WVURzVkd1QzY5OW5faHAzckQ1ZU9xU0NCM2p2UEJnZGhVZ0hISlA2bXMtam1hbWgwc1Z0b1h6RXpTeEJzWXk?oc=5",
     "https://news.google.com/rss/articles/CBMisAFBVV95cUxNRVlRX2pGOHMxUnpPR3hRYVdGZHktQjFWanY2Z0I1S240Z0JJSDFzRFRUNk1aWmdrN1dMUnRhRVVkaUZmOElUejcxYnlRQTFON2xoSDRYVk5ybWYwNUJhRXhIQUdCWldoWEFIdnA0TlBtSUxQb0IwcWdiSzNTQXZkOWhSUnkwTmtOdGppdUtBaWxtdFNGUVZIUm5XRUIzZnRpZDlrX1pFZUtJYUhPMGdESw?oc=5",
     "https://news.google.com/rss/articles/CBMid0FVX3lxTE5qdF9weTVFTVhkWWRaRGxvMXFJSFA2a21uRzhuWVFqVHpQYy1FR25naUh1Wk1MUjNWc2Z1MHJHdl9OVHVpR3paUDVwcnNsOEFUVWdwb0hHRzRpeVVKbXRkcDNXbWhTRFY3R0R3cV9yejQwVU5LbUpN?oc=5",
     "https://news.google.com/rss/articles/CBMixwFBVV95cUxQTnpTM29iSFZtMzdaUV9wVmhmemRPVnZMRG5QT0tRZnFtZzc2LXhJclVlcUJPNUNZMUlQUWU5bDI3akRYY04zZlhDYThVMkd5TXFFR0FFOE1NRDJsbG9QSnRhSUxNV2hCZVdlOE9NYUhuMWR0cE5ZZ052RHIxa2V5cnBtNXk4WnJ6QjBkVUhoMGdaZDdwLURWTFpENHcyUjhESC0zczcyMGsyUlZZWDBYTXJIbExoNkdGZ2c0a2FVOEs4RnVwZVlz?oc=5",
@@ -7999,16 +7992,16 @@
     "https://www.invenglobal.com/articles/30168/nike-says-gta-vi-cactus-jack-collab-sold-nearly-100000-air-force-1s-in-a-week",
     "https://www.invenglobal.com/articles/30167/adhoc-studio-to-bring-uncensored-dispatch-to-nintendo-switch-and-switch-2",
     "https://www.hltv.org/news/46272/blast-to-run-2028-major-in-las-vegas",
-    "https://www.vlr.gg/803205/team-heretics-finishes-retool-with-hiro-chloric-jamelinho213"
+    "https://www.vlr.gg/803205/team-heretics-finishes-retool-with-hiro-chloric-jamelinho213",
+    "https://insider-gaming.com/infinite-anchor-fortnite/",
+    "https://insider-gaming.com/link-mydisney-account-fortnite/",
+    "https://www.esports.net/news/gaming/team-liquid-pay-mandatory-a-buyout-for-kicks-and-add-kachoww-to-complete-2027-roster/",
+    "https://news.google.com/rss/articles/CBMiggFBVV95cUxNamlkb3RzR1hTcnpCdm1sWldoR25XOXQ3ZWhsN2YwYlJxcV9TbHRuMEY2ampwYTc1NXhHNlRXXzJLWEw1NFJsM09yWGgtd3dEVUZrOWNFZnpBemFWN3VRRXducGl3WEYzN1lVM21tUjQwVFlCdm94U2RZRmZZNVpYV2Z3?oc=5",
+    "https://www.talkesport.com/news/fortnite/fortnite-wrapped-2026/",
+    "https://www.talkesport.com/news/cs2/molodoy-neymar-20000-hours-cs-furia/",
+    "https://www.talkesport.com/news/lol/arcanist-lcp-english-broadcast-liquidation/"
   ],
   "title_hashes": [
-    "a38f19cc8bf593a0e5e1fd8f0bd188d3",
-    "f5d480b0e157179490afbff8e325cc3b",
-    "6559eafa17b4ae9c77f4d16f87ecbd27",
-    "125e9399d983e695418d711b5bf2280a",
-    "5298acd35eba86c20a2830f2cd3502e4",
-    "de1d28cc198cc1696a0fc1c991e53fc7",
-    "8fd6f46ad5874b41fc087b26745c81b2",
     "06084641292fe7e03802b2d669a0c971",
     "e2544c6c11471c8a05783dbbba2a1ecd",
     "829d79bfded7a6ca812747f977c3086b",
@@ -16001,7 +15994,14 @@
     "ec95f282a9363f49c857e4580a76147e",
     "645693b3cb40cbbfa0776d8b1fb6245a",
     "95b2e772bf0ea06a525a557a37b0b5d5",
-    "8b5efa8033e0c50e342a7df082e2c0b6"
+    "8b5efa8033e0c50e342a7df082e2c0b6",
+    "3a1fe184fd0e33d95bee9b80e5f88ffb",
+    "9a8b66e0b01cdf4ba7123f535b9452e3",
+    "debba9282de70b65f3f79eb9d7e4b5d8",
+    "39840ef916fc2ca83e7ff47ff12f531c",
+    "35a3b43d1c17cbfb1053f0bd6ab2cf09",
+    "fc149ac8d544e676fe638e7dc75012b2",
+    "f5494495705fe7fbdaa378c225879048"
   ],
   "transfers": {
     "pages": {
@@ -21332,6 +21332,26 @@
     {
       "t": "2027 ahead chloric finishes heretics hiro jamelinho213 out reloads retool team three",
       "ts": 1797583743.7617297
+    },
+    {
+      "t": "account day fortnite free get guide here how link mydisney park peely post skin step your",
+      "ts": 1797583749.1366565
+    },
+    {
+      "t": "17 2027 add buyout complete completed duelist emea every have kachoww kicks last liquid mandatory old open partner pay player returning roster spot team their turkish vct year",
+      "ts": 1797583752.6004372
+    },
+    {
+      "t": "202 2026 care check each explain fortnite how leaderboards live load need needs post privacy recap section setting show shows stats they what why wrapped your",
+      "ts": 1797583756.0396605
+    },
+    {
+      "t": "000 20 2026 after almost awper counter day every furia has hours kazakh major match molodoy mvp neym neymar pgl plays post says singapore strike watches won",
+      "ts": 1797583759.422723
+    },
+    {
+      "t": "000 107 107k 2025 about after arcanist broadcast claimed company contractors court dispute english faces into invoices lcp limited linked liquidation ordered partner pay questions renamed same sister unpaid went",
+      "ts": 1797583763.3676727
     }
   ]
 }
