@@ -1,10 +1,5 @@
 {
   "urls": [
-    "https://news.google.com/rss/articles/CBMiqwFBVV95cUxObGZfZWdrMGNReWJXNk5lLTVvQ3l1R29nemVKY3NZbUpwN2xjdE5nZWx3SExkaUNqOTZueTh4M0NOSUFTdFlrcXhGM0ZVZzhvNVBUUGtNVktVcnQ2OGUwQ19uRW8yRHk2LTQwR1BQcWFUSjNKcUNya3A2RE55Ry1xQ2xPb0NQNGhTaU9KeDAyTm5HYkJqNDg1eTVfOFh2VXRRcEJhemFUckN0dW8?oc=5",
-    "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQR0RmSTExcC1pTktfNWZhbGlPSmFwTFRqYnRuOF9ldnp6T3Awdy1YY2J0VG9oWTZiMFlJWmVJWnV4WXJVTXVwUjFmN3RDc2JUU3VBR3VONTJKUFRIbC0yMmdPZDB5bUN5V25PdE1GRW94UmtwYVpnZGxmTVdzRWlxRDVXeGhxRlNkandVb01ZX0lJam9RdVVhT0pJOEJPQ1gzSVZqLWtRQXVtZ1RVZ0s4cWlEUzFycTNkRU90RlcyWjR0clNmU1JTRQ?oc=5",
-    "https://news.google.com/rss/articles/CBMipAFBVV95cUxQaVZ2bUthMVFDb3NrOFpHbHNKVVBzdm1wTksyZU85ZHY4NlhQT0s1NlFnVFcwVjBJbnA3TGdYSDhsZGs1WFZHSzlUamlOSVNiVlJTSkVnVDhTenVTaUQxcHNIN01sRFNfTDZGVHowa1d4Ukk4dGt5cDhqR2RqV2tPbzctY0drVjZHV1FFSTBJMHRKNTJ0NnZFWG9xRmdaQUtDWC1fQg?oc=5",
-    "https://news.google.com/rss/articles/CBMikgFBVV95cUxPc2F4cHZCUFJwN3l3bFZjQ1VtOTlFYnNjczZVRV8yMi1ueWlZT2tsUmM5MWItTkNQc3hkdTBJaU45ejhNTHNKdUYzZS1SZ2hJTGtEaTBLZ3piMWJlYnA3T0NDRk9vNHo5M0w0bmR2M1oySXdQV3Nxei0tdUNPU1FtMDJPWXctMXpUVWtUeXpZMkNtQQ?oc=5",
-    "https://news.google.com/rss/articles/CBMijAFBVV95cUxPSXJ5ZllUdmQwa01ud0ZQMVFrdjZST2NHVkFIN0RFd1F1bG93dnZleDF0aXkyaFJlVW4zcGlyWkpCR29kUm1SSnVLZWJacUExRGdBVDJCdUxrMUgwN0cwNjFTV0JOV1lhdGV6M2hONGJIQ2YyeUR3bWNMb3FraXlhQXBTcEtqZnVlNUw2WQ?oc=5",
     "https://news.google.com/rss/articles/CBMiogFBVV95cUxQdUZXbjhxNEQ2M1R0Z2lLTE5XUGNqdUZjUXpBa0pzTHpzYkZUSlhBMG92TkU0ZjlIb0FTQjBmRE9lTHFvRUJ4SUlOSTBESVU5ZFR1aUY0Z011blZOWGgyeHh0VXhyLTYzeENDUzItRUNEc0RwM3lYM2hZZGpTTnJjSnB2MmlRRGRJMVlSdExEZ2lyYzJuY0NMZ1JJVzF0VHFCV3c?oc=5",
     "https://news.google.com/rss/articles/CBMimwFBVV95cUxPU1VCOW04QmVOU3RGNmJ5cWRSYmhONHFnUEt1YVZna2NuWG5Qdi1WZnlxZnR4SkNGQWM4cmdxUVNzTVN1OXhkQnc0dHE5LVdybXd6TUtrcWViS0FaTDRhUTNNZVBUWkJOaVp6Rmo2NFpYX1k2MTdtNTMyd3hJeWtJUHNaY08wa09nUXUzQm5zZEM3N2kwQ1NTM3ZFSQ?oc=5",
     "https://news.google.com/rss/articles/CBMitAFBVV95cUxOLXFDaG9xYmEyblZ1eGVhQ1E5aEN6VjZWTE5PbFpGUXBkSDJaQWdqRnIxeFdtWG4tVjQ4ejJfWmZRLWFqWWRtZ0x0Yjg1NW5QRjkzY2pKdXQzR05IZVNoUlVsV1FUUXp1QlZoV1pWN3dDRVVBWHNKZ3BZSTFSWV9Za2dHa3JjaGVTYTJ1YndGcGZIUmNsTDN4anBfcWk1amdUMnVJYU9WZ3BEd2dTTWlYS2p6WFbSAboBQVVfeXFMTzJVdDlLd0xVUUpjM1hoTkI1alhjbXUzeUpubHFuRG0wREpFcWxySS1VUG56ZVVmN0V2UWNZaWRPeWpJa2xHY2lVdjF1RzJ3UHJmOWYtQ3p6V3lMVnZUWnd6cy1pc194TURGNERScm9KT19YanJ4b3hNM3oxMkxpREsxQUtHaWZacWZtUWxBcFVkbmJfZGhFTk1laGUtV1M5VmMyY2NUSU1iZWtoblRHWnp1X1lwLVF6bDNB?oc=5",
@@ -7999,14 +7994,14 @@
     "https://www.global-esports.news/call-of-duty/call-of-duty-modern-warfare-4-activision-announces-community-event-in-hamburg/",
     "https://mp1st.com/news/modern-warfare-4-sees-significantly-less-console-players-than-black-ops-7-launch",
     "https://news.google.com/rss/articles/CBMieEFVX3lxTE0wZ2VXWDBHNnlyNGZVWnkzaGIxdWRfRGpFNzdrUzVNMW90MkU1VDFudkZ1SFQwV2Y2bUo0Z1l1UVRzTl9wbURHdlhTaldteVZHSE5sc3ZtYml0bjFlNkJ2MFNJNnZ4bVllSEFKZ1djXzNEY3BPNXpfVg?oc=5",
-    "https://www.gamesindustry.biz/gta-6-helps-boost-uk-retail-sales-index-by-03-in-november-ons-reports"
+    "https://www.gamesindustry.biz/gta-6-helps-boost-uk-retail-sales-index-by-03-in-november-ons-reports",
+    "https://www.gamesindustry.biz/2026-drew-the-battle-lines-for-the-industrys-next-decade-year-in-review",
+    "https://www.gamesindustry.biz/gta-6-still-accounts-for-55-of-players-gaming-time-three-weeks-after-launch-according-to-new-data",
+    "https://www.gamesindustry.biz/paradox-interactive-reportedly-makes-generative-ai-a-company-direction-not-a-personal-choice-with-new-policy-mandating-its-use",
+    "https://www.gamesindustry.biz/the-game-awards-2026-attracts-205-million-global-livestreams-up-20-from-last-years-figures",
+    "https://europeangaming.eu/portal/latest-news/2026/12/18/220233/eu-igaming-weekly-austria-evoke-fdj-united-italy/"
   ],
   "title_hashes": [
-    "4b82554f2821b1def0a55fa9c4e75685",
-    "44038900a2f007ea55522b56038e11a0",
-    "c7b422602c357549acc7181b406268c3",
-    "cd4d796f536891128cbc2836daebed55",
-    "78e652a8af650f4f5a63a585d9429155",
     "46b708edd50f25ab5ef0a954b345fea5",
     "ab05bfa89296c40a647f1914ee43cd1e",
     "66443cc7e570b4e776e0e7b04b147a7e",
@@ -16001,7 +15996,12 @@
     "61f980f8ecb7eea8caca742638f8d8cc",
     "d9c917c12345925dd375b43eecf62b62",
     "d31f8d57edfd23463f51b34ce0f370cf",
-    "1591e71585a62b7f3151635a17a09964"
+    "1591e71585a62b7f3151635a17a09964",
+    "56a1acc671e46fe473b7f2947872bf05",
+    "4a967a7f282a9acbc38392c10976a7ca",
+    "5553837661d8ad576f021bf32880b75f",
+    "4cf8fe0fe842722e21de3d2ba2766e82",
+    "87a37114be4c05ee1e999eae78a3eded"
   ],
   "transfers": {
     "pages": {
@@ -21120,6 +21120,26 @@
     {
       "t": "0 3 6 according auto boost grand gta helped helps index last month more national november office ons overall price read reports retail sales statistics theft",
       "ts": 1797608104.887859
+    },
+    {
+      "t": "12 2026 about actually always approach ask back battle decade drew end fast industry last lines look months next out review stand stock take this what when will worthwhile year",
+      "ts": 1797608110.475047
+    },
+    {
+      "t": "39 55 6 according accounted accounts after auto data even fell fraction gaming grand gta hours its launch more new overall players post read recovered rival still that theft three time titles total weeks",
+      "ts": 1797608113.8998902
+    },
+    {
+      "t": "among choice company direction employees generative has interactive its made makes mandating more new not paradox personal policy read reportedly use",
+      "ts": 1797608117.4952793
+    },
+    {
+      "t": "20 2026 205 205m again attracting attracts awards broke figures game global increase last livestreams milllion more once over read records representing viewership year",
+      "ts": 1797608120.8736854
+    },
+    {
+      "t": "austria bally cleared court deal evoke fdj finished finland finnish five gambling gibraltar igaming intralot italy its licences neth parliament passes proposed reform register sanctioned supplier takeover united weekly wins won",
+      "ts": 1797608124.2200773
     }
   ]
 }
