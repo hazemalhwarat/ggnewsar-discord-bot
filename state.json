@@ -1,10 +1,5 @@
 {
   "urls": [
-    "https://www.invenglobal.com/articles/29214/first-korean-playable-demo-what-to-expect-from-fareidolia-at-agf-2026",
-    "https://esportsinsider.com/2026/11/faze-crash-out-of-pgl-major-singapore-in-stage-1-as-heroic-beat-them-again-11-days-on",
-    "https://www.hltv.org/news/46072/imperial-outlast-wildcard-to-progress-to-stage-2",
-    "https://www.hltv.org/news/46071/snappi-major-pressure-maybe-hit-us",
-    "https://www.hltv.org/news/46070/lynn-vision-qualify-for-stage-2-over-heroic",
     "https://www.hltv.org/news/46066/l1hang-joins-tyloo-on-trial",
     "https://www.esports.net/news/gaming/faze-exit-pgl-major-singapore-in-stage-1-after-heroic-win-elimination-series-2-1/",
     "https://thegamehaus.com/fantasy-football/underrated-and-risky-fantasy-rbs-going-into-week-12/2026/11/25/",
@@ -7999,14 +7994,14 @@
     "https://insider-gaming.com/vampire-survivors-developer-shadow-drops-new-game-vampire-party/",
     "https://insider-gaming.com/1047-games-shifts-away-from-live-service-shooters/",
     "https://insider-gaming.com/blacklyte-kraken-pro-gaming-chair-review/",
-    "https://insider-gaming.com/caedrel-was-the-most-watched-twitch-streamer-in-2026/"
+    "https://insider-gaming.com/caedrel-was-the-most-watched-twitch-streamer-in-2026/",
+    "https://insider-gaming.com/call-of-duty-modern-warfare-4-free-trial-december-18-21/",
+    "https://insider-gaming.com/tes-lpl-2027-roster-hongq-jiaqi/",
+    "https://insider-gaming.com/dplus-kia-players-owed-months-of-wages/",
+    "https://insider-gaming.com/bioshock-remake-hits-over-1-million-wishlists/",
+    "https://insider-gaming.com/fortnite-palworld-canceled-indefinitely/"
   ],
   "title_hashes": [
-    "611d05e5d1e2d9636b5e771eb0031e63",
-    "3ce31558acdc9ab1c2470e1ab5189c95",
-    "cfe16e93b2e0f2c3094f61f8412b134e",
-    "e62dfae020ff172563c4b1c29a3d2a3e",
-    "232cc847933a665b1a907314e9af0dc1",
     "603d461b2e03a05b7389c37613e81071",
     "29ca67d96e0edb7d2d679e0d8ae223f7",
     "6d3033a059f8baa23e807dbe0056ecbe",
@@ -16001,7 +15996,12 @@
     "06f2855e94bdb89076e3103b62045881",
     "9aae4d659024bd7219470e237c4d7272",
     "195c122611532edf35ed8aa486adb539",
-    "0a10855d34987ab310ce6100464694e8"
+    "0a10855d34987ab310ce6100464694e8",
+    "41d9df5aba9c20dc98f4bad5b4fcaf4f",
+    "4c75b0817cf281fa92f6b2825b569b47",
+    "d9aedc8ad38ef5bcaf9ca119c8179595",
+    "05d8ff17c8f26c8d23ed81ffe7113846",
+    "7a11788a98d245f2709f85b96fd1967f"
   ],
   "transfers": {
     "pages": {
@@ -21268,6 +21268,26 @@
     {
       "t": "100 2026 appeared caedrel first him hours making million most over post recorded row second streamer twitch watched year",
       "ts": 1797624301.788167
+    },
+    {
+      "t": "18 21 4 anyone been call can december discount duty enjoy even free get gets has modern now pick post trial until waiting warfare who",
+      "ts": 1797624307.064516
+    },
+    {
+      "t": "2027 almost appeared confirm entirely esports exciting has hongq jiaqi lpl new post return roster season signing tes top unveiled",
+      "ts": 1797624310.3719468
+    },
+    {
+      "t": "after been dplus failing five has its kia lck months owed pay players post reported reportedly several still that wages",
+      "ts": 1797624313.7689602
+    },
+    {
+      "t": "1 announcement appeared awards bioshock first game gaming has hit hits insider made million over post remake week wishlists within",
+      "ts": 1797624317.0983992
+    },
+    {
+      "t": "after appeared been canceled collab epic first fortnite game games has indefinitely launch palworld post pulled store suddenly",
+      "ts": 1797624320.4973476
     }
   ]
 }
