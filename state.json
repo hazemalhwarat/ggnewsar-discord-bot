@@ -1,16 +1,5 @@
 {
   "urls": [
-    "https://news.google.com/rss/articles/CBMipgFBVV95cUxQVDhpa25QbGZXdFhjbllPazZaRy02RU5rdGZVZ2tndEVnVUhPbUFfSFhCOF82LWFWVTZ0QTV6V2dsWllNMnVWTnBhUFBGMWJydm96bTgzRUVSdzRkdXN3aUxJODJrd19rcko3QWI0dFVpcHRVc0RxR1d5eThMT0pBUTNmTll0bGtDZHZWNElhNTNlSkRXSjVMX201NmZOZHVVV0dmWml3?oc=5",
-    "https://news.google.com/rss/articles/CBMib0FVX3lxTFBpRk5JZFEyRmZJeDFSZU5TZzNwSDk4M0pxRUlGN2paMGdqZEJiMFVndHc1by1GLTV3UXN0dTNOb1l1QXNub3ZwZnZLR09vU1hVRkRXNmp5WTU5V3VEc2dYMnpXLW1melJNZEY5NjJDVQ?oc=5",
-    "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOcWJnOUNkZ3BNWUJYeEpTaU1IYldLVHlHUmFkX3psUU1pMl9nUUJIcllUb21Zd2dwRWlwM0JaMktaMmI5SURmaGgxVndKTUR4WTFQRXVTRTlWc1dKS0JFd0dZRnVVTTdWYVNfVVBocDg0UG81Y2JlVDY5dzVWVDlOV3dmdHNQRkNmLTZpUXBoY3J6aUItVy1IbHJrdGt0V0F3UmdmYWtsemo2a3BJaHhtSUVwbGR1Tmh3enNEYVBLbXp4VjVCMG5QYlkwRHloRzV0MTZ5eQ?oc=5",
-    "https://news.google.com/rss/articles/CBMiggFBVV95cUxQTzdhYml0a3hTSU5LdERsRXp5dy0xOVM2NnBVUjRCMUVURm5VM1BNMWdIeU9kSEpQTEhBR2xkQTRBUlYteHA5NFd4QW0ya01vaURWNTBQeDBDdjZ1ZFVOM2Y3MGNRTUpoNDExLVU4QTVNRkpQcXlxaTRPZmtzWWwwNjZR?oc=5",
-    "https://news.google.com/rss/articles/CBMijwFBVV95cUxPOEdXNmF1bzlfbl9aUGdieEdmUXgyaU52NFZlanVzNDV5VEhmQ3JkRlRoNk1PczlQZWN5UWhwdlFZMFBEQlh6V2JzYk13SUJvUDhELVdza3l6bFJnT0VtelJReG10TzJpcW5QQmtSaGNxTjRRdV80eWRkTV9mS0c4QTNtTFlabXBuaXBla3Bmcw?oc=5",
-    "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQS0JYTFdpNmYtdDlJZWJtUVNwR0JhTG51MXB2dUNFNTR2VDVjMEpCNldWSi1KemlaeGp4TVZVMDBUd3ZRZExUTWhTa1kyUzFZcjJUcWp6X1plZHRrN2FSX3I3OWx0TTBzeV9VaFdXTmxhVFdwUDkwSHg5LXZaZDMtNHUzWkdXVU5TRmNV?oc=5",
-    "https://news.google.com/rss/articles/CBMilgFBVV95cUxNeTBJamItYlRlZHdaQWgzZVJwN2gwYTV5NTFTYmdsTEhwdDZ2TGhlUnNTa2RxX3c4cHpIV3d3dG5zSnVZUTRzWUFVUUlLMl92VHhlYmtNUVM3Z3hFTzNtMU9sZUJVQ0VmUWFHNzNSVUtRcWNVMTVONmFrNFhsSjJWQ21EcV9jTWplNzFhQXJMWUZLM2hJZWc?oc=5",
-    "https://news.google.com/rss/articles/CBMisAFBVV95cUxPa2RRTjV6WW1LYXMxUUwwUS1rcS1HenpkbXB0bFlmcFZILUdidWhIdWd1MzRnM3BVNGp4eWFhRzhjNmxvM21hXzFIMjhPa2pCOVhmbXl5aHpNR1RlUzJyNFlqcmc2TE1adGV4V0E5UUlDTFRNRFBOb0lnOEllV3BSYU1ibV9KR2h2NWp5SlNTSzZ3SUVkWVdNeXBLVGI4UlVoUEFpdFBraFVyX05aS2pQdA?oc=5",
-    "https://news.google.com/rss/articles/CBMilgFBVV95cUxPc2ZPZW9rTVhzLUFNcHVyZE55VW1SY1RoSllXdzd5VXhPQmthZkFUR2pmR2ttRmFvNnlFRThHT1Y0R09qSXhKelhDWkU3TkVaRmNPS2FzeUVMZjFhVTNhWC1FMUtPTFNway1MaXQ5WFpGaktQRDhCWjhsRF9oRWQ4UnlvWDFMNUFqT28tVWdMQk9JYzNvZWc?oc=5",
-    "https://news.google.com/rss/articles/CBMitgFBVV95cUxNQ3NaU0d2WEpVWGluWmZIeXlrMHB3TDIyeVg5RU1Ma3Y0dTBuRm4xNHFWeW5JVzB5VmY4emVueGZRTEdVRTROT01CMDFFNTB5TGxyb0pWVldIUlVqSEs1WFhJZkFTYmYxUEtVMFgyaHB4Q3d4NDdJZXdjM3ZlVEhqb2FpN1U1dWk3a0Rkd1pJNHkwcG8yUHlyY1M2UTNUcUFtYWNmQW4tWGNJSXJ2djdYYzhpZXRtQQ?oc=5",
-    "https://news.google.com/rss/articles/CBMisgFBVV95cUxQXzZyQWdWeDA2Y085ZG12cHlDeFoyYlhTcmJVa0pLYXVCMGtqdzA2a01EdlBiZU9MS1FUVExjaTg4c1VCLWc1TTBnNVJuWkFuWmVOcEY5WTdhM1Q5Nzd1UVhpYjNDYnU0QlZ1V2o0WFVTWGh1OElWU2c4ekVKRmxMZW1hRVFNTF92WnpGRGJWWEZfam1CZkY5QXFCR21lWkJZTGNaMUZad1lmLWF4aHpZRmxB0gG_AUFVX3lxTE96RXNIOXVJS00yQVVXR2NyQmxkZ05aYjRNMmp2TGVaSlFpb1o2OVE1d0dXYVRXaG54V3hEYkZCVFpjMVd5cFhvWEJGa19xdzVKN1VuZ1k3VU83MlhIZGN3VDF6ZzQyRmZHUXJqR3c2b0R2WEs5WmNzQnZaZVBoNTctVGhhOUZTQmM5SmtrYTdhdlpzT3RvaDRaRHg0elBGNnhOX0dYS2wxcExSYlVsbmNTMUJvam5Wb1Uxa0dhM3Iw?oc=5",
     "https://news.google.com/rss/articles/CBMitAFBVV95cUxQbW9KWjFrMjR5M2dMcXlJYVBCbWlLbU5EcjFaNllvd1BKQmdRUmpVbWhLeXJLRVVxako3QUxQUVhmS3FlLVg5OWwtUW9vT3BJcmpMandSQUJCUVI5RG5PNkJVZGF5RzUyQWZOZDYyZ1YxMU5rcmxHU2MwS09sSEdRWEE2WVFyTnFlLWJORTBZNFI4SFR2YTN5UUJidFB1b1BhU0lhNW16WmFNek51Uk9IVmc4OEI?oc=5",
     "https://news.google.com/rss/articles/CBMitwFBVV95cUxNZGZnVThLN0hHUXdZR3NkdUpKSVdjQUpwYl96R2FOQS0xVmJVRm5KS1huaE1YYmJ4SHZha3hqTU54bnlXSzZQTE5WbXQ0UnR4aTRjSndxbV8weGEzTElLMWZYSUtMT2hxNmYwU2hmdTk1eXB2X1VVbnJVWWloZ3RxYTF0cU04UXhoUkZLRy1Fa3ZHamtvNl8tc19yekhVM3pLQVFsazgxMFNKTU1BMjkxOW42SllQM2s?oc=5",
     "https://news.google.com/rss/articles/CBMimAFBVV95cUxQSWZqRTdwZ1hWZjdGd2VlS204T0JyM2gtMjA4SHU4QjQ5dHdUSnFKUUpJTkpJeEpxWUpjUUhrWTFzQmJLS3NWZ3pUbHdxM2Zma1c0UjY0eGlkMElWRHl6TW5XcXJBRFN5aEVzTmtkTDhTWmxGM0VtZzVpUzNCajUxZEp3d2ZrOVgzbWJ4Zkl3Ukw4cGxZeWdudA?oc=5",
@@ -7999,20 +7988,20 @@
     "https://news.google.com/rss/articles/CBMimAFBVV95cUxPWjhQN1FndVJGZnNZV2g3cFhfNWYxaV85UmpOaUhZYXZVT3JibXEtWFZ3RldhUWtoNzVfYS1GelFXbHYxYmtVcTRmSGNVSzJJNkF3c0ZxbGdrRjFmUUNnaUtCdkJrYXNOR21OVlk3STBURDkwLTl3SjkzaUR2SmdDUHliaDNPVXI0Vl9aOXdRZ1o0YjhZcGpCTA?oc=5",
     "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1JTHdYR1pPTW9Qc3NnbWNfbDJOMUk4TUF1ZFlSdThPRVo5enpXYkVDdlBWUG9BN1BzZGNHbHNTZHFvWTh1WlM2N2FmVS1hRkFKOW9ucnVSaUNrNUcyVU1IdA?oc=5",
     "https://news.google.com/rss/articles/CBMinwFBVV95cUxOY1JacExzTFc2U3o3VW40QXBkWDVFMnk0OXI2TjU4OUhJRnpKSjZlSjRlaU40ZVhOUi1sRlhhd3RwTUVFQ1pOVjBtQU1wZTFDdGhIS0ExQ1Roc2d1QVJTU0JGZkFNS20wZm5EenhvVzVlSnBHUjlvYjZXSE9xMGtaQjVIbVRkR1M4R3M5SWpFOHJSQnZvVnlPY3k4MFV1T2PSAaMBQVVfeXFMTk52b19abUFBTWp2N2VyWklFbXBVU1NiSVRUclFPamlhSXJOS0JGYi1mR1llZUlXRWlvLVVFTTNDeTRWcUNISElDVzQ3MHJ5bGc5TWFCdVFnbHlpdDlhOTUtWVFZTXhTeGF3QV9TNWUxcHUwWVE5eE12blFzQ1hmNW1laUhRam4yLUN1SWU1ZVpnRDd3anBmVmFUX01QX1dTWWxJMA?oc=5",
-    "https://news.google.com/rss/articles/CBMioAFBVV95cUxOUTE0N19ndmRCb2JMcFFDNksxV2Y4NXpKbGJFQmlmMzRxeUdBYmZKRERSa05SZkRYN2F2TEE2VFNQMEhkVlhIbWdEZXJnX1JJMmFsQ1V5c0FQYWJSX0gxSXdNZzhfTl9fazEyNFV2bTgtNXo1M05zTlhybU4yVjVldzV6dHA4dXgyRHhjM3ZCRF9vNmRkMVRjYXhmSEwtc2Fv?oc=5"
+    "https://news.google.com/rss/articles/CBMioAFBVV95cUxOUTE0N19ndmRCb2JMcFFDNksxV2Y4NXpKbGJFQmlmMzRxeUdBYmZKRERSa05SZkRYN2F2TEE2VFNQMEhkVlhIbWdEZXJnX1JJMmFsQ1V5c0FQYWJSX0gxSXdNZzhfTl9fazEyNFV2bTgtNXo1M05zTlhybU4yVjVldzV6dHA4dXgyRHhjM3ZCRF9vNmRkMVRjYXhmSEwtc2Fv?oc=5",
+    "https://news.google.com/rss/articles/CBMidkFVX3lxTE4zV05WSUFnZ2RiX19RRlJEcDktQjJ0NUNGWUtNMWx3WTJaUUhPVHlIM0QxOFg2cFlKR2Vob3U0cXJkb2NVWGpjb3JkUXhKeFBSdlh1d0xPMEh0XzB5QnNPRDJqODBXZ19HQjdSbVlxWFBaUWdDdmc?oc=5",
+    "https://news.google.com/rss/articles/CBMifEFVX3lxTE1JcGhQcDdDckRYaXpoTU9xLVB1M1pXSmdXMG9XRGlmMEo4dGdGelNramtkaWEtVmx0akdacEh1NlQwQ3VNOV9YbWhqLXlBRkIwb3VXWmdadHdkejVzM21wNUVBekFNNC05S2t0U0IzZW1PRWVjODViZjQ2MTE?oc=5",
+    "https://news.google.com/rss/articles/CBMihAFBVV95cUxQWEZPSTZjaDM0emxfOFRXSFhwUVR3V3RLUWdzVXZDT1V3Z3B6cG9DblhYR1JXVFVtQXRRUm9td1RwNThiVXFiY3ZOT01xYWZORmZFT0hJOHJ1UkxxdnlPT0VtOEF3LXRCYUFjOFplRUNMSXRNWEY2M0syeUVVYXk0MEpVVTY?oc=5",
+    "https://news.google.com/rss/articles/CBMifEFVX3lxTE11S04zRGZjTlIyeFJSdXNvTmRGQTRFRlV3WkFMbS1JbHJOcXdRMF9Za2E2bjZSVWd4b0RaVF9yY3JINVIyQXpZcnd2UHNYRjRQMXZLOHJMNldnT3RNQzdEZlRiNEE2dXdQTE5QMDhmSTFQanRKS0E5TjB2SzY?oc=5",
+    "https://www.talkesport.com/guides/rob-run-best-settings-fps/",
+    "https://www.talkesport.com/news/cs2/inner-circle-lfo-10-cs2-cheating-allegations/",
+    "https://www.talkesport.com/news/rob-run-christmas-update-brings-a-festive-flair-to-looty-bay-gift-boxes-and-raid-fixes/",
+    "https://www.talkesport.com/news/indian-teams-performance-on-global-pubg-mobile-stage-since-2019/",
+    "https://www.talkesport.com/news/youtuber-teaches-chatgpt-to-play-clash-of-clans-and-it-pulls-off-a-3-star-attack/",
+    "https://www.talkesport.com/news/lol/dplus-kia-unpaid-salaries-deferral-agreement/",
+    "https://www.talkesport.com/guides/roblox-replay-2026/"
   ],
   "title_hashes": [
-    "c6b3bf968e05eca0b181803b0cf29d91",
-    "c5604b97888987ace40a2dd665219200",
-    "5bd0242249084766c5c66d95bfc97142",
-    "1909fbf2b228e356c5d6dc3e4bc02133",
-    "dcb550a2def8d56f3b46efbdd037e8ac",
-    "c32e96beab82072c64b2440ecefa92f6",
-    "c1bf13aef4f72b7a98d060e0c867cecb",
-    "46b907377b0893e28d2b1c0ddb5b00c3",
-    "1d04b73d5d4003d7a505867a53e802b2",
-    "64cdd9383f3aee669e1ea31f53c6b73a",
-    "7ba9bad02fe4a81bbe770b621abe3b19",
     "61f980f8ecb7eea8caca742638f8d8cc",
     "d9c917c12345925dd375b43eecf62b62",
     "32f9e251f56d42bef1c15b245b6d6050",
@@ -16001,7 +15990,18 @@
     "3db02c101fc9f95136b525a1424ca3d1",
     "a8ed00117bb82b77d0e0fb86bbf125d7",
     "a5879114bb91f78a3dd63aff17cf0976",
-    "a80248a84b4aebbd384cfd541479de41"
+    "a80248a84b4aebbd384cfd541479de41",
+    "99505ba1f099f0ffd4dc7ace208995d5",
+    "a18c858edc7b904c3c340e00c7e38a76",
+    "443013bed1c0574f7ecc6bbdb0234f1e",
+    "02469f9252cbec96ccf0652e51d9ab82",
+    "ea826647ce281c78627a91452347b904",
+    "465ffb772fb831ecf8c4806fde1f767e",
+    "e1c7e432633aa4b19035928d4116025a",
+    "731722ee469098ef60f1cb57b6c2fde8",
+    "7e991b09819ee899341956e1ad166776",
+    "49572d0c7f78470f91848b3a8160fd18",
+    "fb50b88e6c3037ee4e983fb8045acd20"
   ],
   "transfers": {
     "pages": {
@@ -21180,6 +21180,26 @@
     {
       "t": "1 2026 america chess com cup eredmények esports knockout nations north qualifier tabella",
       "ts": 1797608161.9402187
+    },
+    {
+      "t": "10 52 against allegations bracket brings challenger cheating circle elimination esl finals following hack has inner league leveled lfo lower radar season suggesting swedish team their use",
+      "ts": 1797608167.0308175
+    },
+    {
+      "t": "2019 2020 5th best east entity esports fall fill gaming global godlike india indian list mobile most next orange performance place pmco pmwl pubg result rock runner since soul spots stage team teams",
+      "ts": 1797608170.5241492
+    },
+    {
+      "t": "3 after agent attack chatgpt clans clash jacob mac medford now off only openai planned play pulls scored skydive star strategy support taught teaches tested windows youtuber",
+      "ts": 1797608173.8907485
+    },
+    {
+      "t": "agreement asked asks club complete defer deferral dplus drag fifth has into kia month not pay players post salaries salary sale sign some still stretch unpaid wages",
+      "ts": 1797608177.2347865
+    },
+    {
+      "t": "1 18 2026 2027 30 activity app can covers how january live november now open personal players recap replay roblox share their until view web yearly your",
+      "ts": 1797608180.5682242
     }
   ]
 }
