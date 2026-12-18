@@ -1,11 +1,5 @@
 {
   "urls": [
-    "https://www.invenglobal.com/articles/29228/vindictus-defying-fate-november-dev-log-details-combat-style-of-new-character-noctia",
-    "https://www.invenglobal.com/articles/29227/first-public-pc-demo-revealed-astrae-oratio-agf-booth-info",
-    "https://www.invenglobal.com/articles/29226/onestore-global-runs-player-events-for-gemini-seed-with-170000-one-in-rewards",
-    "https://www.invenglobal.com/articles/29225/daewon-media-to-showcase-over-20-ips-at-agf-2026",
-    "https://www.invenglobal.com/articles/29224/sesisoft-to-officially-launch-cheonsangbi-m2-on-december-8",
-    "https://www.invenglobal.com/articles/29223/wadiz-joins-seoul-design-festival-as-official-partner",
     "https://www.invenglobal.com/articles/29222/gunfire-reborn-unveils-new-dlc-and-season-9-launching-december-8",
     "https://www.invenglobal.com/articles/29221/vampir-opens-pre-registration-for-new-server-one-launching-december-9",
     "https://www.invenglobal.com/articles/29220/legendary-lancer-weapon-appears-market-price-overview",
@@ -7999,15 +7993,15 @@
     "https://www.invenglobal.com/articles/30226/japans-government-approves-plan-for-new-agency-to-back-games-anime-and-anti-piracy-in-2027",
     "https://www.invenglobal.com/articles/30225/grand-theft-auto-vi-sweeps-playstation-blog-game-of-the-year-2026-awards-with-nine-platinum-trophies",
     "https://www.invenglobal.com/articles/30224/daedalic-sets-january-18th-release-for-bloodgrounds-defiance-dlc",
-    "https://www.invenglobal.com/articles/30223/io-interactive-confirms-007-first-light-sequel-with-amazon-mgm-studios"
+    "https://www.invenglobal.com/articles/30223/io-interactive-confirms-007-first-light-sequel-with-amazon-mgm-studios",
+    "https://www.invenglobal.com/articles/30222/arknights-launches-my-little-pony-collaboration-with-sign-in-rewards-and-outfits",
+    "https://blog.counter-strike.net/2022/12/40705/",
+    "https://www.hltv.org/news/46217/why-falcons-failed-to-recapture-the-cologne-magic-in-singapore",
+    "https://www.hltv.org/news/46281/lekr0-retires-and-transitions-to-coaching",
+    "https://www.hltv.org/news/46279/vilga-named-nemesis-academy-head-coach",
+    "https://www.hltv.org/news/46278/thunderpick-world-championship-2027-details-revealed"
   ],
   "title_hashes": [
-    "f939088244b9a8737ba60b8182526992",
-    "feca571a1341e640c9edcbb91920ee73",
-    "9b5cc4113c8653945ae825c4dde44c61",
-    "55790ad44806591e5ee8e5e4a062faf2",
-    "6b2abe325e627dfbd4f62a5cc53d8246",
-    "3e7bff21c19e1d30948ac296ad21a0e4",
     "331197f1bd599f891276180324929b96",
     "7e60d7e0474e0332d41577889117787b",
     "4883b6762cc492c8c98ff2233f2ec824",
@@ -16001,7 +15995,13 @@
     "2ed748027a0cb22da827c78da1b66649",
     "a3c9a53317debcaefd022fe323a2232a",
     "405bb0834440a2d54145142d935d1beb",
-    "507b3666d9c53d4d629a1471a50674d8"
+    "507b3666d9c53d4d629a1471a50674d8",
+    "a1a9caeaa2d50d6d4da1c4a56ac7a008",
+    "0044170188e75cf359ec853d415430ed",
+    "81b45ee3bdbeec83adc21f30cccf13de",
+    "40a4d6f18a3e627caed92167b5b5f62f",
+    "f0eb1cabd15ed7d4e75c7a2cc6cc1e99",
+    "0765619ee5db640540d8d6f376da0b9f"
   ],
   "transfers": {
     "pages": {
@@ -21228,6 +21228,26 @@
     {
       "t": "007 amazon bond confirmed confirms danish develop development first have interactive james light mgm new origin publish sequel story studio studios that will",
       "ts": 1797624237.694536
+    },
+    {
+      "t": "adds arknights between collaboration colorful event friendship game games grows has hasbro its launched launches little mobile outfits pony rewards sign strategy yostar",
+      "ts": 1797624268.5435357
+    },
+    {
+      "t": "bright burning cologne failed falcons lighting magic major more one path recapture singapore star takes than trophy why",
+      "ts": 1797624271.9070141
+    },
+    {
+      "t": "career chapter coaching his hung lekr0 mouse next pursue retires swede transitions",
+      "ts": 1797624275.2445922
+    },
+    {
+      "t": "academy career coach coaching continuing development former game head her leader named nemesis player vilga",
+      "ts": 1797624278.6739023
+    },
+    {
+      "t": "000 1 2027 again championship details down feature malta once pool prize revealed thunderpick tournament will world",
+      "ts": 1797624282.3575652
     }
   ]
 }
