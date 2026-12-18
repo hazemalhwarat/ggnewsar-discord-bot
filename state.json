@@ -1,11 +1,5 @@
 {
   "urls": [
-    "https://www.invenglobal.com/articles/29234/lineage-2-revolution-opens-pre-registration-for-10th-anniversary-update",
-    "https://www.invenglobal.com/articles/29233/taito-milestones-5-to-launch-on-january-28-2027",
-    "https://www.invenglobal.com/articles/29232/hands-on-with-the-200-million-won-jbl-summit-everest-speaker",
-    "https://www.invenglobal.com/articles/29229/epic-seven-e7wc-2026-finals-to-be-held-on-the-28th",
-    "https://www.invenglobal.com/articles/29231/soop-begins-main-stage-of-lol-myeolmangjeon-season-2-on-nov-27",
-    "https://www.invenglobal.com/articles/29230/kingzero-esports-and-execration-advance-to-group-stage-at-cfs-2026",
     "https://www.invenglobal.com/articles/29228/vindictus-defying-fate-november-dev-log-details-combat-style-of-new-character-noctia",
     "https://www.invenglobal.com/articles/29227/first-public-pc-demo-revealed-astrae-oratio-agf-booth-info",
     "https://www.invenglobal.com/articles/29226/onestore-global-runs-player-events-for-gemini-seed-with-170000-one-in-rewards",
@@ -7999,15 +7993,15 @@
     "https://www.invenglobal.com/articles/30232/ubisoft-cuts-rainbow-six-esports-prize-pools-and-trims-2027-majors-to-16-teams",
     "https://www.invenglobal.com/articles/30231/vampire-survivors-studio-poncle-shadow-drops-vampire-party-free-on-steam",
     "https://www.invenglobal.com/articles/30230/india-proposes-child-safety-rules-barring-loot-boxes-for-under-16s-and-daily-login-streaks-for-minors",
-    "https://www.invenglobal.com/articles/30229/from-shark-transformations-to-live-tuna-butchering-dave-the-diver-unveils-2027-roadmap"
+    "https://www.invenglobal.com/articles/30229/from-shark-transformations-to-live-tuna-butchering-dave-the-diver-unveils-2027-roadmap",
+    "https://www.invenglobal.com/articles/30228/2k-games-launches-2026-winter-sale-with-up-to-90-off-select-titles",
+    "https://www.invenglobal.com/articles/30227/chinas-gaming-market-hits-record-37142bn-yuan-in-2026-as-overseas-revenue-climbs-to-2372bn",
+    "https://www.invenglobal.com/articles/30226/japans-government-approves-plan-for-new-agency-to-back-games-anime-and-anti-piracy-in-2027",
+    "https://www.invenglobal.com/articles/30225/grand-theft-auto-vi-sweeps-playstation-blog-game-of-the-year-2026-awards-with-nine-platinum-trophies",
+    "https://www.invenglobal.com/articles/30224/daedalic-sets-january-18th-release-for-bloodgrounds-defiance-dlc",
+    "https://www.invenglobal.com/articles/30223/io-interactive-confirms-007-first-light-sequel-with-amazon-mgm-studios"
   ],
   "title_hashes": [
-    "b4f4839d3f47900d42b5f50a6e0d38c6",
-    "e019aa5dfb5f1e7055fc0de3f3ddb2ef",
-    "7bbea4dbb3217c7c3caadb557972b16a",
-    "9da5252e520c4319f644269db4c3a648",
-    "b02c7d5d97fe467815b4de26972adc4a",
-    "3aa8264d497c203199be6a492c298702",
     "f939088244b9a8737ba60b8182526992",
     "feca571a1341e640c9edcbb91920ee73",
     "9b5cc4113c8653945ae825c4dde44c61",
@@ -16001,7 +15995,13 @@
     "f7cb301edba6dacc06f29c04f4065ccb",
     "c9bff7b6b39cb40954f750d0b10d1f37",
     "0ae7da49658f350752cb136a9d0547ec",
-    "f259f23cdb85291b6f3539ba13b0e53e"
+    "f259f23cdb85291b6f3539ba13b0e53e",
+    "5372545b4c3b57e76272b36884ce91cc",
+    "333f9dd343804aab7e94e163ad007464",
+    "2ed748027a0cb22da827c78da1b66649",
+    "a3c9a53317debcaefd022fe323a2232a",
+    "405bb0834440a2d54145142d935d1beb",
+    "507b3666d9c53d4d629a1471a50674d8"
   ],
   "transfers": {
     "pages": {
@@ -21208,6 +21208,26 @@
     {
       "t": "10 2027 all butchering cumulative dave details diver global has including live million mintrocket mod official once revealed roadmap sales shark support surpassed transformations tuna unveils wealth which",
       "ts": 1797624219.61815
+    },
+    {
+      "t": "2026 2k 2k27 4 90 across borderlands civilization deals digital discounts games has its launched launches mar nba off offering participating sale select selected storefronts titles vii winter",
+      "ts": 1797624223.9070237
+    },
+    {
+      "t": "2026 23 371 42bn 5 72bn 88 according actual china climbs domestic game gaming generated hits industry market overseas record report revenue sales video year yuan",
+      "ts": 1797624227.249664
+    },
+    {
+      "t": "18th 2027 agency anime anti approved approves back content country december force games government industries japan japanese new outlining overseas piracy plan public report support task wider",
+      "ts": 1797624230.7220056
+    },
+    {
+      "t": "19 2026 across auto awards blog categories claiming dominated game grand has nine platinum player playstation sweeps theft trophies voted year",
+      "ts": 1797624234.3039439
+    },
+    {
+      "t": "007 amazon bond confirmed confirms danish develop development first have interactive james light mgm new origin publish sequel story studio studios that will",
+      "ts": 1797624237.694536
     }
   ]
 }
