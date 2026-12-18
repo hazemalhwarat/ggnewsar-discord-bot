@@ -1,12 +1,5 @@
 {
   "urls": [
-    "https://news.google.com/rss/articles/CBMiogFBVV95cUxQdUZXbjhxNEQ2M1R0Z2lLTE5XUGNqdUZjUXpBa0pzTHpzYkZUSlhBMG92TkU0ZjlIb0FTQjBmRE9lTHFvRUJ4SUlOSTBESVU5ZFR1aUY0Z011blZOWGgyeHh0VXhyLTYzeENDUzItRUNEc0RwM3lYM2hZZGpTTnJjSnB2MmlRRGRJMVlSdExEZ2lyYzJuY0NMZ1JJVzF0VHFCV3c?oc=5",
-    "https://news.google.com/rss/articles/CBMimwFBVV95cUxPU1VCOW04QmVOU3RGNmJ5cWRSYmhONHFnUEt1YVZna2NuWG5Qdi1WZnlxZnR4SkNGQWM4cmdxUVNzTVN1OXhkQnc0dHE5LVdybXd6TUtrcWViS0FaTDRhUTNNZVBUWkJOaVp6Rmo2NFpYX1k2MTdtNTMyd3hJeWtJUHNaY08wa09nUXUzQm5zZEM3N2kwQ1NTM3ZFSQ?oc=5",
-    "https://news.google.com/rss/articles/CBMitAFBVV95cUxOLXFDaG9xYmEyblZ1eGVhQ1E5aEN6VjZWTE5PbFpGUXBkSDJaQWdqRnIxeFdtWG4tVjQ4ejJfWmZRLWFqWWRtZ0x0Yjg1NW5QRjkzY2pKdXQzR05IZVNoUlVsV1FUUXp1QlZoV1pWN3dDRVVBWHNKZ3BZSTFSWV9Za2dHa3JjaGVTYTJ1YndGcGZIUmNsTDN4anBfcWk1amdUMnVJYU9WZ3BEd2dTTWlYS2p6WFbSAboBQVVfeXFMTzJVdDlLd0xVUUpjM1hoTkI1alhjbXUzeUpubHFuRG0wREpFcWxySS1VUG56ZVVmN0V2UWNZaWRPeWpJa2xHY2lVdjF1RzJ3UHJmOWYtQ3p6V3lMVnZUWnd6cy1pc194TURGNERScm9KT19YanJ4b3hNM3oxMkxpREsxQUtHaWZacWZtUWxBcFVkbmJfZGhFTk1laGUtV1M5VmMyY2NUSU1iZWtoblRHWnp1X1lwLVF6bDNB?oc=5",
-    "https://news.google.com/rss/articles/CBMifEFVX3lxTE5WVEVwZVBJeXJYZ01ZZ0N3U24wY2ZfSU9NNGdEeDI2MmR5Y3hpc2tPUFozcmtHdnV0cDluVmUtOExzZUZFMXRrdVhiNnFVWlVBTy1aSDZOWG5PWjB2NUZhdThzUzVtaGRCb2d2WUdXcWQ3Y25pWGcxUnNWTWs?oc=5",
-    "https://news.google.com/rss/articles/CBMixgFBVV95cUxQeHdjSjg2bWpEblRfTlR3LVF5dEpJZ1lVV3U5Vllkay1TSnpkY0pGTEZPczZHMEhLS2x5Y3B5Q0QxNG92c3ZpWkJtc2lPNHhfZldJMnNPY0ozNmZ5alNic0xGVmZHVDNtbmtsT2VYRTVRZXJkODdBSVlHMWRhaEhiZkctMy1FWnBMejhxUXVKUGh6VUZMVDNzWGdsVl9SdE5yX0FmRmhKb29PM1ZIODBXUi1RanRyN0Rka2d4djlNVGV3RWhpUmc?oc=5",
-    "https://news.google.com/rss/articles/CBMiekFVX3lxTE5Yd3czUXdfWDNTR0ZReGQzMzlwRk0tV1dtZng1Y0d1M3VkRVJfbzNzVS12a3JUanRIU1pUbi1BR1dPVDNsUC1PQUk5M013Sm1INzJOSmhlQmxmeGJnZGhRY09JSm9yemZPRkRZTlNXbURHZlRNWkNtejN3?oc=5",
-    "https://news.google.com/rss/articles/CBMickFVX3lxTE4zaUF6NVlsUkJpU3JOOU1KZEs4NldTOEtoR3NycTFXX1B1U19PSC1BSWMwUmlpV05Qc0JOeGt0MndIeTliMTJCMUVoOGE2QmJseDhta1Q3MHBJRlFCT3dRNWxRdnMzZ1I0dFhienRzRnFTQQ?oc=5",
     "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNR1hHQVU2dXdSb2RvWGFpZGpRdlIyd2tuazcyejh3Vk1CTF9iRWFOY282ZG0tX2JiMm93eTF3dE9INnpNX0VRYl9qOHc3SGJSR1ViUXh0bHRsWk8tcmNKdmhXTkNpX3RUUU9NMWlBcm9xci1nMHBCNTBxUVpuNVNXMkpZUVVYNHVvbmlaSXZPM2N6U3BMRGdtM21UZFNmRFZnZUJ5SHU4RUlhd0hwN2VyeWNKUlNlV0dIM3hUUEZhaGxZNmNyZUJQY1VmMmtxTmF5VHN6U0xZbG0?oc=5",
     "https://news.google.com/rss/articles/CBMiogFBVV95cUxPT29YdUhBNlhOX0JOWTc1eGEwWVk1eDd1XzdPSmlwSEUxNmtnTGsxT1NZUmVTUXlOV2xjdWI4blF1aDloaDYwb1VEeHZJOXhuMnRfb1VSZk9ubWluOFV4OFRKczhuUlVtYVl4MkE3dkpPdl9EU3NHMGxpT1JhNUxCWXBpaUVZVk9xWi1NTnFaVW05U3hETkw3TkROSnNvTHl6NHc?oc=5",
     "https://news.google.com/rss/articles/CBMihgFBVV95cUxQbzBKbnFuSEp4eUxzUVZuMjBiUThDTXdUSHFDNGVwTUpYMFlNY0FGcVZkTTdSMUJhaTVnalU4ZTVEcFFLVWh2VDFqT09fRy0wRWllV3EzN214S19lTDlJZmZMZi1SMXhLX3RJVzVKbW5mQmIwQXA0LVFzekdoX1YyUWczdldXdw?oc=5",
@@ -7999,14 +7992,16 @@
     "https://www.gamesindustry.biz/gta-6-still-accounts-for-55-of-players-gaming-time-three-weeks-after-launch-according-to-new-data",
     "https://www.gamesindustry.biz/paradox-interactive-reportedly-makes-generative-ai-a-company-direction-not-a-personal-choice-with-new-policy-mandating-its-use",
     "https://www.gamesindustry.biz/the-game-awards-2026-attracts-205-million-global-livestreams-up-20-from-last-years-figures",
-    "https://europeangaming.eu/portal/latest-news/2026/12/18/220233/eu-igaming-weekly-austria-evoke-fdj-united-italy/"
+    "https://europeangaming.eu/portal/latest-news/2026/12/18/220233/eu-igaming-weekly-austria-evoke-fdj-united-italy/",
+    "https://europeangaming.eu/portal/press-release/2026/12/18/220212/paf-employee-donation-2026/",
+    "https://europeangaming.eu/portal/latest-news/2026/12/18/220208/lithuania-gambling-500-income-check/",
+    "https://europeangaming.eu/portal/press-release/2026/12/18/220205/octoplay-2026-new-markets-operator-go-lives/",
+    "https://europeangaming.eu/portal/latest-news/2026/12/18/220189/uk-football-shirt-gambling-sponsorship-review/",
+    "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5WeFo2V25kYzJ3alNiZTNJN3RjRk1tOVJuT1VKbEhLUG9Xd1EtVFpheW9SaWtlTXZiS3E0ZEdWTEZJLXhDaVdqQ2NQWThfWWhYRnh3?oc=5",
+    "https://news.google.com/rss/articles/CBMixwFBVV95cUxQVHZLSzJJSEpuTWdLWHhLMjdRZE0tNVY0di1RMThSTTZrTG9relJ5bmtWTXZtU2lPcm9lTFNHVHNLTHJHUmRGNFhHSTI4S0Q4M2daUmtBQWl4OG9PZUFzLWlZVDdpSmxvUVNLdHVURGpqQ3RVbEhQTGZoOU01TEhrSUg0TFY1ZTYwa2E0VmoyNXg0b2NYUTNEdlZnNnZIYWRsblR2Rk9zdkNnRnZhY3Qzd09ydlNzSGtNQUI5SnREbXZiZlRsVmE4?oc=5",
+    "https://esportsradar.gg/dplus-kia-unpaid-salary-crisis-deepens/"
   ],
   "title_hashes": [
-    "46b708edd50f25ab5ef0a954b345fea5",
-    "ab05bfa89296c40a647f1914ee43cd1e",
-    "66443cc7e570b4e776e0e7b04b147a7e",
-    "66ceab9ffce8b8ff08c969e7bee138f5",
-    "22160b7c1c978596f13e289658c6d431",
     "2ad0d17faa1e470827e0175fada1c160",
     "a6f454f36c10e62cb6d74c80c8318cea",
     "e9662b8503bd72121be3af7f73b87723",
@@ -16001,7 +15996,12 @@
     "4a967a7f282a9acbc38392c10976a7ca",
     "5553837661d8ad576f021bf32880b75f",
     "4cf8fe0fe842722e21de3d2ba2766e82",
-    "87a37114be4c05ee1e999eae78a3eded"
+    "87a37114be4c05ee1e999eae78a3eded",
+    "bac7665c4082bc1bc112b60c28eb1bb6",
+    "14f6c1329323b3e45c36878898477395",
+    "c9a409c1a7ff291a782e5d30116d5b36",
+    "9bbfdaf343e15c3ba105ed82c96b80d6",
+    "77c956f6e8bb2c470260ce1dd06c0cf2"
   ],
   "transfers": {
     "pages": {
@@ -21140,6 +21140,26 @@
     {
       "t": "austria bally cleared court deal evoke fdj finished finland finnish five gambling gibraltar igaming intralot italy its licences neth parliament passes proposed reform register sanctioned supplier takeover united weekly wins won",
       "ts": 1797608124.2200773
+    },
+    {
+      "t": "000 1 130 232 causes company direct donation earlier employee employees every gaming gives good instead its let paf picked post shared this voting year years åland",
+      "ts": 1797608129.2466044
+    },
+    {
+      "t": "2027 2029 500 apply backs before card checks committee declare gamblers gambling income july limit lithuanian monthly must new november player post rates start tax while would",
+      "ts": 1797608132.612861
+    },
+    {
+      "t": "10 2026 add adds africa america among based calls chief commercial croatia entries europe executive its malta march markets much new north octoplay over post slot strongest studio switzerland took under who year",
+      "ts": 1797608136.20977
+    },
+    {
+      "t": "asked below betting brands but clubs division down finances football further gambling government keeps league leagues minister mps must premier removed review says shirt shirts sleeves sponsorship top under weigh",
+      "ts": 1797608139.6234279
+    },
+    {
+      "t": "2026 acknowled after continues contracted crisis deepens dplus esports first five kia korean league legends months organisation owe players reportedly salaries salary season several south unpaid",
+      "ts": 1797608142.9502096
     }
   ]
 }
