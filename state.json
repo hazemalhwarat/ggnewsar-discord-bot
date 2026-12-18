@@ -1,11 +1,5 @@
 {
   "urls": [
-    "https://news.google.com/rss/articles/CBMiekFVX3lxTE85UmMyajB1ZG54eFlNbmYtNUpYOVl4eDhsTUQwb2JRcWhvWWdSZmVwZUdyaVBrZE5HMVc1R0ZDb3hRMmNkaGY2SEdHdGJMOHp5ZkJlMVNPODR6a2prTW02SHNqMnl3ajh2aE1lbTlVMlhYR3hQQkxwT0FB?oc=5",
-    "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPZXh3Zy1mWDBubTFpNjNTejlLVnJfeFFPdUh6bWZuQnNsRlNNWEFDUjZ2bWI3VUZ6RnVfdXo5UlZyRWxURnRVZ1BLcHBWMlJaN09GVzdnZ2t2ejAtUkh2a3ZYNUxoal9SVHIxcFlhYURBeGhBLU9JQ0xfOUJwb0drMnNUbm9XdmpsRWR5ZGtIZTN0U2E3RTNKcV8ya18yQVh0RnlwdmRWNERwU2ZhY2pMSWF2Vkc5UExDZ0VHbkNxZGltcGdfMXVTWFNfV2pkNU9BWThiZw?oc=5",
-    "https://news.google.com/rss/articles/CBMitwFBVV95cUxOalJEUTE1NC1CeWdzSHZqMXgyZ2swbDZma0VPX2xRaWxUUFhIQWtDQzhDcTF5a29mTmtXZVl3dWpTVDBSQW1jUkFpaF9EMnNTMm1JMHJUQzd0TzhIb2psQ252ZFY1MU82U3l4aGtmRDRSUGdvWjAxWTVoMmtqTEhYTEpoNHliUXphZnFpcnQ3cVlDcDhxSEQ0a29fY0pMazN4cnp5ell3NXBrdEk5Rjc4R183Mk5XOUE?oc=5",
-    "https://news.google.com/rss/articles/CBMitgFBVV95cUxPaVNHSWVaS1FkOWhFOG5fcFNMV0QxdXNiTDZmY2ZkX1lVUWtSNUpDVjFlTm90WWFUT2lGYzlzcHVYLUFCRENaUV9GT0dXLVR6M2dzTE9jQW1kcmh0Rl9DSC1mN1A3NjhNdE04Sk4tU1RWNmkwajlyb1lSQmlWVnVyZEI5amt2QU85N2tmb1lLaWdVa2lDMHd2YUo3Z2w3dDQ3cEx6OHo1SkpGQXFMVEhsR19GRkVSQQ?oc=5",
-    "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQUFVjRE91WjMwZ1cxVFFiM3pDNXZmbWRqdC10dnBxcWhmNkotazZ4U2dzMWxiTWo5UTkwS3VJdXkwUWZqMmRRdEIzbWRISGM4WlA4WEVCVjFPVURnXzdTVmpkTk9pa2daaGxwVnZIbUxGaFNGYl8tMHk0eGxQT1ktNUdGcEtRcVFBNXhpUUxVSjk5aWZwNDF4TmdrSDlzS0xycDYtRnF4ZG5VdmZ5Tmg5MnlSNGN4OEFPaG1MaGJkbUxBQQ?oc=5",
-    "https://news.google.com/rss/articles/CBMilAFBVV95cUxPUHA1YTQ4ZnZqVlFsVFdJT3lDeG15clVSQmowV19mY1k4RWFiQXFYdllkZzlJNXFOYmhFMTNUalNSUUp5ZklYenloZDg3VVRaNlBnTHVXbkFwa3RqeVdKcnMzZHQ2bnVJdDh0ci1fY2hCX2xIeTJhRWpKQXc0b2o2bURnTEFXR0c0UjY2TW5pR2JaQk01?oc=5",
     "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQZGotOXhvYTJpMlVrSUhUSDBDa192M1hGWFgwdnBUa0h3cTNVRmdYWTktdnBydjd2T0ptNmdicVRDVHUyaDNOTjMwaWl5RlVQN3pyVThodTI0RmpUQzF5OHh3eTVkVGxJcUxXbFJ0VG50RW1NRnl3WXFqS2R2YU5RaUs5Qk5BdWJnVnQyYWhyUFE3dkNWY1EwWjFZNFRoMmYyZlc4OF9pYlg?oc=5",
     "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOd3NCdU5tdnhUM3RXdjBmTUFOWkxXbjBLWG5hRThnellWZlNmbjJwcjdkM1R3elhxQm9WbkI4QUJpaW16QkdRNXRqcE1jYXhQT09iUlhibHFmcS1pN1NfWTBmZFJNczRJZmkwaFJMZDBTS2tKT1lvZDk0TWNsc3IyZVFsQ3ZUT0c3R2pVaVFncHNhSTVPUVE4YzJfUm1Wclo4ekV2RW10aDZMYmJ3Z2YzMmhUYjQxdnppWXd0b00tSHI0alJtdFlTa1E4ek1ZcHBHUkxDWDdYcmhtQTZv?oc=5",
     "https://news.google.com/rss/articles/CBMifkFVX3lxTFA4Vm5Ma3hVcnBWTUVtdnEwWnM5N1RzNkIxUF83cGNteWN6SzJpR0FzSGJzcVdXajFpMHBvRDZ1d3NmZ2pqM2VUZWl4Y29ad2Uxb0dJZWFvYlRjX2N3enpyZ1JqWVNpdF9mSzBxRUJLTlRxaXdCUjROdl9ZRFJVdw?oc=5",
@@ -7999,15 +7993,15 @@
     "https://www.invenglobal.com/articles/30201/world-of-dokkaebi-unveils-update-showcase-teaser",
     "https://www.invenglobal.com/articles/30200/kemono-teatime-confirmed-for-nintendo-switch-physical-release-in-korean",
     "https://www.invenglobal.com/articles/30199/100-indie-games-only-one-vote-beaverrocks-2026",
-    "https://www.invenglobal.com/articles/30198/sudden-attack-championship-season-2-finals-and-showcase-to-be-held-on-dec-19"
+    "https://www.invenglobal.com/articles/30198/sudden-attack-championship-season-2-finals-and-showcase-to-be-held-on-dec-19",
+    "https://www.invenglobal.com/articles/30197/fleta-leaves-t1-overwatch-to-complete-military-service",
+    "https://www.invenglobal.com/articles/30196/blast-to-host-2028-counter-strike-major-at-new-athletics-ballpark-in-las-vegas",
+    "https://www.invenglobal.com/articles/30195/playshop-offers-18-discount-on-pc-dualsense-bundle-for-steam-winter-sale",
+    "https://www.invenglobal.com/articles/30194/epic-games-refunds-and-gifts-palworld-for-free-after-fortnite-depresso-outfit-mix-up",
+    "https://www.invenglobal.com/articles/30193/tbh-task-bar-hero-adds-40-player-guild-system",
+    "https://www.invenglobal.com/articles/30192/beaver-studio-releases-go-stop-roguelike-deckbuilder-reaper-gostop-on-steam"
   ],
   "title_hashes": [
-    "e44d9a0fe09318c10c0cfb54efb829c4",
-    "bdabf6f31e0dd25a05b922488748cce9",
-    "11087d1d161a83b3811124b055ef0f01",
-    "9351110361fd549a71f3d91aee61191b",
-    "faf8ba6507993c11ca6eabd08af6fc90",
-    "87755550750e1e06b32165399315f8be",
     "cf180c78b1d3cd2348678e3f33a783b9",
     "670702eb505b3bdd50cd05e4a8ed93af",
     "a42fbdf525c780ddcda2ceb9be755413",
@@ -16001,7 +15995,13 @@
     "e4061c8fe9e3df0a23b836ee66d19e21",
     "48215892de113a9dd78dceef5b382de6",
     "fa8b23e9267adacd2d78279ec75472a9",
-    "83d832e4b0a70b45bac5f67fb9613638"
+    "83d832e4b0a70b45bac5f67fb9613638",
+    "cf787ecaf15ff47d52332f49fa41a18a",
+    "94d7785ada6de4ecf0d7bd86cf86e25f",
+    "0f5c7820b5cb1310db4faf3a535100d4",
+    "9b9118663d38fd6d73288faefefe1b26",
+    "fe6dea202f96e333336eb19329c25be0",
+    "f2dd8755dfbcfb3487cf07f2db288f46"
   ],
   "transfers": {
     "pages": {
@@ -21292,6 +21292,26 @@
     {
       "t": "18th 19 19th 2 2026 announced attack black championship colosseum dec director finals held hold jamsil knight live nexon season showcase sudden that will",
       "ts": 1797583704.903825
+    },
+    {
+      "t": "2017 after away began career coach complete esports fleta has his korean leaves mandatory military organisation overwatch parted service south stepping t1 that ways",
+      "ts": 1797583710.347778
+    },
+    {
+      "t": "17th 2028 3rd announced arena athletics ballpark blast counter december finals has host las major new november organiser set strike that tournament vegas will",
+      "ts": 1797583713.8338358
+    },
+    {
+      "t": "18 announced black bundle cable celebrate certified controller discount dualsense midnight offering offers officially playshop playstation sale steam store that usb winter wireless",
+      "ts": 1797583717.2036283
+    },
+    {
+      "t": "18 40 additional adds announced bar december dungeons features guild has hero introducing its new nugem player players released studio supporting system task tbh that two update",
+      "ts": 1797583720.6567607
+    },
+    {
+      "t": "48 according beaver built card deck deckbuilder game gostop has hwatu korea korean one person played reaper rel released releases roguelike steam stop studio",
+      "ts": 1797583724.1292872
     }
   ]
 }
