@@ -1,11 +1,5 @@
 {
   "urls": [
-    "https://news.google.com/rss/articles/CBMilwFBVV95cUxPNV9STlVaaXlqT21tb0h3d1ZaZGxaMXNCS09nN1MtQVJEekcwWjR6aWFpeXZJSk1HV2F2bVlTZW1tLVozZFl2RDlROTlTSXByVG5kRVl3alpITzNrMFVaZGVETExLN0RZbjdPUTFfT2xXSDJKWWFndURJQ1NfVUFXZnNFQnAxUlF6U216Nm1FQll5b1I0eVdZ?oc=5",
-    "https://news.google.com/rss/articles/CBMivgFBVV95cUxNdW5DRHJIVkg1bnF3cG44QkVhT0NoNjQwbHZ6bWJuOW5XRDROcW9pZ2ZtNC11TC1BS29FZEFEYjZlSzBmcnU2VDBSSTZNRUhnelF5WXQzMVVMN0NaZjBjMURvMjRsNlhXWGdpVFVXOF91SEE5Q1IzTTBSWHdGWXp3V3g3Yk1LcEotcEhUcDFIN2J1STl1V2xQOUtzVGFQeEZBaWtuNzlhY3N3SjF3WlNVWjNabHlsTDRvVktIN01B?oc=5",
-    "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPMlN2a2JHSm1kTUF5UmJreGlVSUFSSFRMbndxQTVvTGJkRjhkODlrVzlzTUQxR1VYd1Y0czZ4V1hoQmY4bGtXU3lrb0IyVktEYkE1QkFoZ2llal9hcE5BMzI0Nk1qUWhlUzFkTzhZU05kM1lad1J3SWhIQjZ3aDdFQVdqa0cwd3o3eXgxZENNNTEycWhXeFNnZXZQYzB1eDd5ZmlXWFo3dGY1bWs?oc=5",
-    "https://news.google.com/rss/articles/CBMivgFBVV95cUxQZ29nVjhQakNCNnc1RHZRT2cyTXdEZk1qR1drSUFhZXdON0hKRlIycVFhbEFMc05QZ1ZqNFVRNkQ0VHd4OW5JeDJNR3BpMlhMcldYaExRYUdKYnd2ci12UjZGWjNQRXpEUld0Q3BqcC1Yb3pCckZxRVByU0tfMWpaRF9WOXp0SkZDLV9DMG5YRmZzN3E2ajVKRzBBWlRlQV80NzluaWxHOUZ4NXV1b2xReDhfZktneVBTSkpmY2ZB?oc=5",
-    "https://news.google.com/rss/articles/CBMixgFBVV95cUxOYXdNVHpXUnRYTXhzSTI0SGRJWkp4RWZxTFNKWFR6VGV0YkhEZ0lrcUo0S3JOSFZKRmFxcTBnU2ltREpOblg3b2NKcG9WdWdibmJNSkNRUVdOVFdNVDd2Z1hEY2lmdWl5QnA3MWNuQ0tlQVR4NlRQYnpkNksxLTFWaUZldXhaU2RNeVNUenFma2xrWkh3NlAwQm5JTjdTLXVVNUExaWZKb2pSRlJvWTlYR1FjRjQ5NFZDMHBlc3psTFNyT1BsOXfSAdoBQVVfeXFMTnlYQ2h5UGpkamRMN3l0bTJ2ZW0yOE1vUWhISE9razBhd3ZrU2ZuTkFIM1c0R0VLWi1RektOUFBRVTNlMGVmSUxwMEpUSXpYU0U4VWc1dFUzek5iSUVyX1dvRWJCZmVra21FZUtVZ1dXbEJHRmFqeXFZRV83QkNqQ19IRFV0UEZmekNsNllsanJDalJfN1VkZG9LTTFoZGJWanFMbzczWWlSODNlMEluUldpMFdZNWJad2tmckg5eXZQY0xSRFU5RHlhYmFEaFlQNVpPSjRuZFJhZHc?oc=5",
-    "https://news.google.com/rss/articles/CBMivgFBVV95cUxQbE5zdkEyWjdXQ1ZWYzVUX0lIU3B2c21Rem45eGRfM0RUOEZWYUY3dWwwRmhmZ1NyTEYtV0lHV2F1Y1VBQmV1T2lMX0FtSXVvYVNNRUI1NE84dl9WRWdXWDRnNThraVQ0bFNTNDlxcmxLVTluQzNyamE3VHdIWnNBMUliclpJZ0Q5aTBhLVpjV3pNNloxaFVnUkMtTlJ1Tk5EelNNLTRzNURPUnVQUnhkdEg3dlNsQ01oSTJmUU1R?oc=5",
     "https://news.google.com/rss/articles/CBMiekFVX3lxTE85UmMyajB1ZG54eFlNbmYtNUpYOVl4eDhsTUQwb2JRcWhvWWdSZmVwZUdyaVBrZE5HMVc1R0ZDb3hRMmNkaGY2SEdHdGJMOHp5ZkJlMVNPODR6a2prTW02SHNqMnl3ajh2aE1lbTlVMlhYR3hQQkxwT0FB?oc=5",
     "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPZXh3Zy1mWDBubTFpNjNTejlLVnJfeFFPdUh6bWZuQnNsRlNNWEFDUjZ2bWI3VUZ6RnVfdXo5UlZyRWxURnRVZ1BLcHBWMlJaN09GVzdnZ2t2ejAtUkh2a3ZYNUxoal9SVHIxcFlhYURBeGhBLU9JQ0xfOUJwb0drMnNUbm9XdmpsRWR5ZGtIZTN0U2E3RTNKcV8ya18yQVh0RnlwdmRWNERwU2ZhY2pMSWF2Vkc5UExDZ0VHbkNxZGltcGdfMXVTWFNfV2pkNU9BWThiZw?oc=5",
     "https://news.google.com/rss/articles/CBMitwFBVV95cUxOalJEUTE1NC1CeWdzSHZqMXgyZ2swbDZma0VPX2xRaWxUUFhIQWtDQzhDcTF5a29mTmtXZVl3dWpTVDBSQW1jUkFpaF9EMnNTMm1JMHJUQzd0TzhIb2psQ252ZFY1MU82U3l4aGtmRDRSUGdvWjAxWTVoMmtqTEhYTEpoNHliUXphZnFpcnQ3cVlDcDhxSEQ0a29fY0pMazN4cnp5ell3NXBrdEk5Rjc4R183Mk5XOUE?oc=5",
@@ -7999,15 +7993,15 @@
     "https://www.invenglobal.com/articles/30207/swan-song-to-officially-support-korean-starting-dec-18",
     "https://www.invenglobal.com/articles/30206/registration-opens-for-valorant-korea-open-qualifiers",
     "https://www.invenglobal.com/articles/30205/fourth-playable-race-arrives-guild-wars-3-unveils-mysterious-nomad-species-vahti",
-    "https://www.invenglobal.com/articles/30204/nexon-unveils-long-term-roadmap-for-fc-online-extending-kfa-license-through-2030"
+    "https://www.invenglobal.com/articles/30204/nexon-unveils-long-term-roadmap-for-fc-online-extending-kfa-license-through-2030",
+    "https://www.invenglobal.com/articles/30202/ascend-to-zero-adds-post-game-zero-dimension-content",
+    "https://www.invenglobal.com/articles/30203/seorinexpress-holds-year-end-customer-appreciation-sale-through-dec-30",
+    "https://www.invenglobal.com/articles/30201/world-of-dokkaebi-unveils-update-showcase-teaser",
+    "https://www.invenglobal.com/articles/30200/kemono-teatime-confirmed-for-nintendo-switch-physical-release-in-korean",
+    "https://www.invenglobal.com/articles/30199/100-indie-games-only-one-vote-beaverrocks-2026",
+    "https://www.invenglobal.com/articles/30198/sudden-attack-championship-season-2-finals-and-showcase-to-be-held-on-dec-19"
   ],
   "title_hashes": [
-    "99d040ae1d419f3b9ab4261553df7c38",
-    "e9edce69a325f7b88e808f2911d9a3e2",
-    "b27d3607fcbe044b2445fdff93b91f12",
-    "b69226e2da20c86ca8d825aa9ebbf522",
-    "38a4365e9394d281f213103b72e66d59",
-    "afbee0fc7fda9cefeac27fc86de763e2",
     "e44d9a0fe09318c10c0cfb54efb829c4",
     "bdabf6f31e0dd25a05b922488748cce9",
     "11087d1d161a83b3811124b055ef0f01",
@@ -16001,7 +15995,13 @@
     "1c3f26b6b0ee8f84d3582f25ceb7a96d",
     "21b2dd6ab5b6eb3eb1afa164e6f56b67",
     "42279dddc4fe4b7ae9cea53a497b425b",
-    "d404f2b1c17a7b17301600438455bf36"
+    "d404f2b1c17a7b17301600438455bf36",
+    "68696d70a13a9a7b718a75fb912822e3",
+    "ed25feb3d202d68b20d96e1383015907",
+    "e4061c8fe9e3df0a23b836ee66d19e21",
+    "48215892de113a9dd78dceef5b382de6",
+    "fa8b23e9267adacd2d78279ec75472a9",
+    "83d832e4b0a70b45bac5f67fb9613638"
   ],
   "transfers": {
     "pages": {
@@ -21272,6 +21272,26 @@
     {
       "t": "18 2027 2030 december extending kfa license long nexon online roadmap service term through unveiled unveils",
       "ts": 1797583684.9698598
+    },
+    {
+      "t": "00 18th 30 4 adds ascend bosses character combat content continuous dimension features game introduce introducing its minute mode new over post progression runs six will zero",
+      "ts": 1797583690.3198526
+    },
+    {
+      "t": "30 6 appreciation cases cooling customer dec end fans holding holds memory modules promotion runs sale seorinexpress through year",
+      "ts": 1797583694.0385282
+    },
+    {
+      "t": "18th 2 24th 4 5d corp dokkaebi games its kakao mmorpg online place released showcase take teaser unveils update video vision will world",
+      "ts": 1797583697.6477997
+    },
+    {
+      "t": "100 18 2026 beaverrocks december festival future game games gangnam hosted indie lab love one only opened setec smilegate vote you",
+      "ts": 1797583701.403212
+    },
+    {
+      "t": "18th 19 19th 2 2026 announced attack black championship colosseum dec director finals held hold jamsil knight live nexon season showcase sudden that will",
+      "ts": 1797583704.903825
     }
   ]
 }
