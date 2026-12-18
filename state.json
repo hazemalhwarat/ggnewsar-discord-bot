@@ -1,11 +1,5 @@
 {
   "urls": [
-    "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQZGotOXhvYTJpMlVrSUhUSDBDa192M1hGWFgwdnBUa0h3cTNVRmdYWTktdnBydjd2T0ptNmdicVRDVHUyaDNOTjMwaWl5RlVQN3pyVThodTI0RmpUQzF5OHh3eTVkVGxJcUxXbFJ0VG50RW1NRnl3WXFqS2R2YU5RaUs5Qk5BdWJnVnQyYWhyUFE3dkNWY1EwWjFZNFRoMmYyZlc4OF9pYlg?oc=5",
-    "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOd3NCdU5tdnhUM3RXdjBmTUFOWkxXbjBLWG5hRThnellWZlNmbjJwcjdkM1R3elhxQm9WbkI4QUJpaW16QkdRNXRqcE1jYXhQT09iUlhibHFmcS1pN1NfWTBmZFJNczRJZmkwaFJMZDBTS2tKT1lvZDk0TWNsc3IyZVFsQ3ZUT0c3R2pVaVFncHNhSTVPUVE4YzJfUm1Wclo4ekV2RW10aDZMYmJ3Z2YzMmhUYjQxdnppWXd0b00tSHI0alJtdFlTa1E4ek1ZcHBHUkxDWDdYcmhtQTZv?oc=5",
-    "https://news.google.com/rss/articles/CBMifkFVX3lxTFA4Vm5Ma3hVcnBWTUVtdnEwWnM5N1RzNkIxUF83cGNteWN6SzJpR0FzSGJzcVdXajFpMHBvRDZ1d3NmZ2pqM2VUZWl4Y29ad2Uxb0dJZWFvYlRjX2N3enpyZ1JqWVNpdF9mSzBxRUJLTlRxaXdCUjROdl9ZRFJVdw?oc=5",
-    "https://news.google.com/rss/articles/CBMiogFBVV95cUxOTGtrZ0g4cUNVcnpKTm0tTFVzeTVfSDVTWnJkT0RCR3g2RFE0V3U4NVB0NUJxc0VYTTd3OE1kWXEwU0lta0FnYlZuZDhrd1dKQXRLOXlpa3BVZ3hJZEphcXQ1VnlJX2ZtaHoyTFo1NkNMWkg1RDN1SS01WmJjZ1ZuOEdrbUdaVFNqTU9SMzdoRVZ4LXZGeUZCTjVPendSR1o2ZXc?oc=5",
-    "https://news.google.com/rss/articles/CBMiogFBVV95cUxOT0tfSFZqdTUtWVZUSU0zOE9KeTE4clprYjB2UlZUdlh4dnZ6X3JsMDJjMUpic18weGFFTU5EWWtaZHU0MG0zd1doZEZGbTg0aXMtVGxwWG5pQ2g1cDgzMWd0MDJKQ3VyX25mTXphTl9tZHBGU3F4UlBfNE1jdHNOclZ5Z2tsWVo3clFOOFR3QXBnQWJfZkNCYks0eGpuck5LcUE?oc=5",
-    "https://news.google.com/rss/articles/CBMijgFBVV95cUxONnZucFJVT0Q1b2dwcWI4alduX05mb2pKcmxwVUdMZjQxNUR0WFVId2xraVFvQnVrdVZaQjQ3a2JsNndzbzlic29CajRkOFA3YmdPUUNmczFvOVFBZkJOcDlYbndubWpIU3hTUHFUdkRzN1JTeFFHQVlZNzhrcVlkeDBFQWFSZkJacmNxQ1d3?oc=5",
     "https://news.google.com/rss/articles/CBMijAFBVV95cUxPSXBLOG9SNVJfOUNqUlNuMnNwNkhfY1hFUUJyZWtMTE0tNVdHNWpzRHBKRFVKMEo4R2EtQUdQX1NRbVoyeHdDMll4ZkdoaGxBQ1V4UkRRQ3V3em9PRExVZVQ5VFdjMmlQRHRMWFF2Rl8wMU0zWFFJVmprcWFHaUJtOEdWREJhSDJqUTlaXw?oc=5",
     "https://news.google.com/rss/articles/CBMigwFBVV95cUxQWHNKSmhfMkl2NkdJSWExMEtQU1JPMTVDaUhKRG1GTlUtRDNBalFsYWJtU2xIQm10LXZyakRUbzZTVzhQSmNOVkI2cTg2Z1dJal9RMm5CdDlCSEJMVHN5QjVjQ0h1X3hnRlJNbTJEam9tMlVwaENSZlFyaHBudGI4ampUd9IBiAFBVV95cUxPczJnaFBMOWJkM01MRldsR1ZIRHhLckV1c0N5RVhUVXhNdDFybXhZWU1KUTE1SXZYeGhfYjFub3RBaUROV3N3bFktRS1GODhaOGlBNFVjX0w4a2hCZGtwSHlEVHg1YlVTZ3BZZWd6QnlKNGdtZ1AzWFhyYUFIX3poWmNCZDJWTVcw?oc=5",
     "https://news.google.com/rss/articles/CBMitAFBVV95cUxOalpRVmNQckVsZTlNNEJkSmU1MlhKeVhaMVVlVzRZTGhxMDZxbEJvanRhd196TDFuaFNIWWVHVHQ0dU1FNWZyNTRtTzBTbUM0S1FERHN5b0N5TTRKbEpsMV9kM0NfeFY1OHhucE02RW5wYk4yMkI2NDctdmFwZzJ6aWNZME02VE1NTUdyek1HNVotaVFlY3drU0ZvOHFlZUh2cHRTcTNHYUd3MEtCeVB5U1NjNHg?oc=5",
@@ -7999,15 +7993,15 @@
     "https://www.invenglobal.com/articles/30195/playshop-offers-18-discount-on-pc-dualsense-bundle-for-steam-winter-sale",
     "https://www.invenglobal.com/articles/30194/epic-games-refunds-and-gifts-palworld-for-free-after-fortnite-depresso-outfit-mix-up",
     "https://www.invenglobal.com/articles/30193/tbh-task-bar-hero-adds-40-player-guild-system",
-    "https://www.invenglobal.com/articles/30192/beaver-studio-releases-go-stop-roguelike-deckbuilder-reaper-gostop-on-steam"
+    "https://www.invenglobal.com/articles/30192/beaver-studio-releases-go-stop-roguelike-deckbuilder-reaper-gostop-on-steam",
+    "https://www.invenglobal.com/articles/30172/nc-returns-to-solo-leadership-under-ceo-kim-taek-jin",
+    "https://www.invenglobal.com/articles/30171/sega-will-not-rush-a-sonic-game-for-sonic-4-eyes-smaller-theme-parks",
+    "https://www.invenglobal.com/articles/30168/nike-says-gta-vi-cactus-jack-collab-sold-nearly-100000-air-force-1s-in-a-week",
+    "https://www.invenglobal.com/articles/30167/adhoc-studio-to-bring-uncensored-dispatch-to-nintendo-switch-and-switch-2",
+    "https://www.hltv.org/news/46272/blast-to-run-2028-major-in-las-vegas",
+    "https://www.vlr.gg/803205/team-heretics-finishes-retool-with-hiro-chloric-jamelinho213"
   ],
   "title_hashes": [
-    "cf180c78b1d3cd2348678e3f33a783b9",
-    "670702eb505b3bdd50cd05e4a8ed93af",
-    "a42fbdf525c780ddcda2ceb9be755413",
-    "a42fbdf525c780ddcda2ceb9be755413",
-    "4558b9b1c0336620f8155105df188ef0",
-    "996c0a9b930212a056052fe94423ec9b",
     "a38f19cc8bf593a0e5e1fd8f0bd188d3",
     "f5d480b0e157179490afbff8e325cc3b",
     "6559eafa17b4ae9c77f4d16f87ecbd27",
@@ -16001,7 +15995,13 @@
     "0f5c7820b5cb1310db4faf3a535100d4",
     "9b9118663d38fd6d73288faefefe1b26",
     "fe6dea202f96e333336eb19329c25be0",
-    "f2dd8755dfbcfb3487cf07f2db288f46"
+    "f2dd8755dfbcfb3487cf07f2db288f46",
+    "376242d1ce39c60c92009916776314d2",
+    "0d4b808956a2de2706bbaf3567757449",
+    "ec95f282a9363f49c857e4580a76147e",
+    "645693b3cb40cbbfa0776d8b1fb6245a",
+    "95b2e772bf0ea06a525a557a37b0b5d5",
+    "8b5efa8033e0c50e342a7df082e2c0b6"
   ],
   "transfers": {
     "pages": {
@@ -21312,6 +21312,26 @@
     {
       "t": "48 according beaver built card deck deckbuilder game gostop has hwatu korea korean one person played reaper rel released releases roguelike steam stop studio",
       "ts": 1797583724.1292872
+    },
+    {
+      "t": "2027 4 according coincide eyes game hedgehog interview mainline march new not parks release rush sega smaller sonic theme variety will",
+      "ts": 1797583729.2783856
+    },
+    {
+      "t": "000 1 100 1s air auto broke cactus ceo collab collaboration company elliott force grand gta hill jack nba nearly nike pairs said says single sold theft trainers week",
+      "ts": 1797583732.7886336
+    },
+    {
+      "t": "2 adhoc after bring contacted developer directly dispatch nintendo release studio switch uncensored version will",
+      "ts": 1797583736.3082268
+    },
+    {
+      "t": "2028 aiming american blast esports event history host largest las major north run vegas",
+      "ts": 1797583739.7273638
+    },
+    {
+      "t": "2027 ahead chloric finishes heretics hiro jamelinho213 out reloads retool team three",
+      "ts": 1797583743.7617297
     }
   ]
 }
