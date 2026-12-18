@@ -1,12 +1,5 @@
 {
   "urls": [
-    "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNOHpCb04xTmh6Vkh3SndiYWlJUjJnRDV1VXEyRVlmaDE3MWwycXUzbXo5UE9lVTBsc2tKQzIxWWhTVmVuT2JtR054akJ3RURxSG9UelczVElHa3dVN3MwRFVGQXhBazlHQTdicXFVcEVzNm1qdURyLTZEb1kweGhLUjhTMHJ3ei16cHNldTY1M3F1ZVFFZUhGQmJ6MlBSWXgySXpzSFpiUlBPNzZnZ0h0Z3lwN1VucGoyWVpGMUNuV3NtQlZyR2ZVamd6Tjk0MDlVRHdr?oc=5",
-    "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPMWRZNDVxdThVdnU0cldmS3VfYUl0TFFRSktQZUJ6Y0hYSW1jc01CeXpDT25nNXJhOWpETHB6STlTUnloY1pOZ1dGd0pMUlNhMUF6dW1mUGxJbzZMV3lvT3A5NVQ5WEJjSkN1TDN4c1hlWEJseHNEV1VnM24wb3lwTHlNbWwyYlAycEpxU1BodVJPcmJXazRuTlRDMnlNVTFmQTVrdzZHRjB1d2VhLUJnT25KNC1xbnJtb2RHSk1UZnA?oc=5",
-    "https://news.google.com/rss/articles/CBMioAFBVV95cUxNX1N5RWdHQUhWNS1XUENvc3JHaUlvZEg2N2dUY2xUTWlsekpoZE1QMnJ6TzJVcFg0MWREdXNySzFDYjhBN3ZMb3VEekpXQ2lGbGg5OUJwMFJTU0tJTHNJamZVTDdFS01xM1ljaXF5TUZZVU11MTZubkxWWlR5RXBFRjAzY0NMVWw5NkJHU2k0RTR3cEg3eE1WeU5tYWVvZkt5?oc=5",
-    "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQQ1IyenAxMS05bVhYRnladDhxczFzSkNlWHdHRzlYMHFpVktYZU91LTdjSXBIQU90dVdpX2g5N2xjOWYycDcyVm0xUGtoeXNZSHhydlJMbnVieElEYzNtb2JSay1sYWozN29WaDJJcVVlczB2LVkyM2p0bGJFR05kbDdyNEdiUTd3aW9wU2V4NjNSRGR5OVQxSjZ5cDdPVTZHSUlEV1pqSUVBSUM0WDlYTnJ3MWI2RUdCcm1Na1pzVk5NZU5vSVlXSXBYTGNVbjNrUERwYkdCV1kzV3BxRVRKSWxrYktycWs?oc=5",
-    "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPU1JJOE5oRUQ5bk5udkdIT2RMXzVmMURrTTFfdkQ4MVlGYXJTb1JraVhpWEN6OHBfak96ODU1ZEFjdEV0NHAtV3VNQ0JYVk03SklWZzQwWWJZcEZSX0c4SjRXRFE5RmpNbmlOM251QkVLdGlpQVJQWHA0TjNPTFB6ckptWmhxY3JWT1BESnhDSWQ0ZVEyb1JxeDVSN1ZCQ0tHZDhXTDY0UkJCTC1fSDIySDZmZHlnYWZpRW1F?oc=5",
-    "https://news.google.com/rss/articles/CBMipAFBVV95cUxQRlBDd3g4WFFjOTVBTXdLd1ZuUW9zTE05cG95VXV1b1Q2a292Y0t2N2JDOUYyYVdtQVNXOGsxZEVRNVNhZ2pndDVmQWVVQmN6dnpRYkFWMUtleUhGLXRpZlJmbG1uSFpsUU91MlF3QnpPQ05RY2tkLW0xQVZvNTN6aU5PaU8wQXRjWHYzWU9FRzdRc291b1FCUFFaal8yMk10NmpidA?oc=5",
-    "https://news.google.com/rss/articles/CBMivwFBVV95cUxQQWc3TlJRRm9XeGpfc1dCdXd2LTVfZElhY3NHaDNmUGxWOVpGU05IYWwzRVJjTGI4N1BocUxJbHdqcUdwSkwtXzh1dG1fRU5WU1ppbnVwaEV0RHlGdTNjdWpqaEFYanBVLTgzc0taYXNheGVUYXVzVzUxM2Z4TXU0MEttNmw3Y1BOZGlDekNsYnc3RV9rV2hzTml6VzJ5MVhydkFRYnBKcU41b0lmNWsxd2xhN2lGMkkxVUtCWEtNSQ?oc=5",
     "https://news.google.com/rss/articles/CBMilwFBVV95cUxPNV9STlVaaXlqT21tb0h3d1ZaZGxaMXNCS09nN1MtQVJEekcwWjR6aWFpeXZJSk1HV2F2bVlTZW1tLVozZFl2RDlROTlTSXByVG5kRVl3alpITzNrMFVaZGVETExLN0RZbjdPUTFfT2xXSDJKWWFndURJQ1NfVUFXZnNFQnAxUlF6U216Nm1FQll5b1I0eVdZ?oc=5",
     "https://news.google.com/rss/articles/CBMivgFBVV95cUxNdW5DRHJIVkg1bnF3cG44QkVhT0NoNjQwbHZ6bWJuOW5XRDROcW9pZ2ZtNC11TC1BS29FZEFEYjZlSzBmcnU2VDBSSTZNRUhnelF5WXQzMVVMN0NaZjBjMURvMjRsNlhXWGdpVFVXOF91SEE5Q1IzTTBSWHdGWXp3V3g3Yk1LcEotcEhUcDFIN2J1STl1V2xQOUtzVGFQeEZBaWtuNzlhY3N3SjF3WlNVWjNabHlsTDRvVktIN01B?oc=5",
     "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPMlN2a2JHSm1kTUF5UmJreGlVSUFSSFRMbndxQTVvTGJkRjhkODlrVzlzTUQxR1VYd1Y0czZ4V1hoQmY4bGtXU3lrb0IyVktEYkE1QkFoZ2llal9hcE5BMzI0Nk1qUWhlUzFkTzhZU05kM1lad1J3SWhIQjZ3aDdFQVdqa0cwd3o3eXgxZENNNTEycWhXeFNnZXZQYzB1eDd5ZmlXWFo3dGY1bWs?oc=5",
@@ -7999,16 +7992,16 @@
     "https://news.google.com/rss/articles/CBMidkFVX3lxTE5MVi1XSUhsWjEyRmgwcFJmMG1BakJBLWFWeV9fVzh3TmgxRlNRYnhEVUo1bXA1NUJxU1lISm1WZ0ZHMTRlNVl0dzRzRWN4TzRPWU9feVdYVUlZZXVEaS1yVnEzQ1FBZkhTaUpGaHMtU2steU9EbEE?oc=5",
     "https://news.google.com/rss/articles/CBMipAFBVV95cUxPVEx0dnRLNE1ydEFXRmN0V25wRFpxRHdpbGUtOTg1T2FVWTlJWE1QdXlKR2hkTE91aGdlNmQ5S3lReDhTYUJpLUdTWDZacWctdUZjampibTV3SFFqU1JoZFZGVTdfOXBrYUl6TlNUakNWYUo2T3hidUdVdlpOZE45MVlacjdlcmZxN3VWMXRLdUNPdVg5YzBCQmNHMXVfZVlUc3luNg?oc=5",
     "https://news.google.com/rss/articles/CBMiowFBVV95cUxOMWJsU1B3MUl3UmN6Vl9XYmloTThlX2QydHRrc1ZWcmhpSjVMbXNLX2oySkJGRThVZXNXdG1GY2NrYzZScjRPVlkxcWQ3eU80RlBBQjAtYV9ubFNMSUR2M0RRNXBZLUdCQkVkWk5hV291d0xaUGdqUWFUemw4RmhscnFvN2hISjVqNTdzWGk5NW9lSjVxaXVZOXFHVFdjeUQ5azM0?oc=5",
-    "https://news.google.com/rss/articles/CBMigwFBVV95cUxPSXBBR3dvWFBKQ2Foa190cHE2dy1WVW1sWV9qZWlLeko2R2x2YlhoS0RETGtXOXJIYk1uRXctY0tkT1hCWjZ6V0ZqQUNCWEdreVloRjA4YVVobWp2R21rRFF1Rm9BZ3l2NjRIODNiUEtxR1RvUkUyU0JhdnJwZFo5NXlRVQ?oc=5"
+    "https://news.google.com/rss/articles/CBMigwFBVV95cUxPSXBBR3dvWFBKQ2Foa190cHE2dy1WVW1sWV9qZWlLeko2R2x2YlhoS0RETGtXOXJIYk1uRXctY0tkT1hCWjZ6V0ZqQUNCWEdreVloRjA4YVVobWp2R21rRFF1Rm9BZ3l2NjRIODNiUEtxR1RvUkUyU0JhdnJwZFo5NXlRVQ?oc=5",
+    "https://g2esports.com/blogs/news/g2-talks-skins-things-get-heated",
+    "https://www.invenglobal.com/articles/30209/mintrocket-announces-official-mod-support-for-dave-the-diver",
+    "https://www.invenglobal.com/articles/30208/bandai-namco-entertainment-runs-steam-winter-sale-until-january-5",
+    "https://www.invenglobal.com/articles/30207/swan-song-to-officially-support-korean-starting-dec-18",
+    "https://www.invenglobal.com/articles/30206/registration-opens-for-valorant-korea-open-qualifiers",
+    "https://www.invenglobal.com/articles/30205/fourth-playable-race-arrives-guild-wars-3-unveils-mysterious-nomad-species-vahti",
+    "https://www.invenglobal.com/articles/30204/nexon-unveils-long-term-roadmap-for-fc-online-extending-kfa-license-through-2030"
   ],
   "title_hashes": [
-    "a1167925eeb434b93813f69b5b5805b0",
-    "02e16c637cf278dda5e5baac0cd58ff3",
-    "200de5f1fd86be5f43d44060ce9b9eca",
-    "bf80d114d7f4d883e7f4058de26a37bb",
-    "9718b26f15d772e9488cf2a432d9c235",
-    "c15c4fc3492c47e5f200964a6b4db982",
-    "7a62a0b5ac4583d7c430091ee494c13d",
     "99d040ae1d419f3b9ab4261553df7c38",
     "e9edce69a325f7b88e808f2911d9a3e2",
     "b27d3607fcbe044b2445fdff93b91f12",
@@ -16001,7 +15994,14 @@
     "c97bb07279adc63245dcab656c44f39d",
     "06a0669fe044e9649dd27107dc5be3f0",
     "2473b44844fd18c92b297a6b8fe8e310",
-    "f43d2983f83fc2a9a71385d7fb4c7f74"
+    "f43d2983f83fc2a9a71385d7fb4c7f74",
+    "89f5f98c4e64a9506f24d0cdcd84b72e",
+    "509a0e652adda56f7d8d975a7180e579",
+    "aadcedaef4c35854121040b5136f00a6",
+    "1c3f26b6b0ee8f84d3582f25ceb7a96d",
+    "21b2dd6ab5b6eb3eb1afa164e6f56b67",
+    "42279dddc4fe4b7ae9cea53a497b425b",
+    "d404f2b1c17a7b17301600438455bf36"
   ],
   "transfers": {
     "pages": {
@@ -20710,130 +20710,6 @@
   ],
   "recent_fingerprints": [
     {
-      "t": "2027 animated between director feature film films has his makoto name new release renowned set shinkai such suzume unveiled unveils weathering window you your",
-      "ts": 1797497666.3564024
-    },
-    {
-      "t": "14 according application currently december filed files has kipris miracles neowiz pending really review trademark wizard",
-      "ts": 1797497669.7458975
-    },
-    {
-      "t": "126 168 3 70 acquire approximately billion casual company decided global has investment million mobile platform reward scrambly size stake won",
-      "ts": 1797497673.120469
-    },
-    {
-      "t": "17 8 announced call chaos classic dec december eternal launch launches masangsoft mmorpg new officially peonia server that will",
-      "ts": 1797497676.4700015
-    },
-    {
-      "t": "17 added adds also announced arise blessi challenge choi content december falsehood has hunter includes jong leveling netmarble new sacrifice seven solo ssr that this update",
-      "ts": 1797497679.8308108
-    },
-    {
-      "t": "begins call ceo crew festiva festival game global host indie investment investments kimura koki masahiko mgi mixi mixjam murakami offline participants scs shibuya skeleton studio subsidiary will",
-      "ts": 1797497685.0468326
-    },
-    {
-      "t": "17 3 blood combat content december dragon eight introduces mabinogi mobile new nexon out progression rolling season sequentially story system this total updated updates while",
-      "ts": 1797497688.4078977
-    },
-    {
-      "t": "17th 2 300 announced daejeon delivered donates donation foundation has home million nexon program rehabilitation second that visit won year",
-      "ts": 1797497692.0280988
-    },
-    {
-      "t": "17 2027 999 april cap december expand expansion first half its kingdom level max maximum nexon plans teases unveiled update which will winds",
-      "ts": 1797497695.361999
-    },
-    {
-      "t": "109 14 17 announced coincide comic cosplayers december lineup market miresi participating showcase smilegate unveils",
-      "ts": 1797497698.722662
-    },
-    {
-      "t": "1st anniversary appreciation blade celebrate event final first hero holding hosts mobile netflavor service",
-      "ts": 1797497703.924463
-    },
-    {
-      "t": "10 2026 challenger choosing chosen class classes decision inven maplestory opens recommendations season top toughest users winter world",
-      "ts": 1797497707.5041544
-    },
-    {
-      "t": "2027 declares dns dong dudu duo first humiliation kiin last lee met mid new overcoming place practice rebound resembles returns room serious stays teaming time top topside ucal",
-      "ts": 1797497710.8896575
-    },
-    {
-      "t": "14 2027 announced arc asia both digital download formats january korean ltd nintendo physical release released set switch system that tokyo valkyries version will works",
-      "ts": 1797497714.2848957
-    },
-    {
-      "t": "3 among contrasting conversely december declined divine enchant enh enhancement equipment even exchange infinity market normal overview price rise same saw scrolls sharp showing sol surge this trends week",
-      "ts": 1797497717.6955035
-    },
-    {
-      "t": "15 800 agreement announced cumulative donated donates donation games guardian has heritage initiative its korea million national over protection riot service signed sponsorship that won years",
-      "ts": 1797497722.743573
-    },
-    {
-      "t": "17 5 added adds azur character chiyo december developed fantasy games manjuu minamoto new nexon promilia rpg star world",
-      "ts": 1797497726.1436377
-    },
-    {
-      "t": "17 added adds arc asia characters city collaboration content dead december downtown girls includes ltd new playable river stage survivors system this update works",
-      "ts": 1797497729.5222347
-    },
-    {
-      "t": "13z 17 5 announced available cle clouded december demo entertainment inc leopard now player playstation released split supports that trials two worldwide zodiac",
-      "ts": 1797497732.9271064
-    },
-    {
-      "t": "2 2027 announced command commandos deluxe edition game h2 interactive korean launch launching members nintendo officially origins players six spring squad switch that will",
-      "ts": 1797497736.4236383
-    },
-    {
-      "t": "2027 after apart back brings completes kachoww kicks liquid months rising roster signs talent team two",
-      "ts": 1797497741.5351248
-    },
-    {
-      "t": "americas flyuh igl kickoff lcq reps saadhak stand veteran will yfp",
-      "ts": 1797497744.8729274
-    },
-    {
-      "t": "16 202 2026 award awards began ceremony chovy december faker first five four gen laner lck left mid named player positional seoul since takes time wins without year",
-      "ts": 1797497748.4647505
-    },
-    {
-      "t": "038 178 22 8217 9 after becoming biggest completed deal dragons gungho has its japan largest maker million music now post purchase puzzle sharehold shareholder sony stake",
-      "ts": 1797497751.8796449
-    },
-    {
-      "t": "12 15 16 2026 all arena bgmi dates day days december first google held lan last matches mode more now online play played set teams their tournament two venue watch where",
-      "ts": 1797497755.4022012
-    },
-    {
-      "t": "2027 barcelona beter celebrity dice discipline esports game have head ice january keeping move new plans post shared show suppliers tcsjohnhuxley three under velitech what will wraps",
-      "ts": 1797497760.3974001
-    },
-    {
-      "t": "aml calls changes companies effect evolution existing extending framework gambling individuals island isle law man measured open operators penalties people post reforms regulator run take they though way well who",
-      "ts": 1797497763.7966876
-    },
-    {
-      "t": "2027 based bring compete countries cup enters esports first foundation game get global nation nations platform players post rivals roblox route their time",
-      "ts": 1797497767.199458
-    },
-    {
-      "t": "3 84 betting egamersworld esports growth hits million nbsp next ontario revenue targets wave",
-      "ts": 1797497770.520114
-    },
-    {
-      "t": "arena clubs esports google marketing nbsp partners passionate play raider six tvs",
-      "ts": 1797497773.8745747
-    },
-    {
-      "t": "2027 com cup dot esports feature game indian nations nbsp rivals roblox television",
-      "ts": 1797497778.8067338
-    },
-    {
       "t": "allies attacks attackssecuring awakened awakening back basic core damage decks defense enemy fixed follow gideon grows hits joining lines offense overview rancor ski stronger survival takes targeting",
       "ts": 1797521580.8573854
     },
@@ -21376,6 +21252,26 @@
     {
       "t": "2027 add announce approval benjyfishy chloric heretics hiro igl jamelinho213 pending riens riot season team vct",
       "ts": 1797561364.2077062
+    },
+    {
+      "t": "3 5 bandai continue entertainment event january korea namco running runs sale steam until will winter",
+      "ts": 1797583670.791127
+    },
+    {
+      "t": "18 18th 3d able adventure announced dec experience family game instructions korean minimap officially players puzzle song starting story support swan that this update will",
+      "ts": 1797583674.2671096
+    },
+    {
+      "t": "1 18 announced december four games korea open opened opens pacific place qualifiers registration riot running stage take that total until valorant vct will",
+      "ts": 1797583677.7647245
+    },
+    {
+      "t": "18 3 announcement arenanet arrives been december developer fourth guild has its mysterious nomad playable published race revealed species spotlight steam unveils vahti video wars",
+      "ts": 1797583681.1918292
+    },
+    {
+      "t": "18 2027 2030 december extending kfa license long nexon online roadmap service term through unveiled unveils",
+      "ts": 1797583684.9698598
     }
   ]
 }
