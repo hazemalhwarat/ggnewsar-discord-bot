@@ -1,11 +1,5 @@
 {
   "urls": [
-    "https://www.invenglobal.com/articles/29222/gunfire-reborn-unveils-new-dlc-and-season-9-launching-december-8",
-    "https://www.invenglobal.com/articles/29221/vampir-opens-pre-registration-for-new-server-one-launching-december-9",
-    "https://www.invenglobal.com/articles/29220/legendary-lancer-weapon-appears-market-price-overview",
-    "https://www.invenglobal.com/articles/29219/tekken-8-tournament-that-crowned-92-year-old-champion-sees-103-year-old-entrant-this-year",
-    "https://www.invenglobal.com/articles/29218/arknights-orchestra-concert-to-be-held-in-seoul-next-february",
-    "https://www.invenglobal.com/articles/29217/gta-6-developer-rockstars-uk-staff-vote-down-union-recognition-proposal",
     "https://www.invenglobal.com/articles/29214/first-korean-playable-demo-what-to-expect-from-fareidolia-at-agf-2026",
     "https://esportsinsider.com/2026/11/faze-crash-out-of-pgl-major-singapore-in-stage-1-as-heroic-beat-them-again-11-days-on",
     "https://www.hltv.org/news/46072/imperial-outlast-wildcard-to-progress-to-stage-2",
@@ -7999,14 +7993,15 @@
     "https://www.hltv.org/news/46217/why-falcons-failed-to-recapture-the-cologne-magic-in-singapore",
     "https://www.hltv.org/news/46281/lekr0-retires-and-transitions-to-coaching",
     "https://www.hltv.org/news/46279/vilga-named-nemesis-academy-head-coach",
-    "https://www.hltv.org/news/46278/thunderpick-world-championship-2027-details-revealed"
+    "https://www.hltv.org/news/46278/thunderpick-world-championship-2027-details-revealed",
+    "https://www.hltv.org/news/46277/sources-legacy-set-to-unveil-huasopeek",
+    "https://www.hltv.org/news/46276/og-cs-legal-entity-files-for-bankruptcy",
+    "https://insider-gaming.com/vampire-survivors-developer-shadow-drops-new-game-vampire-party/",
+    "https://insider-gaming.com/1047-games-shifts-away-from-live-service-shooters/",
+    "https://insider-gaming.com/blacklyte-kraken-pro-gaming-chair-review/",
+    "https://insider-gaming.com/caedrel-was-the-most-watched-twitch-streamer-in-2026/"
   ],
   "title_hashes": [
-    "331197f1bd599f891276180324929b96",
-    "7e60d7e0474e0332d41577889117787b",
-    "4883b6762cc492c8c98ff2233f2ec824",
-    "cea4bdbdf06f0672ea638e0094e6400e",
-    "cee17941331021b24b7e26b28d7f66c5",
     "611d05e5d1e2d9636b5e771eb0031e63",
     "3ce31558acdc9ab1c2470e1ab5189c95",
     "cfe16e93b2e0f2c3094f61f8412b134e",
@@ -16001,7 +15996,12 @@
     "81b45ee3bdbeec83adc21f30cccf13de",
     "40a4d6f18a3e627caed92167b5b5f62f",
     "f0eb1cabd15ed7d4e75c7a2cc6cc1e99",
-    "0765619ee5db640540d8d6f376da0b9f"
+    "0765619ee5db640540d8d6f376da0b9f",
+    "6b4d959413037f86140bee52894107d5",
+    "06f2855e94bdb89076e3103b62045881",
+    "9aae4d659024bd7219470e237c4d7272",
+    "195c122611532edf35ed8aa486adb539",
+    "0a10855d34987ab310ce6100464694e8"
   ],
   "transfers": {
     "pages": {
@@ -21248,6 +21248,26 @@
     {
       "t": "000 1 2027 again championship details down feature malta once pool prize revealed thunderpick tournament will world",
       "ts": 1797624282.3575652
+    },
+    {
+      "t": "appears bankruptcy coming end entity files game legal organization time",
+      "ts": 1797624287.4734855
+    },
+    {
+      "t": "aptly brand developer drops fans game has its named new par party poncle post release shadow surprised survivors vampire",
+      "ts": 1797624290.8050396
+    },
+    {
+      "t": "1047 after away direction events future games going has its last learned live new post service sharing shifts shooters what where year",
+      "ts": 1797624294.9737475
+    },
+    {
+      "t": "appeared blacklyte chair comfort first gaming insider kraken post premium price pro review",
+      "ts": 1797624298.3477573
+    },
+    {
+      "t": "100 2026 appeared caedrel first him hours making million most over post recorded row second streamer twitch watched year",
+      "ts": 1797624301.788167
     }
   ]
 }
