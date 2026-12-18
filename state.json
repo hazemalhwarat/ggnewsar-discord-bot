@@ -1,10 +1,5 @@
 {
   "urls": [
-    "https://www.hltv.org/news/46066/l1hang-joins-tyloo-on-trial",
-    "https://www.esports.net/news/gaming/faze-exit-pgl-major-singapore-in-stage-1-after-heroic-win-elimination-series-2-1/",
-    "https://thegamehaus.com/fantasy-football/underrated-and-risky-fantasy-rbs-going-into-week-12/2026/11/25/",
-    "https://thegamehaus.com/fantasy-football/underrated-and-risky-fantasy-qbs-going-into-week-12/2026/11/25/",
-    "https://thegamehaus.com/pokemon/pokemon-pokopia-dlc-part-2/2026/11/25/",
     "https://thegamehaus.com/fantasy-football/fantasy-football-week-12-tight-end-rankings-and-updates/2026/11/25/",
     "https://thegamehaus.com/teamfight-tactics/tft-set-19-prismatic-quests/2026/11/25/",
     "https://thegamehaus.com/gta-6/all-gta-6-randys-wishlist-all-car-locations/2026/11/25/",
@@ -7999,14 +7994,14 @@
     "https://insider-gaming.com/tes-lpl-2027-roster-hongq-jiaqi/",
     "https://insider-gaming.com/dplus-kia-players-owed-months-of-wages/",
     "https://insider-gaming.com/bioshock-remake-hits-over-1-million-wishlists/",
-    "https://insider-gaming.com/fortnite-palworld-canceled-indefinitely/"
+    "https://insider-gaming.com/fortnite-palworld-canceled-indefinitely/",
+    "https://www.hotspawn.com/counter-strike/news/thunderpick-world-championship-2027-additional-information",
+    "https://esportsradar.gg/riot-distributes-96m-in-vct-digital-revenue-share-for-2026-partnership-era-tops-352m/",
+    "https://esportsradar.gg/ubisoft-streamlines-2027-r6-majors-and-reduces-ecosystem-prize-pools/",
+    "https://esportsradar.gg/endpoint-groups-ukic-to-operate-uk-and-ireland-league-of-legends-erl/",
+    "https://www.talkesport.com/news/valorant/vct-revenue-sharing-2026-96-million-digital-goods/"
   ],
   "title_hashes": [
-    "603d461b2e03a05b7389c37613e81071",
-    "29ca67d96e0edb7d2d679e0d8ae223f7",
-    "6d3033a059f8baa23e807dbe0056ecbe",
-    "e53de873bdee455230d3528622d89474",
-    "52a9392d98d744e8882fad95966abe0d",
     "aa5c4081a0f44fbcb4dde2dfdb00037b",
     "e5d696354c151b230da57b2563fe70bb",
     "c8cf0939f947c1bb0497db6cd3b47c24",
@@ -16001,7 +15996,12 @@
     "4c75b0817cf281fa92f6b2825b569b47",
     "d9aedc8ad38ef5bcaf9ca119c8179595",
     "05d8ff17c8f26c8d23ed81ffe7113846",
-    "7a11788a98d245f2709f85b96fd1967f"
+    "7a11788a98d245f2709f85b96fd1967f",
+    "38f49d2753d232e5a6eda7f25338b314",
+    "e1f398d233d650812e0142c6a7e968b2",
+    "14298b59e0cc6bf1744c91fd5a0b8ab5",
+    "23d5130506f31f21c93b2d93481bb858",
+    "7d0a18b1d88b90e0068d3d7813905a6a"
   ],
   "transfers": {
     "pages": {
@@ -21288,6 +21288,26 @@
     {
       "t": "after appeared been canceled collab epic first fortnite game games has indefinitely launch palworld post pulled store suddenly",
       "ts": 1797624320.4973476
+    },
+    {
+      "t": "1 18th 2027 25th additional all championship confirmed confirms consecutive has information malta million october pool prize return returns third thunderpick tournament world year",
+      "ts": 1797624325.793865
+    },
+    {
+      "t": "2026 352m 96m across annual champions circuit competing digital disclosed distributed distributes era game games global goods hea new organisations partnership record revenue riot setting share tops tour valorant vct",
+      "ts": 1797624329.1600993
+    },
+    {
+      "t": "2027 across adjustments blast ecosystem esports financial format has international into its lowering majors outlined pools prize r6 rainbow reduces six stage streamlines streamlining structural tier two ubisoft while",
+      "ts": 1797624332.7526457
+    },
+    {
+      "t": "2027 38 alongside circuit endpoint erl european games group hotspawn ireland league legends operate presenting regional riot season ukic will working",
+      "ts": 1797624336.1200213
+    },
+    {
+      "t": "2021 2026 390 96 began digital goods hits its league million post record revenue riot shared sharing since taking teams total vct",
+      "ts": 1797624339.4014878
     }
   ]
 }
