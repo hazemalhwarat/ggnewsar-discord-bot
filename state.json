@@ -1,20 +1,5 @@
 {
   "urls": [
-    "https://news.google.com/rss/articles/CBMingFBVV95cUxONXBRb3djRnYyM0REU3FSVFIyVk0xRkhETmx0VnYyaFlxNHlLNF9UZi1kakpoUGoxbzE2V1VWNUZpaURUMUZFaEZ6ZFMwUzdlYi1EZGFLdUt0VzlNajBrazk2LVRZSW9LcXRnWWZtdmxaOWRoSWlMZGdfSXpzVi1xU2pHVWRBV3RGdWI5aEptRzZzejFQS3BtQ04tWnVMQQ?oc=5",
-    "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPTzZ0dDZnSjNiTExvcEJ6dVpyVWVvYUgyQWxTMjhROGV4Z1E0OXU3b0ZPRFkyUDZRRVo2U24xT0FUckMtSXQzNFNCZm92VnBxU0ZFUURMQS03ck1Jemk3WGJfU2lPaV96NFVyeGNTUUxxcThYbFAxUkRUOGpsaVB1dncyWVBxaEpXOVZEd3VZREo4S19NUEhVUWUyMWNqNzJoUlF3aTQwcVRtS1RBcldyQ3Y5d0dEWVhYNTVLWnU0UkppMVhyam05cWhidGVVUkdOZjdndkU1djItZS1aZ3hia3pxZ9IB6AFBVV95cUxPTjdwdjRqQWl6UXdKVm9VM0JSMFNFRU92bUZmbWxNTzVYQXU4cG80Si1SSDRCbWExc1FZS1RmQURjUlpaNU1xQlVTQ3IyT0E2T1ZpbFB2a1dSWUdSMkx2MjRWc1BOMGk4dlJoS204cDFiNUVUUTdyRFZONDFqN3hHNFVkRF9kV1RscTNYbWoxWkRyZy1PNzRVc0pRRXcxVTJxbzR6bnZvQVNERFN6YW9QTWJqYno3R3kxN2s5Sy1mWjdoS0g1S2hQazdhOTNjUUpfc0ktNm9lSnVIcG1PS0JWWjFMVHlOdG9s?oc=5",
-    "https://news.google.com/rss/articles/CBMif0FVX3lxTE8yeF9TMnh0NjJDQkkxMldHVDJINlR4WUpJQUxHTXVuUDNNaVpSZFJkdlBEd3RfTThYMFNpaTlYbi1zQXhnOWx5Vl9qWVpQOW9ORHkzU2t6ZzdGVE5rTUNLUF95UjN4WmtrZlRzdGlSX3lYTk9kUkZUNUVSWDNoN0U?oc=5",
-    "https://news.google.com/rss/articles/CBMiigFBVV95cUxOVnBFc0Q2dTdXUU9tbnBZWTBEVy1kM3FfNURYdnB1RHVDR2N1bWlFZTIzZUVnNHlQdGpWVmVwM09aVTRYbmtramJxaFFSdkxkX01EU25TcjhXRWlRaUYyNDNTby1DdG0tSFEyQm54dUVzeFc3XzlNSERtTW04WUlWOHpqMTctZHRfenc?oc=5",
-    "https://news.google.com/rss/articles/CBMifkFVX3lxTFAtZXZPVFlsS05iSHV2ZmF4RV9aOENadWM3c2lISDRrVnh2X3R6eGJyZUFvX0l0RUFOQmZwS1BJbV9wQzV3TElaYUxHLVU0N3gyZ2ZnbW9zdHpYcnkyaHVDZGtDb0hLV1djeExja25DbUFZdlhCZUlOM3hTUjZYZw?oc=5",
-    "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQaWYwOTdHWEctbjgxRzREdENEa29DZU1wUkE5amtteVVYQ0Nib1NGc1VjdkxXdi1yZk1qS081dm9RUlpWYUJWQU1QTThPQm5EcVZYbmFFN0RsRHBiYjl0eUQ2RG9YRmNva1hHYTQ3ZEdsa3Brd1kwTVZETU93SFdzdmNYWG1EQ1ppU2xRc1Q3TXM5b3NueF91Q2ZBRE03OGFTbDVpNmJjb1IwX1k?oc=5",
-    "https://news.google.com/rss/articles/CBMijgFBVV95cUxQcG0wVi1nYkhQSHBDbkpyQ1Y2ZGJPdlBRclN3REx5emt5N2hEZUZyVUZNNnpVVmtVY2RzWU4wX0xIalRobEx3blEtajFKTWlMd2NSTGptUXF6WGJLUDQ2VEo2bUxJbF93U1pJWEliU2NJRXZKWnlaSXFUcmRiNGxoVjFwaVFlQ2hwM0RHMkpR?oc=5",
-    "https://news.google.com/rss/articles/CBMijgFBVV95cUxQZXFIdzJibG83SUVCeHRqVk5BUFV6aXRJYUljMl83M3ppdHVMbGMxRklMcmotZHhOamtWTnpOYVhUVzBqOVZfZmhtcmVfYnpLZXAxa1EzMnM5RmRoV2E3NmczSlBnQ1ZOWi1pVWl1SmprMEluMXMzRGotd0hmd0xKSGIzdnJpaVd1RGczQUt3?oc=5",
-    "https://news.google.com/rss/articles/CBMiekFVX3lxTE5jSzE0Z2tyM3R0blA1MDVLOWNtZGxueDBpUDF4QjFCa2Z5VHRIT21jbTZRSEFIbEZLcFBJTk9qcUdfZkgxeDRyYVVDdXlVanA3Ui1vTThoMkxoNnp6SHcyc1JBWWMyUWE2RVhDa2szYUR3ekZaUEg3N2N3?oc=5",
-    "https://news.google.com/rss/articles/CBMi3wFBVV95cUxONmVlY0E2d0RwZjhrbW9BWE15MUJ3QlNaVmRJSUw5Y3Q0a00wOGUxcjZzT2tJUk5meGxYT2hyRjlBUzRacDBON1VBWWVBbFh2SExsU1psUWgyb0JXcWpFM0pIdjcwN3MyRDZaTHFORUdjWVRTeXdzOWtMMXE2UG8wMUJJc1cwM2Q0R2ZKQ3EyenpqVUVnRUlQbjVjNUk0cjBYdzVNVXN3ZGoxSkc3QjRjczVQdmNwXzFwYlNKUnhTWHRETjZWWmFoQXZTcnk2NXFMbHhLSVVDYmVzVHFsSTg40gHkAUFVX3lxTE9jdnU0ZmJTTUY4ZjFNTVJNZENyMGk3Y1NhOGJMM2c1Q0xFN2VPMEtvb2xXMjFKV3M1UEdzTy1lYW5wcEM3MnZUOGFYRFU4Um1VXy1FbFVyUTJWVXFfREc0eVIxSkE2QVV3cUtyb2RycmdTMEpFUFVzc01qMHlYUTcwdXYyQVVQWlZhSWdIQy1hU3BVN3NORWVRQ05oUGhNV1YxTjBldFBDMElSeWdjQS1FQzR5aEJWN1RfS0o2VDZEOVBMNGctU194MzVPNkl2SFA4Q2xoTjFja3F2bWtDdVZhRTVnZA?oc=5",
-    "https://news.google.com/rss/articles/CBMifkFVX3lxTFA4dEd4YS0zYTRjUGFkQzJ3aHRGN2hlSjdzQTV2ZG9lMUdsMkVWdlM4MVNfQ0dSWnp2aGxjRU50YnI4WWlKV2pKZTRoNExKY0ROYkFIN3ZQNzY4RjRIeE54VndtMEFwVlRxSVNuVEFPRHNqdTItS25ZRUU1dElOZw?oc=5",
-    "https://news.google.com/rss/articles/CBMinwFBVV95cUxQcEN6UW95SUxpY21jeDk0MEI0b1JTcHZKanhVUVowU0VqTE9JaUxBNURza0xKYUdBSjcxRnlIZU9JVi1LWExITzR6VjZVT3pITEtmMUxQc2t2V1JvMnJUem5Sajgwd2xaUEhId3ZILVJOaVB6clpnQzAzNlRUdzRYRkEzei1hTlgxRkVJSkgteEpOeGk2MFNnV3ZidDV3dFk?oc=5",
-    "https://news.google.com/rss/articles/CBMirgFBVV95cUxQVnlNSVhpYlk1eU9TVU9DNkdpMElkb3VRcE5henhFOS1CMEpmamI4LWwyRlRhejVScy0wenNBUHdIeGFNMmszRzhwbTFXVnBMenpVWW5wQmpBMmRKa3EzOWI2ZDM3eTBSMkVncUcxUmpVa3FVSE9UM2I1X2NIa2paaWNtaFJ3OGZ0NlRhalJGR2NRWE1lcTZIYVZyV1FyZ3JPTzZuZ3E4Sjl1RGczN0E?oc=5",
-    "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPTjBBbnRoUkpVYmFmS2lhS3ZrYnA3Yl9FTy1IZFZRclRmLXVRZG4yelY0SG5LUDdyMmRpVXlERXhOQTV3RWhpcWxNQUI3ZUstX2x2ZjRvNkFWQW5RTERVS0Zha1NEcVNqVVVaSTN1dkIwLUdBRkFPZnAzZjRqZ09VMGJsZHFYTXF2?oc=5",
-    "https://news.google.com/rss/articles/CBMiqgFBVV95cUxObDNwRjlvNGFlamRMUFNxVXNFS1lSTEpGbHd3YlVfUGVyUUw5dTNaRTRISmZ2MTBRaGtEa28xeXB1VGpUSHZPM3RoNWNSMXRTelBEMXF3T0twelFncVZua0p6Zk1hRU1TSkt3Z3JTM0xLTVdpZk9vOWV3Ml8zazczRVFBNzdXbWIwR19UUVFBNDJsV3VBbzFsemdlTGRGelllUFpXQUREd0cyUQ?oc=5",
     "https://insider-gaming.com/how-to-gta-6-money-glitch-stash-bag-duplication/",
     "https://insider-gaming.com/stranger-than-heaven-controls-common-sense/",
     "https://insider-gaming.com/gta-6-chapter-5-mission-list-every-mission-in-gta-6-chapter-5-in-order/",
@@ -7999,22 +7984,24 @@
     "https://estnn.com/deadlock-characters-all-heroes-tags-release-dates/",
     "https://news.google.com/rss/articles/CBMigwFBVV95cUxQU1BYQ0JCQ2tFYVBlVWU3WGdhck1leHNGbEFaWkVBVEUtcXFNN21yVXE1SXhnbHJ3NzRDcVhGRExUOGF2YjY3ZDhzYUJBajIyVkxoOVFxdVVTdEowR25qS3hLWEJQVjNPMXpFdXgxdWtRRV9GQnF5akVhcjcxQlJpajhfQQ?oc=5",
     "https://www.hotspawn.com/valorant/news/yfp-9z-vct-americas-kickoff",
-    "https://www.hotspawn.com/valorant/news/leo-faria-open-letter-vct-2026"
+    "https://www.hotspawn.com/valorant/news/leo-faria-open-letter-vct-2026",
+    "https://www.hotspawn.com/league-of-legends/news/most-watched-esports-teams-2026",
+    "https://www.nerfplz.com/2026/12/hardest-champions-to-kill-in-lol-top-10.html",
+    "https://news.google.com/rss/articles/CBMifEFVX3lxTFBjemhnb05SdkVqbWJoRkY0a3JSZXBJcHhSTUxGOXJuUTMtS2loaC1ONUlfUnMzc3VFVzdsLTZneFZOblhwVWJDVnRwYjVXODhqRWpBTHpNeDRzbEZJcUswekFUcDBnSGNJWTZpRm1FQTBiWm1QaVNzWmxKTW4?oc=5",
+    "https://news.google.com/rss/articles/CBMibEFVX3lxTE45NmdscEJQY3U4eHcwZkd1RXF0a2U1ZW9vNVhQYUVEejRMQUxwb1ZnRkdtN3hqMWVaZHhNZnFPTEoyY3RNTFJnQ3hEMEJHT25hN2NwTkdKeU9LeGZxSk54c1YyOGQxVHRmZlpaMg?oc=5",
+    "https://news.google.com/rss/articles/CBMiU0FVX3lxTFAxRGk3eUFaWFpqNnp4M290OExndm4zLVdVdnJBUzJ6MXMxczhlQXM2bW9YcmFQMW10WGt4VnRNWHBGaUloVnp1cjdaV011djhVWFhv?oc=5",
+    "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5NM19zb2dIalBXZ0hTNlhxUHFlN0dKVXNsV3ExVzVLOHJ2TUtWYms4bEVQUlJTbUg5SjZMVlhvMURldjlkb1V5TU42dVlDVklXckE?oc=5",
+    "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBtT014NGRkb1lmblpXV1FzdmxvR185aVJEdlI5WWhXaE1KY3Y4VVllaFNqazNmT2QwZnZaRU5XMWRoaUZBOUNCd3dLSy1QdnlORWRB?oc=5",
+    "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5CbnRuMk9WSGM5a0Y1ajEwY1RqRzY2S0IyOEx3NTBaS2NWaDVHU3Rxck9Hb3RRZE5oUUNxZzZ0bFlySDhieUU1eGJsV2I?oc=5",
+    "https://news.google.com/rss/articles/CBMidkFVX3lxTE9QNXR4bTlaWjZfMUdhWE02bk5wNUJ4MUJSSmUtU1I0Rl9hZXgtUFFsdk13T3BIeURBbW9jS0x5S1ZjLUg0OE1yYV9nQXM1cmNLM0x2V21SdDJoNU42UzhhdWUzVWg0eXRuUDA1eF9XZ3MySmpzVmc?oc=5",
+    "https://news.google.com/rss/articles/CBMijwFBVV95cUxQQTlDdThkQ3JUbHR1cF9zR3VQNkhiWExfR0JxNEs2SkoySUd6eFZ3YzBLRFJvZm1MR013b2xJNG92MGU4Yktjc1plUjFHdWhoUENDSHYzSndGT1diWElwOHRVRWVOYXZFd2hJbDZwUG1SNjZZeTNfT2lVeTdBS29yUGl0N2xQQkR1bTh6ekhMRQ?oc=5",
+    "https://news.google.com/rss/articles/CBMijAFBVV95cUxPYVJsal81MGtfTXNlUnFjWWhXWUFOc1JCSjREekpfY0F5dmZTY1hpYS1NVER6WEhwclZ1amZEUkVTYzJpd2tUdHluUkVSSF9SOTRob0NyUzhFbXJaRW81MDFYOUhwb0VPQUkzcGdDb1pEVzJNbjZzM2I5ZU41c0x5ZnF5eVdJRUlPdmlSVg?oc=5",
+    "https://news.google.com/rss/articles/CBMigAFBVV95cUxPRXhzWFBFUE9PSldabDRRY09VX1dUWEI3MnUwd0tOY0loUklWVkQ5SFQ4clZxRGlpUlhYS1FQamR2NU02WklpX1dwZUlVenRoS3UxOFBwRFNWWmpCX3ZUbE5TbkdDTXdWY01yU2R3R0IwSFV3YjI2MXdjOEV0ZGRDbw?oc=5",
+    "https://www.talkesport.com/mobile-gaming/garena-free-fire/ffws-india-2027-import-player-rules/",
+    "https://www.talkesport.com/news/lol/league-of-legends-player-banned-chatgpt-skydive/",
+    "https://www.talkesport.com/news/ncpcr-draft-guidelines-online-gaming-children-loot-boxes-india/"
   ],
   "title_hashes": [
-    "ea3eca236c3dd3947fa24bdef98e7750",
-    "8b278d84f53c7a477c9c41f30bd1d825",
-    "c08ea298fe18e93375a738ffabbcd5f8",
-    "fb156798743d6c556459a5a191f30120",
-    "b88f908b68830cf97d9da6c6585cf859",
-    "5686f2ee036a7e2902b44050f85495dc",
-    "24f2495c132784a62d78e3b10f90a11f",
-    "d8ba2ef125675c56effd9a362f058350",
-    "1de27d88c959f64de78466f049c27c43",
-    "8947dfc1b14ede5cd4488f34aa2c13ab",
-    "3739644944daf0e9bdabdd3da75f010c",
-    "d5fb4634bc154c377e22f908139c3665",
-    "d3e5675262edb966193eea6f5e637ec5",
     "28d75b0f67d3e42e77b6785c2127b888",
     "2a4cf0f662b6692d6194613bc0489eaa",
     "6b7e1027d589a5be2ee841ca100b2f85",
@@ -16001,7 +15988,20 @@
     "375b6038c1b22d1c6e84f6b544c5064d",
     "8015c313f8b2a9ce20287b09b4104679",
     "780b2fcee87a644dda1886fe161155a2",
-    "71a8321af4a465e79b53e964df26c443"
+    "71a8321af4a465e79b53e964df26c443",
+    "4db97a93f3f03a5480109bd2ebbda316",
+    "0a11ced88e3cf670cd5641599709d535",
+    "232822c87e2d315cd9810fd594e5eec0",
+    "2f53f06726db0980cf6b44ca337399dd",
+    "7a834c1c99575ac144f54661a4f4a335",
+    "0d0fa635415a950eed8a10f7376bde2a",
+    "b6239d3b149fcf514a714dee4a4f04a9",
+    "346fc933a2d16895116129921f0527ae",
+    "d10452e09ed6ef77c4e3a6a059e6e6c1",
+    "da29a8943efca18600f592177afd863a",
+    "d8ddeba39a84b58e1d6bd743a249c6db",
+    "865c1634b765c78a3d55bddf84b4726c",
+    "b1714bb067e67c13782c5758403eccf6"
   ],
   "transfers": {
     "pages": {
@@ -20916,6 +20916,26 @@
     {
       "t": "2026 96 96m alone champions digital esports faria games global goods has head leo made million record revealed reveals riot sales shared teams that through tour valorant vct via",
       "ts": 1797691256.7918773
+    },
+    {
+      "t": "2026 8217 but charts closing coming counter data end esports game gap leads most one platform report season still streaming strike surprise t1 teams titles top unveiled watched which",
+      "ts": 1797691262.0372984
+    },
+    {
+      "t": "10 aatrox burst champion champions hard hardest kill league legends lol mundo next off ranked regenerates shrugs sion tanks through top",
+      "ts": 1797691265.4942918
+    },
+    {
+      "t": "2027 allows before capped citizen deadline due each end every ffws garena has import india indian knockouts other passport passports per player players post required sets spring team teams two",
+      "ts": 1797691268.829367
+    },
+    {
+      "t": "account after agent banned chatgpt cheat chief detection full garen has his league legends match new not openai others played player plays post riot says skydive try warned wins won",
+      "ts": 1797691272.200028
+    },
+    {
+      "t": "16s 20 2027 accounts bar boxes child children comments draft gifts guidelines india january login loot ncpcr off open post streaks stream switch targets under until would",
+      "ts": 1797691275.5822816
     }
   ]
 }
