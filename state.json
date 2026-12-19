@@ -1,12 +1,5 @@
 {
   "urls": [
-    "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOUkxYMkNVbXB1OFFGODIzelBuV3lCMURPWEgtX0dqLXNjRDJEQlJZWm5hY0sxMlZibGR0bHFOTE13VGZUdy1BMTVhZ0pUU1dNVGpMX1BLWEZ4emM0OGJlUTBvZnNKRnZhSkZ4cXdoaXRHcEdlY3o0R1NMVmd0T3J3WHVoV2NuV29UVEpUaEh6SDdTOW5WQldvOHpRemxtMkN3eXFnVm9KMUtSRkppaGgzN0VsekpMbUZpby1NV0tsbmtrZ2p2bTVLQ25aX2pwWUE0V2lhXzc0TmVTNWVU?oc=5",
-    "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQeG9xNXVrYU02UjhmZlVGOXpRRF9nUGF3bFJKOG9YdmI2Rnp2RVpxUGJsWXdnM2dqRWNxNDQ3VVVYVnptQXdRbFJqbmh2SHZBOGxYbzdzdUp1Uk51NEFCNWtXUnhGaUF6OGlHN1h3TTJkRGJnenhuaXlKSWhPSFJ6VDliRVFYdHdReGpzaDFWbTA5djBwdi04c0l6bUlCY2xleDBXMWZJVDQ?oc=5",
-    "https://news.google.com/rss/articles/CBMivAFBVV95cUxOZTFHc3YzaHVuR2x2U1FwWHZ1Qkh2T25IQkFERnozcHh0cEdfQTFmdktQVG9WRzQxNGlwRFo4cVd2TW9XOTZ6WTFjVnUyTUdnblZiYVlCcnRsQ0VFMEpYbUVWVkg4dENjY3RpLWs0X3FHZ1NhdEx3M3VyMC1iaHM0R1hTVmJhT1lMbDEtVFVhZVd3TUE4TlY5ZHQzb091TjJQS1J4YlZBRWVXaUoySnBXdXhpT3RLTkdBalR0Tw?oc=5",
-    "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBsSTQxbUZTd05Pd1k3Tk1sNU9kQVlyWXo0Ylo3YlR3ekpVNG13M2hLeTk2SmtUREszakRfSEtETnhBUUh0dkZaQThwYjRwdk1Nbzk2SHZTcWlIMEZxVHZMaDZTbWdPQXpH?oc=5",
-    "https://news.google.com/rss/articles/CBMioAFBVV95cUxOOUc4N3pyZ1dhRzVwRVJmZE1pQWN5M0tIYVVFanlNVjNQNm4td3pBUjlQUjgzQ0d2b1I2anpXQ1phWUxRMUhtMjMxTlByMU05clpIODFla1p4T0F4TnE3UGNDcjI2dVpVZ3JOVmJmTmN6YXdKRmpSLXdwSkozMlpFN19MaXZyTGRsSVV3RU96NUVSdENha1lIbVIxYlZwTkxf?oc=5",
-    "https://news.google.com/rss/articles/CBMibEFVX3lxTE9rVEFiak92MEgzRTFLWGJlREhucjE4dnhnY1dPekJqVVdibklHM3A0bmhSdDh6UXhfRGZoOHlkVkcyUC1OT0paY3E0UHZGNFI5SG1vLXJteDdlUUtWRmZWajZSbFQ4TGVzZWpDRw?oc=5",
-    "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPVmZyTC14c1NMZ2tPZlAzX3ptVHVSZ3JtbEJCSVkwTEhLazdPOTcwTDM0Ti1VQkFvSlNqWTZHbUNTUmRTb19VR3BQRVpwVHNFVFU2SUtyUlRwN1FZREYtVHRGcTVSdElUcGVMeW10SjdpdDgtNWF5VUZjRWdVRXlvVEZOMFVfUGExTnJCV25wM2J1QTcydHNFRGpuN2RxNFJJY19QaVI1bTBkV1U4UGtpbW9MVEtuZTg0ZjZJ?oc=5",
     "https://news.google.com/rss/articles/CBMickFVX3lxTE1sbVBZTDN0azFGdFRxeUplektjN0hzQ1FEZ29UQ0RyVWNCTnlQblhMT0VqbHJ6b285czd0cE52ZWtHWjZ1b041UEhaek1iQ0FHSnhsbm1DUkhrZlhNaHV0QU9CalRIczdwT1FQX2p6bVdPZw?oc=5",
     "https://news.google.com/rss/articles/CBMic0FVX3lxTE9RdVNaZk15UWlicFM5MGdsdHQtaWgtUEkwR1lhcVJVS1o0NzJVOEJabVA0SHFqbjFyLXVpWGR4bXlOdUNIS095RVVLTGV5cnFUR1BObVZtN0ZTME1TU2tXcTJHcEdEOXJBREp0dXhMdWxPSzA?oc=5",
     "https://news.google.com/rss/articles/CBMiggFBVV95cUxOd0hvcEd4dHFTSjRoT1VFUEVyaWU4NTZHaWc1NzYwZzBGbnF1RlFLODllRzlNRmkzTG1XNW9nYnBBSWQxS2haRmpTNkM5Vkl2enJBMlVGdVZjZFdCYjBHMkVRcXB2dnpNclcyTDBRNEJqNUhhb1dRRmV5ZjFVVWU1czFn?oc=5",
@@ -7999,16 +7992,16 @@
     "https://news.google.com/rss/articles/CBMib0FVX3lxTE9PeVB3cmpwZG1Db1c5a0NIa1BzSzRUVUdiLTF4anhaMkZSejctOFFvVFJXX0pGWlA0b0J5VUZ3TXNlcGY2cE40b3VxaWJEQ3VDQzNZM1JHQlpKdTI4UEg0anJHY1QzVzBjbm4xRGtiUQ?oc=5",
     "https://news.google.com/rss/articles/CBMijgFBVV95cUxOd0U5bkExN3dBdU9fMjc0V3BuQllUdzBicXNISG41cENycHhROXNtYmtoOExWZHFVc3JPRmFMdVFkWm41QVpjMTlkMmxDMzVwM2VYMlRhckItVEJ5Vkg5RDdBMGxKZ2dEYklKU0hmWnpneWlmTEo1ZjFPSkxhbU1aM0hOWkZ2aXE3Y1ZTRkpB?oc=5",
     "https://news.google.com/rss/articles/CBMiswFBVV95cUxNMlhyTWhMTmhqTFBtNEtqbk9vUXVoVUxKNW5aNjJQc0tzQWd0M0ZvRVdEX2l1S1l0cUdsSmd1dE5admg5d3hxLTdET001NExKMFl2WWpqZUhBZGM1RVVIQ2QtMG5rbjdYdGxZb29sMnVOa1J4R1ZSQVhnSGU2d0g5RlRaTHZmMm0zbHBhQnZtU1o3NWFnWVV3UHQ2MDQ1NFJhWUx2MXhMZTZsblc4b2hlWEdtbw?oc=5",
-    "https://news.google.com/rss/articles/CBMiogFBVV95cUxNUHV0NmdJZGpUWFZpbmVYRXZNMnd0ME5oV3ZtMnMwc044SDdTYlNNQ01WQmFEUWdIeGdYSDJ5UEEtdXlkV0h6ejRpbEZtVVpFT2lDaV9TOGJlY2JQWnZJU21udXRfVW8xNmhjcG04ZGZMcHUwWU1PeGFYV0FHdktNNV9XdkZ4U0VzUE41WHUwY0VBUzlESmkteFFkZmQ0dmlwM2c?oc=5"
+    "https://news.google.com/rss/articles/CBMiogFBVV95cUxNUHV0NmdJZGpUWFZpbmVYRXZNMnd0ME5oV3ZtMnMwc044SDdTYlNNQ01WQmFEUWdIeGdYSDJ5UEEtdXlkV0h6ejRpbEZtVVpFT2lDaV9TOGJlY2JQWnZJU21udXRfVW8xNmhjcG04ZGZMcHUwWU1PeGFYV0FHdktNNV9XdkZ4U0VzUE41WHUwY0VBUzlESmkteFFkZmQ0dmlwM2c?oc=5",
+    "https://news.google.com/rss/articles/CBMijgFBVV95cUxOMUs3dDFpcFI3U0pDRnlUWF9wNkNTc2t5cnItWTZhaDlTMkVvRFpXSzllTHluS3cyeFlxLTBEOVI2RGl2eXpmaFY5N29NTzJnSzZfX2VaVEVIZHVCaFNINDQ2T3BFS0pxTjZGQTdZUGdDOFRxYjJGYy1wRENkU1d0dTBFaF84U1J1dmxLQVBB?oc=5",
+    "https://news.google.com/rss/articles/CBMixgFBVV95cUxQeUsxc0I3TVlrU0R4UmhkSExacHRiQkJjZnBZNHFJZkNEUkgxRzFuR05tTGl2aG5uOXdpZU1OZU5ROTJxd3g2cFFiaTJ4eHVuV3RGdUpKMlhfWWNjbDc0bG1McGpBY2xIeWQzMGVkbEZBa1Z1UER5ck5JTEZMckNtVmx4ZFdLNFhzQ3h2OFQtd3lIMHlZMHhSbUt6UHJiVFdrV01pbzRWYWR1LV9CYXlENFdhS0lQdmFNX2RuQ0FHRVNXd1JJRUE?oc=5",
+    "https://www.invenglobal.com/articles/30245/dungeon-fighter-executive-director-jong-min-park-we-will-evolve-while-preserving-what-makes-dfo-unique",
+    "https://www.invenglobal.com/articles/30244/what-kind-of-dungeon-is-rift-of-wisdom-four-stories-from-dfo-ddc",
+    "https://www.invenglobal.com/articles/30243/chaos-zero-nightmare-2027-roadmap-collab-coming-in-2027-season-duration-extended-to-18-weeks",
+    "https://www.invenglobal.com/articles/30242/dungeon-fighters-year-end-celebration-2026-dnf-festival",
+    "https://www.invenglobal.com/articles/30241/tim-sweeney-says-epic-speaks-out-on-ai-because-smaller-developers-fear-backlash"
   ],
   "title_hashes": [
-    "76605899428a92aa425b500279353b41",
-    "ea9b004782bd7f378e06240dd86100fd",
-    "e1ad9d79e4f4c3de4c7047b22972ca88",
-    "00654e6cfff50085ce2d2745e358b0c4",
-    "6e8de17f32484e98ca0abf02803b6885",
-    "6f285bedea41f2be5f29759eefe9513a",
-    "de86b8f657a3895b7aa342642f0e8052",
     "b90a6d17181dad16f691967a08add3f7",
     "c1ff5eab8309915f8552340e8ace0ce8",
     "018c1a63dad918d862299296ad0c4ca2",
@@ -16001,7 +15994,14 @@
     "ec98583b2a2ec522c860750dbe34361e",
     "f2ab5fb218da8b84623f45579aa4ba11",
     "b2cb62481db726158afda0c47a7fabf0",
-    "7b0294bef376732324c347e20b008762"
+    "7b0294bef376732324c347e20b008762",
+    "a6f454f36c10e62cb6d74c80c8318cea",
+    "a0259e46ed182eb739a4cec4c079130f",
+    "7264c79d312e6db44a7baa9531b38d9c",
+    "1e044cd0385a29e4d51ff4d67c6e29ab",
+    "a23f9fc78769cec493d321dcd5a66985",
+    "398079332a778be6b80d618c41e1ef87",
+    "8f86acf87e55e007283109565bf1dc3f"
   ],
   "transfers": {
     "pages": {
@@ -20710,134 +20710,6 @@
   ],
   "recent_fingerprints": [
     {
-      "t": "3 5 bandai continue entertainment event january korea namco running runs sale steam until will winter",
-      "ts": 1797583670.791127
-    },
-    {
-      "t": "18 18th 3d able adventure announced dec experience family game instructions korean minimap officially players puzzle song starting story support swan that this update will",
-      "ts": 1797583674.2671096
-    },
-    {
-      "t": "1 18 announced december four games korea open opened opens pacific place qualifiers registration riot running stage take that total until valorant vct will",
-      "ts": 1797583677.7647245
-    },
-    {
-      "t": "18 3 announcement arenanet arrives been december developer fourth guild has its mysterious nomad playable published race revealed species spotlight steam unveils vahti video wars",
-      "ts": 1797583681.1918292
-    },
-    {
-      "t": "18 2027 2030 december extending kfa license long nexon online roadmap service term through unveiled unveils",
-      "ts": 1797583684.9698598
-    },
-    {
-      "t": "00 18th 30 4 adds ascend bosses character combat content continuous dimension features game introduce introducing its minute mode new over post progression runs six will zero",
-      "ts": 1797583690.3198526
-    },
-    {
-      "t": "30 6 appreciation cases cooling customer dec end fans holding holds memory modules promotion runs sale seorinexpress through year",
-      "ts": 1797583694.0385282
-    },
-    {
-      "t": "18th 2 24th 4 5d corp dokkaebi games its kakao mmorpg online place released showcase take teaser unveils update video vision will world",
-      "ts": 1797583697.6477997
-    },
-    {
-      "t": "100 18 2026 beaverrocks december festival future game games gangnam hosted indie lab love one only opened setec smilegate vote you",
-      "ts": 1797583701.403212
-    },
-    {
-      "t": "18th 19 19th 2 2026 announced attack black championship colosseum dec director finals held hold jamsil knight live nexon season showcase sudden that will",
-      "ts": 1797583704.903825
-    },
-    {
-      "t": "2017 after away began career coach complete esports fleta has his korean leaves mandatory military organisation overwatch parted service south stepping t1 that ways",
-      "ts": 1797583710.347778
-    },
-    {
-      "t": "17th 2028 3rd announced arena athletics ballpark blast counter december finals has host las major new november organiser set strike that tournament vegas will",
-      "ts": 1797583713.8338358
-    },
-    {
-      "t": "18 announced black bundle cable celebrate certified controller discount dualsense midnight offering offers officially playshop playstation sale steam store that usb winter wireless",
-      "ts": 1797583717.2036283
-    },
-    {
-      "t": "18 40 additional adds announced bar december dungeons features guild has hero introducing its new nugem player players released studio supporting system task tbh that two update",
-      "ts": 1797583720.6567607
-    },
-    {
-      "t": "48 according beaver built card deck deckbuilder game gostop has hwatu korea korean one person played reaper rel released releases roguelike steam stop studio",
-      "ts": 1797583724.1292872
-    },
-    {
-      "t": "2027 4 according coincide eyes game hedgehog interview mainline march new not parks release rush sega smaller sonic theme variety will",
-      "ts": 1797583729.2783856
-    },
-    {
-      "t": "000 1 100 1s air auto broke cactus ceo collab collaboration company elliott force grand gta hill jack nba nearly nike pairs said says single sold theft trainers week",
-      "ts": 1797583732.7886336
-    },
-    {
-      "t": "2 adhoc after bring contacted developer directly dispatch nintendo release studio switch uncensored version will",
-      "ts": 1797583736.3082268
-    },
-    {
-      "t": "2028 aiming american blast esports event history host largest las major north run vegas",
-      "ts": 1797583739.7273638
-    },
-    {
-      "t": "2027 ahead chloric finishes heretics hiro jamelinho213 out reloads retool team three",
-      "ts": 1797583743.7617297
-    },
-    {
-      "t": "account day fortnite free get guide here how link mydisney park peely post skin step your",
-      "ts": 1797583749.1366565
-    },
-    {
-      "t": "17 2027 add buyout complete completed duelist emea every have kachoww kicks last liquid mandatory old open partner pay player returning roster spot team their turkish vct year",
-      "ts": 1797583752.6004372
-    },
-    {
-      "t": "202 2026 care check each explain fortnite how leaderboards live load need needs post privacy recap section setting show shows stats they what why wrapped your",
-      "ts": 1797583756.0396605
-    },
-    {
-      "t": "000 20 2026 after almost awper counter day every furia has hours kazakh major match molodoy mvp neym neymar pgl plays post says singapore strike watches won",
-      "ts": 1797583759.422723
-    },
-    {
-      "t": "000 107 107k 2025 about after arcanist broadcast claimed company contractors court dispute english faces into invoices lcp limited linked liquidation ordered partner pay questions renamed same sister unpaid went",
-      "ts": 1797583763.3676727
-    },
-    {
-      "t": "1 17 2028 25 3 arena ballpark blast confirms counter cs2 december finals host las major million new november pool post prize strike vegas will",
-      "ts": 1797583768.4655788
-    },
-    {
-      "t": "100 8217 ceo company despite does generational hikes hiroki keeps lau launch million need not past post price ps5 ps6 push rush says selling sold sony totoki transition units while won",
-      "ts": 1797583772.0043325
-    },
-    {
-      "t": "2 8216 auto dwayne film france grand gta here johnson movie post rockstar role run said says stand take theft told towards two what where would",
-      "ts": 1797583775.3661153
-    },
-    {
-      "t": "8217 approval austria austrian backed both bundesrat certification chambers final gambling gives have leaving licences market now online parliament parliamentary post publication reform remaining steps",
-      "ts": 1797583778.7445333
-    },
-    {
-      "t": "8217 abelson adds beyond culture feeds get into markets odds operators partner politics pop post route set sparket sports taking that traditional uses",
-      "ts": 1797583782.132205
-    },
-    {
-      "t": "access competitive esports expand foundation gaming media nbsp roblox sportsmint taps",
-      "ts": 1797583787.31012
-    },
-    {
-      "t": "000 2027 250 cup esports india joins lineup nations nbsp rivals roblox times tournament usd",
-      "ts": 1797583790.691926
-    },
-    {
       "t": "007 announced bond confirmed development first has interactive james light officially return sequel will",
       "ts": 1797607974.0293896
     },
@@ -21320,6 +21192,26 @@
     {
       "t": "18 2026 december esports iraq market mongolia nbsp prediction robinhood",
       "ts": 1797648092.2189794
+    },
+    {
+      "t": "2027 28 adventurers amp changes conclude dfo director dungeon era evolve executive fighter imperial january jong launching makes min new park preparing preserving roughly season their three through unique war what while will",
+      "ts": 1797669369.4951563
+    },
+    {
+      "t": "1 19 2026 conference day ddc december developer dfo dnf dungeon during festival four goyang kind kintex part place rift saturday second stories took what wisdom",
+      "ts": 1797669372.9476097
+    },
+    {
+      "t": "18 19th 2027 chaos collab coming duration extended nightmare online revealed roadmap season showcase smilegate through today update weeks zero",
+      "ts": 1797669376.399222
+    },
+    {
+      "t": "10 18 2 20 2026 amp celebration center dnf dungeon end event exhibition festival festivaldungeon fighter hall locationkintex marking onlineofflinehands onmerchdemoupdatefestival scheduledecember signature year",
+      "ts": 1797669380.125991
+    },
+    {
+      "t": "18 2026 artificial backlash because ceo company credit dec defended developers epic fear friday games image intelligence inven kotaku out post reply responding says shared smaller speaks support sweeney that tim vocal",
+      "ts": 1797669383.5904417
     }
   ]
 }
