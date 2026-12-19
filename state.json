@@ -1,11 +1,5 @@
 {
   "urls": [
-    "https://news.google.com/rss/articles/CBMipgFBVV95cUxQNml2dWUyeHp2ek81UC13eV9fa3dwZmFrSFlRTEloMEduUzduWVhncjJSem9OQkVpSlpOYy1iV1YtNURVQlNHTWlBZVh4UU1GOWZZT2Fwd09IZXdtUVRhVUJneU9lQ0JHaDgtQzNfTHd1ZjZwSlp0WGpwVnVneC1VeDB6cXRIMU02Sk9tN21HNmVKZVR2a1dILWdsWTcycmRIdzdPMHd30gGmAUFVX3lxTFA2aXZ1ZTJ4enZ6TzVQLXd5X19rd3BmYWtIWVFMSWgwR25TN25ZWGdyMlJ6b05CRWlKWk5jLWJXVi01RFVCU0dNaUFlWHhRTUY5ZllPYXB3T0hld21RVGFVQmd5T2VDQkdoOC1DM19Md3VmNnBKWnRYanBWdWd4LVV4MHpxdEgxTTZKT203bUc2ZUplVHZrV0gtZ2xZNzJyZEh3N08wd3c?oc=5",
-    "https://news.google.com/rss/articles/CBMitgFBVV95cUxPREU1a3c5bFptcVJNbkdtakszSnRIQTJpcUNzcGFEb0NwRDdfUE9LSDhLQWZnSEF0ejMxejJqTXBoX01KLXhId3BTSFZyOGpvSjVWSnpvaTFSZFRMbUVRSkdLQ0JnVmMzME5KTnpUSzZ4YWc2cHVtRzVsRlh4eEEtTmFmYnRvNG0xTnZtQkxYekRRMG1YLVU2RTZoS1hXakVVUnNmY0FMNmlmb0JnaXB2TUNiS1lFdw?oc=5",
-    "https://news.google.com/rss/articles/CBMibkFVX3lxTE1KUmRYT0s0WGNvMlpqck4yR0ZWclo0QlcxYURQVEh6X1pKb2l1WDdRS18xYUhzUFk4UzZVeEJvVHFtTEk1TUpMR245LThlVjhWN0VHU2UtclhlYk42U3lTbjVVU2s1OFlnY3FGYUhB?oc=5",
-    "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOR2o2WE5UUERYQ0V1VWRiOTVBem0tWHNfWFZvZzNEQ09EVlNhazBBXzJFcUk3S20xRkhIODRoMHFTd0RiUC1ReDVfQmFEN0RsMThTLUJKT1pxcnQyaDlxcHhOMndMb3YyT3dJMW9zcktGak85Ym5Wc3lnSUxQeXhycmpDNmtaeklqazljVHRpUmxFSVdoWTlpVF9vbU1RTlAyNFNUcEUzc3U?oc=5",
-    "https://news.google.com/rss/articles/CBMihgFBVV95cUxORmdTaUJKMDVCazRLUTZnMmZSMXNjVi1LTmhvOVNSOGc3YUFqN2Q1UUp6Q3pJNzZWd0UzOUpnc2ZHNzBPbml5MUxJcGczSTdCLVBjR1dSZXdBc3g4MXh6Rkk2c1hnVXloNmgzMnVmZWNEb3RfeU5WeFRzU0JtUUpRcTFoMjFoQQ?oc=5",
-    "https://news.google.com/rss/articles/CBMixAFBVV95cUxQQmlfYjcwaHMzT2d3Q2xBbzBKVWtpSGpKZEpRcko0UmUxRmFkbWI5TmQ0WjBDS1Z6OUJxNlYtUVBpaXF6VTZzbGN1bEVnN3ozMF9rUWpXV19mclBjNWpsNmk3bWFHYi1oRUMwS01TUDA5Z29CNmhZWmlWRDczREw1NmpJaEZMeEU3Ri13dmhSUmRyeDJWck9xUHNuU1hMRnBFYjJLRVBCY0NtUUlyRnphOVV4bVpEMTN3T09jWkxxTkxIbGpP?oc=5",
     "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPVFJIalpzcE5GRnhsVVZuUzR4dmFFdXFMell5M0ljal9ZMWNwaEdqRjdNNzNodkxaOWRQRkxrTHhZRTRqc09nYmJPa0steGk5cFZCS2s0WnhWRzV6XzR4WF9fQW5CODFmTnJHazhvMWZ3dnNUMnZTemNETnVIcXQtclZNdDdtX2dEdGZVRmVKUTg5eWo0WVJCZDY4WVkxWFBfRllPWkRJZUtGdmxLZE5QZnNOQ3RBcVRONk42STFLUEJDMlY3cERuV2o5VVhZMzVWeHZaRGg5SWozU0otSWdiZllOc1phd3ZV0gHuAUFVX3lxTE9kRDVPaEJkZHR3bEFLRFM0STVIWUE5MXA5dmtLQ2h2NWwtTDRUblJfSTcxd241YVhwdjJkR0xWbmc2OWhvNFJNRVNpSmYxeXI4eTNXb2ZQN1ZXLTBKbmFGdUQzNjNnRTNNWTNvN21MVnprZkFoUW53X1lKZG5TcUJVbHdwMENBRk9RYlJTcjJFNzdkUjVDVXl5WWd5akpBVlljWklpOVV5ckQyeFZhYkUyc05OUDl2b0psbFlRYTlvWnlrcE04M2tVMklQSTAydFJFVjRpMTkxUFh6a0NhVFo4NlhpQmI3Z2JZc1dsdUE?oc=5",
     "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQWFNXZFNmTHV5YkJFZnQ1SC1tNG1hOGlqSjZBYk55RE5pZ2VPcmdtUE1BdGN1dl9aUTBkNnE0ckhhMkR5cHV1Z3ZHSlBXQzdzZEwtNlpYS1pQckhCd050aVRkRUZ1Q0ZDZG5qMzJWOC1JLXBKUG0za1R5RndNcnhMYmkzNmxBbHN6MXJEZ1htcWxzcDJjamRmcE1FX0xxd1lIZFNLQy0yQkFiWm10S3JhQWtHcmo2NHNKdHFGcUFEUjhxUXZXRG5nTGxqYV9pbDh4WFM5czhGRGlWQkkzV3Nhc0VXZkI4V0Z4U2pF0gHwAUFVX3lxTFAwaXUxUjBXVXI0aDlsYXY2a2hOYWt1U1VCcklaakVsYmYwMndsb3J1ZUFzVWloUk9WdEhpS0txSzY5cF9PMzMyZEk0b0QwNmRnbW5BQTMxUkxyVDltTUt0d0JMU1Exa1NBem5fWDN2dXVyY1dCX3p5d09ISEg2YlRHTkhOSTNiQVo3eHp6VG4tSjdnTlQ0bTZZRVJIUzBOSndfRC13S1cyaTZmbS14bzE3SmNZWExWZEZlRnVQRU10c09JejQ4MXR0YnE3UXAtb1M2aHdkZUtoTG1kRTZwTkQ1UExYTUpYWjlkTF9BZVpDNw?oc=5",
     "https://news.google.com/rss/articles/CBMingFBVV95cUxOUjB1VDJld2wzblNPdWN4bFlLcWZpemN1THRBVXBGM2FSLUk0Q0VtZlRPenBtUzdJY3Q5MFJFanI2Wi10UVc2TzBDREJaMkdldUxrbUZJZWFzX0N5S3BzQ3BqRDVsMUNkVkxjSVRFRklWeEhobUljeGJJY3ZMN0hiLWhxMlc2TGpnMGVNWVp0MHVjOFNfc1NIbUdjYnh0Zw?oc=5",
@@ -7999,14 +7993,15 @@
     "https://news.google.com/rss/articles/CBMirAFBVV95cUxOanF5SWItbWJLMFgwR2VHMTlIYTZSOGdXQ1cyYlhzUHJfUXlnWnB0Y3BSNXdoRU1WMUdEaTZNbERVcmpsenFaWGpVOXhJaW9kMVNHekxWdVFKb2xhNEpjRDlTWC1fUWFKcWJPNUNSUzVOa1pBYnFhTDhoWmc0bE1JNi1KRF9abmJRRHFnWE1SUVZ6UkpORlkwa2Y4WnVQNVNaUVVqSnA1dFVEdGlQ?oc=5",
     "https://news.google.com/rss/articles/CBMivAFBVV95cUxOc09Zc1VGSE51cVlWVWNYZ1c5cmpHQW1PczJuLUYwdVkwNnBfR3RESVNFdlRQS0tmUER6bmgyb1RqR3ZJbWk5cHpaakVnWm9oMldScHU2TUlMU1I1Ulg0RmQyYTZrVC1NdWVyQUpxc2o3SjdCLVJENXFjYURwYnZQdlMzYmVndVU4V05VQXA1RU9XTU1GTUlVZ3J6cUZteHh5WmpaNm5qTzJMa0d4NzRMQTFnQTUzWFlOV2hxWg?oc=5",
     "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOdXZnNEdJU2c4ZjZqei1ucXFsZG5wYl80NWZ5X3JxVTFjN1FBMFd2WVdZVUR4QW81TnRKN2cxckY5aWVIRjUzLWxhbVROZGU5TXNNelBwZ3RDMHhDQ3BwYV9GMWhISmFZS0ZJSFhHbmJWV19UQnU2THNWZTVvNDVvb1hybU5sZ3dBSzUxSlhSU2hlRWM1d2ZRWTh3NWcwUFRGMTZLVF84UkxQSGtRbFZrdUQ4Sjl3N3BkZFloZG5KTks3ZHdvRGNIUDNjbFhsaXppWnIyd1lENnVkc2pPQ1M40gHkAUFVX3lxTE9udThlOThpZzRjN2RSTXJIYV9fSjdGd1M1SlZPTWRURi1VeVNEcVhZdGt0UXlqVW5jQVY0OGt4UnMxal96bVhLbDQ2cHFRWGlqNXJYc3pGMUR3RVI4OVFfbXY1RmJSNlMwMjg5N0VtaXktbURveDFCRVZmWGRseHJnWHhyVFFRa09BeGEzWmRLM2xQSW84YnFLR1REVVNiSER5MVExMERzRExRV29ETXluc1I4RjktM0xZMTFwZUd5MF9Oem1NdmJDeG00UnltY3hjd1YtdGZmVFFOWXpjUHlRWnVPVw?oc=5",
-    "https://news.google.com/rss/articles/CBMimwFBVV95cUxQcTlRbTVJYkE5M3hRYkstRE5fRUxQd3dtU0hsOUdTZ19nZXhnQ01SdGJ4TW81Z3ZOdjBzQWFldXlYNnRaSUZnOTN2dW41Y29KOW45UTltZXZjQ3NZUHI1eU4weEswbWYxU25oR05NRmlCTzRoSDZUamhfS2tuQV9kYmJJRWFBUkExMkxLV3dHVEVTd0JmNUwtWVFDTQ?oc=5"
+    "https://news.google.com/rss/articles/CBMimwFBVV95cUxQcTlRbTVJYkE5M3hRYkstRE5fRUxQd3dtU0hsOUdTZ19nZXhnQ01SdGJ4TW81Z3ZOdjBzQWFldXlYNnRaSUZnOTN2dW41Y29KOW45UTltZXZjQ3NZUHI1eU4weEswbWYxU25oR05NRmlCTzRoSDZUamhfS2tuQV9kYmJJRWFBUkExMkxLV3dHVEVTd0JmNUwtWVFDTQ?oc=5",
+    "https://insider-gaming.com/the-witcher-4-teases-future-sequels-in-new-trilogy/",
+    "https://insider-gaming.com/best-mobile-games-that-are-actually-good/",
+    "https://www.hltv.org/news/46285/hltv-awards-2026-panel-vote-nominees-revealed",
+    "https://www.hltv.org/news/46287/dendele-set-to-bench-maxxkor",
+    "https://www.hltv.org/news/46286/media-mibr-target-nikodeon",
+    "https://thegamehaus.com/nfl/nfc-pro-bowl-predictions-skill-positions/2026/12/19/"
   ],
   "title_hashes": [
-    "6a975ca0a037b480777473400d8b4b6f",
-    "6c6ffefa4f9a23d7a005aa8ae2ad16f9",
-    "f2ab5fb218da8b84623f45579aa4ba11",
-    "9582f16d80ac625410192f4fffc18b86",
-    "159753aae0cf5d65bc5c117ebe9d54ed",
     "f2ab5fb218da8b84623f45579aa4ba11",
     "27d89985f4e3515c968dbe6f6af8f6c6",
     "433af0ceb04981a0ae7dda561061cfca",
@@ -16001,7 +15996,12 @@
     "24830b4c37cde7b621f7c6cc4e9163da",
     "a59bc82921374a3121072fda073d5ae8",
     "7c4af62ead25018039fc818ff628875c",
-    "3d1512a30e2444af30b3965210aa7800"
+    "3d1512a30e2444af30b3965210aa7800",
+    "2f37b80e8529d3dffd6ade49c68f35b4",
+    "a218dd7afe8ead94f73a644e6c07f8b2",
+    "875cd4884b48fdc5382e534c7b505001",
+    "eb493335a72b2e7030331d4035365fd8",
+    "7a7b21d4c6121ab2b420405d03d36276"
   ],
   "transfers": {
     "pages": {
@@ -20710,78 +20710,6 @@
   ],
   "recent_fingerprints": [
     {
-      "t": "atomic cube extended first gameplay has heart its look mundfish released reveals rpg set shared shooter universe upcoming world",
-      "ts": 1797637287.6269507
-    },
-    {
-      "t": "1 18th 2 4taylor america banned bans cheating competitive counter cs2 december elo faceit former his including nexxo north platform player players seven strike teammate wave",
-      "ts": 1797637291.0341284
-    },
-    {
-      "t": "17th 75m all american avengers box breaks december disney doomsday marvel new north office preview previews record setting studios thursday time took",
-      "ts": 1797637294.4415574
-    },
-    {
-      "t": "2027 become becomes circuit erl following into ireland january league leagues legends nlc official separate split two ukic will",
-      "ts": 1797637297.9014258
-    },
-    {
-      "t": "10 1047 after buy competitive confirmed currently developer games has indie leaving live none prototypes prototyping service shifts shooters smaller splitgate studio that titles under working",
-      "ts": 1797637301.273331
-    },
-    {
-      "t": "appeared down dropped first globally goes has huge impacting insi kicks millions off offline platform post potentially sale starts steam users winter",
-      "ts": 1797637306.611628
-    },
-    {
-      "t": "check determine down find guide here how now offline out post server status steam this",
-      "ts": 1797637309.967798
-    },
-    {
-      "t": "20 after akihito capcom director faster game hope kadowaki next nihei onimusha post producer releases revealed satoru swo sword take they wants way won years",
-      "ts": 1797637313.363483
-    },
-    {
-      "t": "8217 accept accepted cancellation demo events fest has more news next party post shared steam third valve wake won",
-      "ts": 1797637316.723495
-    },
-    {
-      "t": "10 after december delays delivery estimates games gets getting launch orders out post pre redoctane shares shipping stage still tour two updates wave working",
-      "ts": 1797637320.0635726
-    },
-    {
-      "t": "amid bench contract contracts expensive less measure media negotiate organization renegotiation team took try unconventional wildcard",
-      "ts": 1797637325.244657
-    },
-    {
-      "t": "000 10 5 across another awarded been best celebrity fall fantasy grand has league marcelolsm2 nartouthere players prize season takes wins",
-      "ts": 1797637328.6341581
-    },
-    {
-      "t": "aurora begins d3nz favorites gaming look mepeezy new open qualifier rarga trialing",
-      "ts": 1797637332.088601
-    },
-    {
-      "t": "2026 96m all destroy fanboys hits nbsp record revenue sharing valorant vct",
-      "ts": 1797637335.5742137
-    },
-    {
-      "t": "2026 2027 all changes club community cs2 nbsp roster rostermania rumors skin transfer winter",
-      "ts": 1797637338.9565883
-    },
-    {
-      "t": "2027 esports flakked fénix join koi movistar nbsp season set sheep sources",
-      "ts": 1797637344.1945822
-    },
-    {
-      "t": "become career coach coaching ends five fnatic job jonas lan lekr0 looking majors nip now olofsson playing retires that time titles two",
-      "ts": 1797637347.80764
-    },
-    {
-      "t": "000 1 18 1m 2027 25 60 bonuses championship global heads invite invites malta october returns seven thunderpick vrs world",
-      "ts": 1797637351.201746
-    },
-    {
       "t": "adaptations announced develop ever expanded feature film first halo new official partner partnership post series skydance warcr warcraft wire xbox",
       "ts": 1797648065.9678113
     },
@@ -20980,6 +20908,26 @@
     {
       "t": "1 2026 3 against beat kickoff krü last lcq leones open saadhak spot take team winners yfp",
       "ts": 1797691318.3582268
+    },
+    {
+      "t": "4 app appreciate cdpr director down future has line might narrative new only philipp players post says sequels teases that trilogy weber witcher",
+      "ts": 1797706252.3354936
+    },
+    {
+      "t": "actually best check entertaining free games good impression including list mobile most out post some that there this which you",
+      "ts": 1797706255.6502426
+    },
+    {
+      "t": "2026 announced awards awper been closer coach have highlight hltv igl nominees opener panel revealed support vote year",
+      "ts": 1797706259.3264012
+    },
+    {
+      "t": "awper bench brazilian dendele market maxxkor new set team",
+      "ts": 1797706262.627073
+    },
+    {
+      "t": "actually any awa award best bowl but competition game help hold important lack league legitimize longer may nfc nfl players positions predictions pro skill skills sort still will",
+      "ts": 1797706266.0437698
     }
   ]
 }
