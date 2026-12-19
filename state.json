@@ -1,13 +1,5 @@
 {
   "urls": [
-    "https://news.google.com/rss/articles/CBMizgFBVV95cUxQejJ5LWdEOUZ5czVCNzF0UlNmdjJ1UUNHNXJrd1RqOXF6RDE5MkhWLVJlWjdTeVltMlpUUXZMemVLTXA0UEU4Mk5tcktTYnI2cmlSYW9fSFJmTGxrdU1mdWpGcEZVbUE2XzVPX3pUWXdmNzMxRzZYSHVtQ1NXV0FWLWlyMWE1WTBEd1JralBCZ2JnYllpMlRiWnRYTTFUSmhuRkhpLVpNaFJYQVFhdk55NXpnOXY1VDZvY0FkQ3h4SHBtUjlsS1dTTEVfaDBqUQ?oc=5",
-    "https://news.google.com/rss/articles/CBMipAFBVV95cUxNWUVwTFlsOGVyNkFNZGowWFd3WW1xYVp3TGVDNjJoaWZJeHAzalpaVDlJSVZOajBNNHBCZW10N0g0S3JVallYTnBOazVLbFZWeHBLNUZqSUpqMEltRWtrWGU1Tl90WmpFbjdob0VuaC02NnVaRWJYN2ZMQnB5NFkwTGV0OTJzd2RVME1taTA2dG1pck1Qb2wxeUFpQUR3QVU2a1ZMUA?oc=5",
-    "https://news.google.com/rss/articles/CBMixgFBVV95cUxPU29SQmZHeDJWbGFna2pMUGhaWmQycXVfOE56X2ZOWEF6VF9fcGJxUmZYeVE0WXJNMy04T2E4dWlQTXZNaTlYNVlZc29mRm80RWhwSU5kTmExWFVmMmNTMUppQ294S1pFcllHQm9SZ0daWWFKUG9BMGlPV0tsbG9yajJkTUxnRElmd01JSHdvQ1JaTWZqU1RXYXl2TlVzblI4NTlJbVFack1JeXJucFF4aG9qVS0yU2t6SXJTZHBkTFBCeXBVZlE?oc=5",
-    "https://news.google.com/rss/articles/CBMimgFBVV95cUxNVUZYR2VLamZKaFJLb1cxQTc1dUJJWmlqTzRqRVo0Q3QtNTNYdXhKUlZKQ3JSYTVJX3BrMzlXSm92aGRueV9XMjNCTVNuYjJDcnFWUlRRc2NsYmtrX3RORHlkNlNlOU5yQXhZd3VaMU5BQnh5elBnd1VLVElGRGZaZlN2Z2RaZHd6TnJwR25FeGtuSDlJUjVQTC1B?oc=5",
-    "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNRjViY3d5MW53ZHFQLUp2aFJobF80ai1rdzJ3c0pVZ183NVNqc1VmdzFPUXp4UXB5blFmR2pXVFZXa2N2enRfaXZCcTFnaWhwaXBqU3BtbG42eFVsc25VdmFGNVNxeWt6SXN5STVHZmpzRkdSWTBFYUg2S1pydzdDVDcxeTdSNVRjd0U0TWRMMnF6WjR4OUtNOE9yMVVkbXlGVVdtSENWd0xPMEpzWUNaNGpVejBabFNDNG9Cbnk4RVZmdDkteDVPMUYtV1N5THJYZmNVYVpHT2t4Qm96RXc0dU5XNW5sLTBibkHSAeoBQVVfeXFMTXdSQXhpRV9lbno5MkdaaWl3WlBvejctZkZ5STZXa1U1aEdqRFVqdFZ6TXZRRDFsSjIyNTFIY2w1MldLSEd3R00zQkpDU0xKYV9XaGJYd1pfQlhJWHF0bV9vZ0pWSURia2FLZDJkREpLdEk0U3VtZDA2NV84Y2ZrQVNtcl8yc0ZIZFdKeTZlWEw0QVYyVmtFQ19IRnpKQm0wVW1PdFQ4VlUxa1JUZ0dlZ0lBU0FxdmNuU0ZLTHBiTHJnQlBCSkFaa1prdVI5cTR2SWhkZ2R6R1ZXXzBrRDhvV1VSZEI1SDFsTkdn?oc=5",
-    "https://news.google.com/rss/articles/CBMie0FVX3lxTE9pVm5MaWxzTUJRbnp2eVJRN0RieDVpSDZfMmpzSXROUkxRaHlESEdSLWJlTDdfSE9GVFQ3ZTZMUHdhLS1TdUpMaVJGbUk2MXVGYy0xbVpUMWFKNGM2Y24zT3BkRHBHYlhqY3pzY2xUaTlvdWl2RjFMRU9QNA?oc=5",
-    "https://news.google.com/rss/articles/CBMilgFBVV95cUxQM3NieE44dHpOSHBHaDdJeXlqcE1nY3FwTGplVU1YUkF4aWhLeHBoLXVxcndkLWFlTEh5RGdzYm1pUzJSYWtUZjFrdWtXdWtyR1UzTFZGak5BS1BUNmlraTg0SmxyS0ZLZzl5X19IeFFKdTRCcFhjVmVVOVAwZldkUVhrZTZLcTNWUVptR25YVk9yRHNyd1E?oc=5",
-    "https://news.google.com/rss/articles/CBMioAFBVV95cUxPWVZ1enlLMTZXUlM0d2EwOEYtbFZ1Qms2NUxFZUhkY2Jqd0c2U1JZczVfSU1FZUdUaEdVaE5Qak5Bd21XUG56c1lRMnFZWUJnRFRaeG1JUFNOeWpwZkVfUUEyWFU5c0p4N3MyVlgzWmZEMm8xS3JCWklZVzB6N0YyeWw3a05aTFE5TlpabE1fN1R1LU9lY0pwYmJ3WVZ2cVFU?oc=5",
     "https://news.google.com/rss/articles/CBMingFBVV95cUxONXBRb3djRnYyM0REU3FSVFIyVk0xRkhETmx0VnYyaFlxNHlLNF9UZi1kakpoUGoxbzE2V1VWNUZpaURUMUZFaEZ6ZFMwUzdlYi1EZGFLdUt0VzlNajBrazk2LVRZSW9LcXRnWWZtdmxaOWRoSWlMZGdfSXpzVi1xU2pHVWRBV3RGdWI5aEptRzZzejFQS3BtQ04tWnVMQQ?oc=5",
     "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPTzZ0dDZnSjNiTExvcEJ6dVpyVWVvYUgyQWxTMjhROGV4Z1E0OXU3b0ZPRFkyUDZRRVo2U24xT0FUckMtSXQzNFNCZm92VnBxU0ZFUURMQS03ck1Jemk3WGJfU2lPaV96NFVyeGNTUUxxcThYbFAxUkRUOGpsaVB1dncyWVBxaEpXOVZEd3VZREo4S19NUEhVUWUyMWNqNzJoUlF3aTQwcVRtS1RBcldyQ3Y5d0dEWVhYNTVLWnU0UkppMVhyam05cWhidGVVUkdOZjdndkU1djItZS1aZ3hia3pxZ9IB6AFBVV95cUxPTjdwdjRqQWl6UXdKVm9VM0JSMFNFRU92bUZmbWxNTzVYQXU4cG80Si1SSDRCbWExc1FZS1RmQURjUlpaNU1xQlVTQ3IyT0E2T1ZpbFB2a1dSWUdSMkx2MjRWc1BOMGk4dlJoS204cDFiNUVUUTdyRFZONDFqN3hHNFVkRF9kV1RscTNYbWoxWkRyZy1PNzRVc0pRRXcxVTJxbzR6bnZvQVNERFN6YW9QTWJqYno3R3kxN2s5Sy1mWjdoS0g1S2hQazdhOTNjUUpfc0ktNm9lSnVIcG1PS0JWWjFMVHlOdG9s?oc=5",
     "https://news.google.com/rss/articles/CBMif0FVX3lxTE8yeF9TMnh0NjJDQkkxMldHVDJINlR4WUpJQUxHTXVuUDNNaVpSZFJkdlBEd3RfTThYMFNpaTlYbi1zQXhnOWx5Vl9qWVpQOW9ORHkzU2t6ZzdGVE5rTUNLUF95UjN4WmtrZlRzdGlSX3lYTk9kUkZUNUVSWDNoN0U?oc=5",
@@ -7999,17 +7991,17 @@
     "https://thegamehaus.com/nfl-draft/nfl-draft-prospects-in-the-2027-citrus-bowl/2026/12/18/",
     "https://thegamehaus.com/college-football/2027-citrus-bowl-preview/2026/12/18/",
     "https://thegamehaus.com/nfl-draft/nfl-draft-prospects-in-the-2026-kinders-texas-bowl/2026/12/18/",
-    "https://thegamehaus.com/college-football/2026-kinders-texas-bowl/2026/12/18/"
+    "https://thegamehaus.com/college-football/2026-kinders-texas-bowl/2026/12/18/",
+    "https://gameriv.com/valorant-riot-anti-cheat-head-unfair-ban-response/",
+    "https://gameriv.com/league-of-legends-player-banned-for-using-ai/",
+    "https://gameriv.com/warframe-cyte-09-nerf-loki-rework-2027/",
+    "https://estnn.com/marvel-rivals-ranks-in-order-tiers-resets-rewards/",
+    "https://estnn.com/deadlock-characters-all-heroes-tags-release-dates/",
+    "https://news.google.com/rss/articles/CBMigwFBVV95cUxQU1BYQ0JCQ2tFYVBlVWU3WGdhck1leHNGbEFaWkVBVEUtcXFNN21yVXE1SXhnbHJ3NzRDcVhGRExUOGF2YjY3ZDhzYUJBajIyVkxoOVFxdVVTdEowR25qS3hLWEJQVjNPMXpFdXgxdWtRRV9GQnF5akVhcjcxQlJpajhfQQ?oc=5",
+    "https://www.hotspawn.com/valorant/news/yfp-9z-vct-americas-kickoff",
+    "https://www.hotspawn.com/valorant/news/leo-faria-open-letter-vct-2026"
   ],
   "title_hashes": [
-    "e6623224b32f5db7b810cce715936873",
-    "661b038ff59596148f4e03413916aaf5",
-    "4e5070e4dd88cc38da44e5389c8c83d0",
-    "86df715a463871e2aa1506155459b2af",
-    "0e3499dfd8ec2e2ea8af457412585b91",
-    "a659e5da81722a7ba753497e6ff930b6",
-    "5abc445e677c3f1563e8923a0d49c7b7",
-    "e130b74d32dcc3730527a1cc5ad1e8ad",
     "ea3eca236c3dd3947fa24bdef98e7750",
     "8b278d84f53c7a477c9c41f30bd1d825",
     "c08ea298fe18e93375a738ffabbcd5f8",
@@ -16001,7 +15993,15 @@
     "b8e3ddab6d443995692309653159fc49",
     "c15064c7c08769fd4537a7803406a7ed",
     "5c297210508b055c04957f6695d24121",
-    "ac96a0847c35a7b32ccebf99c52a572e"
+    "ac96a0847c35a7b32ccebf99c52a572e",
+    "b35e5cf1fe48e193b5b60121c8da7ce0",
+    "1d5a27037cc58b9a37083afced249184",
+    "40539492fc786e713b825081f7b8787b",
+    "6c044782deb0c0512a71ae58e23553f2",
+    "375b6038c1b22d1c6e84f6b544c5064d",
+    "8015c313f8b2a9ce20287b09b4104679",
+    "780b2fcee87a644dda1886fe161155a2",
+    "71a8321af4a465e79b53e964df26c443"
   ],
   "transfers": {
     "pages": {
@@ -20896,6 +20896,26 @@
     {
       "t": "2026 5 6 7 8217 baylor bears bowl features here kinder missouri preview texas tigers",
       "ts": 1797691237.9577801
+    },
+    {
+      "t": "8217 about after anti back ban cheat claimed claims claps details emotional games goodbye head known player post receipts riot some stepped took turn unexpected unfair valorant xophry",
+      "ts": 1797691243.1526759
+    },
+    {
+      "t": "44 account anti banned carver controlling entire game games garen got head his hunter later league legends match minute openai played player riot said skydive won",
+      "ts": 1797691246.5502956
+    },
+    {
+      "t": "11 5 500 9 all bronze division drop earns gold limits marvel nine order party ranks resets rewards rivals season seasonal see separate three tiers top what you",
+      "ts": 1797691249.9631577
+    },
+    {
+      "t": "1 18 2027 3 9z americas beating become chance complete dec earn field final globant have kickoff last leones qualifier qualify spo teams vct won yfp",
+      "ts": 1797691253.4090097
+    },
+    {
+      "t": "2026 96 96m alone champions digital esports faria games global goods has head leo made million record revealed reveals riot sales shared teams that through tour valorant vct via",
+      "ts": 1797691256.7918773
     }
   ]
 }
