@@ -1,12 +1,5 @@
 {
   "urls": [
-    "https://news.google.com/rss/articles/CBMiygFBVV95cUxQRmY0bDg3a25PWG1vN015eUlKQmlvUURhSWdkYVNjTHJVY2dlUlR0MEYtTUpBUzBGaWtFYWdIZENIVmczYkx5WHN6R3dqX3RnV3NDZmI2T3lqX1FlSzFMZlg0VGl1ZUhHTjBBMHhPN0VMUzhhZXdZVFBld0R1cGN0Ql9NS3hTOTQtbnZkOE5ZSG82NDNjX3hJSnd6aFd5MDA5N1FCSnhlaDRXaTFycjZydHBWblRhd3pzVVlhQnNDdFRrMmdPM2hVYU5R?oc=5",
-    "https://news.google.com/rss/articles/CBMihwFBVV95cUxPTkpLVE5JZHRvdndGdG1zMk54ZE5kYXBNYVBPbTR2VGJDWFBtYnd3bFcwLWhhcGFTOVk2TlJGS1FmbXh0ejhNbkFvTk80UkhwQ0txemxGRndILUtIdHN1VVN0M09OMElBYko4VkFZeThzT2xjejFjZmtORFlBSXlFX25LVXgzV1E?oc=5",
-    "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOS0xPOFlLUHh5bXB0aDdqbVZ0MWlXQXFocjNYaVRSQmJmNDJlMGJNZk9oTkw4dC1Sd3NibzlFQWNjTk05cElFN0NoSUE5ZHNtSDNwMkpKUXZVc0RPNk9DN056Um1NZ1BJdFBwT2JIRXJfTDF0WWVHUi1PUE8yU2Y5M3JQRVloZHFMWEhjYVBQamUzeUs2QUlFTHFrdXFkNXVfcU40ak5WQWVodkk?oc=5",
-    "https://news.google.com/rss/articles/CBMie0FVX3lxTE1vcXRSZ051alRONXpqaGRTUkFENmFwcDUyYjR3SU5BVUtlRDJBTWk3LW9Ra3pmUmp5SXAwZWpXZE1pMEt6WEdLVS0wYkotTFlONklSTi1lc05ZN0NDSTZlOUMta1pvakRSY1lGTVJzU0dLTy1pUEJmWS1QTQ?oc=5",
-    "https://news.google.com/rss/articles/CBMijwFBVV95cUxOR0h2VGtMaUZRUmJqejdDQjFvY3BpNmNZMGFPMUNHTjJKNnpIbHN2NTBWYmpsWlR5RkgyX3lnYUdveGNlbWc1OGI3U3h6Y0xHV1pKY3dXX3VZSU1ObHFtNUdzYTFjcHJPRUNzMGRObEJZS0FNY1J0MzhVb3MtTXYxN3B5T3VxaDJweXdCalpYSQ?oc=5",
-    "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNSm5XbUZPem54THkzaVk1eVFoLWJXbjZIcHc1aWZvZl9IbHFRcjBVZHZIWXhfX1g4ejY5Unh4anJtVjFidFlXUnRqTmV0T1dTLWIwR3J6c1JnVVZrTVpZbkZ0cGpnU0VlUHRtUXRwZ3FWVEQyRjFGbkFvQ0k0RXRrUzBDR1hrZGQyU0Z3WUMwRGVETzEyb1RwcWdWVzFxOG5uZG5QVXdGd1d4X0xxMV9xeTlLS3lzTXc5Z0VhQnVWV0o2ZGY4Zjd3UkRYYTUyMFM2cGFiaW1PeXBxczA0cTlyRjE1eG12Z2RaeFJnTFM4ZDY?oc=5",
-    "https://news.google.com/rss/articles/CBMimwFBVV95cUxQTi1MN0N1S2pfWXVhdHVsc1VnVFNHWjFtMG4tWVd1X05hRFZoUTNCM2VUS1hVYWJmZ3RkTEhJSGdpMFB0R0Z5LXFab3pUUFVyR20yUktsb2JneGI2OGk4cXlzRTR2VXBCdXR1Z3otZXBYUldRZzZveEN0X3hlNDl4RkNkZmxnaE54ZllSazhGeVhqd0ZNa3A4NDAyOA?oc=5",
     "https://news.google.com/rss/articles/CBMipwFBVV95cUxNRy1nSXBPdl9rMEJ5NHZPQ3VRVHpoRDRlZkpVQ011a1ZzTFQ2Z0xmTkZ5TVdXSVhLOVktMDRoNVROTm9RT0VKTF9WUGM4ZkZXbkFwTEhGczFfWmlQcC01bWd5OVBwNmJxbWYwYzlOUmNwUFRjaWxZUHNMREZKTUhTUzFlWl9Tek1ObjVoUVBJOUh5cGRLcHVfZjVWUXpHb2phWXNEbi1Haw?oc=5",
     "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQMGdNckhmUUU5ZEtIeHFWY0MzN2hlWnE3Rm9EOVBEUnJ4cEt1N21fcFZ2MVBJTzBQT1N3QzJsTklTbnNtVW5neU1EVUY1ZW14RHhtNFFKMnYyRTJ5VTBSbXJrTDgzSVRIeEJtMzd1T3NUbkdubzZUUVlGWkNMOURuWWpqUW45YzVqa2xLcDNJWnM3bnJTSTlIWkpmOEtzbG1nU1ZvWHQtdUowZw?oc=5",
     "https://news.google.com/rss/articles/CBMirAFBVV95cUxOVkJZZDVOMjlmQWhFR2NnR3VkWkJaaFVwVmNNQlA1bURkQ3Q2bGU0U1Joc3NiSlF2NXZXS2IxMUM3WkpRZTJab3FyVkt3ejd6NHJWR2MwZDEtOGswU2Qyc0c2NnVadUxDeFdDRWtQWVNGT1RsSXFaUERBOERzNV9RZ0FPM0VtdEpOY1lJaFRoTElsR2J3WFNjT3YxMk9WR1FmV25YVndoYWhCVjZ4?oc=5",
@@ -7999,16 +7992,16 @@
     "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNR3FwOXVYakQ4WV9qY0w2OGpaZWhNQU5mWGVKNjVNZXhocmExRTM3SmxlUGRPTUF2S000Z1dSSWhJNi1rcU9NMGtZb1lJV1JwS3dUUkthUVBJLW5oTWwyN0psM3NqVGlReFNhbjlTS2MtQ2t5aldEN2lJTUhXZHBZLXpnMTRoeE5JeHBHV29CV1VsazNLWnpJOWhYd196VS1WWkhNY1gtX2k5dXRrZXY1SWh4RDVUeEl5LUN2TXhsa3Z2M3RLS3BodV9xZHY2VGVJR2NkcA?oc=5",
     "https://news.google.com/rss/articles/CBMifkFVX3lxTE0wNFZ4Sy1EaHQza0F3OFFzUDVYWHJ6bUt6RFU0MVc1ai1rZmtkOWJ0RmY0MV9DOU50VzFSNF9ZM2l1Zno2RjdtOXJtR1ZMSktlYjJlTnpqOHh4ZjR2SzZ2NDItVkE1alB6OHBTM2F6NnpZNVU3WjFzbkdNTl8wQQ?oc=5",
     "https://www.invenglobal.com/articles/30248/why-imperial-knight-instead-of-demonic-lancer-dnf-ddc-part-2-characters",
-    "https://www.invenglobal.com/articles/30242/dungeon-fighters-year-end-festival-2026-dnf-festival"
+    "https://www.invenglobal.com/articles/30242/dungeon-fighters-year-end-festival-2026-dnf-festival",
+    "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPZnlyVXRRNjJsM0dpc2xzU2JXTmdYRmZmOTJIbWJfaFNPcDdpSlpBc1c3MlZfVlpSMFBwYUJtRC1LdUU5TlYtRktHeVdqUmVfeFdOaE1POHN4Z01TQ3N6aFhfaEstRUdfZS1mUG5PdGEyVElVYS1nQkpiVDlGZ0tOUF94UjdpWkg3N1pqNEZDNi1ERWtWa0lnc2FPRlJEZ3dEVDlvMDhtbHAtd2pDOUFicVhzNGhOWVFxa0dTX3VNMGQ?oc=5",
+    "https://www.invenglobal.com/articles/30250/from-amplification-review-to-account-bound-items-dnf-ddc-part-3-explores-farming",
+    "https://www.invenglobal.com/articles/30249/sunborn-network-expands-to-800-staff-producer-yuzhong-on-the-next-steps-for-the-girls-frontline-ip",
+    "https://www.invenglobal.com/articles/30248/what-is-the-background-behind-the-imperial-knight-and-arena-revamps-dnf-ddc-part-2-characters",
+    "https://estnn.com/r6-ranks-all-divisions-placements-rp-rules/",
+    "https://estnn.com/wuwa-next-banner-anna-lucielle-version-4-0-release-time/",
+    "https://www.vlr.gg/804294/kr-signs-darker-shyy-beng-raised-and-david-to-assemble-all-new-five"
   ],
   "title_hashes": [
-    "bb8c255eb01baac588f13b22595bc0d1",
-    "60b714997fc9faf64c1f0933c87a2dff",
-    "672959016ddff16b763590ccd3404369",
-    "4fd1c22b019fcb7c37824d64187b6f41",
-    "1b9db503f586567932ac31c4f6820715",
-    "ceea0e3d42aea94fa82d9875833081cf",
-    "89cda0dc36866eaed046d593de8e4802",
     "0e6375d1e18f673e79757176191e4d72",
     "1be1482db59e6dabc16e8eb2cc561fbb",
     "3f37694eebbafa5705a6b637fadc169c",
@@ -16001,7 +15994,14 @@
     "c28a14c3249d39c62250fe4b723b731a",
     "66f5b7b6b3557336fc90437dd9d5a912",
     "899e18fe3789ecf5060d44e8b8d843b4",
-    "c70c9d4ae4b7c2e43df446d41b20f7bf"
+    "c70c9d4ae4b7c2e43df446d41b20f7bf",
+    "d12b9e744c70be009eb33064d5ce9ebe",
+    "1c47ad2fa123ae1d56a51b8e77d7f7fa",
+    "3d3d1839f2d076e64cab4b8e432ac06a",
+    "9a3c60bddd964aee7485be37aec3349a",
+    "4c17acbd57cbe2f4ebf07c33d577f8c0",
+    "09226ce372f84ae8de8e895721fcccbd",
+    "4fc7b33024ef496a8226c5db5cb8bfef"
   ],
   "transfers": {
     "pages": {
@@ -20710,130 +20710,6 @@
   ],
   "recent_fingerprints": [
     {
-      "t": "19 2026 ark content december female god gods hawkeye held ilsan kintex lost major raids showcase smilegate tracer unveiled update war winter",
-      "ts": 1797691204.5631778
-    },
-    {
-      "t": "19 2 2026 9 announcements appearance ark center concertupdate datedecember division exhibition experiencesshowcaselive hall head held kang keum lost makes showcase showcaselostark site smilegate sun surprise venuekintex winter year",
-      "ts": 1797691208.0154495
-    },
-    {
-      "t": "1 2027 3 american americas beat chance delipetro every final game gaming gives kickoff last leader leones matias non north paulo place qualifier saadhak series side standing são take vct win won yfp",
-      "ts": 1797691211.415
-    },
-    {
-      "t": "2026 assembled awards been decide experts five have hltv how panel seven thirty votes who works",
-      "ts": 1797691214.8216481
-    },
-    {
-      "t": "2027 against alike all allows analyze bowl chance competition draft each eyes fans game gives here liberty nfl prospects scheduling scouts season solid",
-      "ts": 1797691218.5013795
-    },
-    {
-      "t": "2027 5 6 7 autozone bowl cyclones features here iowa liberty lsu preview state tigers",
-      "ts": 1797691223.849208
-    },
-    {
-      "t": "10 2027 3 4 8 arizona bison bobcats bowl dakota dogg features here north ohio preview snoop state",
-      "ts": 1797691227.3989878
-    },
-    {
-      "t": "2027 4 8 9 bowl bulldogs features first here louisiana memphis preview responder servpro tech tigers",
-      "ts": 1797691230.8648834
-    },
-    {
-      "t": "2027 28 4 8 badgers bowl citrus eight features games here make oklahoma preview season sooners their this wisconsin won",
-      "ts": 1797691234.539858
-    },
-    {
-      "t": "2026 5 6 7 8217 baylor bears bowl features here kinder missouri preview texas tigers",
-      "ts": 1797691237.9577801
-    },
-    {
-      "t": "8217 about after anti back ban cheat claimed claims claps details emotional games goodbye head known player post receipts riot some stepped took turn unexpected unfair valorant xophry",
-      "ts": 1797691243.1526759
-    },
-    {
-      "t": "44 account anti banned carver controlling entire game games garen got head his hunter later league legends match minute openai played player riot said skydive won",
-      "ts": 1797691246.5502956
-    },
-    {
-      "t": "11 5 500 9 all bronze division drop earns gold limits marvel nine order party ranks resets rewards rivals season seasonal see separate three tiers top what you",
-      "ts": 1797691249.9631577
-    },
-    {
-      "t": "1 18 2027 3 9z americas beating become chance complete dec earn field final globant have kickoff last leones qualifier qualify spo teams vct won yfp",
-      "ts": 1797691253.4090097
-    },
-    {
-      "t": "2026 96 96m alone champions digital esports faria games global goods has head leo made million record revealed reveals riot sales shared teams that through tour valorant vct via",
-      "ts": 1797691256.7918773
-    },
-    {
-      "t": "2026 8217 but charts closing coming counter data end esports game gap leads most one platform report season still streaming strike surprise t1 teams titles top unveiled watched which",
-      "ts": 1797691262.0372984
-    },
-    {
-      "t": "10 aatrox burst champion champions hard hardest kill league legends lol mundo next off ranked regenerates shrugs sion tanks through top",
-      "ts": 1797691265.4942918
-    },
-    {
-      "t": "2027 allows before capped citizen deadline due each end every ffws garena has import india indian knockouts other passport passports per player players post required sets spring team teams two",
-      "ts": 1797691268.829367
-    },
-    {
-      "t": "account after agent banned chatgpt cheat chief detection full garen has his league legends match new not openai others played player plays post riot says skydive try warned wins won",
-      "ts": 1797691272.200028
-    },
-    {
-      "t": "16s 20 2027 accounts bar boxes child children comments draft gifts guidelines india january login loot ncpcr off open post streaks stream switch targets under until would",
-      "ts": 1797691275.5822816
-    },
-    {
-      "t": "2027 21 accepts account all child effective epic fortnite included january kids make new parent parents post purchases responsible service terms them use who",
-      "ts": 1797691280.6847618
-    },
-    {
-      "t": "8217 alongside announced athena develop ever feature film films first halo jonathan joy kilter lisa movie new news nolan series skydance today warcraft wickham wil will xbox",
-      "ts": 1797691284.0359423
-    },
-    {
-      "t": "15 19 2 2027 28 7 all ananta between confirmed dates demon first follows games heaven include january launch major ps5 quest releases stranger than titan",
-      "ts": 1797691287.4799912
-    },
-    {
-      "t": "announced deal delivered extending feature film halo has hit minecraft movie movies partners previous produce relationship rele see series skydance that two warcraft will xbox",
-      "ts": 1797691290.9638395
-    },
-    {
-      "t": "dplus kia months nbsp players reportedly salaries sports still tiger unpaid waiting",
-      "ts": 1797691294.4925935
-    },
-    {
-      "t": "2026 261 352 96m digital ended four goods million paid partnership riot shared teams vct years",
-      "ts": 1797691299.6487825
-    },
-    {
-      "t": "1 13 17 2026 all better but calls cologne events ever falcons his m0nesy major mauisnake most one only player rated seen star wasted won year years",
-      "ts": 1797691302.9874132
-    },
-    {
-      "t": "alter back club dendele ego expect fnatic investors league nothing places pro qualified same team told voca week win",
-      "ts": 1797691306.355218
-    },
-    {
-      "t": "1 according american been bench contracts december dust2 falls has north player reopen revenue short since team wildcard",
-      "ts": 1797691309.8023105
-    },
-    {
-      "t": "also been faze has insani linked major mibr navi over runners star talks twistzz",
-      "ts": 1797691313.2201505
-    },
-    {
-      "t": "1 2026 3 against beat kickoff krü last lcq leones open saadhak spot take team winners yfp",
-      "ts": 1797691318.3582268
-    },
-    {
       "t": "4 app appreciate cdpr director down future has line might narrative new only philipp players post says sequels teases that trilogy weber witcher",
       "ts": 1797706252.3354936
     },
@@ -20964,6 +20840,26 @@
     {
       "t": "2 20 2026 characters day ddc december demonic dnf festival goyang held imperial instead kintex knight lancer part sunday third why",
       "ts": 1797744530.7206173
+    },
+    {
+      "t": "20 2026 3 account amplification began bound conference day ddc december developer dnf explores farming festival final goyang held items kintex live part previous review sessions two unlike vote without",
+      "ts": 1797764499.5912051
+    },
+    {
+      "t": "2 2nd 800 anniversary celebrating concert expands frontline girls global hall hee its kyung network next orchestra peace producer staff steps sunborn university yuzhong",
+      "ts": 1797764503.0622346
+    },
+    {
+      "t": "2026 4 40 all division divisions eight five how ladders legend limits placements r6 rainbow ranked ranks rules runs season separate siege six squad two work",
+      "ts": 1797764506.513167
+    },
+    {
+      "t": "0 10 14 16 21 4 all anna banner banners dates december downtime follows free january leads lucielle next pulls release server time version wuwa",
+      "ts": 1797764509.9401941
+    },
+    {
+      "t": "all assemble beng brand darker david five krü new raised shyy signs",
+      "ts": 1797764513.6696024
     }
   ]
 }
