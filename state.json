@@ -1,12 +1,5 @@
 {
   "urls": [
-    "https://news.google.com/rss/articles/CBMitAFBVV95cUxOaUdTc1NZX0FDVFo0aDBpWFl0bzlIX1VvM2lvTjZYTzJOUDBFMnBmbDVBS3l1Y2RlNTRIN3drRE5EbEktU0RSYTllLTAzTHdZSWhjNG13WFZnejhVLThKemY1TV9sNWFxdzZSaExkeWY3bW10d3hzT3ZrYmJyNXE0REVxTVRkTzhkS2NXWVAzbFppOTlGTG9WbXNmSWlrSkJWd0tGYjZJcXV1WHRzTUlZR1pvakE?oc=5",
-    "https://news.google.com/rss/articles/CBMijgFBVV95cUxOUjdGNG9QVzY4ZDhvR08tRVFBQ3Jvc2lxQVBXeUJXQVpQOUpFeXdMdEoyRDlham1BdmFoS3U5OUdYS01aT1p5TTBsb2FZT1Fhejk0UWtlSnlBZUNOcHpUSTBkV0t1Q2xmNjN1WkRodURkV1FBb0hUcE8zWnpxR21MY0xpVUxqYmFvb3BlT1Bn?oc=5",
-    "https://news.google.com/rss/articles/CBMiogFBVV95cUxNMHdiQWZ1OEVTaVByakE5bjhTbEVTZFh4TzJBX0FGZWVBckJwODlSYjJvX2YyVkpKc3V0R3JCWGN3cnBVa0lBXy1pTHptd0g1d0ZzOGNkWV9zSGk5MkpfVlJRSElOdFo4dW5mbmwtMV95U18wS0tyanFVUE5hWU9qZ3YyeGp4U29jWWViNnZKeGl4WTV3UzFjeC1zcDkwX0ZpQ1E?oc=5",
-    "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQUHg0NS1BN3c0ODdvc2JaYU9yOFNQUEN0bG1IcnBjZ3VUcnFLUzN0VUxDYm5XbklJNlpDTS03TFBOaWFJZ1BtQ29oUWJweWZTSVIyRktOSzhHcXBlMEw3ejRjMXlWMll3S0J3ajRGaDhaUnVBVW9EcXBDaXRtRU9nZ29sQTJRYWh2eXVWY3RZWXVzemZvcXNNYkdJZW5SNFBybG9hNEFJSGh2Zw?oc=5",
-    "https://news.google.com/rss/articles/CBMinAFBVV95cUxQc3VidF9pbExqbWgtMnJ1LWNORlRZMkp0ejdxOFFYOVFmZHJwZXBiSmdpcnlWeGRfMktvV2VzZkdpcVpFX2ljOW5CWFQ0NEVFZC1wQnExWUVFSFh4c1RMdnpucjhyb3lUOU9xRXZXQ1RscDZ1SmtVbnpDNTBpaV9ubE1rR21ZX3VsNTlBY3Fkb1drVlVQa2FmSHEyOU0?oc=5",
-    "https://news.google.com/rss/articles/CBMirwFBVV95cUxONFN0eDJFMDI5ZV82a1Z4MVM1eGpGNng0TjY0amNhVms2M29vQ3pSRlZ4SmVXSU8zNGQ2NGVaOUgwUVBmV01LSDZXeTMyODJ1cG1ScU1feHhqNFNubVh2cHBJLTA1WFlRd0dxYUVPSUZ0eGNlTWFCRWRxRkpCd2ZBZlB2SjBCV2RQc0FZVkxuWDQ4emNaVWZGdFBBZWFhMHp1Y3prY0xVdHVKMndLQXNR?oc=5",
-    "https://news.google.com/rss/articles/CBMimgFBVV95cUxOOFlIQWRiSzJGS0tQQzNEZFB1RWstZ2szTzh6VDhfNWVHU2t1UXdNRFZHQnVpVDlIWkp4LTc2Z0RIN3pfblo3RU9ocER0UG9oeU8zR1B6VWhYV2VLTHVOS3pTNWYyS2J1Tl8tYUc4VGd0c0RfakViWnUtY3N0Wnk3U1JiOVQ4U08wbjdJUTRkM09xdlRoVDFfSklB?oc=5",
     "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQUTBReG8tRFFpYllxRHJxQXNMeF8zRGJLUUdlNlZhakdubUJicUFLWVZlQ1NIUFhjc3RWbEx1aXE3b00tVFdURGxnSlRRLUlJaW1wUG83TFhjRFl5czROZTQ3MTU3eXMtbmh5US1IeFJ5ZnBoOGZueXF5dFRaU1VQek5rekxFb0UwQVp4RTFiR0dob1pqRG1aNTBtUXpnZVFQdEEtQ0VMRG1XWVk?oc=5",
     "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNR0tXM29mdG1pTHdJd05GdnRHczNOOFAtUnk0eFBLc3JyTzBHdHF6MDVMTXh3VHhrM0xWX1lmOW5ycW5zYUVYMEY0eExlTXdoYWtlU05FbWt1OUI2dWVmakhvRDRHYXFFRll4cnBORnliWm5RSHZTRFl3ZzVMWDlVc0RvSXpNcmVrQ1hxOHZIVTNlMEJOa1c1UXpSRWRjcXVXNW5Cb2NIV1U4UXdhVWNPV3BwdzgzWHRleGNz?oc=5",
     "https://news.google.com/rss/articles/CBMigwFBVV95cUxObG9Dd3RQdnBpd3BRcWQ4dFF4QTc3bTJGQ1QzN3VfWk42clB5Z3lCVEZQcnBTR2pRcVNtR1dmRktqWWFhMmRMYUloTnBoOGs1eWZCS01Idzk3Ti00NEZuTU0wYlo5NkVWYlRWdThxZmdMSWtLZnVvWUhIWGMtWncwTldvYw?oc=5",
@@ -7999,15 +7992,16 @@
     "https://insider-gaming.com/ubisoft-cut-rainbow-six-budget-millions/",
     "https://insider-gaming.com/rainbow-six-esports-major-changes/",
     "https://insider-gaming.com/nyt-connections-hints-solutions-december-21-1289/",
-    "https://insider-gaming.com/iesf-world-esports-championship-2026-winners-crowned/"
+    "https://insider-gaming.com/iesf-world-esports-championship-2026-winners-crowned/",
+    "https://insider-gaming.com/virtus-pro-says-goodbye-to-esports-world-cup-winning-pubg-roster/",
+    "https://www.hltv.org/news/46291/top-20-players-of-2026-introduction",
+    "https://www.hltv.org/news/46288/media-dav1deus-to-return-to-9z",
+    "https://thegamehaus.com/nfl-draft/nfl-draft-prospects-in-the-2027-rose-bowl/2026/12/20/",
+    "https://thegamehaus.com/college-football/2027-rose-bowl-preview/2026/12/20/",
+    "https://thegamehaus.com/nfl-draft/nfl-draft-prospects-in-the-2027-cotton-bowl/2026/12/20/",
+    "https://thegamehaus.com/college-football/2027-goodyear-cotton-bowl-classic-preview/2026/12/20/"
   ],
   "title_hashes": [
-    "51565cdaaca61f0cca1321f9b637e20e",
-    "f5ab61b65f0f844af299ebedd7d7a765",
-    "e857a6a0e865dbf8e284f504c4cfc50b",
-    "432af152eac4f6fc6dcc4a5b085e9267",
-    "25cb1e20d8697b27cffcdcde84062d86",
-    "e846ebe10d1a1c21ffe0ea605fe211e0",
     "cabe63eb30c112d968651958358191be",
     "ac54f8277b5e2efe6f1e3ad0e613c393",
     "e6a8cd219d161d3762c5ada323f3eb2d",
@@ -16001,7 +15995,13 @@
     "6f4a4a9934279decf33e13f705e7bc2b",
     "c709ae0b8e53fb8e46beee90ed8c6999",
     "d7eb69721e3eed93ec6fc9982ab011df",
-    "8b8564b0435528ffe9fe397e5d7d31f9"
+    "8b8564b0435528ffe9fe397e5d7d31f9",
+    "41170420c08897577ec1e671689afd6c",
+    "8d2cb1c20914cd80672bdaa1c49cbf9e",
+    "30e2eda32b789f778f7c5a37e496c32a",
+    "f63c035aabf7d3e4395f4fba36fe0ea1",
+    "2e2c21f975369516df266cc0134babcd",
+    "7c2d0c2ada3d94f4e4f0542fa29e9c9d"
   ],
   "transfers": {
     "pages": {
@@ -20888,6 +20888,26 @@
     {
       "t": "2026 across appeared banten been championship crowned esports first five have iesf indonesia post seven winners world",
       "ts": 1797796424.311411
+    },
+    {
+      "t": "announced best cup departure esports goodbye has its one post pro pubg regarded roster says scene sudden team virtus widely winning world",
+      "ts": 1797796429.2659845
+    },
+    {
+      "t": "17 20 2026 begins countdown earlier introduction little players than top usual",
+      "ts": 1797796432.9650676
+    },
+    {
+      "t": "2027 against alike all allows analyze bowl chance competition draft each eyes fans game gives here nfl prospects rose scheduling scouts season solid",
+      "ts": 1797796436.2963235
+    },
+    {
+      "t": "1 10 11 12 2027 3 bowl deacons demon features forest games here longhorns make preview regular rose season texas this wake won",
+      "ts": 1797796439.8926044
+    },
+    {
+      "t": "1 11 2 2027 bowl classic cotton dame features fighting goodyear hawkeyes here iowa irish notre preview",
+      "ts": 1797796443.1933851
     }
   ]
 }
