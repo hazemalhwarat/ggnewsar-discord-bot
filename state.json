@@ -1,20 +1,5 @@
 {
   "urls": [
-    "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQUTBReG8tRFFpYllxRHJxQXNMeF8zRGJLUUdlNlZhakdubUJicUFLWVZlQ1NIUFhjc3RWbEx1aXE3b00tVFdURGxnSlRRLUlJaW1wUG83TFhjRFl5czROZTQ3MTU3eXMtbmh5US1IeFJ5ZnBoOGZueXF5dFRaU1VQek5rekxFb0UwQVp4RTFiR0dob1pqRG1aNTBtUXpnZVFQdEEtQ0VMRG1XWVk?oc=5",
-    "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNR0tXM29mdG1pTHdJd05GdnRHczNOOFAtUnk0eFBLc3JyTzBHdHF6MDVMTXh3VHhrM0xWX1lmOW5ycW5zYUVYMEY0eExlTXdoYWtlU05FbWt1OUI2dWVmakhvRDRHYXFFRll4cnBORnliWm5RSHZTRFl3ZzVMWDlVc0RvSXpNcmVrQ1hxOHZIVTNlMEJOa1c1UXpSRWRjcXVXNW5Cb2NIV1U4UXdhVWNPV3BwdzgzWHRleGNz?oc=5",
-    "https://news.google.com/rss/articles/CBMigwFBVV95cUxObG9Dd3RQdnBpd3BRcWQ4dFF4QTc3bTJGQ1QzN3VfWk42clB5Z3lCVEZQcnBTR2pRcVNtR1dmRktqWWFhMmRMYUloTnBoOGs1eWZCS01Idzk3Ti00NEZuTU0wYlo5NkVWYlRWdThxZmdMSWtLZnVvWUhIWGMtWncwTldvYw?oc=5",
-    "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNTFVaS2tTLXZQc1lMbzRhc2Fya2IyN3RGZVNReVVMRU5TaGJ5eHpBQm1xMXZ3UHgzVXFibUN1ZGVvaE9tTFpUellyM3NqYlJ6bWNSVUprMmlIeV85eUthS0RGYWVuNDFUdXJtdDFMNTVUam9DLTZaQWpqWndSQXlnOVNTX3FYN0ZSR1FPWW1xVDB1U1pwRUQ0UnFTY2xqYVZwSWtjdGgxQVViQkk?oc=5",
-    "https://news.google.com/rss/articles/CBMifkFVX3lxTFA0ZTVFX1hlSGd0ak52aWlURTRqQm4zZ3BtWVVOMDlxdTFJXzBzQVJzLUtEWEdPdFgtNTV6eTE1Z1AzUkJFNl9FWE9ReEFUZDY2R1lLaEpHRExFR3c4RnpUYVZaTTJabmEwbnZkMmlPRFRES3dtU1dWeEkxbWxHUQ?oc=5",
-    "https://www.invenglobal.com/articles/29251/azure-promilia-tops-popularity-and-revenue-charts-on-galaxy-store",
-    "https://www.invenglobal.com/articles/29250/overgeared-reaches-no-1-top-grossing-on-google-play-3-days-after-launch",
-    "https://www.hltv.org/news/46091/nemiga-inch-past-100-thieves-into-2-1-pool-despite-device-masterclass",
-    "https://www.dexerto.com/dota2/dota-2-pro-forced-to-play-in-front-of-police-to-prove-who-he-is-after-esports-bootcamp-raid-3419174/",
-    "https://gameriv.com/gta-6-car-upgrades-disappearing-fix/",
-    "https://news.google.com/rss/articles/CBMijAFBVV95cUxOUFJfRnViemZQS3NabU16Y1BnVENQVWdHUWhSUDljdmpjTEhEY2dnaFktX3BZX3E0WVhBdnR2RDlLdTVfYTF5dnQwdi1QUFlPOTg4OFZWdmdubVM0M2hOMmFNdlhyek9tV1JVV0wwU2FOUTV3T0xfaThzeVNiUzJjb0wydHZJMkZKSDc2LQ?oc=5",
-    "https://news.google.com/rss/articles/CBMiigFBVV95cUxPTTR6STBUNzV5U3pVdW9zWVFCSmpDOW9aeEhTNWsxdWVjQjZDMlhhN1kxMjBhQVN4NWxSYWczcjdQVTRSeE1BM2M2R1VVcEFyWDU4RnQtOHRoRUFqX1daNGpzZzEwRi05T2JKWkpuQ09DOVdqcmZrV0Z2bkYwaEdTZFBrM04wUHhxZWc?oc=5",
-    "https://mp1st.com/news/future-call-of-duty-will-be-a-new-sub-franchise-modern-warfare-4-conclusion",
-    "https://news.google.com/rss/articles/CBMihAFBVV95cUxPY2xqUjlsaF95MXlHbEdudWFjNkFLU2NYeEhXbUdjaURVVjFTdzFSRTNtOVUyZzFBbzRMVlJxUDRsMVYyM0wwd3dETE5zMUZ5d2kxNnVVNnpLYjY2bUxiVjRSTHF5dExNcVZOdjN4MGZCcXM2SFFDczJTczdGLUtBamZfWVc?oc=5",
-    "https://news.google.com/rss/articles/CBMikAFBVV95cUxNVXJoOTFXMXM4V3dxdG41TnNnUEpSZk4yVHRUcFV2TXE4a0pWQWNBb1VTR0p1bGxROWtOUDcyTEM5OVM5aWo5Y1NsVGdWNW5wSkFac2dnZGkyTnZMU0tsWncwM0ZBNDhsUjVkdWVmX0R5ZkU0VXV4ZGtyNW1wS2FYVlFlenFJRWQ5bk9rRk1oS3o?oc=5",
     "https://news.google.com/rss/articles/CBMickFVX3lxTE1kVUJJMTlYeGpHbVdYQjdvR1MxWTAtZlJORjNpS0tQUFVITkNLa2U2SnNVQ0hWNzczUW1SNnBxX0ExQ2tMMzJjdTFkOUxFTVJQYVdvNTY1VldPN0FxZl9STVlhTG02cVFXd2VXaGJMNlZ3UQ?oc=5",
     "https://news.google.com/rss/articles/CBMilAFBVV95cUxNYmtrZVhVRnVKX1lEb0tJaEo2M1FyRzV1ZnJNcVMzdXZyNnNad2puMURUR0RnYV85WHBPYzVyT0JKMWZ4VllIWUVVeGw2Z0NPS0pVRVhpczZQSVk1V1lkamZvN2Njc3NtNzBHa2dMTWFSWVcwd0NUa0k3MFl5dGRsUHZ0cTU2S2NYQlY0MkFXZ3J2WGdR?oc=5",
     "https://news.google.com/rss/articles/CBMinwFBVV95cUxQanpnNzVVZDlPanV1cjZxNWp5N2Y3U3IzSzJXZE9UeEp2STBxOFk5R25oZFNUcERpSkdiMXI1dHQxdkg5YlU0MlFIQWt4eVBxRElpTnNQdEJZcTFLMFBvN0pjTnpsaThXTzhDWHEzczRtcXBobUxtdUg3WXZ3eWRzZDNjd0JnTk5CWEJWVFVxT21UT3FjWHpsbzRNNEhFZXM?oc=5",
@@ -7999,24 +7984,24 @@
     "https://thegamehaus.com/nfl-draft/nfl-draft-prospects-in-the-2027-rose-bowl/2026/12/20/",
     "https://thegamehaus.com/college-football/2027-rose-bowl-preview/2026/12/20/",
     "https://thegamehaus.com/nfl-draft/nfl-draft-prospects-in-the-2027-cotton-bowl/2026/12/20/",
-    "https://thegamehaus.com/college-football/2027-goodyear-cotton-bowl-classic-preview/2026/12/20/"
+    "https://thegamehaus.com/college-football/2027-goodyear-cotton-bowl-classic-preview/2026/12/20/",
+    "https://thegamehaus.com/nfl-draft/nfl-draft-prospects-in-the-2026-fiesta-bowl/2026/12/20/",
+    "https://thegamehaus.com/college-football/2026-vrbo-fiesta-bowl-preview/2026/12/20/",
+    "https://thegamehaus.com/nfl-draft/nfl-draft-prospects-in-the-2027-peach-bowl/2026/12/20/",
+    "https://thegamehaus.com/college-football/2027-chick-fil-a-peach-bowl-preview/2026/12/20/",
+    "https://thegamehaus.com/fantasy-football/fantasy-football-week-15-tight-end-rankings-and-updates/2026/12/19/",
+    "https://thegamehaus.com/fantasy-football/fantasy-football-week-15-wide-receiver-rankings-and-updates/2026/12/19/",
+    "https://gameriv.com/valorant-vanguard-bans-cheating-other-games/",
+    "https://www.hotspawn.com/counter-strike/news/cobblestone-next-cs2-map-pool-change",
+    "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQNHVfT3g1d0FzQ1g3UEZIVFEzWjV1R1dtNUZxSDZRVXRBSklOY3Nld0hBWjMzMFRTcUxqc191WC1GbVFhWjltVkVRYnZjaGI1ZFlPNkJWd2lBTmlyRU1HNDBFcVJhbzI0RlVZUURpQXJMLVlweEtEeWZac1dCQW9kS2xFUm81eGZf?oc=5",
+    "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQU2FZX29YNVJIbFcyY3dMdkZXdTdvNkctX3p5UFNYR25XTUctN2paUXUzVmtzNmY0YjQ5a3pUaFJmZUU0VWdoR1E5OVRkVXFWbWJNQ2ptYUF2UlVTTVNhNGJGaFNOVnhlcTFUOF9pN1hfbmxHdi1xTURuT2EzWWx4MUZsaDF5S211?oc=5",
+    "https://news.google.com/rss/articles/CBMie0FVX3lxTE9NdW9pa2E3N2Q3SnRLeGhyV0FBOFUybloxQjlpYmU4RlJ6OXg1Y0UzYV9LY2FYMU9oY0w3Nk43bnl6bEZqZHhaNHpKdzEzTVlyRFgtbzhnWkJveUljTFVGaG1id2c4MHR1VXphbjd5cnl4aERmNFA0OExzYw?oc=5",
+    "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9HSmI2UlBxZkI0Rk4wUnpkcmR3djFXQ3I1UmRibVYxWDgxVzgzcXlRY0RUZWMyWjdVbjNUd2ozeHoyV2l4Y3JyUXJya2RjWGRNN0ZobWNWN2lVV2Y0ZThiS1lNQmJVN2oz?oc=5",
+    "https://news.google.com/rss/articles/CBMihwFBVV95cUxPMHB6dnh6VWZHRzNVQXVWMm45S0lRRkJ0SUtCdjNZRHFaUWtYSTRkRHNsTFdNUGdqWGJVTy1CTnRZMV9aUDdtQ0EzNUhXcnoweThKc2NTUG9PQlpaSFFWazZzWmFKc3hRTjZLQXdUMGpzODl5WEl0MUlGb2xpS2VMQUk0OVF5RG8?oc=5",
+    "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBza1ZBR01QNGRfX24wTGdSVUllN0t1MXFpZ3ltNEl5c0hVcmZSNHYwbWdmNk5iY19mV21QTU9yT2lkNi1kYWdfVUpQYXB4SXR6MjZrZVFfT2VMeVdaWk53aDR3ZUxpdw?oc=5",
+    "https://www.talkesport.com/mobile-gaming/bgmi/scoutop-bigg-boss-20-third-place/"
   ],
   "title_hashes": [
-    "cabe63eb30c112d968651958358191be",
-    "ac54f8277b5e2efe6f1e3ad0e613c393",
-    "e6a8cd219d161d3762c5ada323f3eb2d",
-    "f432c5a41b6bb9970b20d90b38e2b315",
-    "135d042edbf823922b44910b25a0d872",
-    "1189b732edb328ed66680ff5e398e04c",
-    "dac777f072674bbe26fc65dee8801a65",
-    "11a73d126a01bb7e18221f9f5f99bad3",
-    "109164a53d942545f6baa38547e7214f",
-    "fb1674165eae0675158f00528ba47d71",
-    "37ebd33e7997cb699f3176bf8734d420",
-    "141462341531c57843442ceb83e74856",
-    "ddaf34a37001cf286652998540d501ed",
-    "7f86c153faff1fc62ec6ce960962b1e6",
-    "e3ebce170f2daeafbcd047ea082809c4",
     "2654492cf1282a44f8e21c050d6012b5",
     "d0e3ff7b4821275b72de915e0353c768",
     "cccb8d0c80ac626c230d905809b41e3e",
@@ -16001,7 +15986,22 @@
     "30e2eda32b789f778f7c5a37e496c32a",
     "f63c035aabf7d3e4395f4fba36fe0ea1",
     "2e2c21f975369516df266cc0134babcd",
-    "7c2d0c2ada3d94f4e4f0542fa29e9c9d"
+    "7c2d0c2ada3d94f4e4f0542fa29e9c9d",
+    "a6094e7f0300984ec25f3b2d72891049",
+    "1e87d606fd7e32ed6a92864e10cb12b6",
+    "d814337c36f3206bae394b4b4d47516d",
+    "02ff7f2aaa57b4ac4ae29455bbfc8a45",
+    "9acf920c846f97e88a91ca008e2bfcb2",
+    "2c43455ebc97d6ac17467d1aa96bc494",
+    "d00b6603d67cca8f0ec0d4c38d0df298",
+    "d5362fbc89af6125cc94c14ddd3fefc0",
+    "24f8b75a155b778aa939f9c1eb7b26d1",
+    "8f495cb717264b348a336b51f56d66b8",
+    "8edcbe4298b00bb29c66df99bb2b1d31",
+    "8ee9f3f8a229d3f5f490dc7ec004a9be",
+    "d0e3ff7b4821275b72de915e0353c768",
+    "b572e4683184c4c3e5975da421bdf463",
+    "df1ef1dc1f393aa61ea9bb8185ced0cb"
   ],
   "transfers": {
     "pages": {
@@ -20908,6 +20908,26 @@
     {
       "t": "1 11 2 2027 bowl classic cotton dame features fighting goodyear hawkeyes here iowa irish notre preview",
       "ts": 1797796443.1933851
+    },
+    {
+      "t": "0 11 12 13 2 2026 2027 bowl features fiesta games here hurricanes make miami preview second straight their utah utes vrbo won",
+      "ts": 1797796448.1296127
+    },
+    {
+      "t": "1 11 12 2 2027 bowl bulldogs byu chick cougars features fil georgia here peach preview",
+      "ts": 1797796452.4081216
+    },
+    {
+      "t": "8217 addressing after anti banned call cheat cheating cheats claim community could debate despite duty explains games get has head intended koskinas other phillip players rainbow riot siege six sparked they using valorant who within you",
+      "ts": 1797796455.7049036
+    },
+    {
+      "t": "8217 active change choice cobblestone cs2 duty have honestly making map next pool pretty quietly returning seem seemingly surprised teased they valve way",
+      "ts": 1797796459.001621
+    },
+    {
+      "t": "20 after asked bgmi bigg boss day december dsa evicted fans finale finished finishes grand him jonathan make post qazi scoutop star third top touqeer two vote yung",
+      "ts": 1797796462.2697296
     }
   ]
 }
