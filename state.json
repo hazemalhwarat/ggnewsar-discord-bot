@@ -1,13 +1,5 @@
 {
   "urls": [
-    "https://news.google.com/rss/articles/CBMigwJBVV95cUxORmpiLWxDTHhiTHZ4bzNqcmxKN3lCbUVFZzh6VGY1ekFWYmt6WEFiRk1lR1Z3OEZBVC11bVZBVGl6TnpPMmNwUXZ5Sk4zNS13UnB4d2RPTHNHYTNXaGRGX1c1c2c4VTRmSVFRMWdTOVozcUljdjBaUjZUbGRMYmJJQlhRbk5OREh1NWZNUGF6czhiRHVBcWg2czI1c1dmcmM4b29TMFFaQjZLWGh0OU13THhjYllDYmNHX3QwTzBWWVhqOHVVdjE1blBfSEx4dzhhM002bUZONEpjN3djUG1iS0Y1SWJBNDUzYU1aUDAyVkJWNzdSeVp0S21ySjdoWEVkSWVz?oc=5",
-    "https://news.google.com/rss/articles/CBMiigFBVV95cUxNOTlUU1FmcVp2Rm9VclMzQ1dzbnVIMGExSzBOT1hBUnM2cHNjZWV0bWJkdjNsN0dCRFBNMi04QnJfdmN3MGVUSVNlMUNsR3pyUERxek90dGtpVEsxV3ZIaFI1VjFZQ1BPTzdIeVZtMjJLT292TExEVTdfWHJOUnozakNKYS1leUNab3c?oc=5",
-    "https://news.google.com/rss/articles/CBMib0FVX3lxTE10Z3c2Nk9sNGNnazByUW1sd3psSlNtdFJBZERTN0hmWEx2ZkVEeTlxSk44YmpSUWVhZXVSVG0yZmdEYmUzZUJpd2hDbUVoRF9NeDBkNHNXWXpmaEEtTm50TjNhVVBYRmlMclJxSVJOZw?oc=5",
-    "https://news.google.com/rss/articles/CBMiP0FVX3lxTE5Kd1l2TzVUWG9Fb3c3UmdTQ0t0LUNaaHJKeDFFVVowa0tDdUNfTGY3WGJxLUV0WmdzdEFXaktwWQ?oc=5",
-    "https://news.google.com/rss/articles/CBMitgFBVV95cUxOemJITnhqTS14UHIwMEY3Y0pqYnQ2cTFnOWZqSFlUcno2el9kZzRCZkRDdk1uTlhyclFZVzNZZi1wWGRuTDUydzdqNVFWaTE5U2dLZ1U2QmdPcDFnbTlfRm1ZZW9QamowUnExT1dYWGpUME04V3VuZzZzdlIyWWg1UkFKSE9pSEtpb3FwSUtzQWNHTUpHbjRmSWZlQmlZZzZrNW02anhWd1hzVVp4U19rNnFqalpZZw?oc=5",
-    "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQcWpNVmJTSGJ5U2pEMGxkZHU0SHBiVTdsSVpjaXpSbUJpdDVqZEJKZnhSSjZLczQxVldQazAtSkpaSWRVTFFFMzU1TWdPQzhzczQ5V2FWM0FaNkV3YVByckJHakJjRkJIUEpiQl9iREdUNGlMLTNKT0dlN1ROSy1xN041MXN0R1F3ZFNmclNOUFExbXNzbzFHeW53bDJnMkRRTkhUd25KWHpBUWxHMFh0VDUxbnJqTDlTQ2c2QkJxQmlheFdXU1ZteWtlRUtKY3JyUnhSeDd1bm1ndw?oc=5",
-    "https://news.google.com/rss/articles/CBMiygFBVV95cUxNSjdTYUctQllhOHQzRWtzZU1ONjBUX3hDTzZjYUV2SE5vZEZQbW00TkJVY3JDdEx1QWJobXRPZzl2dFhWQlN5SDg2SGxMdGhRRFQ1Ynp4RktTR3Yxa283eTNsLWNYdThkMHFHdWZMSktrMHBDTGZwOWJYWHJlVnBzbXpNQ3dlbWtaYkVHemJBQ0k0bDNFemtFR0NERUlGR1pGS1RWQk9uXzdlWmFTYWlxVDVQMkNYVEtQMDV2T2VGaV9Zdm1GR2dfbk1R?oc=5",
-    "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQYVh2OGpXUlpvanhmUHdMWGM5MlFmRWF2WEdPZ3hKNlJ0NWtwMEVkejNNckVObklWNTdtYnhhTldNVDF3TGhUQ0F4VmN2Q2ZiQVI3V3NZWmVCa2dJN1cydGJFRWhFNml1TE9ncXJ4SHJWUy1zd2JROGVPbUpWOXhYSW95dGtkYUhQMFVqY2VwZVJmT05qaU1jUGlUbkRTZENzSUEtdnd4cnFjeTItTzVmYTNycGtNNm5hTkhfTHhjRnluXzk0dm9LbGJGbXZ2NmtZ?oc=5",
     "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOQk83TFVIMzZPbHNkTHFWQ0RXZVF6Nm1oTE9QNllXdURGSzZsMGxUV2xHNTdGamYzSlBZNDg4Tk5tMGo0dkp0TmJfQWhScEFZZFJ4Uld5NzMyUzhsQS1pc21oZDBxTnJGTHZ1enFOWUJ3dHlRUldlVFdFdi03Y3ZMR2lRV1VfMUVaQkRGZHgyX0JyOVU4a0ZRWDE3WTEtbVltQU10Uk5MbTRHR0xOZVZzejVQVjNjWXBvMXdDVkNkTW5PM3FXZVd5NnQyLXFLUXdSTWYwYUI1dnFmWExWWjFWR05vTDM5OVNTZG14QlJlYVVKMjVMVDUxZ2c2eWRvOVNzZFp2REVIN2dTMW8?oc=5",
     "https://news.google.com/rss/articles/CBMibEFVX3lxTE83M1hPeHVlc0ZCVlpKZVc2ajl3QXg5X0VlRTJVQVM4OWpPdW1NV0V5ZGtnWmlCdDRvVW9GcjRJWXVzZXVObHZRd05Xc0lXcFNPY0NwWTViWWFyUTZLUUdua3FlNVE0cDdnSFRSLdIBckFVX3lxTE1kb3ppNU15TXlvNWNqZVFpWmF3bzlmdEc5X1l2YkYzaDVyRllaNFpiLTdfNlRESGNxb25GOUtOc3puZGlsYk5HT01SWTZCREw1VmxNNkpxMWZReEFYRWFHX3VtNFBjN3VvLVlTbGs1U3FjUQ?oc=5",
     "https://news.google.com/rss/articles/CBMitwFBVV95cUxOOG8wSWNTUVFneGJlUWZndVhYRk1ZeVNZLUdoU0dDTDFmOFF1NVhnbi1SQkZqaTRiaFdJdkhlZmZNSndmRGtqakhMN2szUDhVblRtZkpnSzNMZXZ4UTMtMjl3MjZkUTlTdmZhVnJBQTZmeDFHSkVHVE1KbnRaVlBkM0tNTmJneVNBZWZzajhtY19TUE4xVlotdEx0RzdhYUVoWGE0eFM2T21Jc0JaSzE4TnBSTk10YlHSAbwBQVVfeXFMTmYxTmRpUk9QVXFvVl9LU1FBUkhicG1Zcmw2U094X3BrVk9qZ0F1ZHpkbGdwcnJpUUdaSjBQS2dhVElVX1MzSVoyWnRMbXVRaHYyUGVDZFJocHdfLWhydzg0WDgzMUZ4VWhKa2Z5RzFaY214c0ZrelFYaFJIRThWYzN1dHBuczBMOE5BbElSWlFicUhTekx2S0tyalFJd1I4VHZ0ZlY3dElmMnJjanBOb09kVGRCVllaU1QtU08?oc=5",
@@ -7999,17 +7991,17 @@
     "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNdnRNYjRFTEgtM09QbWdKUEhPd1R5UkRTRHFVNmwyVW5XdW14ZHBrSUVveEhwT0JDbHNNMWhwdVNyVXE2V2xDdVhUWm1oT0dmSFpaN3lZWmN5SjBOa1h1SGxQbmU0dmFScGloVk1nbG1qTGZ5MTE3aVg2ZjBzOWxRaVpFQ1VTS2YtY3JEZ0ZxM2FpWHdPYzViakR4Wm1LOUN3dlFBTmpJbkFwb1FoS2ktOWxDMzhHRGxZcWY2OTU4TU42WHRSV3N6WjN2VFN0c0l6VHJNZ0FUWUgzX255ejFzOC15Rlo?oc=5",
     "https://news.google.com/rss/articles/CBMibkFVX3lxTE5UeFNFZTJFelpwVm9jcUhRSmM4S0FhUzhQQ3FxeVhSRUVGbWxxUE1PMnJBekJXeGJybUpNSnN4Z3d5cEU4VVpIT2JPbDZoRmkyY3lGUTJkSXl0enlsYXdvcVBsZW9aUmtObzJ4NDV3?oc=5",
     "https://news.google.com/rss/articles/CBMijgFBVV95cUxNRXNzWmFDSDZrcTliM21KX0ZZYk5jNlhidEpDWmQ2SlktSGVuSlk4NnZVQVQxSlRHZzdkZnRncU9ab0k3ZVU5WmFubFVfWlJUUWgwS1ZLcWJvVU5jZUxIT3ZuRlBHNGphZmxrV0M3ZUg3X18zVm00V2xaT2ZkMElDTlBnZGs3MzRCb09kNXpR?oc=5",
-    "https://news.google.com/rss/articles/CBMiakFVX3lxTE1WMEEwWC1MRGstNFNtOVFyOUhBODIxQWVYTzdmZk5nQjVMM3BrSi0zbWdHZ003UWpyRHFQRGVpZ1hfT2VQRTAwSzd2Mm1XOWVXY3lndlVzbWNLdU9sZlN0NDVrYnl0QUZ6MlE?oc=5"
+    "https://news.google.com/rss/articles/CBMiakFVX3lxTE1WMEEwWC1MRGstNFNtOVFyOUhBODIxQWVYTzdmZk5nQjVMM3BrSi0zbWdHZ003UWpyRHFQRGVpZ1hfT2VQRTAwSzd2Mm1XOWVXY3lndlVzbWNLdU9sZlN0NDVrYnl0QUZ6MlE?oc=5",
+    "https://insider-gaming.com/cd-projekt-red-lady-gaga-wont-sing-the-witcher-4/",
+    "https://insider-gaming.com/lady-gaga-discusses-the-witcher-4-role/",
+    "https://insider-gaming.com/gentle-mates-win-project-blender-2026-phase-3/",
+    "https://www.hltv.org/news/46292/fissure-playground-5-to-take-place-in-china-four-2029-events-unveiled",
+    "https://www.dexerto.com/dota2/dota-2-pro-forced-to-play-in-front-of-police-to-prove-who-he-is-after-esports-bootcamp-raid-3419174/",
+    "https://mp1st.com/news/future-call-of-duty-will-be-a-new-sub-franchise-modern-warfare-4-conclusion",
+    "https://news.google.com/rss/articles/CBMihAFBVV95cUxPY2xqUjlsaF95MXlHbEdudWFjNkFLU2NYeEhXbUdjaURVVjFTdzFSRTNtOVUyZzFBbzRMVlJxUDRsMVYyM0wwd3dETE5zMUZ5d2kxNnVVNnpLYjY2bUxiVjRSTHF5dExNcVZOdjN4MGZCcXM2SFFDczJTczdGLUtBamZfWVc?oc=5",
+    "https://www.talkesport.com/gta-6/gta-6-online-leak-crossplay-co-op-missions/"
   ],
   "title_hashes": [
-    "acec87dde6f4915aec18117083c0f252",
-    "6a26608b23164241204361b909ffa26f",
-    "b0af32418f26cf454c45153bd2e00b5d",
-    "19084d558b1babd5506cb75167996adb",
-    "b8f936c99092820dbf120d5d19561400",
-    "58edf799b9d056c276f4f86810bef1d9",
-    "5d31aa0cb8ec5f42d1d6d7539bf4c3d9",
-    "84d7c9893fe47ea8d4ce2daf8cb940ea",
     "062177f1b66543d9b36d39f64ab406fb",
     "fa63b935e74f3f09f0c91db811368d44",
     "8ff383e7b542c24fabae7cdb1e76c4c0",
@@ -16001,7 +15993,15 @@
     "ac7c6b17dd8f7cde35ed5e08c897b3d2",
     "71282ae6cb266fffa52f569e2811f1c2",
     "b65fa7501cb6d3f7d5095a7faef86787",
-    "ddc3e6d0866145e56d2599aa29f13745"
+    "ddc3e6d0866145e56d2599aa29f13745",
+    "a5fa5999739b6b8f8a2a5715d75989b2",
+    "4ac8bc8eed8d17e86b04512053521179",
+    "0de3f9ea44d7fc6c02652be1366acca9",
+    "918317f2132e974d52407c4e2bd1d215",
+    "b988aa0bf32a8630deea5fb05c48f11f",
+    "d769c33308f70c47f500a0b13289cf73",
+    "5ae9d5185838ebece965a636f4303266",
+    "9fbbcdd1d8be7473e1fca4a8da759e81"
   ],
   "transfers": {
     "pages": {
@@ -20940,6 +20940,26 @@
     {
       "t": "arena aspiring bgmi dhoni dynamo early gamers gaming goo google jonathan judge lan mumbai play played plays post pros showmatch talent tells their then told young",
       "ts": 1797796474.145227
+    },
+    {
+      "t": "4 8217 confirms director disappoint fans gaga her interview kalemba lady not performance post promises recent sebastian sing stated still will witcher won",
+      "ts": 1797807645.9185588
+    },
+    {
+      "t": "4 aiming capture fans fashion felt freeing gaga honor lady makeup motion post recently respect says stated that witcher without",
+      "ts": 1797807649.4086864
+    },
+    {
+      "t": "2026 3 appeared blender down first gaming gentle has insider marker mates phase post pre project roster season set strong valorant win winning",
+      "ts": 1797807652.9073427
+    },
+    {
+      "t": "2028 2029 5 also changed china dates events fissure four has its one organizer place playground take tournament unveiled",
+      "ts": 1797807656.3185773
+    },
+    {
+      "t": "6 8217 about auto claimed comes crossplay datamine details games grand gta has latest leak missions mode more multiplayer online post reddit revealed reveals rockstar says series theft version xbox",
+      "ts": 1797807659.7652504
     }
   ]
 }
