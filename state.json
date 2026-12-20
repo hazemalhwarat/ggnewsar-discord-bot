@@ -1,17 +1,5 @@
 {
   "urls": [
-    "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPbW9DQ0NWbWo0MGZIZWFpSnNFc2F4TXRRU1B2VGk0YWlXR0x2QUdfZmk2VF9xSTRLeDlsT3RlNTF0TDJfQjVNSFhDaXJBN2RJYlFSQXpKWFJJdG5YN01fc1VEeG5hQUZEZHNDWUs5clBublZfcmdiQWxZNDBlbVdLOUdvYnJQay1oTk9meUU1c0I2VHIwRzlkVE85eExqazREV2wwM3lOYmVEQQ?oc=5",
-    "https://news.google.com/rss/articles/CBMisgFBVV95cUxQckRPWGJpQXJrZElyUFVLM0V1N1JKc0x5MENUZnJpdFVkS3ZodWhvRWpVbmY0a2RPQnVpczF6aUNNdk9obkdWV2hRQkJLbWZqRmlPcGVRWlNWdDJWazBBR05zTmlPSThuNlFjOEpHNmgyQkM4T3JxcndZVzBkNTd6X29ueUtGU1I4TzNvRFpCTXpjb3VhY0NhZlpTTnBzVkNaVWswdE5lOER4bWNRQlEzdmpR?oc=5",
-    "https://news.google.com/rss/articles/CBMikgFBVV95cUxQWWpuTHk2R1JveVh6ODNMNktuRmcyM015SEw4dTJGZ1BDUEFMc0NuVnZwcE85THZkWnZjT0tMYldHb0hPckNLRDZwRUdSNHdZV3VrazlrNkZUS1J4ZUx0SG85NGRTRVBud010YjZZZDk1TWd4VnVnY19HUWVRYWl1azctTTk3eHQtXzRjYmUzUzdpUQ?oc=5",
-    "https://news.google.com/rss/articles/CBMirgFBVV95cUxNS1lyMFNvTHhkX3hXQUNyMUhiSG9XSGMyZkI4NlVva05DOWpRTkV6Q2NlMHJfTHVzLXlZWkNSZE1NT0dOUWp1M0daY1kzZnRyM3UybHhTN0ZnRHRVcXJmaDVEUXV6NGVWS09nN1NWZHVVNHZXUUFteUh5dU5OVm1BTjkybTZaQ2ZnSlFzRUhJQ3BHNmhaRThsS2RtUXZkZ3YxbHF3ZlF6NjhrUEZoYlE?oc=5",
-    "https://news.google.com/rss/articles/CBMivAFBVV95cUxPS2lMQU1uVF90VzZEYzd0NDFaMnMzWWs0Q0pDVFBlM3ozOWtHX1hsMkpBbkN4S3Z4LTZ3SV9XajNFVFF4X1JYSHlZeW1KSXE1cnJTRmpfRkVNaHg5eVMtZmNGRzRSYTZGeTRwaktZNW1IaHhJa2NYU01nbllVc000WnFhVjE0cWpSbkljT2Z0NlZ6TFBPZXZRdmd3X0FjcGdnV0V0TThCRDV2MU53bXJsS01RUjZLQUx1Z0l4Rw?oc=5",
-    "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQV2prUVMzNGZsdWhqSjVwSndFbXVvM0l4S0F5a1hJTmxRZWwybk0tQTdHcjc3azZoVGI2bWMxOTZQU3lPOXBtaVBuY1djaEJyejNrc25DbWVaejBDTXVHNXMxNkVpR2FVWEFJSENyY3ZuMFZjNi0zVGxvZDlyR1NwcmwyT292dU9wN2hhUFRaWEFReTBKdmhjYlUxcURPbTA3WXR4c1FMbjdzWHlLaUh5cHpJcWlSb0lyZC14cU9ETmRxVXNTSXpRMktlRFNXVUg2dzJpR21MMjdGc3ViNXpyM0dfQTZYdw?oc=5",
-    "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPdHpRQy1IbzBRcjVHV3JmUExyejl1TTJuN1gxMmxZNS1nVTQ3V2pFWG9RendyLW1BWjlNS2tOZE9ENUZQbzJsYnBmR0dEd1lrTURLaXg5VlBsNzdGdDJpSlZLd3d4c1NqbFkxU2JYUlkwbWJaMEd4aDN2RmV3WWdGMzV0bkxueHB4aWVGNnRadmlXV2RmdHZmRGl0Y0pJUXVtal9RNUZ2TG94U041S0xNM2dDOXFuSGEyVzgzenlNdTI?oc=5",
-    "https://news.google.com/rss/articles/CBMiigFBVV95cUxOQnctbjJPSzBWWUlJN3lxdjY4ZTN2aUgxRmtKOVFjTUJ0S2xBU3dpNEF1OHlydHgtNDZiN0lBd0FzRDhZRDQ0MURsaHZYMkJVWGMyQnQteXh3dkhkVEVnYWpFc05wSV8xeHlVWkNTQ1U4Y3pnd183ZE9XSm5nNENKTXZ1MGZVVW5oLUE?oc=5",
-    "https://news.google.com/rss/articles/CBMirwFBVV95cUxOTGVieFFwdWRLeEdoZTl3NHZYUFpxdzJubUFHM1VHTTlyUnBocGQxNDVONTFyNWtBTmdBS0lpd0xhSDVyZ1RGNUNxMUUtbWVPakpXXzhER2FFbnViSFpiTEpFcXpob3pDYVJuaXdnX1Y0LUVrcEhIV0h2SDJJZkVjUjVFc01SdFV0XzlYV0lKbEV1YlpGcEM3SFJXcWRYOWpkWmE0b0FGdFpXSENrYTFJ?oc=5",
-    "https://news.google.com/rss/articles/CBMiowFBVV95cUxQSjkzZnZyVXBjLXB0Z0FmNHU3THVrOU4zbWNaempJVlhqREdLX01oNUp4Z2pxaG5tTjJkNXdLWnFhcEdpZkJUWk8wb0FaY3NhT1hoNHhkX3R4WUZRbXJCbVNRSFVueW9zU2NhSUVCeklPUi1URVN0RHBuUWQyNGxUOElnNnZERVhnNjZqemUyMGhKLXMyMVkyVVktaXJYWkNiWG00?oc=5",
-    "https://news.google.com/rss/articles/CBMihwFBVV95cUxNbVpCRnl4NllhQy1vUnoyZmxRc3JPNC1jVnU4WTJGYWNTWWUwU2VlWFJHSVhEZktwXzFraVMwZzQ5ZDl2R2J4cUxBQVhtMUF4NUZXcmZhbG1MeVhOUU0ta0V4eVk2RldodGREdE1mcDVHdjFPMjlCYlBDM0s1TjVjbkp4YnNoVnc?oc=5",
-    "https://news.google.com/rss/articles/CBMidEFVX3lxTE9GSUNNYmFYRkNKeGp4eEQxYW5GcnQxa3JxaXpuTXdYZWgxc3U1Yk1SSUhySW9yQXV5UkZKRXg0RTEwNm13UXlmbm93aFgzQnVYYnRZdmU1TzBqcFNsdlNtU2ZiZ3RXTXBEWlFwVUE3NEU4alJY?oc=5",
     "https://news.google.com/rss/articles/CBMie0FVX3lxTE9XM0tIYmNIaGllblZOSm5PS2Vyc29YOXk4MWZEMmhKR3BuY1RJQWxjWW1sQkJLNEpPaHpOT1BLek9Ncl94TWJmaEQ2VDNhc1BaMVhLOEhBM1dkM2JGVjhudENLWW5MOEo1MWpJNDhiWDdVODB1TkFHRmVfbw?oc=5",
     "https://news.google.com/rss/articles/CBMidEFVX3lxTFBmb3liVUlnMENRd3pyZ2s5VnJIdUpyYjZWSmcySndjQWF4MHkwZXRXbDJRV3dSLW9hX0h3TmxKS2VrMU5XbUlEWW5rRzVVaEhYOUp0RUpsQ3FsZE8xOWJrSExQQ19sbHc2X0otLXRvTF9URDBO?oc=5",
     "https://news.google.com/rss/articles/CBMimgFBVV95cUxORllKTmpib0dldEo0VEx1OUZtdHBoQ0dkRVZMVVVUcE1wOUVDY1BJS3g4QTFaZjJLWkd4dmdKM3RjVU1ETjI2MXIxbUV0dnFkdjJxRElERmlwNkJwcnZ0QkRZU3d5NnFFVG5PTzBTWUE2OVhBdnF3dFpwQWViYnBRbmdCckdJNFhoZVI3UkJHNTgtWEV0Tkt3cTB3?oc=5",
@@ -7999,21 +7987,21 @@
     "https://news.google.com/rss/articles/CBMirwFBVV95cUxOSWdlejdnVTRnNF9pS2hCamxJc2QyWG10T01OZHV3VmtRNmlHdTdwZGhDS1VrMGFGMUY1T05nSnl4NjZhenA1QmM1QkVwd3NyRE9QY3VwaTNXaVNQbFA0Q1dvRVlWNzNQZnBrX0NaUFdORlpkQ1pCQy02ODJ5bVU2eTctNzVOSVJqLTlOLUxDdUZFUjhlWUx0b3lhbV90MTJTRTNFNkhmNmNhZ2c2aVB3?oc=5",
     "https://news.google.com/rss/articles/CBMirgFBVV95cUxQRUloU0hvSDhjUkk3SGJWbkYyMUMyRkd0OUVhbFRsOXNvWTdhdzdCNTRlRkxKbElQaVY0SkxFdlJyQktERS1KTWZOUEN4NU9FVnFaRjFHNFZra2EtSUc3MlJtbWhaVWEtdkxmdTdpSXJJaHlMVE5RbVhPZm5BdVpFS2gySHA2a1Aybmt3WkFCemZzemJCMF9wWFU3b2gtNUl1MWlveUMySW5ZX1ZiUnc?oc=5",
     "https://news.google.com/rss/articles/CBMid0FVX3lxTE40YUkyN1JYUnlycENIeWlDb1JEUjEyMkxYb0xzS3l4UHdabzF6RzJNV3JBTzNpOU9mRFBqR1o5YTdySXgxOWJWMVNqM3l4RW8ta3kxNDkzVnhWbGwtSXczblViUWFrMV9SdDNrM0V2bEZ6bEl3SzFN?oc=5",
-    "https://news.google.com/rss/articles/CBMifEFVX3lxTFBHTFVnN1ZRVkQ2Y3ZDSzZMcTVjbnZoamhlVmtyNG1uOHU5Yzd1TTRDNTd1QVNFclM2UG1VaEN6QUtTVlZ0czZxZUg1WnZ2T19EU0J2aGFQY2xTS2FfbFBoQ1R3QUFoVGNYai11empBbG1sOXM5WG5pWVZEeWQ?oc=5"
+    "https://news.google.com/rss/articles/CBMifEFVX3lxTFBHTFVnN1ZRVkQ2Y3ZDSzZMcTVjbnZoamhlVmtyNG1uOHU5Yzd1TTRDNTd1QVNFclM2UG1VaEN6QUtTVlZ0czZxZUg1WnZ2T19EU0J2aGFQY2xTS2FfbFBoQ1R3QUFoVGNYai11empBbG1sOXM5WG5pWVZEeWQ?oc=5",
+    "https://www.hltv.org/news/45991/zeros-road-from-local-lans-in-guangdong-to-the-big-stage",
+    "https://news.google.com/rss/articles/CBMif0FVX3lxTFAtek9WTHdfYVJxLVVHOG1aTjU4SWUxMUZBQWNKeHBDVGtWQURQUFlLTkRzTmUyeDNlcGs3WDZpQXpZM1VEQ181d2Q5UHR2MzR0NDZHeFJvaTJYaGt1SjRpMXJPWHE4NlRvS0FkUHlweVlJOWRDMmdmN2poTWZVcnM?oc=5",
+    "https://news.google.com/rss/articles/CBMingFBVV95cUxPbXg2WWFLSUJ6azl0dnBIOXQwSG82WkZ6ZEhoRHU2cmhUVmNFZ1RwbzBGMHBuWDYtS1laNUl4LUFIWXVWakgxMmhfRFk2eGVQQjlZWnVtbnltZnpWdTBacjJYcEZBdEk3QWd6eHUxSjZZTXZXZDRjcWREWkt1SlA0cUEzTG9rM2MzQXh1QkJxaXVsUGRqTVpZWGh2YXJQdw?oc=5",
+    "https://news.google.com/rss/articles/CBMikAFBVV95cUxNU19senZuNVFja0k2WlNjTk9Zb3RhV0FmWXlvTjdmX3Q0TUhRQzVCdGJOM0R0LU9QODJvUmhLdFNXODlRVkxhb2JNVVliMUJ4Vkx5MHFobUZWSUpqcjc3Y2VCS25YYWRWWktFeWlwU3I1X2hyLUNQcXlEeEM1YUN0dE9GLXphMHZNamY0OUZySU4?oc=5",
+    "https://news.google.com/rss/articles/CBMilAFBVV95cUxNVlVVZTJsSjRFS1hqc3FybUpubnF0VjF2OEU4NGxYMXJUTG5KSUp0c0kzVjN3NklPaXEzc3pVa2hjRHJGMVBnN21VWUgzYTAweGtTcEJHWGd0V3BRNUs0VjZXWm5fNEFIX1NaakdFdXg3YkxHOTVlWGFtd3hUQ0Rad19BaGRldkMxUHh4Qm1ldFV5ZWZU?oc=5",
+    "https://news.google.com/rss/articles/CBMibkFVX3lxTE5OT3lnRjBpQmRvQldzODNjWlN3Ni1MQ3VwT1hNUy0yZ3I0X3ZYcnRtZjNrS0dpdWdPajc0aGEzUWgxdVE5aExadUpMa3Y4ZlI2MWRLSVdRd1p0R21NaThxbmxIeVQyMzViWE5sUjdB?oc=5",
+    "https://www.talkesport.com/news/cs2/faze-kaysan-cs2-team-fan-backlash/",
+    "https://www.talkesport.com/news/gaming/roblox/roblox-wrapped-2026-shawarma/",
+    "https://www.talkesport.com/news/lol/korean-players-lec-2027/",
+    "https://news.google.com/rss/articles/CBMigAFBVV95cUxOdFJLRmFYN0NFdWJxZVVjOGRybFl1YjkwZENxWEFWdlBDdFFnSVZXVVk1Z0lfSUJRTkR6QmtQSDVnV2Rpc2xWY003eFVVOEhkc1lDOW1UcVluNXBDZGpuTUROUjU0ZlhqNzN4RTVyWDFjVkdEOEtreF9DdUMzOGZreA?oc=5",
+    "https://news.google.com/rss/articles/CBMimgFBVV95cUxNTVlLQ0xVLXdyY1JoRmhvUUJvVzJFcHNMTEtkS25kcHgxandDVjFWUkxFdmp5blFtWGhuM2lOcHhEOHczckxIS2VOb0I2RndHMDBpM0RCMldKOXNXSDVKMG01QmNqdzVZOGdFRzRjQldZSmlxY01mYWY0VVBpd1FJT1Z3N01YbXo3QkFIQWtDalpFWVJZRVdBeEhn0gGaAUFVX3lxTE5rbjRSSlJOd0xZb21DaXg0V0Q1UjJ0UVNrbVNTQzRraC1zTHh5cWNwd0g2aEgteWZKQUw3X0pNUWt4eW1ZQ05mTDI3WlBnaEFfeFRkWWI1eS1VM1Zia1N2SE5HZEM4Z09aczlvc2hNT0hBMzRIQldBbTZvQmFJeGVWckxKZ25YcW94TXNzeHhSdDZjREdfSzZVZVE?oc=5",
+    "https://news.google.com/rss/articles/CBMihwFBVV95cUxQeE9sd09pVHdrRG9VSE9UMW13ZE5vVWxPQ3hmeXhzS1VzdmhtZ2dWZE9rdWJzbVRGSkMtRFdQSUI3SUNoS1U4dkFId0tnRWNwNFJacGN3ZUNFbWU3NU4yTkxOYmxqTGlKY2lLTG9oMDB0SkxNczI1enlibTJ2dmNFWnVzZ05NT2s?oc=5"
   ],
   "title_hashes": [
-    "e85b56a18dac1ad2073ccead7f15968a",
-    "f2ab5fb218da8b84623f45579aa4ba11",
-    "74aa96a328e0946dd6e9b24f4fd360c2",
-    "2c4fd976f7f4a0e6d84dad827f73edc8",
-    "f06b79ce33ef401a548c04bde51ef106",
-    "8b182050921f36060570db2e820c8fa9",
-    "cbb98188bede969900dbf8a18f9d754e",
-    "baebeebeaae674af4dd7c7bb1c02d1a2",
-    "c5a1507794da15eab5e6851793591277",
-    "dbdfc813f8fb6ddef156f9792c0526a5",
-    "5c45bd79c6d6f105c312fb216d729852",
-    "b1852161532f3d43de2452bad7e8ab6a",
     "b5519fae5fbf4ae66dcc359b89c33715",
     "a921a3352651495bd92d79b3db2ff405",
     "58fc86e4885d980986817eaac9451d31",
@@ -16001,7 +15989,19 @@
     "3a10fb17675161deb2dd8294edcf02f3",
     "7471881e27b01223f90a4ef40358bcfb",
     "892d277dacd2819a1f428fd2ae50cae8",
-    "f75c8c942143afe343d3aa2b4a96e73e"
+    "f75c8c942143afe343d3aa2b4a96e73e",
+    "2e8ce236427e677bc47550685d876c18",
+    "960fa8de7ca3fef2067ef0ce4ac47492",
+    "bdd0a03ce80d1a8b9d2792a344b0da0f",
+    "e0f668c9b74dee1b69609ff2a4720b7b",
+    "385200ef920554cfeefaab5824ecd1f7",
+    "299dfc0881efef8f8b88560aab0f57a7",
+    "b0c24ad971ac62a88edc06c254215c2f",
+    "1b9c177acfea9cfc8e1cdd2e3fa0d451",
+    "ad24802b0f4d3fa763174a27e66b5c0b",
+    "05a04f190df39657d52a18ceaccfa074",
+    "2ee327628431df90a1f3e3bd4ca3cdf3",
+    "5823c306ceef6a6fa4f8d74a513621c7"
   ],
   "transfers": {
     "pages": {
@@ -20984,6 +20984,26 @@
     {
       "t": "1 act before dropping kickoff nbsp pearl reportedly sunset talkesport v27 valorant vct weeks",
       "ts": 1797717020.0544927
+    },
+    {
+      "t": "against back big first former game guangdong his hltv lans local looks opposition prospect put road route stage stronger test that tyloo year zero",
+      "ts": 1797726064.2173889
+    },
+    {
+      "t": "admitted away burn cs2 decisions esports fans faze fix frozen kay kaysan linked long made moves never owner post says team that told too twistzz vows watched",
+      "ts": 1797726067.602945
+    },
+    {
+      "t": "000 2026 240 56 85 about driven game hit horror kiosk million over play players replay roblox rose says scary searches shawarma shows those went wrapped",
+      "ts": 1797726071.008489
+    },
+    {
+      "t": "14 2 2027 6 8 country debutants field five france korea korean lec make more most nine player players post represented set south spain start teams ten than will",
+      "ts": 1797726074.3651314
+    },
+    {
+      "t": "attia dean haithem pro stats",
+      "ts": 1797726077.7571225
     }
   ]
 }
