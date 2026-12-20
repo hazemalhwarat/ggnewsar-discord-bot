@@ -1,14 +1,5 @@
 {
   "urls": [
-    "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBuQ2Z4V0JmQkdreUF0bmFrM2VrQjlUTTFhVE1vSEprZk9xTjJUdnluX3dPTDZkRmx3cmpGclBScXdvNy12WklSNW5sbU96UG8?oc=5",
-    "https://news.google.com/rss/articles/CBMic0FVX3lxTE8xb0E5dHhjNDZveVB2NGVKMFR5MlY0NzNRaWJ1Wlh6V1FISnJMSXRtalp4cE0yNXJDaDFNODhlUWdqVGIzWUhNMV91YWUwdWlnb2N6RHpHcHpvaUtJNFZmSzAtZktBWWlhU293dW03SVN1eHM?oc=5",
-    "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5WdWtEUmt3VjJ0UG1Hc3pERjJfTlFPR1FPYTdoTmpvX3hCOUZkMjJXWmVsRVRNZWNHdkUzM2ctM09mMTR0Rk1uMHQ0akRLSmNYWkFnbjkxcldxVm1jOUlYeHVR?oc=5",
-    "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBybWNfTDBJZENBMk1lbWRwd0h1aEViQU5HUHF0MURwdFdZTGtxb3BHRlBtVGw1eHh6b2ZQRmFWMXFhY2JiNDNFNkFXX0NOdVh5YnlBZ2xfcmNVajVRMzVTUXh5SWpJUXla?oc=5",
-    "https://news.google.com/rss/articles/CBMiigFBVV95cUxPRFJrUld1M2lKZ1lKZGR6Z3BqVy15UVNQTm9BNGNNSEJiTEVCSHNCNmU4alhKZ0ljTmRBYkc5emg4SlNnRUZWaUJENW1WNV9qQWxYQmVGUnB4c1NBZGZpRmdqRnU1R1RlLXBtYUt2V1lSRVRCQ2VTUHhBcllaS3lYQW1Gem0wNHE1SWfSAVdBVV95cUxOM3Zra3BpeTV1dDZtVElJNHI4aDBHZ2Nsa25sX21Dam1XWEV6by13ektkVEp2dmJnemNEVVhzdHVvQzVtcXIyWkxzMmR6am1JX0pOWWhJV0E?oc=5",
-    "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5nalprMlFtWm5Ec2hjd0F0Z0N4M1hNTi13NzRudkxWcC1lNzNXYXdCUktNN1RsYkRuck9rR3M4dElpNnJBY2R6cUdRU3ktdXUzVnNaUXk4RTV4bzlKTXRRbFNFWUzSAWNBVV95cUxOeElDWklVc3lqbUFiUXRwLVpNQTFtSWZJZWk0NmFPVnBoTkRoUWxFTW1Pb1ZXMGFjbVpWNjl2bmNybE85VnNjSU9vVmgwXzkwQzc4UGFQeTZUeE5ZMHhVTkloLW8?oc=5",
-    "https://news.google.com/rss/articles/CBMixAFBVV95cUxPbTVLZ0VxbUxMeXpIOF9OdHNVc3oySFoxdGlnc2xyejJLWU9LYmxuNXh3aFplWkRDX1ZBSDNEMFJMc0ZPY1gtclNIUDRMMVZ2RlFlelpKbWkyU19ETXBUX2dqamd1YXh5aVN5TlVFZE5LU3lwZExETVJCb2w3X1NJZk1fYnFGV0tnTm5IZGQtWTA2WTJ2OTZrTEN1d3ViX1NVNjhWZ3RldXZ6bHhGN2tWTG9QZ1AzYklhMVpFcm5WN1dZeG1m0gG3AUFVX3lxTE1GaTl0VzZqUENmWko4b05xN0RTTnRLYmI0VGxQdDZPSU1lbHVlZngtcFFzb2JwNGpWNHQ4QzJuakhSek5zc2JhS2ZFTXdLSXp5b2ZURFVxWmJHZVFSV2pEUlVHd0w2R2c4ZHZpNnRtQy1Mb0I3cUp3dFh1d2pGa0hUR3JpdUhReFZobVMySmdzM09FZWMzSk1OOWhYdWlwd1lKd2hlV09ubkNkTVZaeGRfRXl1UzYxMA?oc=5",
-    "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQTG5GMS1fYWtvdVk4c0Zzc0VmMHpoN1JmSndYZE9yU2owNkNESXFlOXNET25ONWdtNHltckNuQmdpc09BdEsyaUhhVFUyanRDVmZTVmwwZmQ5Y3dDRHBLa1p4ak1VSVBTU1puYTdrQVhOV0xNcVZrQmpUZlN4WjhPb2ppTHRxSkpqUEtQS3EyNXhRU1VoUUVCUUl5MXZkUndZdDNiak1UY1FLYk9DczNrQlVhMFM5SDI4T0xvbXR2N2lwT1lvWXVRV0I4RjEtQ0M5X2U4Q0UxQ2dtdw?oc=5",
-    "https://news.google.com/rss/articles/CBMimAFBVV95cUxPLUptNmpUNFphR3BqTTZpeEd0UU1NT21ISnktbzJTcWlpOF9xaXdZT2ZZeXpHRXlubnVUUmNsYXpxbWZUV1FRWTZOWFR6MHpBLXduQnR5UjlDMVZoUFBEblNtdnQxTTRhN01UMm5zNWduWHYyQ3lZTnlNNDBCUWJrcXRoamFCNUs5c0NZVmlJU19TY21DRXl3cNIBngFBVV95cUxNSGFxdmhBX3BRS2F4ZHZxRzJVaDVwdjhhdGVvVEJYNVlHN2RmVXhhZnRQNWdBUUpGSXltSXFRWTR3TDh6RkU3allUOFB3MG1MZ0lyX3lGVFotT0pZYjNLV2VyaTdHMkNiTExuVXd2TUxmYTFEUkd6Q0N3cDVMSnV4WWZjTGdNbnJsYVZ1bUY5ckhMV21vV3FkeTFNNWVWZw?oc=5",
     "https://news.google.com/rss/articles/CBMirwFBVV95cUxOTkVHVi1mYmpkUUxPS05MZlRCdjJZcXdXOWV0ZUlxMGQ2emN5dWJ0TVRmcXBGMXh2YzR4VWFxRG8zZlA0Um9BVDc4SEFKV3dNWmpVMll6VnhpOTlCSXV2NkhaY0Vrd3R6ZUhLbzJiaktCNlZEYWdseUU4aDhBQU10OVhYYTJLc20wbjdiblZaOTk0T3ZkV0s1aXVMYWxlUU1GcFpTaGx3UkZzajlkdlpJ0gG0AUFVX3lxTE82QXBGajBhbDdnVHhnTkh2ODdKV2VUR0F2ZnBKX05aVzFzMVFyRlI0blVvYWpyOG56T3pGdU1RVkFHQkg1NjFPV2NkSWZsUXc2RUU0RllGM2RIWFNvM2dZWlNHRzU3SWZfTWZfS1ktdnppSEIyVndxTDFCYkFmNWNBZkNZWVFkX3padVFOVlhPMThvV3h3QlQ2NFA4bEhfdm5tYzU0UVQteGxqZjFkMEFIWlYxcA?oc=5",
     "https://news.google.com/rss/articles/CBMickFVX3lxTE1KTHBOeDZ4VVdCTXN5YjhMcjNvMXNDWEZRUG4tOGdmSFM3b191QlI3OC1YNzVJR0lFRFpQWmZtSHJVUUd1WTJiUjlLcG5XMDhkc3BQdXExS1ZUTE1JbGVqYUE0QUc1aFZPOTZlaWlRRS1pQQ?oc=5",
     "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5ubC10MEZvVnZzcDFUc2s3Q00wbjByRUZLTjVEem91TVl4S0JLUWoyOVZkR203Wl92V3dOeTRLUWtRbHpSTi1nd0xxMGRIekNQYkNHNDF4WERTcnluU2dBcVN1SlFYazNk?oc=5",
@@ -7999,18 +7990,18 @@
     "https://news.google.com/rss/articles/CBMifkFVX3lxTFA4dEd4YS0zYTRjUGFkQzJ3aHRGN2hlSjdzQTV2ZG9lMUdsMkVWdlM4MVNfQ0dSWnp2aGxjRU50YnI4WWlKV2pKZTRoNExKY0ROYkFIN3ZQNzY4RjRIeE54VndtMEFwVlRxSVNuVEFPRHNqdTItS25ZRUU1dElOZw?oc=5",
     "https://news.google.com/rss/articles/CBMiogFBVV95cUxNdTlvQ1pRaWJyZXRfLTh3RFh0cTJwMWxac2RtYUxILTlVT3dGckUxWE96R3FXZURwWkJ1SlU0cmt0aUxBd0s5RUpyeXRKOXN1TDhVYWM3NGw2eGtsNUVzMjdUV0dmRUxzbFZQV0pTbk5aZUx4ZlNBLWVlNmJ4WjlYYkhjTk84MGlMaG5iVENqdDFfenhYcGtNMXNBNlhzQlM4U0E?oc=5",
     "https://news.google.com/rss/articles/CBMiakFVX3lxTE1OekE1RnFXdmJSLV9Oakd0ZkVyMjAyMzd3TWxsUWhNYXNWUU1MMXlNV0w4bmJSN0VUU3BKUm1falpWQkJWV1pZQ2UxdzMyNE4xZmY2R1hNUmwzQ05JRmtMTkxqV3RnRW5LLVE?oc=5",
-    "https://news.google.com/rss/articles/CBMid0FVX3lxTE5WYUZrelprc2ZtYnY1SmpnUS16LUpnU0NkME5NQ3J6MUlRVVMxOU43X1J1WjJlYnlNNjNLNDhueDZaZ0hqNGFvVUtwZzJKYy03U09CVGRMZ2IxUmw3NEVnX1dWRFZlSnJHeXJlYXBYZDFIeHNiMFpR?oc=5"
+    "https://news.google.com/rss/articles/CBMid0FVX3lxTE5WYUZrelprc2ZtYnY1SmpnUS16LUpnU0NkME5NQ3J6MUlRVVMxOU43X1J1WjJlYnlNNjNLNDhueDZaZ0hqNGFvVUtwZzJKYy03U09CVGRMZ2IxUmw3NEVnX1dWRFZlSnJHeXJlYXBYZDFIeHNiMFpR?oc=5",
+    "https://www.invenglobal.com/articles/30253/close-battles-and-back-and-forth-clashes-in-similar-structures-key-highlights-of-the-27th-siege-war",
+    "https://www.invenglobal.com/articles/30252/supergent-on-dk-controversy-contract-signed-after-thorough-discussion",
+    "https://www.invenglobal.com/articles/30251/reunited-with-commanders-after-7-years-girls-frontline-2-2nd-anniversary-concert",
+    "https://www.invenglobal.com/articles/30249/sunborn-network-grows-to-800-staff-producer-yuzhong-shares-the-next-steps-for-the-girls-frontline-ip",
+    "https://www.invenglobal.com/articles/30248/what-is-the-background-behind-the-imperial-knight-and-arena-overhauls-dnf-ddc-part-2-characters",
+    "https://www.invenglobal.com/articles/30218/imperial-war-begins-everblack-and-standard-bearer-arrive-2026-dnf-festival-recap",
+    "https://www.dotabuff.com/blog/2026-11-05-new-hero-speculations-roundup",
+    "https://esportsinsider.com/2026/12/ogs-counter-strike-company-declared-bankrupt-months-after-e704379-loss",
+    "https://www.hltv.org/news/46290/bcgame-dominate-tyloo-to-win-zowie-extremesland-asia-open"
   ],
   "title_hashes": [
-    "04f0f00458a50fb414459293459ae4e0",
-    "6dbdece58d6349780ece734df686cb5b",
-    "b96402d07b3c3d283240239adf59b238",
-    "c88ca8cf9628a3cdfa01e1eeb8c482fe",
-    "f466d6a4362b0bd8e1112f9db77f62aa",
-    "1d3224c12c46b4b2c4dbc3935675532c",
-    "72a031ede5cb3a07f15e46bacadffe62",
-    "746ac744b1d904e6e7b2f1111b78dea4",
-    "82c9b1ca6ea709b901ff4c8aa6b27e00",
     "ba39c7e58051846243e8d2ef1e91a316",
     "500f3fed556ab9a293634b6827d4188e",
     "1080fb7b73c378f9247c559f426c5e87",
@@ -16001,7 +15992,16 @@
     "896afe7d192dbd28131a255403e0dd3e",
     "8b6d35097f94b19f079e5934a35d3355",
     "ed48771a3b240213cb47b3aae8aabb92",
-    "6f2001bf7b58fa1ab10512ce38360940"
+    "6f2001bf7b58fa1ab10512ce38360940",
+    "40746b9974f2e052325c12b27f184a92",
+    "5823267c345d9c83ecfea143e7a38a08",
+    "8eb8183bd081f2c453731d364b9b2c58",
+    "aafc8f834339b3a90afd5587bf1a013d",
+    "8e4bfa482cdc746661b083a324d1022c",
+    "58712b246c2c4f46a3da4a971cc27afb",
+    "3dbb5354015f9d2ef974e49efb5eba6a",
+    "e642651a12f92d508894e7c336d7ee19",
+    "31c9643332d78b9df3f154de471e6426"
   ],
   "transfers": {
     "pages": {
@@ -20710,114 +20710,6 @@
   ],
   "recent_fingerprints": [
     {
-      "t": "4 app appreciate cdpr director down future has line might narrative new only philipp players post says sequels teases that trilogy weber witcher",
-      "ts": 1797706252.3354936
-    },
-    {
-      "t": "actually best check entertaining free games good impression including list mobile most out post some that there this which you",
-      "ts": 1797706255.6502426
-    },
-    {
-      "t": "2026 announced awards awper been closer coach have highlight hltv igl nominees opener panel revealed support vote year",
-      "ts": 1797706259.3264012
-    },
-    {
-      "t": "awper bench brazilian dendele market maxxkor new set team",
-      "ts": 1797706262.627073
-    },
-    {
-      "t": "actually any awa award best bowl but competition game help hold important lack league legitimize longer may nfc nfl players positions predictions pro skill skills sort still will",
-      "ts": 1797706266.0437698
-    },
-    {
-      "t": "been created creator cs2 despite dima dima_wallhacks embarrassed fan five frostbite has his just last named new online operation over own pleas putting released shame should since valve years",
-      "ts": 1797706270.9439583
-    },
-    {
-      "t": "8217 8220 8221 but clan close doors dulken end faze game goes have his hltv leader may might missed navi news per russel second seems set sources stint that their then twistzz van way well you",
-      "ts": 1797706274.202798
-    },
-    {
-      "t": "2 aurevia clinches concluded day deny direct ending entertaining esports flawless fut group guarantee highly m8 main over performance providing qualification recap stage team triumphed turkish wildcard",
-      "ts": 1797706277.4839916
-    },
-    {
-      "t": "25 52 after challenger each esl events four full have invitations league list officially pro region respective season secure secured spots teams their via vrs while winning",
-      "ts": 1797706280.7708664
-    },
-    {
-      "t": "000 1 4 70 98 about before burning but cash cutting disclosed epic games jobs meshcapade million never paid post price six spent startup startups still two weeks",
-      "ts": 1797706284.048566
-    },
-    {
-      "t": "2022 2025 29 298 3 48 8217 83 averaged developer doesn down epic fall guys halved how its know lost mediatonic million post profit revenue staff still studio three years",
-      "ts": 1797706288.746627
-    },
-    {
-      "t": "065 437 504 6 apex banned bans cheats console controller developer hardware has legends masters over players playstation points post predator ranked respawn stripped xbox",
-      "ts": 1797706292.1320472
-    },
-    {
-      "t": "1 2 2027 act competitive could kickoff map pearl pool post preparation replacing reportedly reshape season starts sunset swapping v27 valorant vct when which",
-      "ts": 1797706295.4635134
-    },
-    {
-      "t": "2026 29 being companies hong house july kong laylee longer major playtonic post records shareholder show sixjoy stopped studio tencent yooka",
-      "ts": 1797706298.6967235
-    },
-    {
-      "t": "2026 2049 3 8217 administration annou announced announcing before blade days december designers entered had into new owner post runner screen studio territory that then two went",
-      "ts": 1797706301.9182086
-    },
-    {
-      "t": "advertising after arena behind business buying called ciq company elite esports gfinity gone has itself now pioneer plc post renamed series",
-      "ts": 1797706306.7270815
-    },
-    {
-      "t": "2027 3 31 6 confirmed december end gamer its license move npl over post programme retire support takes teamspeak ts3 under until users will",
-      "ts": 1797706310.0257564
-    },
-    {
-      "t": "2026 293 ahead arena champions crowned elite esports fire free godlike google iqoo mills mukesh mumbai play points post s8ul six three won",
-      "ts": 1797706313.2597296
-    },
-    {
-      "t": "2026 according arabian atk charts earning ended esports falcons gear has highest named org organization partnership produced recent report saudi team world",
-      "ts": 1797706316.5289297
-    },
-    {
-      "t": "championships dababneh efootball esports gold jordan nbsp saif wins world الاردنيه الانباء وكاله",
-      "ts": 1797706319.9848695
-    },
-    {
-      "t": "000x 11 13 30 bet crystal divine elysium entries existing four gaming gold got has highest hold including maze more new post published realms release series slingo slots studios swintt top week win",
-      "ts": 1797706324.7565794
-    },
-    {
-      "t": "1 3 beat before bracket chance continue esport esports final first kickoff kryon last lcq losing lower map next off opening overturn pacific qualifier reading see sharper taking three vct",
-      "ts": 1797717001.04018
-    },
-    {
-      "t": "3 7 added conversions countdown event events every exact genshin impact ist live post primogem schedule server times total version",
-      "ts": 1797717004.5645342
-    },
-    {
-      "t": "1000xresist 20 2026 30 9 december epic every far free full game games here holiday ist list mystery post time today unlock until",
-      "ts": 1797717008.0074444
-    },
-    {
-      "t": "2026 2027 5 arrives december did ended epic era fortnite get has late next offline pass pause paused post rid says season until went when yes",
-      "ts": 1797717011.3779774
-    },
-    {
-      "t": "called changed event fortnite gives here hour hours how infinite ist now other players post power regions rewards saturday schedule starts times what when",
-      "ts": 1797717014.7679472
-    },
-    {
-      "t": "1 act before dropping kickoff nbsp pearl reportedly sunset talkesport v27 valorant vct weeks",
-      "ts": 1797717020.0544927
-    },
-    {
       "t": "against back big first former game guangdong his hltv lans local looks opposition prospect put road route stage stronger test that tyloo year zero",
       "ts": 1797726064.2173889
     },
@@ -20904,6 +20796,26 @@
     {
       "t": "1 100 13 3 4 beat city classic finished group hosts rout sen sentinels stage thieves unbeaten",
       "ts": 1797764556.3453872
+    },
+    {
+      "t": "20 27th across back battles brought changes clashes classic close december each forth highlights key lineage place server siege similar slight structures this took war week",
+      "ts": 1797782498.8989668
+    },
+    {
+      "t": "after agency coach contract controversy dae discussion doran dplus has head issued kanavi kia kim official players regarding representing signed smash statement such supergent thorough",
+      "ts": 1797782502.3646753
+    },
+    {
+      "t": "2 20 2nd 7 after anniversary commanders concert concertmerchandisephoto datedecember exilium frontline girls global grand hao hee network palace peace reunited service sunborn university venuekyung years zone",
+      "ts": 1797782505.8286052
+    },
+    {
+      "t": "379 704 accounts after aps bankrupt been behind case cash company counter declared earlier gone has its lands loss money months nearly owed players sam showed staff strike team",
+      "ts": 1797782509.2786293
+    },
+    {
+      "t": "asia company dominate end extremesland game lan open s1mple their trophy tyloo win year zowie",
+      "ts": 1797782512.7734103
     }
   ]
 }
