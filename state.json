@@ -1,19 +1,5 @@
 {
   "urls": [
-    "https://news.google.com/rss/articles/CBMizwFBVV95cUxPMjBMRndmb1lma3RPR0txNWpXekxFNmlRcEZXclJQblY5TW55NUNGQ0Uzc1Jjd2c5WTdYVU9xempGRlJLYzBZN0dUS0RzQzNZc0VUODZ0SjZ5VkdIVmw3VGhoOWktNFlFTnlxTE9qTTMxWkUtUlktR1RCbG9XZkdTUWUyVkpub2tzbEx2NkFyMnRwNjhCR0xTVnZybjNHaFd5LXZtWW1GUkNHUVJlaXpPTy1DSjJqQVdLTjh6blJLMGh2UGJhUld2NHJfTXo4QzA?oc=5",
-    "https://news.google.com/rss/articles/CBMie0FVX3lxTE8xRzJDRVkxem12UnZ0QW5ScE15VUtQZmZlYTl0VGRrMkwtQld1LXQ2N3BZaGlKNDlJU3Vta2tPRFE5dENDRE1GMUxnVVJveWdma0E2RkxpWWRCZl9mbGN2MzhZVFNSUzViQm1NQlRJX1JvNEZxNWt2dU1Sdw?oc=5",
-    "https://news.google.com/rss/articles/CBMinAFBVV95cUxNcG5GTTZJOUt4Mk5FZ3Myc2UwRVRpTUR2bmRzd2psZGFYRVFfb3ozRXgzSWZFNEFqS05PYzRyOS1aWTdjcmhPdUlqc3RIdnBXSGRzR3lDdi1yMklnQnd1aGJjM2tnUTlZdkR0VkJuNzAyRDJHY29yeGJSWUsycWhxM3phN0RBZ0xnSDNKamN2WGtOZVBoNmNNRDlTQko?oc=5",
-    "https://news.google.com/rss/articles/CBMizAFBVV95cUxQQWNOUUNXMjRuWUR6VVdMUFRJaWNROV80RTlYMVFxQUszM2dROUMtb2daYTNqTzI3c3YxcG44YkttSjl2ekUtTElDNTJQaG1LWC1Eby1KVDUwelBzdGQ3d2RMdTB3RjJtWmduUWFfSmI0WHRrb3JWdFNMM0w2UTVjZWlYWHA4Z2lKanlqUjY5a3RTV0VKVW1kc1YzZ0t0NkxieGo0VmM5ZExCSjl5Z2FOeURYZXBYWENHT0Vxa3RtNkk4aF9lLUZaeUVaVW8?oc=5",
-    "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1sNXBOTUpZN05xS0hWQUU5UGs1TjRyU1VpazBBUnZVWFEtTXEwMGp3UlJqUkYyZ2JRQnlhN1EtN2U4REtkLTBxeEdHR05rQUQwM2c?oc=5",
-    "https://news.google.com/rss/articles/CBMihwFBVV95cUxQSXhtN1RfOUVzOUt5cEVON3pnN3NvR1VWN2xmeV8wNzdVZUtTdE5pZG9lRmVFQTE0ZzlBZFB4YkRzOHhOMExUS2M0dmJXMVAyVmNLcDJjUDhQckN3cGNsOF9vTGc0TEN3cHNuZnVpb2JVamM5WWFjd0x2U1NYRHJQT01NOFFRRlE?oc=5",
-    "https://news.google.com/rss/articles/CBMitAFBVV95cUxNbVJyVjZnck5wLU4zdnN4VFpDNTdiR3lmRVRpcUR1U1k3azN2Um5iYUVENWRPNkptNWpybHdNNGw4Y0liQWE5bTdiYnFxMFdSZ0s5ZEc3dkRLZ1ZLZmhjV2E3OVoyRnlJaHhwVXB5WUZmWEt2MlJnYmI4cWR4bExZWEFZTVRvUUF5dWNrblBiZi1TbmtkbWU0R0xBVUpEVl8yUmNDTGlEZjE1b2pMZEVQQTQ5dzM?oc=5",
-    "https://news.google.com/rss/articles/CBMib0FVX3lxTE9qUVJueU1VZzlfdU4wdzhicnJiblVBc0I0SjJSU19tRWpTeEhsdWNtOUhIZFgxcnUxQ1FRcWVWTVowZG5SMW9ibmh0X3BFcnZvOEdFdzc0QjUxaU9BQU9DRno0TW9zYjFxQTBuWC14dw?oc=5",
-    "https://news.google.com/rss/articles/CBMinwFBVV95cUxOQ2I3STV2X0JfVElwLVp0elJYS1IwcWRTUk1EbVc0VTNUY2dkdlhGM0kzU3pZQjZqeXBFZjM0LWNqSXJWbEZaaDhZa2w4eWhhcGE1c3hDNHpMQWEzaS1YWk9jMk85bllsQlhkZkExRXBjYnRZRFpMT2FUSDA4OC0yWXQyUkR1UnE3OVg3WHdvcE4yN1VIRDhrX2NSd1daeEU?oc=5",
-    "https://news.google.com/rss/articles/CBMiygFBVV95cUxNUzlQdmItMEpjYjAwV25Mb2FfVTJ3NTVXWXlsbVl3MUNadmItb1QxVTJkZjEtU1JsZUpUd1ozS3NzV0o2YlFXdlhHeFFyX0FFck1xN0tpd1VIaHRqUllWQVUzVms5YjhGQTFiV19hYjEyUmhmOFFtN2RrRkpPb1lJVzEyWTVVekY3ZEk0OFhDR243TlFKS1ZLYlZpQ09EOEQyQVNNNFlOYlllakdfTTdDdnZFRFpGZUd6ZXhCdGo0b2JwM2x5OTBCbkh3?oc=5",
-    "https://news.google.com/rss/articles/CBMisgFBVV95cUxNd1Rlbnc2MXp5LXJHR1ltVURxdDJvYURHVy11N1pCdWY2WWdYcE9tcnVDdjctS1c4T2toTHZiU3dOUFJISHVobERsaWh5SzR2M1VaRF9pZFZiWF9aeG9ZVUhkS0o1UHZyUzFHSEMzVGs4VHJSd3VDUWNFQkRuVnFhem03WElZMkNHRWxzczBabmxLNThESEEwN2FLbHB4VnVaNXBtcGZpTzhTUGpaUXVoNTFn?oc=5",
-    "https://www.invenglobal.com/articles/29257/lindel-3-leads-with-184-billion-nine-as-top-rankers-pick-lancer-via-class-change",
-    "https://www.invenglobal.com/articles/29251/azur-promilia-hits-no-1-in-popularity-and-top-grossing-on-galaxy-store",
-    "https://gameriv.com/gta-6-radio-stuck-same-song-fix/",
     "https://gameriv.com/gta-6-scooter-bros-unavailable-fix/",
     "https://gameriv.com/gta-6-save-game-greyed-out-fix/",
     "https://gameriv.com/runescape-data-breach-jagex-password-reset/",
@@ -7999,23 +7985,23 @@
     "https://insider-gaming.com/contexto-hints-answer-for-december-21-2026/",
     "https://insider-gaming.com/destiny-rising-being-shut-down-2027/",
     "https://estnn.com/apex-legends-characters-all-legends-class-release-season/",
-    "https://estnn.com/r6-operators-list-attackers-defenders-specialties/"
+    "https://estnn.com/r6-operators-list-attackers-defenders-specialties/",
+    "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9FTm4wWHdFNk1wZl84TnJzbHdIUTNobFlrOHQ0aU4wQWREWWktVFZqUUFCQWhHNHF3ZllwYmVUYVhXMWo1RHN0ODVyd2VNbVl5RkU4V0ljUGt5QzBHWW1GOFUyZw?oc=5",
+    "https://news.google.com/rss/articles/CBMilgFBVV95cUxOc0V2SVk5dkp5N3FHRzd6dC10Smh3VUVjY3pTSWVScG92bjcyMTR1RHZJV1B4S2l4S1p3eHdVUGdJVFdkTkZ3QkZuVEF6NjMyRUJRRlo5QVJ4Sm85aGhIcldWVXZaMVRSYjV4QnpaOE1KcnJTeGpNRGdfMGtQM216c21hRmFfM1ltR1ZOanZVNVB2N3lJMkE?oc=5",
+    "https://news.google.com/rss/articles/CBMidEFVX3lxTFBjNXFrOVlXQmxGdk5WRnA2TnczSnFZQmlET1oydTl1amFONzFqTlhtd2tVbFRmRUxZWWtwRFh2MV9zdWtLOU9zUzVPSWRXSkd2Qm9xaFhMZ0JFelpsYnpYVmtsTHl3T0lITUV0Z3dqWFVpNTdV?oc=5",
+    "https://news.google.com/rss/articles/CBMiUEFVX3lxTE8tR2ZWeUNkNkVObXJHSS1TemhIVmlqeGFYc2Z0SkY4WU0xMFlQdlZvaE4zc2ZBQXl3WUhWUVRvOXFtalE0ejRqUXlSc1I4bnhu?oc=5",
+    "https://www.esports.net/news/gaming/100-thieves-sweep-fnatic-to-win-sen-city-classic-2026-as-loud-lose-every-match/",
+    "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQeTNLVjlZSWhsZzRKdHBPdHpTTG02UFdTLXZNTWFiZUpMcFJaTjF6OHNsM3o0Q0FEUFdfMUhYMGx1Q1lGNGw3LWFnSkQ2b0tUam9sMkhGdmk1X2xmS1BORzg2ejhwMS13ZldlZXJSRjUtdHVvOVJ2NmNUOWd5WjFaV2Yyd1RUSy1LZFo1YUU2aFVTamRyZHUtakJzcXNOVVp3RXBkT2c0R2V0T2otR3hVdWRYV2RIR210M1Y0ejhmZUU?oc=5",
+    "https://news.google.com/rss/articles/CBMigAFBVV95cUxNZkt6cll6VXc1UUdOb3BDN2VEY1hLZW90TlNQX2p4V0pSdG1lZnR6ZFZJM3V3YXppMF96X0YxWHlQLTNqSmM2YmVmQjZ0ZW1fdkZKRWFUZ2hjWTBTNVJfUTRYX0JqWDZzSHVHbXZJSTJubnJQRWk4ckNRdjN3bTBvdg?oc=5",
+    "https://news.google.com/rss/articles/CBMifEFVX3lxTFBXQzFhTC1yYndkSV91Nkd1OGtaT3MzXzFBbC1NRFNuQUVzZHVYX295Qmd6Mjd6TWs0VnFlOE02SkRYNE9lVExHQ1M0OWhBa2Z3NC1qbzEzNEhSdkVHU29pQk5qLWlLc0xJR0F5Zjh1ZnpWd0h5d0kyTzU0Um8?oc=5",
+    "https://news.google.com/rss/articles/CBMifEFVX3lxTE5EQTBFRWs0VXYycUh2bURyWnVqa2tLT0YwdHB6NDM3LTVMTlFYZlo5RHUzbmpxUzk2U1gyYTBEWGRPYjZBV0FBN2RDRThXV2E2eHh1X1VtNGczeGM2cjR1a1R0SkQ1RmNOdjBZX2kwdWhuTnV3UmlEZ0Y2eXA?oc=5",
+    "https://news.google.com/rss/articles/CBMiowFBVV95cUxQZWszWm41aWRxNUpBN0w3ZVR3clFPYlF5WDltcFdnTl9NTjFYQlJaN0JHRGZBdHoxSkFOMTJWRF9TTTVtdC05T2NJdlRScDZnWm9xdnBHUnhLRnNnZFRzV21UZlcxckk2VXpnQlhCaHBLeHZDdUhnaVZJdEk0N1dEd1c0QXNaa2t2RUtBZXQyODUya2NSNGcwMVZHc1RWbHF5aW9V?oc=5",
+    "https://europeangaming.eu/portal/latest-news/2026/12/21/220314/safer-gambling-messages-brain-scan-study/",
+    "https://europeangaming.eu/portal/latest-news/2026/12/21/220302/stake-serbia-paraguay-licences/",
+    "https://europeangaming.eu/portal/press-release/2026/12/21/220294/gaming-corps-betty-uk/",
+    "https://europeangaming.eu/portal/press-release/2026/12/21/220284/stakelogic-furensics-clusterbreaker/"
   ],
   "title_hashes": [
-    "bc95c4b0cb05ba6ca8069015c2d3eaff",
-    "06191923d70e3abf36eb183c9416c155",
-    "bf98e6e9cb4080b7381df62eeb546d10",
-    "08a0691005339193148e3267309a6563",
-    "6a283b2267cf1fc8c11f7d32bd296bb0",
-    "b3e114c31f01a98254f087ef64828a5c",
-    "7681179e1cb08644bb9b7d0b649c93c1",
-    "29ed94a60aba8a95873468c865a3f138",
-    "588bbfc4a9d884ff11e8888ea7c79255",
-    "8a4e13a8e5bdf5a49c54a16e77674c7f",
-    "76c9a4d2e5e6006d967e0c6a25558feb",
-    "cd6b1282e38ae791e6c6c9e675867b4e",
-    "1f4350a8da6b9bb099e43fccd6f54761",
-    "2a2f208bdff0e2466dde50ccf2e38c97",
     "77923f133a29ec3afd71334d61338681",
     "6f44894d24f5da284791ea0dc0ad4278",
     "8a60e195c5a1faa4ae25d57c4aa9b825",
@@ -16001,7 +15987,21 @@
     "86ceadf2a62a0130143b18d331dba0cf",
     "b6b08d6bcc8412aab95f5513e738182e",
     "b9fcecf0d91f3201820bfbb0b74e8664",
-    "289ed8d78c588b08bff68040345891d0"
+    "289ed8d78c588b08bff68040345891d0",
+    "41a947bf0dfe16b91733940242b702a6",
+    "efed946a4a7ea0d490a0a25d03b1bc8e",
+    "081a3c4969c40fac7a7834625da1d547",
+    "d7b8ae61292cff0f448fed8150936dff",
+    "d91d0d8e01209c23e9d9c83e7280f416",
+    "ecbff608491624d101675ba6cb9af0d3",
+    "1cf6dae57ccc81e7bce0eb56d9398b79",
+    "f6fd4deae33284c516db15a09db76950",
+    "3ed8b16a84b37a70c0014c73623441ae",
+    "81aed6ab1312462ba91a82b8bf179ab1",
+    "4ec74a2c665f35466761686bb5b825a0",
+    "62ab0136158183a3a4f2340b18d67466",
+    "7a562d91e43cf441c34620687257bc39",
+    "8029a2b4b5bfe0a31a71696295b92d66"
   ],
   "transfers": {
     "pages": {
@@ -21020,6 +21020,26 @@
     {
       "t": "11 2026 39 78 added all attacker attackers defender defenders every has list nine noor operators per picks r6 rainbow side siege six snake solid specialty starter tag ubisoft what year",
       "ts": 1797875843.0001206
+    },
+    {
+      "t": "100 2026 again all angeles beating champions city classic event every final fnatic form group los lose lost loud match matches off reigning season second sen sentinels sweep their thieves three valorant win won world",
+      "ts": 1797875848.0671713
+    },
+    {
+      "t": "any authors brain common different fmri gambling kinds links lit message parts player players post preliminary profiles protection risk safer say scan spanish still study styles tests though two",
+      "ts": 1797875851.384005
+    },
+    {
+      "t": "15 2027 behind company founder gambling lic licences list local more names online operator operators paraguay plans post reports serbia sets stake target",
+      "ts": 1797875855.3108978
+    },
+    {
+      "t": "after alberta appeared betty born brand canadian casino corps developer european first follow games gaming into its market newest ontario partnership post swedish takes",
+      "ts": 1797875858.6921172
+    },
+    {
+      "t": "000x 25 above adds bonus cap christmas clusterbreaker detective different each extra fills furensics furry launches member post pot reels slot squad stakelogic symbol upgrades wilds",
+      "ts": 1797875862.0851448
     }
   ]
 }
