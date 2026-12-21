@@ -1,11 +1,5 @@
 {
   "urls": [
-    "https://news.google.com/rss/articles/CBMixAFBVV95cUxNUDlpeElDNXJaTU00dERjdFZ5emFHTWhHemFkWTJzeHZwYUVvbHUwTFVOZFRYTmxMaWhIaldmX3NYNzNrVnNwRXJBSXBCMnc3V2xCekJmNlNfVU1pcDBaME9uc3NQYmMzbUVSbGFMWDREay1hT2lqX1haS3c2SjlzWldtU3ZkcWI1dS1DZW5FdHNNMlA0cXZzT2VZS3RUdWZidkszLXdEUnowTEZpa042ZGVKN3dFSnVIS04zeVR5dFJRbk9F?oc=5",
-    "https://news.google.com/rss/articles/CBMiVEFVX3lxTE02dDkyVVg1bV9mYy1qWGI4U1E1VXZzOU5YTVFnbTMxSnB6dGlIWGk1SzJER2FLTjhHSENlSE43VlotUnVFVjdMMUVyTVVGLTBOcXY3eg?oc=5",
-    "https://news.google.com/rss/articles/CBMigwFBVV95cUxPUDNVcVJ6WWVEeUZJNFlNQ0I1MzBxSl9jd3FTNE0zanh6Q3AzNU1mNmxYU01aeDVJcWxPZGZnOXdITUtuYk9vZlZ3ZmYxb2ZDZm1KWlVKa1ZoZEw3OEV2QlF3WF9pN2xMN2NQdmlLVHBjcDFRcHdjQnBDeUFtOHlNQUp3WdIBiAFBVV95cUxObnA5M3Q0dk13clo5MmxYVmhpSnhYblhMT25iRU9KbExwM0hTaEJGUDF3YXZZVU54MUI0OHJ4TXN6NWdwRnZlSldPN191eEpkWERkWlBsSGY4RExYaFd2alBlMVloLXRiM3RlYUZOWEpNU0pyRFRrWkNxakxROF80SHFJV3dlNjRn?oc=5",
-    "https://news.google.com/rss/articles/CBMitgFBVV95cUxQUFI4MWpXTHZVeFdNYkNlcTVxTUdsekZQYzhqLVZLeVVQZnJRM0lNNmRHNld5eHFISG9OMXY4Yk92bzBNSTRlV180eFZsa3hxR0FOTXpZQnRNRXhqMUZocy12Z3J4dWhFS1ZNQlUyel83dnJhUWdQVWlZa215b2RMb0tYc3JGVDhKY01fQjI0MEkyT3J6UURta3dDR19VRXNMMFFlX0p2eVhmb2NkQ1IzbHlKYS1yQQ?oc=5",
-    "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPWXNzRFZpdFREM0ptOC1RYTJlcHNqR0VHTFhTa3BlcEF6Z3BzWHJJalFTS2ZfR0xQSTRfaWpLVURBSUJEWVRCdzBaalYzVE9PZnpCMHlWdEpZTmsxVlJieTVMYk5YdjE3YXNBcEJZQ3ZGcVpNdVVkeXk3ZHNZVTlNTms0MlRBM21QaW5hXzZCRDR0QzF3RUpVcDJWMmpvdFYwdVJSUWJ1aHBSZG14ZGNCNy1Ud3M2anR3bFZOWmNpcEloSVVuTlVwdUpSTUpTTldrLXNhZ0dn?oc=5",
-    "https://news.google.com/rss/articles/CBMidEFVX3lxTE5YTzBDS0dBbmctbl9xc3BCNy1WTlNtMmptczJPNHkzbm0wUHdKS3BQMTR1U2Z3M1hKYm9tMkVuZzBmMHJKUTU5SUhWOUNHY2t4emRIVlpvRnlHZlQ3UUxEVk9VY2owQWx6R0N1REZaTjVUQk5y?oc=5",
     "https://news.google.com/rss/articles/CBMimgFBVV95cUxOYUJVSHRmSGJ1U3BWTDNlZzQ2YkJJS1RkS1RRS2wwajVQZmZNTDhTV3V0eE9WaFQxazNsc0dEVTZVem1LR2RxN3Z0a2FpMFcxZWVwTjkxM0FvN3FfRGVlU3c0a0c3dWo2RThsaTByZ3k2ZWUzOG5JcElzOGhhQlV4SHZKdWxEeUUtN2dsa1VfbkpKb0pZSms2MnJR?oc=5",
     "https://news.google.com/rss/articles/CBMihwJBVV95cUxNUUZpbHUtWUo1WnBpLS1sQ0VTYXQtZkw5bFVEbWZKbE9KTkhFcDdKNUp1NjB6LWtRZDIxMGN3RkllQkpNQmtOcndVWWZKTjlZVW5YbTk1b0t2VXdyVWR0WXV6R0Z6RGJHY3FzNV92TV8tUkphdWVIeHdxaTBQTlJYQnhtZ2ZHdVVlcjR5ZWNwemdaV0p3OVc4Mms1NURKYTBvc1Q2ZWpnbjZkWlUxZzM3NEUwQ0NPWEcybEQ5WXVSYnJISXVXTmhSQVBfT2U3aXpTYm91YVZSRHUzd2RJOU1ucUVLZEZHVjMzMm5ycGludzlmUlV4MzIydnptMGstZ0tHb0E3cnhOYw?oc=5",
     "https://news.google.com/rss/articles/CBMiigFBVV95cUxNVzd1bUk2dndOU0U4cjZOUUtSeEpRQ0UxWnlIQUZwUVV3d3kzWmlPUUNVeGdUMTc0UXlZZmF6SnZtNDJaV0ZtdHFQY21aNlItMGNnUGNDdXJ5QllfWjZTdmNIZ1Rqa295WUQwMlpHUVZUNFhIWWl5aE9rWWtiY3Z4cy1xV1hSMGEyMmc?oc=5",
@@ -7999,15 +7993,15 @@
     "https://www.vlr.gg/804626/weibo-gaming-announces-babybay-and-razziss",
     "https://theloadout.com/ming-joins-weibo-gaming-2027-lpl",
     "https://theloadout.com/hikaru-nakamura-hasanabi-slip-viral",
-    "https://theloadout.com/metroid-ravenous-gets-its-own-nintendo-direct-on-january-7"
+    "https://theloadout.com/metroid-ravenous-gets-its-own-nintendo-direct-on-january-7",
+    "https://insider-gaming.com/legendary-lpl-support-ming-returns-to-lol-esports/",
+    "https://insider-gaming.com/stalker-2-mod-browser-now-available-on-playstation-5/",
+    "https://insider-gaming.com/nvidia-officially-relaunching-a-5-year-old-graphics-card/",
+    "https://insider-gaming.com/epics-ai-friendly-ceo-defends-fortnite-ai-training-ban/",
+    "https://insider-gaming.com/gta-6-dlc-ernesto-raymond-interview-actor/",
+    "https://insider-gaming.com/weibo-confirms-babybay-signing/"
   ],
   "title_hashes": [
-    "864afa57b6041c8df2fddc9776291e08",
-    "58c0bc17bb865d16408f50c891ccb97e",
-    "e944bde256d5e997cd23e16856bdb378",
-    "6cefac81eb0321fed1ed91152c65f726",
-    "2eb61b9b2254bf4cea69dad06ffbeb31",
-    "6bc7f9684ec038bb431d3528031fa828",
     "edc1db9dadd1bf25794425590b413315",
     "3bcddce8f166d41b2eca75c2f2b80329",
     "a968ea474b4fc7c67fc6baf419268741",
@@ -16001,7 +15995,13 @@
     "1c0458843e97c2b312628bf975864b32",
     "2c597aa21737ae0bdbbaff25a3c87ed8",
     "fdc4816f555ee14b0f33d8405350b3d0",
-    "d82441ccb0203ad8333a573bdd4cc4dc"
+    "d82441ccb0203ad8333a573bdd4cc4dc",
+    "0f123b788c3f9dabfb8828a05c42d52a",
+    "ecc039e253d3a09d5a53936998bfc67f",
+    "6b2e3ccdc8b27f0a3ad8e9bdda660c90",
+    "178464596c38c7f90ea1d8d9d7c5512f",
+    "d8a8882b38e7e5935cde30783b65e9e4",
+    "17b8f708bcd3be1dcbc3a924b51e2fd5"
   ],
   "transfers": {
     "pages": {
@@ -20980,6 +20980,26 @@
     {
       "t": "15 2 6am 7 about air before direct exclusive game gets its january laun metroid minutes nintendo one own ravenous runs show starts switch that three weeks whole will",
       "ts": 1797875805.2740035
+    },
+    {
+      "t": "after appeared break esports first gala gaming has insider legendary lol lpl ming play post pro returned returns reuniting support two weibo xiaohu year",
+      "ts": 1797875810.2023933
+    },
+    {
+      "t": "1 2 5 appeared arrived available browser details first has here insi mod more now official playstation post ps5 stalker support update",
+      "ts": 1797875813.632857
+    },
+    {
+      "t": "0 2 3070 5 8g appeared card first gaming geforce gigabyte graphics insider listed making nvidia officially old post relaunching rev rtx year",
+      "ts": 1797875817.0269797
+    },
+    {
+      "t": "2027 8216 8217 appea ban ceo defends details effect epic fortnite friendly games has here january more post responded take that training will",
+      "ts": 1797875820.4063132
+    },
+    {
+      "t": "andrej appeared babybay chinese confirmed confirms first francisty gaming has insider its organization post roster signing valorant weibo",
+      "ts": 1797875823.8504
     }
   ]
 }
