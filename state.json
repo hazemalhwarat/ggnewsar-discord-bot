@@ -1,26 +1,5 @@
 {
   "urls": [
-    "https://news.google.com/rss/articles/CBMinwFBVV95cUxPb3FLZWV2dUpfUGJlbUhfSjJ2cXFlY1BqTTVOZHlESmZXZUE1OUZPUkw5azRlV3lrUUJ2Y0hTcldJWldHYWYxSmtRMGt2X3FMb3VhM0c4MkJ4RHpLQnpVbkRQX1Y4NkdfMGs2Q3ZZS2Y2WGp5YVhSVzdhTTJxb3hWMEJXRFNhb0FSNUhuQmQ0bktMSG00b3I4SF80Qzd1N1U?oc=5",
-    "https://news.google.com/rss/articles/CBMickFVX3lxTFBHY1RoN2dPblUxcDdBeGdXekhydkY3Ym8wYzV6OFNldWFNaGtxOTc4WEJBbThpZ0NWUklHWV9vNXI5eXF0NE04S2w5U3N4SHFwb2IzaTZlSEhzclRVVlJUaDB2NUhXdTdlSDFza2ZhSE5iZw?oc=5",
-    "https://esportsradar.gg/nestle-japan-announces-partnership-with-riot-games-for-vct-pacific-kitkat-bars/",
-    "https://esportsradar.gg/blast-unveils-2027-dota-2-esports-circuit-with-3-million-in-total-payouts/",
-    "https://esportsradar.gg/varrel-esports-owner-cellorb-raises-3-13-million-in-latest-funding-round/",
-    "https://esportsradar.gg/dreamhack-locks-in-two-call-of-duty-league-majors-for-2027-tour/",
-    "https://esportsradar.gg/hltv-pauses-womens-awards-for-2026-as-cs2-esports-scene-shrinks/",
-    "https://www.nerfplz.com/2026/11/formerly-op-25-old-fiddlesticks.html",
-    "https://www.gamesindustry.biz/rayman-legends-retold-will-set-up-new-foundations-for-future-rayman-projects",
-    "https://www.gamesindustry.biz/cd-projekt-reds-witcher-ip-experiences-44-revenue-growth-in-q3",
-    "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9NSWVBSVNSZXJ2SEM0dXFHel9ua3hteXBqd1ZyZkZYbWE4SHBCSVI4dE1STW5sUHZUQXhfUmZyYlEtY2VKa2c?oc=5",
-    "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9vWkJhaWtDWXBUZVJ0UVMydUV6N21INUxRTFJueDhmT3NfRFhqejJvRnloc3B3XzdkMlNGZFZ2czg4d3lMVTVjbldWOWJ5THJHMlBTUm1nNVY2Zw?oc=5",
-    "https://news.google.com/rss/articles/CBMiakFVX3lxTE5uM1JKSmZlSTNOZkhKbVdmN2NKTlIyOVR0T3M2REs0Wk1XM05lMW5OMkpMQ3V3T29KalZYbkN1ZDY0ckFicmNSWVRQeEZsZGJJSWdaZWQzU3Z4VVdWRnVEWUZ6dDczS2w2QXc?oc=5",
-    "https://news.google.com/rss/articles/CBMiaEFVX3lxTE44dlE0ajlDQXFqbG1tSEpiTjQxMjB3dXhRUkVnWWlrRmpRajN5em0wRzRJY0xidFdBQzhYMXlPTUR0TXdpYUUwQl8wSjBiMEExNFVaZlZ4Y0V1aVFtMnFVd3NhakRlc1d5?oc=5",
-    "https://news.google.com/rss/articles/CBMiWEFVX3lxTFA0NjZtVkI3T1dHbHlYcElFVUZhbXpManE2ZUJDUjhvMzVXUFZJOHl2ZjI0RGFmZ2daaXF2RjJTTTRNaVpBYnVjejhhZHEyZ244N1ZvcmY3d2Q?oc=5",
-    "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5lRi1qM0huN0RWeHhWOGdFbTBjbG5wNjFWYjMxX3FKZVY4RGEzc19GZ3MteFJaRm1SWW1zdS1Ob3A3Y3FNSzJWZHc5aHdpN2d4TDFNeV9HOGpHZw?oc=5",
-    "https://news.google.com/rss/articles/CBMijAFBVV95cUxNdVZlOTJndml5T2JZMUF6ZURfNFBOelItVHpLM29KMURoWWRIX0ZtM2ZxanBtS3IwOTJqWnpkeDBVdUtDV0dValpZVzQ3eURDYzBXbi1aejlIQUNwR3RNelBWSU9FTkQ4ZzNydmx4LU5waDd3Y2J3Ym5DTlpoVS1GMHlvdmp0dklzb2p3Tg?oc=5",
-    "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9TMTZGRGZLamQtTG9rQjVETkJkZ3Y0R2NJZnZZUTRhOHZMcGtCUjBLamJwbldMNFJpNzhsNWVNWlU0TXBySkxDVGYwSG1uNlNNMkpLRFN2TQ?oc=5",
-    "https://news.google.com/rss/articles/CBMiekFVX3lxTFBDRHloYk15M2pwb0picElzU25lbXNrNno2dXdtWFA4d1dneE5qMGxVTUhPamlDYnRVMUlaNm5UZC14ZnB4dy01cTRINlRTOGNIVFNra2xrQ1pDbGR6RjNtbjRDWDR6d25sMEZaek1OSE83N2NHYjFfcFRn?oc=5",
-    "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9LV0NESW5pR3NuaXo4eGdGTHlPbFhuWWxWbnJ6cUo4U05MeEkzT1VlbENwdnJydFdBdUh6d0R1Vk1fWi1oOUpaNnJHVmtjZjl3am16ZU1qRTBTaVNjZkpmX3h3UFg2WTA?oc=5",
-    "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9NUUctTVRJdmRjalBXYmFydTNNR2FCaklXNEtxT1FDZjE2XzNvMXhBLUdOaTg5Vk5VMXhQSHduRjFGQ3NLYUMySG91XzZuQVRxV0tJdTU2S191THBhSTMtSw?oc=5",
     "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPN1RvTXRNY096VVBnbklTV0RhemJ5akdjeHdjUkJxUmVUUUdKT3B3U2FrWEVkTVVGNHJKYUd1VDNnOEtRWGxJRi1TM1N0dE03Yjl1VFpIMXlfc0tyd1MwOTloU1R5RVZTTUpOR09pOGZzLVQ4dE5zdmRwY1Z6c3FhME96RUMwUDRualhXaWpiUkhqTVd3T2UxN3p6T0pVY04wZ2xKTk1DX3BCSkVydklaNXJqMzM1NVQ2a1NXbC1GM1pLNk0?oc=5",
     "https://news.google.com/rss/articles/CBMilAFBVV95cUxQT29FSjZDUExtMTVyQzE0TzBtTkJBb1hPeHJ3dTJ1ZjhnSG5WUlNTWEpQdC1VUm1kWUprUFBDZTlDbDg3NThpbTB2Q0J0TlkxckhjNHdtNnlmWE4zT2tLcFVHRlpqZkJQeTVNYjRhY1oxSHFPaDVNS25vQ1lzNV9QbTZuZ1haSnA2S3lZLVhjV25URDE4?oc=5",
     "https://news.google.com/rss/articles/CBMigAFBVV95cUxQTGpLY2FLUzEwVHhjb1ZhTDNOOEJLM09ERkhvbi1YNmRLdlBkQ1huSDRJRTNSOTgzRVhVaXRmRlBWWHkwcjExeGhZdVB5QTBOejMxYlBLQUtYSWZDN2h3N3VrQnNQSUFoY1RteFdMd0ZHRUZUV0tKUGhlM19fMnA2Vw?oc=5",
@@ -7999,30 +7978,30 @@
     "https://news.google.com/rss/articles/CBMibEFVX3lxTFBYQ3huUGw4S1NxUTZadkdjLWszcFRfVG95WlZ3b2MxS3RWYVVJblRIU0paX1JwQ2FVYW5uaVFYQnQ4MUlkSUVqRER1UXZRa2hoY3U0X1N6WXJnY3I2YjJ1Z0lseXV5d191V3RmMA?oc=5",
     "https://news.google.com/rss/articles/CBMilgFBVV95cUxQcmxpMS1FdkJLRElweF8wbzQtdktLdmRINDRrU192VUJ2M21rcTN2dFVIRHY3dWFWUHVwMDlieURRNmRmWGdTZjJhQ2lEOTZ5S19WVnl2b3R6bHZwdS1BQ0g5SnVzODA5LWdJQnViSTNiYWNXVlVYWE04b2pRa1pmN05Pb0xHNjcwaUg2R1BBWnBnbkoxdFE?oc=5",
     "https://news.google.com/rss/articles/CBMioAFBVV95cUxOVEhlOVpnTVlPWEZjU29YUEZ3MUdqOVYzWXJqTm5vVWEtLXJuX1VFa2M5WDlsNkxEeldYeXRlMy1vMURSMTV2YUN2TEZxMFZiR3JFUW1VcVEtX0tQRWM2YXFVU2JRVUNUM185TDVtaHBSNWk0Q2xlV0RCNEh4bGtONVFNS3R0UHIyWl9hWFB5SXhtQkxrMjZvSTN5cFh1dzJr?oc=5",
-    "https://www.talkesport.com/business/jensen-huang-letter-nvidia-employees/"
+    "https://www.talkesport.com/business/jensen-huang-letter-nvidia-employees/",
+    "https://www.talkesport.com/news/cs2/cs2-player-count-rises-december-2026/",
+    "https://www.talkesport.com/business/nazara-founder-sells-stake-nitish-mittersain/",
+    "https://news.google.com/rss/articles/CBMixAFBVV95cUxNSmJkM1VrbnhsVWphcU5ObEhWS0ZLNWlNVENqTFRwWFhCN1M1U1F0Ny16UFRaRGdRR1dFLTdRN210Z0tKQllQZzNQeDNJVzB2U1JLdHFoUWpyYkdLaEx6N2tFQXl1VUlYSDMtQXU4RVJUNGNPSjVIZW81ZVcwalBvbjZkWHJ6LUR6bDV2U3Ztal9vSkJoX2JOcW5lMURhMGR3b3hvclRBWW9jZFdld0Zpb3QwNHc0WHdxLWRjQ09zOWphU2FM?oc=5",
+    "https://news.google.com/rss/articles/CBMic0FVX3lxTE55VVplMzhwT2RsR2xkZF8wNlRtR055elo1N1dlTGNzQ2xLaXhmc0Y0Z3g3WDBqN2NveVdpc0lBSUJPdE9nN3h3aThtTF9UYTRxNVZBQWxPd2dvai1MVkJheUkzZHowSWdsQmNNM0RyNWdtcjA?oc=5",
+    "https://news.google.com/rss/articles/CBMickFVX3lxTE9fQTNqTlVGQ04tZUdYNHQ0U3lRV2RQSXc5UG85Y2RHX0RhY0ZnaWloaGh1NzM2el9IS1BhNnFBei1mcGdzUE9mMW15NFdxUDNWVTRJbGxlY1o4blJyalhLVnZCZmNWRlFTSnlnLUZ4cDFKZw?oc=5",
+    "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOZTZ6ODg1ZzRqRG5QdWhZOVlWNkNLZzRmOUJxbjZyT0RwRmFRSC1MOGVfSGxrYjc5dmNoMzJVMGZpYjRnMXBZMGlLUUc5WFBLZ0FtX19TZW5xd0w5Z3dFdTZKNXB0ZmcyczNqLVdrZGRQaXQxbjQwb3JWU3I1aEdKSF9MV3lTQnRwVS0wSWRJNkhJZmNMUzlVeWdBdm9aU01XSUpYWTVkU3c4M1EzbndMSmhvbGo2c2MtdXdCdkJHOTJ1dw?oc=5",
+    "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPQ29ITUlKQVlVeWc4SGdGR1l2dEZDVlpWLTBOdndTWWZPTHJjcDRNTWkyUlNRa0hnR2xySmM0ck1vZEROVS0zbEx5bUhQaThEZGh5Y29Telg3YkpwTFd1YVYzbEV2NW1UdUF2UVNpVEZtem04aVIwX0pBOGM2d1FtdkZ1aExKby1oRWRTcWR5M3o1VTZHcDdsbGlpdVNWNjQwY0dOR3ZzWTFvbzcxUl85S1ZHOU56eU5XUEhr?oc=5",
+    "https://news.google.com/rss/articles/CBMirgFBVV95cUxNS1lyMFNvTHhkX3hXQUNyMUhiSG9XSGMyZkI4NlVva05DOWpRTkV6Q2NlMHJfTHVzLXlZWkNSZE1NT0dOUWp1M0daY1kzZnRyM3UybHhTN0ZnRHRVcXJmaDVEUXV6NGVWS09nN1NWZHVVNHZXUUFteUh5dU5OVm1BTjkybTZaQ2ZnSlFzRUhJQ3BHNmhaRThsS2RtUXZkZ3YxbHF3ZlF6NjhrUEZoYlE?oc=5",
+    "https://news.google.com/rss/articles/CBMiowFBVV95cUxQNGRhRHZGd1g2NTFSbms3cEJBVzZ2X215MFJDUzlUTExpX2pTTVdGZ0V0cGlUSGxIN2MzRzZJSDNvSV9ENGdua1FtSFB2X01iZ1NzcjhhbUNNNUxpbmdLazJLek8wMnFSaWJtaVRPaDVKZERUR2pNbzB0REFxXzVHVXhESXVqQ0J0OXgyNWl0NGlZWFhaQ0dUeEprc1FlXzJRbERz?oc=5",
+    "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNcUY2NDh3bWh2UWcyMDZOZFFWeDBVV3JUUU81Z3NLbWhOSkVXcWlGOUpQTGtTOWtnWFN4ZG5XVWRFci12RWdVbjE1Rm1BZWtRTWZ3TjA5MUtCU3pHc05uNksyeTdEbFFYdlRMV3dGSEpfSGRoLWZOZVFqZTRpZTNwS1dZczdDM0I2?oc=5",
+    "https://news.google.com/rss/articles/CBMitAFBVV95cUxPVHp2LTNNS2x2X2ZmeTBuUnIxdC13WE8tUWdLdktDb0RzNElmNmU5VU9JUXNFZlppaG0tUjJhN1M1THJRN2h1Z0lTS1VmSHVnZUxIeHNZaWxJSTl5eUd2YUJrNnY0RnFvOGNlcFpkQWNlOUZoQTZDeVI4WXNQTXBDdXpEUnNhS0JkQ2M0TnhzMGFCenNaaU90NTRuTnA3cGVPeG9wbXYzUzlXVHFMcDMzdFhyOXc?oc=5",
+    "https://news.google.com/rss/articles/CBMiqwFBVV95cUxObzEwb2VaSHBBS1FXMm1YLWlZeUpCb21ObWR0dnEtTjZMMkk2dHpwSkF3YTBsTjZlUy10c1hvNDdQck9LVTNEVWlORkExcGY3ck5XaVA4YU5UWXBqcm1OS1B4OE9HX1JGQko1X21GM2NWWFBIZy1faFJ3MlJqa0Z6Y0JUNkp4RzNUWUxSX1ZMdDA4X0g4MGlidHRVRnh1c2I2ZHgteEVkemlvZzA?oc=5",
+    "https://news.google.com/rss/articles/CBMieEFVX3lxTE9iY2V2bFhOWGc1djMtWE5nU2E1TWxCSTZVWmQ4WW1faTRfYkVoUEJIMHA4dk9YX3lyOWE3ZEZ3aUg3Q0dIRndhR2RjMnJOWEdYUW1DVHh3ZHZMNW5hdjZtZHVvbktRTmdiUm9TVVVKc2NJQTh4WU9mcQ?oc=5",
+    "https://news.google.com/rss/articles/CBMioAFBVV95cUxOSmpzbGYwN2F4UmcxRUZ1a3Z5bnhaT1RKb0JXdk1aS3ZzSjVsWlpoN3c3RlZtUDNOT3BFei1qa3J5Q0NDM0xwMWlGS1lrRzFOWVR3T1haSzJfcGF0T2Y4S0xsOTJ5QTV0U2FkdE0yX2FCbjNtRlJlMVQ0R3puTEJpSmc0d0NMNkd4MUYzY3h3LWRIRjBxeUNlZVNuZEs3TURY?oc=5",
+    "https://news.google.com/rss/articles/CBMimAFBVV95cUxPNV9JMG52dmJSSEZBVzlLcHBUNjk2bDNJa2l3U1RxdTg2ZGZ2NDdFTWxyaUh2VnhmT3FUNk9VODFVRGdTZENiS3pPeDE1QzdDT2JUUkp1STdMV2RCM0pvY3ZpbmtneGlBQklvN2VDQTlrRE5vVW9NREd3Rl94RGdzd2dHU0Q0N05EdHowYm5SZ0tXWDFWOHp1MQ?oc=5",
+    "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQSGtaU0hSLTkybGpFRi1DZTBXV09CSVQ0V2VKZUdHbjVXTl94M0doN0pLUzdQVlBPTzJhc3NQTnBCSEVwUFBUSXdpWmZKVWFiVHJTN01jWnoxTDh5anp5R2s2RXpoeVhGcElPNDF5cFllS2duY1Z4dEhMRFZiZHRYbnNPZWVDVE4wTmJxbFZJRW1BVkZmRlhxN0N3OHE1bkRrY3lpSHZkVjQ?oc=5",
+    "https://news.google.com/rss/articles/CBMilwFBVV95cUxOU1pQWU93Q1ZoNTktN1d2RzZLSHoyQV9YWURleVFURHFYYlAyVDVGR1YwcDZFY2QtRlR5b0dzZlQ3NGUwanpNTWxZYTNIV1htamVnU0dZVHcwRFVlM0N5NzgzR3ktanVOcWZIZ016amFXQUlabHMyeVJMOHV5VlR3Ti1vbzA4QWVNN3Vkc01yTDVEY3F0WEE0?oc=5",
+    "https://news.google.com/rss/articles/CBMiswFBVV95cUxPWkVHTlpfU1RkQ3BKSUV4SDBmVWVvVGk3VGFMQ0g3aklhcFlYUm5LMFNpLUU5SjBKeDd0dVA3bFI0TTFhcDlwMTBTZ1J0a0o5b0tzZ01UMGdleWJZUzZLU2EwbUNyNmJod0FGYVRDeHBaNGxfZ3QyU3BieHJkQmNLOV9iZjZtaDhoNjdCbTFlRlVILXRCRGRJM19CbGFWMWQtVl9pUldHbWxKbDdueUNOT3Y5QQ?oc=5",
+    "https://news.google.com/rss/articles/CBMikwFBVV95cUxOZVhQRDRUbnY4X25GMTgtUEZ6R1hucTVhMVIxOV94bXNGWE9jV0RsMVVPNFFjSXdlVW9rTlhlR2hRX3prSUVKNTFOYUdpR1dzb3JZU05yZ1NwOXRqb09VazRMZ05fZ1kwRVM5dHRVWUZvbFZlbF9aRlYycnVMZjlWT29xRmN3Z1hKcTRiTFFNZGlGT28?oc=5",
+    "https://news.google.com/rss/articles/CBMipwFBVV95cUxPY1NJVkd2S1Z3N1JCOEMtS25LSjlUWm5LbmZTWVhrQmpLMGFfVk1LeFZVcEtSRkMwbFRZOGRsX0tPcUZSVWd2dGlaLWVsVXRYT2RGMzF6dEhhTkJKQlFtNkZINWszOGw3Q2V4eVJzRGtERWIyOXkxaWZIN2dRczV6NkhLbzZIVk5sOFBEYjQxYThWWHg4V3NhVlp1bmMyUFV6R1hkcjVhMA?oc=5",
+    "https://upcomer.com/overwatch-season-6-brings-hudson-but-6v6-is-the-real-reason-to-return/"
   ],
   "title_hashes": [
-    "d9a03d0ea9f03ccbc26b26af86050d63",
-    "de2cc5f6eda4e29a0bec60022c72d270",
-    "e879915eb9e45ee48935f30fb43304a7",
-    "4bc73f382f72539c111e14524adb0a79",
-    "178ff098d42a027d8789fd57eb58ab67",
-    "3c3c59cc6e874eb281063d99bfc072c8",
-    "6d54acc622e093e3347d9e0170ad2048",
-    "d791aca8b53c852136a92ddab3277c00",
-    "3a15bf1d470217198aed0be42f715985",
-    "265d8082c317a0532e079e0e8934612a",
-    "0b911204e75f28f3a973d4b8a0ceaf6e",
-    "c6a10b0e526f14ac196005565649fd4a",
-    "aead8c2442008606b7aaf1182b1bd052",
-    "77611eeb21621ae01e5f6ef3cd118d38",
-    "8569d7539c94ea90e70accfd00010336",
-    "16908b0605f2645dfcb4c3a8d248cef3",
-    "32663f5efb73d0715abd1569ed71f1b7",
-    "e7739fea677c9d8708eec55b47cad5ac",
-    "a2991523a0ff8a5fb20096a634761697",
-    "32c4e1c6e222a1f492a27238ed2257ab",
-    "f3408be35941d1ae8c474caea2d7cc2e",
     "d1b9a7c24e7fa327976a9202c1cf7bfb",
     "e8cf61792855a6952293b5f46fa56ab1",
     "9a6771c6dc3d7b03f62ea7c8126c6950",
@@ -16001,7 +15980,28 @@
     "3dff7bc8ea54243fefdb1c3ef0672ec1",
     "52e1d3cc7d8a0f93e2e101986e6776c5",
     "421ed9f12dc44811a57f7bbcbdbafc35",
-    "e29698d84adfa7a5a0a59cd71b5815e6"
+    "e29698d84adfa7a5a0a59cd71b5815e6",
+    "7a28875e86e85b313da6a58b9ef97506",
+    "9e191d06cc6477825e131a12f2366c53",
+    "0d4dd27a42e650017b0ebdc343356f21",
+    "132e1ac7f0435fa581e88b2fec78c581",
+    "722f6d6989fca42e110fcbbb679c81a8",
+    "307326d6a46310353954fbbc32ae5b7c",
+    "0b2546c585ba4179712cbdd3cff81944",
+    "e27dbe0710cc4eab5d797e57fb92398f",
+    "203a816a58755c918ea5eb4c0e50d1cd",
+    "2681496252f36fe9cdd04978da3bdd33",
+    "32f1106ad703d148c5266e921c899c0d",
+    "279ad35cb339a39065ecbb2f8a429d8d",
+    "2dedb4a3cc2c7e6ab2a723c975a32abb",
+    "bc3a312afefb1e52b73c797ca0317980",
+    "2f2fa1519d39af4bf766c0fe7eaf8580",
+    "bc14f08dddcffb12fc7726b37c8d355c",
+    "9593efe9f25062f8f2a0d503b240b614",
+    "67516cf834c56e6f06b6b2ca0923d1b4",
+    "e6d14083e9b1b0381ecd6a1df769a48c",
+    "8bd2d5e8a300adc7cde965be1412621b",
+    "93eb2a2dac0d19584a95f66b2627e88b"
   ],
   "transfers": {
     "pages": {
@@ -21096,6 +21096,22 @@
     {
       "t": "21 apologised board chip congress controls december down email employees export holiday huang jensen let letter moved new nvidia oversight post promised promises staff tells you",
       "ts": 1797897561.2932842
+    },
+    {
+      "t": "000 2026 28 286 30 780 average averaged below but count cs2 days february first gain game high its last over passes player players post rises since still time",
+      "ts": 1797897566.5089478
+    },
+    {
+      "t": "349 350 63 after board count crore day days family firm first founder his how leaving left little mittersain nazara nitish our owns post sells shares shows sold stake still three trading worth",
+      "ts": 1797897569.9932728
+    },
+    {
+      "t": "2027 ahead esports giantx itero join legolas les nbsp season set sheep sources",
+      "ts": 1797897573.3972955
+    },
+    {
+      "t": "6 6v6 brings but hudson overwatch real reason return season",
+      "ts": 1797897576.8090267
     }
   ]
 }
