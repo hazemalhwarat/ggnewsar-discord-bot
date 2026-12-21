@@ -1,10 +1,5 @@
 {
   "urls": [
-    "https://news.google.com/rss/articles/CBMivwFBVV95cUxPa2ZQQlkwSE9kUzlXMWJrUmo3WjV4V18ycWgzaEdGYnRMamxhWjR4alh1b3lIZ0l3cmQ0WmtEdXpnajNtMmd6Tk10WmNLZmRmMHVCdk1DQzU2UjJWZWVvSGhMclZhUE5zU3I2S2wxck5MZS1wbnphT1NGSHhELXBjMjFmV2d6Mk1sZFFYVGtFeWFzaENCLXhrdkEzdk5jZzUyNXNuXzVBQkJ0WmZUZzFZY2ZsTG1zbDZiWDA4TkNwWQ?oc=5",
-    "https://www.invenglobal.com/articles/29254/please-kill-my-husbands-character-if-you-see-him-in-wow",
-    "https://www.invenglobal.com/articles/29253/the-k-neutrals-claim-more-castles-key-highlights-of-the-24th-siege-war",
-    "https://www.invenglobal.com/articles/29252/tt-dominates-behind-gwemuljwis-stellar-performance-hojong-blaze-pulls-off-a-miracle",
-    "https://insider-gaming.com/nyt-connections-hints-solutions-november-29-1267/",
     "https://insider-gaming.com/supermassive-games-unannounced-horror-adventure/",
     "https://esportsinsider.com/2026/11/enterprise-esports-edge-giantx-in-three-maps-to-end-losing-run-in-europe-qualifier",
     "https://thegamehaus.com/college-football/5-things-to-watch-in-conference-championship-week/2026/11/29/",
@@ -7999,14 +7994,14 @@
     "https://www.invenglobal.com/articles/30268/korean-edition-of-gwent-the-witcher-card-game-releases-dec-21",
     "https://www.invenglobal.com/articles/30267/logitech-introduces-3-it-devices-for-new-year-content-creation",
     "https://www.invenglobal.com/articles/30269/netmarble-holds-christmas-events-across-13-games",
-    "https://www.invenglobal.com/articles/30264/ragnarok-origin-classic-kicks-off-winter-festival"
+    "https://www.invenglobal.com/articles/30264/ragnarok-origin-classic-kicks-off-winter-festival",
+    "https://www.invenglobal.com/articles/30266/monster-hunter-outlanders-launches-season-1-on-dec-25",
+    "https://www.invenglobal.com/articles/30265/seorin-ci-launches-three-phantom-spirit-140-coolers",
+    "https://www.invenglobal.com/articles/30263/micronics-launches-wizmax-ai-airzen-160-xl-pc-case",
+    "https://www.invenglobal.com/articles/30261/webzen-to-showcase-two-new-titles-at-comic-market-c109",
+    "https://www.invenglobal.com/articles/30262/crimson-desert-named-most-mentioned-k-game-in-foreign-media-in-2026"
   ],
   "title_hashes": [
-    "79496ab1ed5ec18173f7e9ef6b947b57",
-    "9b52aa4ab2e99fca7d1792afc24e823c",
-    "7a834c1c99575ac144f54661a4f4a335",
-    "45bef1eef39ac407c1904309600e3c35",
-    "465c1c21520dd38e139238f6f60e05af",
     "20b03d45ec17c49045bc36952efaa19b",
     "6bdcbaef952bcf551d333b869f0a7425",
     "aacba0ee465292944ddc9ac22c4399bd",
@@ -16001,7 +15996,12 @@
     "4790b1dec02a4ebc5b735d8cab552578",
     "6d2db3a0f2e6f7ee4580bf949f47865d",
     "b292efc51572e57ac13220106003e8ea",
-    "4fd5b45ccb9f529bb53ff436520c58ee"
+    "4fd5b45ccb9f529bb53ff436520c58ee",
+    "a71bfce9562b55dd479900fc70e34376",
+    "0b69bf394c7741b016b4c3294ce19193",
+    "6f1efdeefd89235d330702da4f29c3e1",
+    "056c7afa4a704b1b4a75cda3b23bff11",
+    "b96965ea6beab9600d0aff01d8710e6d"
   ],
   "transfers": {
     "pages": {
@@ -20976,6 +20976,26 @@
     {
       "t": "15 2027 21 classic december event festival gravity hosting january kicks mmorpg off origin ragnarok through winter",
       "ts": 1797818088.8014581
+    },
+    {
+      "t": "1 25 alongside characters dec december fifth garena hunter introduces lake launch launches limited magma monster new outlanders region season two update will",
+      "ts": 1797818093.7617307
+    },
+    {
+      "t": "140 6mm air amp combining cooler coolers copper cpu design diameter dual has heat korea launched launches models new phantom pipe product seorin series seven south spirit thermalright three tower",
+      "ts": 1797818097.1220152
+    },
+    {
+      "t": "160 160mm 21 360m airzen case cooling december fans featuring front hanmi hereinafter launched launches micronics mounting space two wizmax",
+      "ts": 1797818100.4641798
+    },
+    {
+      "t": "29th became being c109 comic comiket defense game market new opens presented showcase titles two tyrant webzen which will",
+      "ts": 1797818103.9781632
+    },
+    {
+      "t": "2026 abyss action adventure all among content crimson desert emerged excluding foreign game has korean media mentioned most music named open pearl ranked second south world",
+      "ts": 1797818107.3324609
     }
   ]
 }
