@@ -1,12 +1,5 @@
 {
   "urls": [
-    "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9jby01Z1F2RDV6T1JoSXU1aHdybWJOS1dSSWIzdS0weXhra2hQTUJMT2V5Y0s5QktjaFFBRmZFaE15a1pZNmU0UGpqM3hmbWtYdGh5MU02eXF6cG8?oc=5",
-    "https://news.google.com/rss/articles/CBMijgFBVV95cUxQaURqd3VpQmswZ2NLOENOU0JiNFNXcWtwNWhEYVk0bU9tcnI4Y1AwYUdjZU5vMDVTOEhFUkxBZ20xN2hNUU9WSWVVZGxicTZLY243RnNxNnNMRHdfOHVVeDBFeDVxenB1bHFnWlRWdFU5YmdmcURNMWJ1TVFKVldjd3VoUnRneUNZbjhYZVVn?oc=5",
-    "https://news.google.com/rss/articles/CBMiogFBVV95cUxOVVREMDd0OFZqQXVIWmVHVXhMc0tYYS0wRmVlU0pLX21tUTQxRlBrdU16MlczV3N6SE9TZUVSRzFTQUYwdzBDZlZoRFN4RFdNMUljc01jUEhuRlVSOU0yRmI0dnVEN0xhUXg1VldzVnlrUVJIS01QdV9vVHdBTlFBY3NvUlJGYWpFYW5LZ1Q5TzhGeVVzMTVoWXdKVUNXXzR3SWc?oc=5",
-    "https://news.google.com/rss/articles/CBMiW0FVX3lxTE16VzFkcGtUWFhXVTlieVFGOFNlckZFS1BwS29pdFVKeldGaV96WUw3MlVRMUpWSjZCd01Sam9ocFh0enpCbGtjVGZOdEFFTV9TMktNaGFUbU56ZDA?oc=5",
-    "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB1QUpVMzJxSXYyWGNBNDVLM1lqN3R0Y3dMb3Y5ZHZCNnJKbnhiM09xNGtmNm92MDdYR1JNTnVMRnZSLUl5OUt1M2M3LWVyTjVmblR5aEZBd29tRExxd2tmam9BR2pSUUpm?oc=5",
-    "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPU1hGeXBMQkp0RzBOQ20tM0lDRXVIbUxQd1BPdm05WW5QSnVOeVZoRFlCenBBNmVLYTNKNDgxUTdPT0tUQjBLLS1jTG5wYm9nOHZORWQ0QWxvR004eUhXRGhySkxnRzBqRy1rUnpQNU5mczdTX2YtaFNxZl9OVERwNUVjNkdGZ0ZZSXlMTm11N3UwNHlNRm1jTXo5ckNaZ1E2MGVtOElHcERSWnJSWUQ3dnVWRF9mcGlw?oc=5",
-    "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNSV8ybGNqNFg1Qk4zRzRjNjBlSVpJS3ZtT24weEtHdEN3N1hUWnZkT0U2S2tMV1NvanoycnBVTlVtRzZEV2pKZEZnX3dPMkgyV0pIZDRITC1lbUl3YXNQbFlsbkNDV3ZLeTFhOGV6WVBaY3BxSUhPVGJtb1ZFY3JXdGhfYkFmWUhDTWpWTGE0LXkwM2xDWlRjeVowQXVTY1IyRzRFSDhaWlBmZm8?oc=5",
     "https://news.google.com/rss/articles/CBMilwFBVV95cUxOZ3JVSFh6WDNOSExYWFJFeC1IeGJXMUxMREpBVllYQ29oRzhoTTlDLUNFbkl5M3hxOFRScS1lbm15TFgxVV9vWjFKcjhNR2s5dVRuN3hqUFpuMkwtNm9zdDNZN1MyM0k1TGNPTkNNR0c5WXZYM0RaaFMxMl9sSE5kQTl1eXdfMFdET1dIOGtXNTZjYlpTVmd3?oc=5",
     "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPc216VnJOeXZlNllHSnh6RUNLZXZCQURuNG4ybFg1SzBUYlh3WWloOXhKX21iNl9QY29qd0dzNWJNbGZqVFlDcnFMN3QwUkJFZ3YyYjR4UWFkMDhfVkk4TTVpZWZ0RUpFVnQ0d1NtblhuRk8zUHZHR3dLX2Q0NzlUWGJiZmZfZVA0X3ZOcmFuaE1ZSEdaNXdwU1hiSG13YjUwWmhhVkszVl9WNHFXUlNoTS1kNHJaMkxEajRVeFN6LXhLeFdHbEw2UWFPLWRxeGJPWE9VQndPbWFFTzVXdWVjUW03V2c?oc=5",
     "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPYW9XOVFOcVZRV1VZam11dzM0NjRSRU44aU9IUXNOUFBxTV9NdmtwQldZLXFETTU4X3VaRExBWENWemR2QU9FT2N2akU3YWhucjR5ZmZKTXkwS1RwR2NvS1VSZGw4dkZ5eWFIYnduTE1UbFRlQTZuTXVIZ1hKUG13ZGpwakVRU2otc08xMnI0cjlESV82Q1dqbkNZcldfOUFGTDJoX1plbXdkUWfSAbABQVVfeXFMTmRyQmNVdmNpZk16bnhHME16OVpwdDl4TWx4Y2pCQklfTTNOWEg4VGYtOVdLSjhISktIaEJOd3RhQVJ6Mk5XaEhHbGhqbC04d2sxWjBFTEhrNmtWSGF5Zmg3cVFqeHFlbmx6bmZicEwtZjZxS2VEX0JLdl9SOHVyVWZvMTNzdlAzWHZCeU9lNXVzX3h5bUlHb1JvSEs3WUFvSEV6NGVpb25Uck9MeVlYMXQ?oc=5",
@@ -7999,16 +7992,16 @@
     "https://www.dexerto.com/esports/esports-world-cup-relocating-from-saudi-arabia-to-paris-report-3364993/",
     "https://www.dexerto.com/smash/team-liquid-smash-bros-coach-and-commentator-l4st-banned-after-sexual-assault-allegations-3363393/",
     "https://thegamehaus.com/nfl/nfl-week-16-picks-against-the-spread/2026/12/22/",
-    "https://thegamehaus.com/nfl/nfl-week-16-picks/2026/12/22/"
+    "https://thegamehaus.com/nfl/nfl-week-16-picks/2026/12/22/",
+    "https://thegamehaus.com/college-basketball/college-basketball-picks-week-of-december-21/2026/12/21/",
+    "https://insider-gaming.com/aion-shutting-down-in-north-america-after-17-years/",
+    "https://insider-gaming.com/injustice-3-hal-jordan-skin-revealed-in-new-listing/",
+    "https://insider-gaming.com/blg-keep-lpl-head-coach-daeny-2028/",
+    "https://insider-gaming.com/nintendo-patent-viewers-vibration/",
+    "https://insider-gaming.com/dying-light-the-beast-different-original-vision/",
+    "https://insider-gaming.com/staehr-to-depart-astralis-after-pgl-bucharest-2027/"
   ],
   "title_hashes": [
-    "61e99ad5f54e861a6e2dcec89a5ddef7",
-    "f161e0335b3b9eb633c5da451c815506",
-    "36ab58ad2cec4462ed3dcf72733abafa",
-    "dbb10e87c10eb3a35cfa35334b7f953d",
-    "9ae7f4d44125da1fcbff6023fa7a8a93",
-    "c1788967f244c372e0c977c8cca4c7b0",
-    "a5fae350680f639c0650a48a042f9c7e",
     "3c4f30f0ee58aa30c3800195c60c95e4",
     "3376c958e03abd17bc30a198a01dc351",
     "7c3cea88608018de27fb6b21d17cd408",
@@ -16001,7 +15994,14 @@
     "0f4d44a95cd0d55d41cc58c01517a75f",
     "b08b33fe1d31fb8014d33fa14b9f64f1",
     "676a334134b812d0e16019e948480571",
-    "9059e312718eb10ae2f42ab76764be54"
+    "9059e312718eb10ae2f42ab76764be54",
+    "8725e0ebae4d3450812200f4a708e26d",
+    "13a5d69c86f2795a47978dd206eed763",
+    "80f9e7d1ef6fd2e8bde468cf4fc7bcda",
+    "61c16cabf2bbfb02448edc49fda5f343",
+    "da0d056118d179f4b6fa6901b6334732",
+    "8d837776c44754a20ad4bc145b707384",
+    "ca406512cb7db74316b7931eb0be1aa4"
   ],
   "transfers": {
     "pages": {
@@ -21080,6 +21080,26 @@
     {
       "t": "16 articles can ditullio each even games here his joe make more nfl our page picking picks season straight tough updates week will",
       "ts": 1797968890.856457
+    },
+    {
+      "t": "17 19 2 2027 after aion america appeared down few first good insid january mmo months north popular post release servers shutting years",
+      "ts": 1797968895.8798583
+    },
+    {
+      "t": "3 appeared edition exclusive first hal has injustice insider jordan listing live new now orders post pre premium revealed skin",
+      "ts": 1797968899.2804167
+    },
+    {
+      "t": "2028 also appeared blg coach daeny diable end first have head keep lpl more other players post signed three through two until years",
+      "ts": 1797968902.6457758
+    },
+    {
+      "t": "8217 controller could device feature feel filed gameshare has have host introduce nintendo patent player post share that vibration vibrations viewer viewers",
+      "ts": 1797968906.068913
+    },
+    {
+      "t": "2027 after announced appeared astralis before bucharest but counter depart departure has its not pgl post roster staehr strike victor",
+      "ts": 1797968909.4100692
     }
   ]
 }
