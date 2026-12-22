@@ -1,10 +1,5 @@
 {
   "urls": [
-    "https://g2esports.com/blogs/news/g2-l-one-piece",
-    "https://g2esports.com/blogs/news/g2-announces-g2-performance-lab-to-support-performance-development-of-esports-and-sports-athletes",
-    "https://g2esports.com/blogs/news/mcdonald-s-germany-partners-with-esports-giant-g2-to-fuel-emerging-talent-and-women-in-esports",
-    "https://g2esports.com/blogs/news/g2-partners-with-skin-club-as-official-skin-partner-for-cs2",
-    "https://g2esports.com/blogs/news/g2-pushes-the-boundaries-of-competition-with-mixed-vr-squad-g2-eva",
     "https://g2esports.com/blogs/news/g2-esports-and-theta-labs-launch-ai-agent-sami",
     "https://g2esports.com/blogs/news/g2-joins-forces-with-winamax",
     "https://g2esports.com/blogs/news/g2-and-nord-esports-join-forces-to-launch-g2-nord",
@@ -7999,14 +7994,14 @@
     "https://insider-gaming.com/smiling-friends-skins-bundle-fortnite/",
     "https://insider-gaming.com/kim-kardashian-holiday-kim-k-skin-fortnite/",
     "https://www.nerfplz.com/2026/12/longest-range-champions-in-lol-top-10.html",
-    "https://www.esports.net/news/gaming/kru-rebuilds-around-world-champion-darker-opens-vct-americas-kickoff-against-yfp/"
+    "https://www.esports.net/news/gaming/kru-rebuilds-around-world-champion-darker-opens-vct-americas-kickoff-against-yfp/",
+    "https://www.hotspawn.com/league-of-legends/news/lck-seeing-to-sell-dplus-kia-slot",
+    "https://www.hotspawn.com/valorant/news/vct-china-kickoff-2027-teams",
+    "https://www.hotspawn.com/dota2/news/the-best-dota-2-items-for-midway-of-madness-win-every-game",
+    "https://www.hotspawn.com/fortnite/news/fortnite-kim-kardashian-christmas-skin",
+    "https://www.hotspawn.com/valorant/news/100-thieves-sen-city-classic-gen-g-ges-asia"
   ],
   "title_hashes": [
-    "2928ac3ae7cbe338570b0ed768787ffa",
-    "4ef76bf1ec9749f1e6c97ec0c8da30a7",
-    "608721ca102edc143361e8b0ff013b09",
-    "cf035d7f097720582231c42c949bfce7",
-    "5e4e0e1cbfa525d876862928a7f1b037",
     "dec2b6735a5d546fd919ae653769c52d",
     "f629b39f7f701dbc350b07bc89272f24",
     "9385df181f13134c08f30f825282f716",
@@ -16001,7 +15996,12 @@
     "9ff1b211ba5c77873d30b2fcc4dac364",
     "ffea105722193611e7330dd508bcdf34",
     "4e4cad42facc659de5a1b176a1d038d4",
-    "e71c5fda542aff267e0d55dd083fef04"
+    "e71c5fda542aff267e0d55dd083fef04",
+    "f46d64b27b8c26c2e97830857967e3b6",
+    "d54d8f6211f6aef717dbea79c8d2784e",
+    "fb8ce39b50f57ccac26bad5911dcca82",
+    "32f2370eb1d47c8ad2da6a3cb6997ce9",
+    "f35b77e75e18631266a99e63f8e162a4"
   ],
   "transfers": {
     "pages": {
@@ -20952,6 +20952,26 @@
     {
       "t": "against americas around begins castro champion chance completely darker esports has its kickoff krü last led lineup named new opens partnership qualifier rebuilds reigning roster sebastián two valorant vct world year yfp",
       "ts": 1797944141.9555762
+    },
+    {
+      "t": "9 after become coaching could dplus failed finally had intention its kia lck leading league news over pay players proce sale seeing sell slot staff stepping team that unpaid wages weeks",
+      "ts": 1797944147.0108755
+    },
+    {
+      "t": "2027 additional china circuit confirmed different following four gives has how into its kickoff organisations outside partnered qualification reached revamped routes season system teams that through tier two unique vct",
+      "ts": 1797944150.367494
+    },
+    {
+      "t": "2 been best buying chance dota event every game good has items just madness midway mode out pick simply struggling teammates there win wins wrong you your",
+      "ts": 1797944153.7443352
+    },
+    {
+      "t": "available christmas collabs coming customisable does epic fortnite game highly kardashian kim matter out release rolling seen skin some started their this week what why",
+      "ts": 1797944157.124395
+    },
+    {
+      "t": "0 100 2 2026 8217 asia city classic esports final finished fnatic gen ges grand gwangju helped korea lead off over season secure sen series their thieves victory while win",
+      "ts": 1797944160.5501854
     }
   ]
 }
