@@ -1,10 +1,5 @@
 {
   "urls": [
-    "https://pley.gg/cs2/flyquest-two-rifle-buy-knock-out-eternal-fire/",
-    "https://pley.gg/valorant/crazy-raccoon-sign-dfms-pacific-core-dfm-answer-with-lakia/",
-    "https://pley.gg/cs2/hext-expects-tier-two-pay-cuts-after-major-sticker-slump/",
-    "https://pley.gg/cs2/jame-passes-xyp9x-most-clutches-major-history/",
-    "https://pley.gg/cs2/the-one-reverse-sweep-nemiga-stage-3/",
     "https://pley.gg/cs2/lynn-vision-owner-ends-team-over-results-not-stickers/",
     "https://www.talkesport.com/news/valorant/valorant-prime-3-0-bundle/",
     "https://www.talkesport.com/gta-6/gta-6-update-1-003-000-patch-notes-size-rollout/",
@@ -7999,14 +7994,14 @@
     "https://www.invenglobal.com/articles/30337/nexon-foundation-to-build-4th-maple-leaf-playground-in-daegu",
     "https://www.invenglobal.com/articles/30335/netmarble-to-host-official-broadcast-for-the-seven-deadly-sins-origin-on-dec-23",
     "https://www.invenglobal.com/articles/30336/lck-pushing-to-resolve-unpaid-wages-first-in-dplus-kia-situation",
-    "https://www.invenglobal.com/articles/30334/nate-launches-web-content-platform-nate-makers"
+    "https://www.invenglobal.com/articles/30334/nate-launches-web-content-platform-nate-makers",
+    "https://www.invenglobal.com/articles/30333/nexon-korea-reappoints-kang-dae-hyun-names-lee-seung-myun-as-new-co-ceo",
+    "https://www.invenglobal.com/articles/30332/gta6-named-game-of-the-year-2026-inven-game-awards-winners-announced",
+    "https://www.invenglobal.com/articles/30331/pearl-abyss-to-cancel-3-million-treasury-shares-worth-100-billion-won",
+    "https://www.invenglobal.com/articles/30330/eos-black-begins-siege-warfare-beta-test-on-dec-27",
+    "https://www.invenglobal.com/articles/30329/shuringakuin-next-executive-council-the-shrine-maiden-clan-nurturing-the-next-generation-of-the-national-shrine-maiden-league"
   ],
   "title_hashes": [
-    "5fc6732317e5d795d8180e5d7280e24f",
-    "34550331dc1058104eeb35201c0ab12c",
-    "268d62b6e9191929948629807ad2e291",
-    "11d25178dbecc9ea2a3763706605c2d5",
-    "9ac3aed5de1de77a8764c761b669b14d",
     "2340b08fe62326c68067f6a8cad7328e",
     "60146264a4fe2b7b2bfef0996a266d5a",
     "5392e6950ca0cf76917ca930e6c6b2b2",
@@ -16001,7 +15996,12 @@
     "ca87fddf7972321a963623ad42175a9c",
     "db0c04c1f1adac56e40c18394db06c8b",
     "8b907f2ff0002dc692caafdc94cb7837",
-    "c772d5267096d207eb828ceffd34e525"
+    "c772d5267096d207eb828ceffd34e525",
+    "2380687c58a093bd976720f7795ef4f7",
+    "43bd6b5a0847b7b78c6916bdf2424c38",
+    "4304c22145e3a8bcfcf8c755d5c89b55",
+    "fe1351653eb9a582684682ab8c17db95",
+    "f0f3e04bf409e2d083dbc49a3e2c321c"
   ],
   "transfers": {
     "pages": {
@@ -20892,6 +20892,26 @@
     {
       "t": "22 announced based communications content creations december designed discover has individuals introduce launched launches makers nate officially platform small teams that web",
       "ts": 1797944085.7644372
+    },
+    {
+      "t": "22nd amp announced ceo dae executive finance has hyun junghun kang korea lee myun names new nexon nominated president reappointed reappoints seung strategy that vice",
+      "ts": 1797944090.8349109
+    },
+    {
+      "t": "12 2026 22 achievements all announced awards celebrating concluded developers game gta6 has inven named organized past reflect voting while winners year",
+      "ts": 1797944094.2111855
+    },
+    {
+      "t": "100 22 3 abyss approximately billion cancel december decided enhance entire june million over pearl represents repurchased shareholder shares since this treasury value volume won worth",
+      "ts": 1797944097.6068268
+    },
+    {
+      "t": "27 added also begin begins beta black blomix blue content dec december eigh end eos four games its mmorpg mobile new potion published siege souls starting test update warfare will year",
+      "ts": 1797944101.0476813
+    },
+    {
+      "t": "127918 android astrae clan council developer dynamis execut executive game generation info ios league magicalgirl maiden national next nurturing one oratio platform popular shindenki shrine shuringakuin subculture tags title urbanlegend",
+      "ts": 1797944104.5094492
     }
   ]
 }
