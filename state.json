@@ -1,11 +1,5 @@
 {
   "urls": [
-    "https://g2esports.com/blogs/news/g2-blacklist-announcement",
-    "https://www.invenglobal.com/articles/29309/elancia-mobile-officially-launches-on-december-1",
-    "https://www.invenglobal.com/articles/29308/final-fantasy-xiv-fan-festival-2027-in-seoul-set-for-march-2027",
-    "https://www.invenglobal.com/articles/29306/kakao-games-unveils-teaser-for-odin-q-valkyries-call",
-    "https://www.invenglobal.com/articles/29307/where-winds-meet-heads-to-jiangnan",
-    "https://www.invenglobal.com/articles/29305/nexon-appoints-kim-chang-seop-as-head-of-maple-division-to-oversee-maplestory-ip",
     "https://www.invenglobal.com/articles/29304/pubg-global-championship-2026-opens-as-32-teams-clash",
     "https://www.invenglobal.com/articles/29303/mega-squad-survivors-sets-february-3rd-2027-release-date-and-joins-steam-bullet-heaven-festival-40",
     "https://www.invenglobal.com/articles/29302/playwith-korea-unveils-rohan-one-title-and-bi",
@@ -7999,15 +7993,15 @@
     "https://www.talkesport.com/news/cs2/cs2-map-viewer-nextmap-cache-browser/",
     "https://www.talkesport.com/news/apex-legends/fnatic-apex-kernel-garcia-ily-yund-leave-roster/",
     "https://www.talkesport.com/mobile-gaming/call-of-duty-mobile/godlike-isgl-codm-cup-champions-learn/",
-    "https://www.talkesport.com/chess/nihal-sarin-beats-hikaru-nakamura-speed-chess-championship/"
+    "https://www.talkesport.com/chess/nihal-sarin-beats-hikaru-nakamura-speed-chess-championship/",
+    "https://www.talkesport.com/news/fortnite/kim-kardashian-bundle-fortnite/",
+    "https://www.talkesport.com/mobile-gaming/bgmi/bgis-2027-krafton-india-teaser/",
+    "https://europeangaming.eu/portal/latest-news/2026/12/22/220355/betano-2026-betting-review-laliga-premier-league/",
+    "https://europeangaming.eu/portal/press-release/2026/12/22/220350/maxxi-labs-wrathfire-coin-grid-slot/",
+    "https://europeangaming.eu/portal/press-release/2026/12/22/220345/sd-tech-yggdrasil-ygg-masters/",
+    "https://europeangaming.eu/portal/press-release/2026/12/22/220340/pokerstars-new-year-series-2027/"
   ],
   "title_hashes": [
-    "850d1d695ede7a8ff8904a779f7082ca",
-    "850d1d695ede7a8ff8904a779f7082ca",
-    "f25d366d938cf6ad5401b423ded25f8a",
-    "6982d7538c38abf68c2d2b2c0a433ecf",
-    "46fb0558ab267e2ee51dc5902cfb3ed1",
-    "c514afe16d030c0a938bca1e392bae6e",
     "c80c7d5e801ff686643a20b33710d3ec",
     "c8e1b85e36378c5d9a5befc9a0147feb",
     "850d1d695ede7a8ff8904a779f7082ca",
@@ -16001,7 +15995,13 @@
     "8a41fe0a77a675eb83148ae388c5a852",
     "0aa8d4db012776b543ac801098d29b60",
     "7085dfcf93ef79e5451d5914b1780ef4",
-    "cb9cdfd5e3753a3ac0d832d66c9c22ff"
+    "cb9cdfd5e3753a3ac0d832d66c9c22ff",
+    "c510576af2d96c65c07c5de32edf924b",
+    "57ef52cfef5883020eaedcf9fb79e3ed",
+    "ef393ef137f920e3a467f35f1761a488",
+    "155a619108f42aeda41c4d753f5ff4a3",
+    "7f95f4e0a94ae4d71dcf9a8b26042ba6",
+    "bf9fcacc047d5e10671ef6637c86a1c1"
   ],
   "transfers": {
     "pages": {
@@ -21032,6 +21032,26 @@
     {
       "t": "11 2026 5 9 beats carlsen champion championship chess five has hika hikaru knocked london magnus nakamura next nihal out plays post reach s8ul sarin semifinals speed time win",
       "ts": 1797944216.3312125
+    },
+    {
+      "t": "2027 821 announced back been bgis come confirmed dates esports has have india krafton not pool post prize registration short still teased teaser venue video yet",
+      "ts": 1797944221.286438
+    },
+    {
+      "t": "2026 2028 27 also back backing betano bets customers euro football gaming its kaizen laliga league look more placed post premier season shows teams tha than which year",
+      "ts": 1797944224.6203282
+    },
+    {
+      "t": "000x 10 also appeared coin coins completed every fill firs four grid jackpots labs land launches line max maxxi out pays post reels separate that win wrathfire",
+      "ts": 1797944228.0178773
+    },
+    {
+      "t": "20 8217 access box build development game games georgian gets independent its joins masters more network operator post programme studio studios supplier tech than tools ygg yggdrasil",
+      "ts": 1797944231.3749108
+    },
+    {
+      "t": "000 16 17 850 builds buy daily each event guarantees hands january knockout leaderboard levels main new out pokerstars post returns series three tickets until year",
+      "ts": 1797944234.7259653
     }
   ]
 }
