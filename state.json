@@ -1,10 +1,5 @@
 {
   "urls": [
-    "https://g2esports.com/blogs/news/g2-esports-and-ralph-lauren-launch-first-clothing-collab",
-    "https://g2esports.com/blogs/news/welcome-g2-luna",
-    "https://g2esports.com/blogs/news/g2-partners-with-jagermeister",
-    "https://g2esports.com/blogs/news/g2-partners-with-warner-brothers",
-    "https://g2esports.com/blogs/news/welcome-g2-oya",
     "https://g2esports.com/blogs/news/g2-blacklist-announcement",
     "https://www.invenglobal.com/articles/29309/elancia-mobile-officially-launches-on-december-1",
     "https://www.invenglobal.com/articles/29308/final-fantasy-xiv-fan-festival-2027-in-seoul-set-for-march-2027",
@@ -7999,14 +7994,14 @@
     "https://esportsradar.gg/esic-and-runestone-announce-open-cs2-vrs-ranking-tracker/",
     "https://www.talkesport.com/news/gaming/spgp-super-polygon-grand-prix-chatgpt-clone-rozz-games/",
     "https://www.talkesport.com/news/gaming/xbox-servers-down-gta-6-cloud-gaming/",
-    "https://www.talkesport.com/streaming/xqc-vibe-coding-basement-to-the-sky-indie-game/"
+    "https://www.talkesport.com/streaming/xqc-vibe-coding-basement-to-the-sky-indie-game/",
+    "https://www.talkesport.com/news/cs2/cs2-red-service-medal-2026/",
+    "https://www.talkesport.com/news/cs2/cs2-map-viewer-nextmap-cache-browser/",
+    "https://www.talkesport.com/news/apex-legends/fnatic-apex-kernel-garcia-ily-yund-leave-roster/",
+    "https://www.talkesport.com/mobile-gaming/call-of-duty-mobile/godlike-isgl-codm-cup-champions-learn/",
+    "https://www.talkesport.com/chess/nihal-sarin-beats-hikaru-nakamura-speed-chess-championship/"
   ],
   "title_hashes": [
-    "7b371c033e7dbf23e7e25ded5867457b",
-    "850d1d695ede7a8ff8904a779f7082ca",
-    "850d1d695ede7a8ff8904a779f7082ca",
-    "eee12c67c630ca8cd9565f09e118cd1f",
-    "850d1d695ede7a8ff8904a779f7082ca",
     "850d1d695ede7a8ff8904a779f7082ca",
     "850d1d695ede7a8ff8904a779f7082ca",
     "f25d366d938cf6ad5401b423ded25f8a",
@@ -16001,7 +15996,12 @@
     "f71c7bae90cf28b2a305ad4183a318f9",
     "eee5a477091e0d8ed9903298a343f7f2",
     "046173014fbdc2b958350c728e78e54a",
-    "d500541fc6d4bd1f1b16749592ebbdf5"
+    "d500541fc6d4bd1f1b16749592ebbdf5",
+    "7029f7ae3d70b944e8cace12b5aba4de",
+    "8a41fe0a77a675eb83148ae388c5a852",
+    "0aa8d4db012776b543ac801098d29b60",
+    "7085dfcf93ef79e5451d5914b1780ef4",
+    "cb9cdfd5e3753a3ac0d832d66c9c22ff"
   ],
   "transfers": {
     "pages": {
@@ -21012,6 +21012,26 @@
     {
       "t": "8220 8221 about after basement coded codes copy credit demo dev developer disappointed game indie its joked played post rocket sky stealing stream stressed their then unreleased vibe wants xqc",
       "ts": 1797944197.6831033
+    },
+    {
+      "t": "2 2026 48 9 accounts all behind climb colour counter cs2 earned followed have holders med medal million more nine only rarest reached red service strike taken than tracked way",
+      "ts": 1797944202.76178
+    },
+    {
+      "t": "3d after billaud browser cach cache community cs2 developer ended fly game hunt installed lets looking map only opens post servers tab that through victor viewer you",
+      "ts": 1797944206.1219535
+    },
+    {
+      "t": "2027 22 apex coach december fnatic garcia head ily its january kernel legends lineup name new out post rebuild released roster will yund",
+      "ts": 1797944209.5751138
+    },
+    {
+      "t": "after championship city codm confirmed cup exit godlike isgl joint learn mexico place post seventh team their title two weeks win won world",
+      "ts": 1797944212.945813
+    },
+    {
+      "t": "11 2026 5 9 beats carlsen champion championship chess five has hika hikaru knocked london magnus nakamura next nihal out plays post reach s8ul sarin semifinals speed time win",
+      "ts": 1797944216.3312125
     }
   ]
 }
