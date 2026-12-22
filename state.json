@@ -1,10 +1,5 @@
 {
   "urls": [
-    "https://europeangaming.eu/portal/press-release/2026/11/30/219016/hub88-juice-play-aggregation-deal/",
-    "https://europeangaming.eu/portal/latest-news/2026/11/30/219009/portugal-left-bloc-deposit-cap-bill/",
-    "https://europeangaming.eu/portal/press-release/2026/11/30/218992/hipther-baltics-nordics-tallinn-2027/",
-    "https://europeangaming.eu/portal/latest-news/2026/11/30/218977/gambling-stocks-weekly-23-to-27-november/",
-    "https://europeangaming.eu/portal/press-release/2026/11/30/218972/inplaysoft-lars-kollind-commercial-director/",
     "https://europeangaming.eu/portal/press-release/2026/11/30/218966/maxxi-labs-slotty-elf-frenzy-slot/",
     "https://news.google.com/rss/articles/CBMiaEFVX3lxTE56SnVWMUx1OFNVaHh6OVhMcXRnTHJOeEd1UEdmblZDUkJOSnhfemdTS05nams5ZVBlemVZbnFtY3dPbWU1eldBakpqSjZrVldmLTdhUEZIQVJYR1FNWXdXOGNtRHg4ZnFP?oc=5",
     "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOTTJ6Y2l0WXRVdHVOQmZjT2dPSFE2V3ZQOUpydEM0Ym1rRWFhcHRkZ0ZGbE8zVTUtUXhVNXFUWVdYdVg3eFAzWVJ4WFNMbzJ0Sm4xanNyZ0xycTZqY3RyMnBoMjltTk51cXlNMXpGRnhxclNCdVg2dmMyeEFlclJ6MEpuTG4tZHJn?oc=5",
@@ -7999,14 +7994,14 @@
     "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNUVZJZkFOU3dNVlNrRlBzX1c5b0NudmtMX0IweWxxRy02QVNfOWI2bTRDWGFyXzVhbkU2RmU4azhpaHFXSjZuSGJDNGszTGVLTFBQWjlkYXVST3hwSGd5RWx5SG9aOEZuRjVqSmhKdWx5VC1SZWQ3R2JvRFFaeUlWNEtxMUc4YzZuaU5TNVlER3VlVlFoTnRSYkpJWUZVR2RibU1jUFZBLU51Y2lOYkZYX0hhTExGWG5wQ1pR?oc=5",
     "https://pley.gg/cs2/beastik-sinners-salary/",
     "https://pley.gg/valorant/edg-sign-rossy-iamgrq-yosemite-vct-2027/",
-    "https://pley.gg/cs2/karrigan-on-his-falcons-form-it-was-almost-like-i-was-a-practice-hero/"
+    "https://pley.gg/cs2/karrigan-on-his-falcons-form-it-was-almost-like-i-was-a-practice-hero/",
+    "https://pley.gg/cs2/hooxi-leaves-astralis-a-better-place-than-when-i-joined/",
+    "https://pley.gg/cs2/fissure-return-to-china-with-1-25-million-event-in-october-2027/",
+    "https://pley.gg/valorant/babybay-officially-joins-weibo-gaming/",
+    "https://pley.gg/valorant/valorant-tournament-calendar/",
+    "https://pley.gg/cs2/heroic-go-from-major-disappointment-to-20th-after-draculan-title/"
   ],
   "title_hashes": [
-    "04c9937582f53d32cdd5c201eef9ecf0",
-    "276bf5bd86e387a482926512dc271da0",
-    "b7b82ae79311a7c30b6f3ba2dbd7528c",
-    "77ed7ba0ae1bb3b00610ea5ac5aae399",
-    "ada00a71a7859fd820df79840a2a5b1b",
     "dd1f1f21040565153ba64b0307d274c7",
     "3ce6fdcc1cb080838eb6123acf92f849",
     "1e5dbd32f14cd019062617a44f6d0662",
@@ -16001,7 +15996,12 @@
     "a18360e51238fc09d16d421a376382e6",
     "62dcf3cae9f3c61de124467c844ca466",
     "01f3b890c642ad4bd315a1759b2b0d42",
-    "336db98605a7f6a94690be98e293873b"
+    "336db98605a7f6a94690be98e293873b",
+    "fda583e92765bada63656ba7c3cc44c8",
+    "358c1d168070c9bd380764ed8c36bc21",
+    "c26ac0ba2686754ee60e4100a0e832fc",
+    "6a1b82efcb6a0ef0c16e90f2a65294c7",
+    "7f0f765a29f104cee0c3fc8d03fc2d3e"
   ],
   "transfers": {
     "pages": {
@@ -21076,6 +21076,26 @@
     {
       "t": "about almost cache could falcons form hero his karrigan like matches next not one played practice regret repeat says team undecided well",
       "ts": 1797916838.597538
+    },
+    {
+      "t": "16th 17th 18 after agent astralis before better came club free hooxi joined leaves may months now place reached sixth than vrs when",
+      "ts": 1797916843.380935
+    },
+    {
+      "t": "1 15 16 2027 21 25 31 5 china event fissure invited july million october playground ranking return runs teams them valve",
+      "ts": 1797916846.655451
+    },
+    {
+      "t": "2027 after babybay china days five former g2 gaming have joins player report rumors said sides signed stuck two vct weibo",
+      "ts": 1797916849.8943717
+    },
+    {
+      "t": "2026 2027 calendar champions cities cup dates event every host kickoff masters plus tournament valorant vct winners",
+      "ts": 1797916853.1227744
+    },
+    {
+      "t": "0 2 20th 24th 8 after b8 beat course disappointment draculan final heroic january major ranking season title valve",
+      "ts": 1797916856.3470252
     }
   ]
 }
