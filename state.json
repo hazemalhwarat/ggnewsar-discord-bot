@@ -1,10 +1,5 @@
 {
   "urls": [
-    "https://www.dexerto.com/apex-legends/apex-legends-adds-new-arsenal-system-similar-to-warzones-loadouts-3050816/",
-    "https://www.dexerto.com/apex-legends/apex-legends-season-24-patch-notes-all-weapons-buffed-massive-armor-changes-more-3050887/",
-    "https://www.dexerto.com/apex-legends/apex-legends-is-buffing-literally-every-weapon-in-season-24-3056710/",
-    "https://www.dexerto.com/apex-legends/apex-legends-dev-addresses-lack-of-new-content-in-updates-3056324/",
-    "https://www.dexerto.com/apex-legends/ea-ceo-teases-biggest-apex-legends-update-ever-in-the-works-apex-2-0-3056336/",
     "https://www.dexerto.com/apex-legends/how-to-watch-algs-championship-year-4-stream-schedule-and-results-3039736/",
     "https://www.dexerto.com/apex-legends/apex-legends-fans-convinced-theres-a-big-reason-why-player-count-wont-grow-3035587/",
     "https://www.dexerto.com/apex-legends/top-apex-pros-are-being-banned-for-having-their-accounts-stolen-3033513/",
@@ -7999,14 +7994,14 @@
     "https://www.invenglobal.com/articles/30433/level-5-delays-inazuma-eleven-re-indefinitely",
     "https://www.invenglobal.com/articles/30432/avengers-doomsday-surpasses-1bn-at-the-global-box-office-in-six-days",
     "https://www.invenglobal.com/articles/30431/japan-plans-over-140bn-fiscal-2027-budget-for-games-anime-and-anti-piracy",
-    "https://www.invenglobal.com/articles/30430/brotato-steam-workshop-suspended-after-surge-in-ai-made-malicious-mods"
+    "https://www.invenglobal.com/articles/30430/brotato-steam-workshop-suspended-after-surge-in-ai-made-malicious-mods",
+    "https://www.invenglobal.com/articles/30428/sam-altman-wants-a-federal-agency-that-could-cap-how-smart-ai-gets",
+    "https://www.invenglobal.com/articles/30427/roblox-to-pay-texas-75-million-to-settle-child-safety-lawsuit",
+    "https://www.invenglobal.com/articles/30426/rf-online-next-rolls-out-holiday-festival-update-ahead-of-200-day-milestone",
+    "https://www.invenglobal.com/articles/30425/ruler-prepares-to-lead-gengs-new-look-roster-in-2027",
+    "https://www.invenglobal.com/articles/30424/gta-6s-lucia-joins-travis-scott-in-bloody-burn-this-shit-down-video"
   ],
   "title_hashes": [
-    "8d3a6b228616a3118d6fd36f63afd021",
-    "66c695901c80c1cdec5e5a9fdd20160c",
-    "37fe0f1da79161f4b7e1b10987851480",
-    "bfbb6fd74f144de4086e1adb3034c6b0",
-    "1bf3a861a51e74bac479cbdb720c9d30",
     "05e472bdfc9915d344e56cec8e7995b6",
     "f7508c28b2a1dc7294717e7b3c326eae",
     "ff6e6d354c34259e6ca861d739908db8",
@@ -16001,7 +15996,12 @@
     "c9e9a848920877e76685b2e4e76de38d",
     "d6e8d5165fa131f745925f78d0622a41",
     "0d91a0d8264d71df2388c6b757ec1181",
-    "9b8db3266919181269afdb34df0402bf"
+    "9b8db3266919181269afdb34df0402bf",
+    "46c12e427fc88fe698908ba1edd30b71",
+    "244a184ef7fea3283928df2731e4e142",
+    "25b418951426c916661e82f8945de42f",
+    "4d6ebe1c2ce3457c57281d905ec854a8",
+    "c79397d84c90491073a7d1e8c92006d9"
   ],
   "transfers": {
     "pages": {
@@ -21180,6 +21180,26 @@
     {
       "t": "after brotato built developers game has made malicious mods new reported steam surge suspended temporarily uploads valve wave workshop",
       "ts": 1798069779.1103349
+    },
+    {
+      "t": "2026 23 advanced agency altman artificial calling calls capability chief common dec executive federal intelligence limits moment most new openai post proposed rein sam superintelligence systems this urgent",
+      "ts": 1798069784.2455993
+    },
+    {
+      "t": "23 75 add agreed announced attorney child dec gaming general has ken lawsuit measures million new office online paxton pay platform requires roblox safety settle settlement texas that",
+      "ts": 1798069787.6902215
+    },
+    {
+      "t": "200 across ahead america day euro festival game has holiday massively milestone mmorpg multiplayer netmarble next north official online out playing role rolled rolls sci sequel update",
+      "ts": 1798069791.149698
+    },
+    {
+      "t": "2026 2027 but difficult especially gen going hyuk issues jae kept lead look made new one out park personal prepares responsibility rocky roster ruler season sense slump stretch team veteran",
+      "ts": 1798069794.5588381
+    },
+    {
+      "t": "2026 23 6 actress album auto bloody burn caminos december down grand gta has his joins lucia manni perez plays released scott shit theft this track travis video who youtube",
+      "ts": 1798069798.192604
     }
   ]
 }
