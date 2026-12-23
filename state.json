@@ -1,11 +1,5 @@
 {
   "urls": [
-    "https://pley.gg/cs2/navi-mongolz-2-1-last-stage-3-place/",
-    "https://pley.gg/cs2/major-pickem-stage-3/",
-    "https://pley.gg/cs2/100-thieves-take-device-to-his-first-major-top-16-since-2021/",
-    "https://pley.gg/cs2/og-terminate-cs2-contracts-pause-division-hltv-reports/",
-    "https://pley.gg/cs2/how-fames-20-0-ct-half-on-cache-compares-at-majors/",
-    "https://pley.gg/cs2/siuhy-astralis-proved-everyone-wrong-stage-3/",
     "https://pley.gg/cs2/m0nesy-sticker-earnings-have-fallen-sharply-nobody-hides-that/",
     "https://pley.gg/cs2/nemiga-mibr-ancient-comeback-stage-3/",
     "https://news.google.com/rss/articles/CBMimAFBVV95cUxQRVlEMDNzc0VUTFp6d1lLaUhjNlgyR1dtbllFRzVSOWtJbzhLVnd3RHlQVWpuR3JmZHF0M0pEU3VVQmhqX0pMMW9rVUdsOVVuN2QwaXlXNnhpNVpYVXlHbTRZTkpHdHJGODlRdFI5ZFJqTWg3QWg0ZnVWTm5qRTVFdjJCUmlsOFVmb2psb3JET0xXWWVYNkctUA?oc=5",
@@ -7999,15 +7993,15 @@
     "https://www.invenglobal.com/articles/30420/lineage-m-offers-seven-cards-in-its-christmas-crafting-event",
     "https://www.invenglobal.com/articles/30419/lineage-m-offers-11-guaranteed-limited-crafting-recipes-per-account",
     "https://www.invenglobal.com/articles/30418/no-valko-no-money-love-and-deepspace-fans-push-boycott-as-3rd-anniversary-update-nears",
-    "https://www.invenglobal.com/articles/30417/sekiro-no-defeat-anime-premieres-january-6-with-main-trailer-and-new-opening-theme"
+    "https://www.invenglobal.com/articles/30417/sekiro-no-defeat-anime-premieres-january-6-with-main-trailer-and-new-opening-theme",
+    "https://www.invenglobal.com/articles/30416/com2us-is-shutting-down-frostpunk-beyond-the-ice-on-january-26-2027",
+    "https://www.invenglobal.com/articles/30415/they-going-to-kill-me-gta-6s-boobie-ike-actor-on-angry-lucia-fans",
+    "https://www.invenglobal.com/articles/30414/story-of-seasons-grand-bazaar-passes-1-million-copies-in-global-sales",
+    "https://www.invenglobal.com/articles/30413/platinumgames-ceo-confirms-project-gg-is-on-hold-after-years-of-silence",
+    "https://estnn.com/warframe-prime-resurgence-new-years-event-costs/",
+    "https://estnn.com/deadlock-broker-christmas-items-win-rates/"
   ],
   "title_hashes": [
-    "00b41cbef2f9e82da8a2ee29d43528f0",
-    "73bb90979705e44e61fdc5f3e0431348",
-    "1efa1668b9c3bb858997f9692e2f1de3",
-    "9a29770ed6b9cb5831206ac87c1b98d9",
-    "df908fbec49ff99173154e4933910872",
-    "90b3650bf7e6adc987d8a1922b359ef0",
     "749827e80dab4569568e5de696eae6c3",
     "0745fdeab953eaeaae1d81d8e44e4c0d",
     "b692454ff52678d82a6567c9d72ca127",
@@ -16001,7 +15995,13 @@
     "c8b469e531c615ae0d9618e12c2bcd8d",
     "5e01e1fd82489505302d714da5603e98",
     "310604c7dafceda32f84d71e9280ddaf",
-    "ba6a0f9da830fa6a638c798c5b6a72be"
+    "ba6a0f9da830fa6a638c798c5b6a72be",
+    "96bb412a07554419d5061c96c6f534ec",
+    "22eb6fa91b3f19eb52ab35e463420f71",
+    "27ea0eb6e95eac0b5f268d2ca883c269",
+    "149636f66e15a1db158f7979f39d7976",
+    "2de0f820ec93369872556cbb792d49d0",
+    "9e7eb8474778b20055146f2d8ba86d46"
   ],
   "transfers": {
     "pages": {
@@ -21036,6 +21036,26 @@
     {
       "t": "10 20 2027 30 6 adaptation anime defeat die fromsoftware january japan jst main new opening premiere premieres sekiro shadows standard starting theme time tokyo trailer twice will",
       "ts": 1798054042.008334
+    },
+    {
+      "t": "00 2027 26 6 according android beyond building city com2us down end frostpunk game ice ios its jan january mobile official pacific pst service shutting standard survival time will",
+      "ts": 1798054047.5367057
+    },
+    {
+      "t": "6 actor angry auto big boobie character fans forbs going grand gta hate have him his how ike including kill lucia messages mike saying says sent some theft they treats upset voice",
+      "ts": 1798054050.926818
+    },
+    {
+      "t": "2020 after announced atsushi ceo chief confirmed confirms development executive february has hold inaba officer original platinumgames president project published roundtable silence suspended title years",
+      "ts": 1798054054.3054986
+    },
+    {
+      "t": "2027 4 7 8 all aya back brings costs eight event february january most new pack prime primes regal resurgence runs saves see their warframe weapons which year",
+      "ts": 1798054057.6161644
+    },
+    {
+      "t": "14 21 28 67 7 all broker christmas deadlock does each free gift gifts has how items minutes misread offered often rates santa secret see their what why win wins",
+      "ts": 1798054061.0340776
     }
   ]
 }
