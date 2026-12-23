@@ -1,10 +1,5 @@
 {
   "urls": [
-    "https://insider-gaming.com/ohana-holidays-update-coming-to-disney-dreamlight-valley/",
-    "https://insider-gaming.com/spain-france-lol-rosters-red-bull-league-of-its-own/",
-    "https://insider-gaming.com/call-of-duty-modern-warfare-4-update-coming-december-2/",
-    "https://insider-gaming.com/dhokla-officially-departs-lyon-lcs-roster/",
-    "https://www.vlr.gg/796220/leviat-n-finds-its-heirs-with-erde-and-lukxo-brings-back-jhein",
     "https://www.dbltap.com/news/company-of-heroes-3-endure-defy-release-date-pc?utm_source=RSS",
     "https://www.dbltap.com/guides/p5x-oracle-build?utm_source=RSS",
     "https://www.dbltap.com/features/hsr-3-7-story-ending-explained-what-happened-to-the-chrysos-heirs?utm_source=RSS",
@@ -7999,14 +7994,14 @@
     "https://www.invenglobal.com/articles/30397/maplestorys-winter-challenger-world-lets-players-switch-classes",
     "https://www.invenglobal.com/articles/30395/figgyz-reveals-overwatch-heroes-never-die-box-set-with-four-pixel-art-collectibles",
     "https://www.invenglobal.com/articles/30394/lords-of-the-fallen-passes-3-million-units-sold-and-9-million-players",
-    "https://www.invenglobal.com/articles/30393/lineage-classic-eases-server-invasion-and-adds-participation-loot"
+    "https://www.invenglobal.com/articles/30393/lineage-classic-eases-server-invasion-and-adds-participation-loot",
+    "https://www.invenglobal.com/articles/30392/geforce-maker-nvidia-loses-its-aa-credit-rating-as-sp-flags-control-failures-and-export-probes",
+    "https://www.invenglobal.com/articles/30391/eos-red-introduces-glory-with-65-options-across-six-grades",
+    "https://www.invenglobal.com/articles/30389/lost-ark-adds-tracer-and-opens-part-2-in-the-gods-collide",
+    "https://www.invenglobal.com/articles/30390/nc-brings-christmas-events-to-lineage-and-aion",
+    "https://www.invenglobal.com/articles/30387/gundam-blitz-order-opens-preregistration-on-app-store-and-google-play"
   ],
   "title_hashes": [
-    "295c6d5dbddf1c3ad2d01ab24adfba90",
-    "5bf1725b6a7e3e07c7dad79d5ef91a67",
-    "a18c858edc7b904c3c340e00c7e38a76",
-    "87d759cba1be30cfd46cf723bc92fe75",
-    "76783e28d8b7c848b3cb0296d78257ec",
     "c5b909e8dd71bb35558ad7322b2a7219",
     "d4fcf8ef3cbb35a9f6b668aa45b18a2c",
     "1176b39b49b7e7054eeb63da27d8970c",
@@ -16001,7 +15996,12 @@
     "927648de4da06a70a9516aac4689b958",
     "eea3afe517c877dd6a58ba84f75e020c",
     "04cafea744624191e3cbf138f2411b38",
-    "052f2d5f1832c6eaf331a0e4d51d8de6"
+    "052f2d5f1832c6eaf331a0e4d51d8de6",
+    "56ee393cfc5ea3f26b38dd6a75c2b74a",
+    "f57bb84c11e0e9f963948002a619f572",
+    "97984b65e81249c196bae170bba7fb4a",
+    "6ed05898062c8a476d0d41c971ca1406",
+    "eb9a342dfa8065834322cb55109bcb05"
   ],
   "transfers": {
     "pages": {
@@ -21164,6 +21164,26 @@
     {
       "t": "23rd adds after again classic december during eases event invasion launched lineage loot maintenance one participation reworked scheduled server wednesday week",
       "ts": 1798005338.0687838
+    },
+    {
+      "t": "2026 22 amp citing control credit dec elevated export failures flags geforce global governance graphic issuer its long loses lowered maker management negative notch nvidia one outlook probes rating ratings risk term",
+      "ts": 1798005343.25804
+    },
+    {
+      "t": "23rd 65 across added announced appearance blomics bluepotion december eos games glory grades had introduces mmorpg mobile new options red six system that they",
+      "ts": 1798005346.711102
+    },
+    {
+      "t": "2 23rd adds announced ark collide december gods had launched lost opens part smilegate that tracer update winter",
+      "ts": 1798005350.120386
+    },
+    {
+      "t": "across aion brings christmas events games its lineage marking",
+      "ts": 1798005353.853663
+    },
+    {
+      "t": "23rd announced app bandai blitz december devices entertainment game google gundam had idle its mobile namco opened opens order play preregistration simulation store that worldwide",
+      "ts": 1798005357.2880452
     }
   ]
 }
