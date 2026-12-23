@@ -1,10 +1,5 @@
 {
   "urls": [
-    "https://www.dbltap.com/news/company-of-heroes-3-endure-defy-release-date-pc?utm_source=RSS",
-    "https://www.dbltap.com/guides/p5x-oracle-build?utm_source=RSS",
-    "https://www.dbltap.com/features/hsr-3-7-story-ending-explained-what-happened-to-the-chrysos-heirs?utm_source=RSS",
-    "https://www.dbltap.com/guides/honkai-star-rail-3-7-golden-scapegoat-solutions-locations?utm_source=RSS",
-    "https://www.dbltap.com/news/p5x-patch-notes-version-2-4?utm_source=RSS",
     "https://www.dbltap.com/guides/europa-universalis-5-how-to-make-money-economy-tips?utm_source=RSS",
     "https://www.dbltap.com/guides/europa-universalis-5-how-to-upgrade-towns?utm_source=RSS",
     "https://www.dbltap.com/news/hsr-3-7-hidden-passages-bug-fix-workaround?utm_source=RSS",
@@ -7999,14 +7994,14 @@
     "https://www.invenglobal.com/articles/30391/eos-red-introduces-glory-with-65-options-across-six-grades",
     "https://www.invenglobal.com/articles/30389/lost-ark-adds-tracer-and-opens-part-2-in-the-gods-collide",
     "https://www.invenglobal.com/articles/30390/nc-brings-christmas-events-to-lineage-and-aion",
-    "https://www.invenglobal.com/articles/30387/gundam-blitz-order-opens-preregistration-on-app-store-and-google-play"
+    "https://www.invenglobal.com/articles/30387/gundam-blitz-order-opens-preregistration-on-app-store-and-google-play",
+    "https://www.invenglobal.com/articles/30388/taito-milestones-5-sets-december-24th-korean-preorder-date",
+    "https://www.invenglobal.com/articles/30385/nba-dunk-city-adds-five-players-in-its-season-3-update",
+    "https://www.invenglobal.com/articles/30386/sd-gundam-g-generation-eternal-sets-february-date-for-seoul-meetup",
+    "https://www.invenglobal.com/articles/30384/valhalla-survival-opens-fimbulheim-christmas-dungeon-through-jan-6th",
+    "https://www.invenglobal.com/articles/30383/nitsa-build-guide-for-neverness-to-everness-16-phase-1"
   ],
   "title_hashes": [
-    "c5b909e8dd71bb35558ad7322b2a7219",
-    "d4fcf8ef3cbb35a9f6b668aa45b18a2c",
-    "1176b39b49b7e7054eeb63da27d8970c",
-    "bedda94bfdb92f3f10858a8c130a02a8",
-    "0ed25084163b4a64c0395e36c017c94a",
     "7c4b2d9c45eb9b40d47f10669976ad60",
     "40f02c7d6af6c2bc1348a172fe729c07",
     "19cd0d33c7dc73c3e5481334cb631199",
@@ -16001,7 +15996,12 @@
     "f57bb84c11e0e9f963948002a619f572",
     "97984b65e81249c196bae170bba7fb4a",
     "6ed05898062c8a476d0d41c971ca1406",
-    "eb9a342dfa8065834322cb55109bcb05"
+    "eb9a342dfa8065834322cb55109bcb05",
+    "7700d6976e098e161db39ef8e96958a6",
+    "2be8bbced41994ac39c63cac0a99334a",
+    "b3b29cd7b873f4dd6d5d9c8200acfc44",
+    "3ed83599e31cee081a6223afc28a8aeb",
+    "fce4e12c60f3906674a34c20e61d1b2f"
   ],
   "transfers": {
     "pages": {
@@ -21184,6 +21184,26 @@
     {
       "t": "23rd announced app bandai blitz december devices entertainment game google gundam had idle its mobile namco opened opens order play preregistration simulation store that worldwide",
       "ts": 1798005357.2880452
+    },
+    {
+      "t": "2 24th 28th 5 announced arc asia date december edition january korean language launch ltd milestones official open physical preorder preorders scheduled sets system taito that will works",
+      "ts": 1798005362.2746232
+    },
+    {
+      "t": "23rd 3 adds basketball city december dunk five game games introduces its limited mobile nba netease out players rolls season street update",
+      "ts": 1798005365.6414654
+    },
+    {
+      "t": "2027 20th bandai commanders date entertainment eternal fan february first gathering generation gundam hold inc korean meetup namco seoul sets will",
+      "ts": 1798005369.027089
+    },
+    {
+      "t": "23rd 6th added announced christmas december develops dungeon fimbulheim hack has jan lionheart open opens operates roguelike slash studio survival that through valhalla",
+      "ts": 1798005372.3715558
+    },
+    {
+      "t": "1 6 arcs awakenings build character complete console everness guide neverness new nitsa phase setups skills teams",
+      "ts": 1798005375.7742856
     }
   ]
 }
