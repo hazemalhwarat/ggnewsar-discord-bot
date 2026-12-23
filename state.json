@@ -1,11 +1,5 @@
 {
   "urls": [
-    "https://www.dbltap.com/guides/europa-universalis-5-how-to-make-money-economy-tips?utm_source=RSS",
-    "https://www.dbltap.com/guides/europa-universalis-5-how-to-upgrade-towns?utm_source=RSS",
-    "https://www.dbltap.com/news/hsr-3-7-hidden-passages-bug-fix-workaround?utm_source=RSS",
-    "https://www.dbltap.com/guides/eu5-hre-how-to-play-as-holy-roman-empire?utm_source=RSS",
-    "https://www.dbltap.com/guides/europa-universalis-5-best-nations-for-beginners?utm_source=RSS",
-    "https://www.dbltap.com/news/game-pass-additions-november-2025-call-of-duty-black-ops-7?utm_source=RSS",
     "https://www.dbltap.com/news/warhammer-survivors-announced-pc-vampire-survivors-spin-off?utm_source=RSS",
     "https://www.dbltap.com/news/pubg-is-leaving-ps4-and-xbox-one-behind-with-its-coming-update?utm_source=RSS",
     "https://www.dbltap.com/news/ck3-update-will-allow-you-to-force-lazy-family-members-to-take-exams?utm_source=RSS",
@@ -7999,15 +7993,15 @@
     "https://www.invenglobal.com/articles/30385/nba-dunk-city-adds-five-players-in-its-season-3-update",
     "https://www.invenglobal.com/articles/30386/sd-gundam-g-generation-eternal-sets-february-date-for-seoul-meetup",
     "https://www.invenglobal.com/articles/30384/valhalla-survival-opens-fimbulheim-christmas-dungeon-through-jan-6th",
-    "https://www.invenglobal.com/articles/30383/nitsa-build-guide-for-neverness-to-everness-16-phase-1"
+    "https://www.invenglobal.com/articles/30383/nitsa-build-guide-for-neverness-to-everness-16-phase-1",
+    "https://www.invenglobal.com/articles/30382/lineage-classic-sets-a-10-bar-for-permanent-event-weapons",
+    "https://www.invenglobal.com/articles/30380/illustar-eve-party-brings-39-guest-cosplayers-to-sinchon",
+    "https://www.invenglobal.com/articles/30381/tower-of-god-new-world-debuts-ssr-tank-hatz",
+    "https://www.invenglobal.com/articles/30379/komsco-donates-10m-to-game-culture-foundation",
+    "https://www.invenglobal.com/articles/30378/steelseries-holds-t1-fan-meet-for-third-consecutive-year",
+    "https://www.invenglobal.com/articles/30377/musai-studio-reports-record-2026-revenue-at-26th-anniversary-party"
   ],
   "title_hashes": [
-    "7c4b2d9c45eb9b40d47f10669976ad60",
-    "40f02c7d6af6c2bc1348a172fe729c07",
-    "19cd0d33c7dc73c3e5481334cb631199",
-    "bf975ef669c35f1e28cf62a00919d349",
-    "701de3ca846de527161c87789952d6ff",
-    "f21c6cbb895cee1d4579511b2efe4624",
     "385885df37f0483d1838a4f3be4f899d",
     "2e80cc6b5dd29e30cf5bc77520ce3a1c",
     "6978dacafef5fbea7ea949c4dfa3d13d",
@@ -16001,7 +15995,13 @@
     "2be8bbced41994ac39c63cac0a99334a",
     "b3b29cd7b873f4dd6d5d9c8200acfc44",
     "3ed83599e31cee081a6223afc28a8aeb",
-    "fce4e12c60f3906674a34c20e61d1b2f"
+    "fce4e12c60f3906674a34c20e61d1b2f",
+    "9f8b5c44bc20ff708df6b3fb4cfb6c88",
+    "1207b035f86daf43412ecd0c0255865d",
+    "b46b4944030408d2261d3b3967d1a103",
+    "2a604223217d28e6978f6ebeb14e4895",
+    "9fce3c3a4b983a55d50dc5a0a75eaba0",
+    "342e7d04b8a63bae29f1d756e4be4e3d"
   ],
   "transfers": {
     "pages": {
@@ -21204,6 +21204,26 @@
     {
       "t": "1 6 arcs awakenings build character complete console everness guide neverness new nitsa phase setups skills teams",
       "ts": 1798005375.7742856
+    },
+    {
+      "t": "10 23rd affordable bar began board bulletin classic december enhancement event expen lineage merry next npc oren permanent same sells sets stats their village weapon weapons",
+      "ts": 1798005381.0192769
+    },
+    {
+      "t": "23rd added also announced back brings costumes debuts december god has hatz holiday introduces netmarble new ones previous sealed ssr sword tank that three tower two update world",
+      "ts": 1798005384.4408987
+    },
+    {
+      "t": "10 10m culture donates donation foundation game gaming has healthy komsco million programs promote received support that won",
+      "ts": 1798005387.9015687
+    },
+    {
+      "t": "200 22nd after company consecutive customers december fan guests held holds including inviting its meet partners release said steelseries t1 that third wrapped year",
+      "ts": 1798005391.3050082
+    },
+    {
+      "t": "2026 21st 26th according anniversary announced december end event founding had held highest its mark musai party posted record release reports revenue since studio that year",
+      "ts": 1798005394.6999679
     }
   ]
 }
