@@ -1,12 +1,5 @@
 {
   "urls": [
-    "https://gameriv.com/riot-disqualifies-bonk-for-cheating-in-vct-emea-2027-qualifier/",
-    "https://www.hotspawn.com/dota2/news/dota-2-dreamleague-season-30-underdog-teams-who-are-rise-froglings-and-cyberhero",
-    "https://www.hotspawn.com/tft/news/tft-set-19-unlocks-guide",
-    "https://www.hotspawn.com/dota2/news/is-the-big-three-reign-over-dreamleague-season-30-power-rankings",
-    "https://www.hotspawn.com/valorant/news/xlg-zmjjkk-d4v41-zeus-vct-china",
-    "https://www.hotspawn.com/counter-strike/news/pgl-major-singapore-2026-stage-2-results-day-4",
-    "https://www.hotspawn.com/valorant/news/valorant-patch-notes-13-11",
     "https://www.hotspawn.com/league-of-legends/news/league-of-legends-patch-26-24",
     "https://www.hotspawn.com/valorant/news/leviatan-loud-lukxo-erde-vct-americas",
     "https://www.nerfplz.com/2026/12/rarest-skins-in-lol-10-almost-nobody.html",
@@ -7999,15 +7992,16 @@
     "https://www.invenglobal.com/articles/30411/aion-2s-noiran-stage-3-offers-the-best-value-for-ode",
     "https://www.invenglobal.com/articles/30410/everblack-and-standard-bearer-join-the-imperial-guard-in-june",
     "https://www.invenglobal.com/articles/30409/6-crystal-dagger-outpaces-6-mail-breaker-by-about-33",
-    "https://www.invenglobal.com/articles/30408/silksong-sets-steelslayer-expansion-for-2027-with-new-boss-fights"
+    "https://www.invenglobal.com/articles/30408/silksong-sets-steelslayer-expansion-for-2027-with-new-boss-fights",
+    "https://www.invenglobal.com/articles/30407/lost-ark-part-2-guide-equip-gems-and-unlock-companions",
+    "https://www.invenglobal.com/articles/30406/chaos-zero-nightmare-opens-season-6-with-ethea-and-tonya",
+    "https://www.invenglobal.com/articles/30404/the-seven-deadly-sins-grand-cross-debuts-mael-escanor",
+    "https://www.invenglobal.com/articles/30405/blue-archive-extends-its-comic-market-circle-lead-to-seven-events",
+    "https://www.invenglobal.com/articles/30403/black-desert-patch-improves-agris-fever-and-revises-guild-war-rules",
+    "https://www.invenglobal.com/articles/30402/gran-turismos-limited-edition-dualsense-takes-cues-from-the-ford-gt",
+    "https://www.invenglobal.com/articles/30401/sol-enchant-adds-loadout-presets-and-opens-its-christmas-event"
   ],
   "title_hashes": [
-    "76afc9bc049962edbcabc8c728319339",
-    "da2ed2f3f9081eea3cbddb7d1d69c725",
-    "10927c762d7e4c2f6e82aab7619edf8e",
-    "1ab36770d1b53d362908243fa9a56cc0",
-    "b33cb8f97e60cf6140b732951d31b51d",
-    "55c93dd15fa137b595ad42844e445345",
     "677369fdd762fdfed7140ddd49faa781",
     "4754b5676870371395deec3415e6fa62",
     "9d700735ec86894c48c650f60a518b4e",
@@ -16001,7 +15995,13 @@
     "12f0fa8dd2367519de8b12d6908badbd",
     "2fa0686ce43e249e9488c4856936f583",
     "710efcb9b5f3234f43d0cb2736c0ddc3",
-    "4d662def6060c22e963906d8d4a17325"
+    "4d662def6060c22e963906d8d4a17325",
+    "14441ede36b7ffab19ec4f6a04d7b7cd",
+    "e3af2e6841bfcea46dc33e1fbbf63009",
+    "6628fe69c4787122de3f2a9bfeacc675",
+    "f60b4d1ac011037138ab2d2992c7a3bc",
+    "9bf38e3554f7dd2b27f58dcbf192c8c6",
+    "5aad5b885730b2006179af3994c13d20"
   ],
   "transfers": {
     "pages": {
@@ -21036,6 +21036,26 @@
     {
       "t": "10 2027 adventure after again all arrives boss coming days expansion fights first free hollow just knight new once over players sea second sets silksong steelslayer teaser will",
       "ts": 1798030668.9185288
+    },
+    {
+      "t": "2 23rd ark bit changed companions december equip gems guide has live lost overhaul part progression promised quite unlock wednesday went",
+      "ts": 1798030674.2976456
+    },
+    {
+      "t": "1 23rd 6 added announced chaos chapter combatant december disaster ethea galactic has hypothesis immortality new nightmare opens season smilegate that tonya zero",
+      "ts": 1798030677.6970973
+    },
+    {
+      "t": "according archive blue circle circles comic creator devoted event events extends fan franchise groups its known lead market nexon number release row set seven seventh single",
+      "ts": 1798030681.1641085
+    },
+    {
+      "t": "30th anniversary approaching began controller cues dualsense edition entertainment ford franchise gran interactive its legendary limited mark occasion out racing rolling sie sony takes turismo wireless",
+      "ts": 1798030684.5324564
+    },
+    {
+      "t": "23rd added adds all armor christmas december enchant event gear god its letting loadout once opens players presets sol spirits swap traits wednesday",
+      "ts": 1798030687.9143293
     }
   ]
 }
