@@ -1,10 +1,5 @@
 {
   "urls": [
-    "https://news.google.com/rss/articles/CBMihAFBVV95cUxOWEZ1a0VLRjRJZ0tEbUZzcTM5MVpOaW1IbHRRaDFHYk9UbHhiN3JTcF9lM1dhZjdhWXNUS2oyTXp4RHdCZm5hT1dLbjc1eW9pSkItNDREcUpwRWVQV1NFSkhySkV1QldGMTgyenltVkZkYWFBYXNDZGc5S0h3SUhJTkFabno?oc=5",
-    "https://news.google.com/rss/articles/CBMifEFVX3lxTE4weFdhTHBXTWctWWpNY0hpOXVRRm0wMzh2cmtrODBqQjAyV0JtNjVudHR3QlJ1eDNQS3lJTFpGcXRscDNCUERjb1N5Uk9walVrYWhNeHRyUTNyTDhWdGNlbE93N1MwcEhRNWRoWnA2eC1mQllRU2F4T1FaZ0s?oc=5",
-    "https://news.google.com/rss/articles/CBMikwFBVV95cUxOdlNvMGtyUzFMcXUxaUFvNE1vZVNSdS1DbXdqZV9OMHBGUFhLd0MzUW1hOWxsSmhRa2E5emZCeFRJNlNqRVN4NGI1Y0FrRjlRSXpxSUg2LVh4dEd4LVlMMzluSHJTSGk0MTNkY2c5QXAxTWg0b01HSWtkYUh4VEFxakFmSDVBU1NrdVd1bzNZWWFqd2s?oc=5",
-    "https://news.google.com/rss/articles/CBMihAFBVV95cUxONnpMSEk1cFBkU3pMRUxxaDN4WHg1N2ZFcGNhVXUzZ1kzQVJDdnFIampocU8zV01JR2FMQncwaFNvNHQ2dTV5TnNPbkFfTF9pM3pOaHA4ZlZfUGo5bUVWUmxwZEM0WWREMmk2UkpXSFJDVHpRTFVxanhEMHNZMEY3d2Q1ZXU?oc=5",
-    "https://news.google.com/rss/articles/CBMiY0FVX3lxTE12LTF5WVYwa2RhUVJzMGtYWUJpNXZtZnZxS2ZJeTR1V3BJODJaSHBWVTU1YWJ0Nkp0aVRuSnBBU01BUzJydEJiTHIzdEtMLWFKMGV4NWxoOHlYdF9NVG1fLXdLVQ?oc=5",
     "https://esportsadvocate.net/2026/12/malaysia-esports-minimum-salary-rm10000-order/",
     "https://esportsadvocate.net/2026/12/esports-government-eu-digital-regulations-brazil/",
     "https://esportsafricanews.com/from-the-africas-lobby-to-marina-bay-singapore/",
@@ -7999,14 +7994,14 @@
     "https://www.invenglobal.com/articles/30383/neverness-to-everness-16-nitsa-build-best-arcs-skills-and-teams",
     "https://www.invenglobal.com/articles/30375/naver-earns-third-straight-aa-fair-trade-rating-a-tech-platform-first",
     "https://www.invenglobal.com/articles/30374/lost-ark-part-2-adds-tracer-and-overhauls-gear-progression",
-    "https://www.invenglobal.com/articles/30373/dawn-of-war-iv-sets-replays-and-a-free-map-pack-for-early-2027"
+    "https://www.invenglobal.com/articles/30373/dawn-of-war-iv-sets-replays-and-a-free-map-pack-for-early-2027",
+    "https://www.invenglobal.com/articles/30372/sol-enchant-opens-snowflake-field-in-christmas-update",
+    "https://www.invenglobal.com/articles/30371/game-culture-foundation-expands-game-literacy-to-preschool-caregivers",
+    "https://www.invenglobal.com/articles/30370/black-desert-mobile-brings-alpaca-racing-to-its-christmas-events",
+    "https://www.invenglobal.com/articles/30369/neverness-to-everness-rolls-out-16-with-nitsa-and-a-new-story",
+    "https://www.invenglobal.com/articles/30368/nexon-runs-overwatch-hudson-events-online-and-at-50-pc-cafes"
   ],
   "title_hashes": [
-    "5e4a8d56a5ca18d17ae7cd146ea6629d",
-    "aec8f93acb39e08cb85ab954d1ed0adb",
-    "7633d297b33f986253895e2b8a505cc9",
-    "6605d11c0721eab455f3d38783ceb970",
-    "8c1960b04dbcf55735c60fe43dfb53ca",
     "9362b6868761e64e4b622adbc46a3077",
     "23d56b11c96714f52a3023718bb4e2da",
     "3e822e30bdcc282b4967478e2fdc569c",
@@ -16001,7 +15996,12 @@
     "03669a6b774665f742178b44b3cb8e11",
     "e0843aab65e1f2325f5ac86013949f4d",
     "10973429c3d72adf0c555b4af8ee09cd",
-    "91c170715e3747ab2b34589e3e472a14"
+    "91c170715e3747ab2b34589e3e472a14",
+    "a83f9d4ffd37566d965812fe3dd6bad7",
+    "8435effb58a013a2594dc5c0b582f23f",
+    "ed665153ddc99e15eb4be2359308e71a",
+    "89d042bb8b2b587387c511c35c790890",
+    "aa22ec0cfeea304b0f54589836854c82"
   ],
   "transfers": {
     "pages": {
@@ -21076,6 +21076,26 @@
     {
       "t": "2027 art dawn early free games its king launch map pack plans post replays results sets shared war year",
       "ts": 1798030706.9181256
+    },
+    {
+      "t": "23rd adds among announced changes christmas december dungeon enchant event field had its mmorpg mobile netmarble opens other out rolled snowflake sol that update",
+      "ts": 1798030712.3074598
+    },
+    {
+      "t": "2026 23rd according around caregivers culture december expands firsthand foundation game games guardians its literacy parents playing preschool program release stages structured them three understanding",
+      "ts": 1798030715.6747148
+    },
+    {
+      "t": "abyss alpaca black brings christmas desert events its mobile pearl press racing release running",
+      "ts": 1798030719.3535268
+    },
+    {
+      "t": "1 23rd 6 activiti adding also bows character class crimson december everness exploration final introduces its main neverness new nitsa out released rolls story update vows",
+      "ts": 1798030722.6989486
+    },
+    {
+      "t": "23rd 50 6 announced cafes december events featuring hero hudson new nexon online overwatch person run runs season that version will",
+      "ts": 1798030727.0203009
     }
   ]
 }
