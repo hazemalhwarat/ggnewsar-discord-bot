@@ -1,20 +1,5 @@
 {
   "urls": [
-    "https://news.google.com/rss/articles/CBMijgFBVV95cUxPWUZYc0IxdnRnd1dBRTRlZE9pOXVBdXB3ekNHRElRQjhXdlBUNHJJMVhpRzNlNFJCY0xIZG5NVFZNUEFncXc0QmJ4dm4zT0hmMjRtZkRaYUw0LUk3RXgzQVd2OVB6TW1vVXAyaV9xaXExaG1VRWxBSXBrRTdpbE5UQk9ZVUptczc5REpqTUl3?oc=5",
-    "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBXODBra1d2Qm1uQVhUbUhBNjllNDJjaVpCa2lWUUNVNDh1dFlBSHBQZnlnREtWWU5GWFQ4Nnh4eWpGeUN6MXg1QXNLVHNvRnJ2WTI1cG9KaG42QVl0T0Jv?oc=5",
-    "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOT2VzVmFqSndNTWFLdnNMY1pzTWE2WUdNVzdDeW1sdGNIeWNMNWNiYXZwdGxIQTZOSmxrMTNEX3VHampsWFdob08yamExZ2JsZDhyY3lwUDRyTDdpcmpvVGg2MnhBaVQ0WDlncG5EcFl6aElhZjAzVTRuSEFtVUdLaEJmM3RNa1hmRXc3VFVfQTR6TEFNS0VFR2Rfb2E1WTJ2T090dTVKYXRaWmEtOHVEXzFwQmhXc2o1dW5OY1FaV0wyWE5fS0RXVFp5MDg2Z0RpWVlWYV9mYnRJS0lKS2gyTk5GekRBYi1Kb3ZZ?oc=5",
-    "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPODM2b3FVeGhMM2Yybm9kMVdmbnJvdFpCNWUzbUhZZGJQWExDTkUxMXBnd0stc25STEptRzcxZ05saGpic3hSREl3akZ0VW5mN2J4dnBUY2UyV2ktNlJsemdTNldUeWRRTlliczQ1OVkxTldCbGJsY3lkUlJfbm1ZSEE1UTRlcFcyYldKVGxYdkdlclJ2azA0OERPZDVFWFJfMVp1aWtYS1FydERybk40NnZ6ZVlwZTUtSDN3?oc=5",
-    "https://news.google.com/rss/articles/CBMiywFBVV95cUxQekVpM0p5UHdFdWZVbUJMZjEyS2gwSlpvQU15S1o2cEdaV0stbThPR2p4Z1NfUnp2dGM2THUtazE5ZUk0OXpfQ0FkZUppWDNLZURtNzdSZWFlQUZzRGp2MjBjdU5wSk5qeGZTR1R0dWhBbFpJejkyQVU0cWJtMlhiVWttTDBHcGtkcUVWQ2dNM0Z4WUl2M0hNb3FxWTRSdzBEVWJDTUtlMHFHSHNpQi1Oak04ZzNXdHp5dm5xOGMwNDJKN3Y1ZG55c1hGbw?oc=5",
-    "https://news.google.com/rss/articles/CBMirwFBVV95cUxNS1pXbUNINjFZbXJnTTNGWkpBRmdxaHVLa3ZkajFkZ09yU2dZd2pKNHl2YWtpeERqSzlOX05Jd2FYckg1MVBSWGltS0hMVnZLZ25fODBhRmc5eFdTdTlSNWp5QjVRTGd3Sm1nNUlTTjJaY01vOE5HVWlXcW1CLWlPYXgxNUREcHhrSEJPbHZTMEZCZmpWMTF1SndibXhPcmo2WXBPNk0zR3A3Yk1OSlF30gG0AUFVX3lxTE1DVkowMFBzbkZ4TmdvZkwya1A0a0VQZWVHTXNqc0E4SmFWQmhwblJsN0JFTEU2TmRILWpQTGFZZnZKLVg0a3pKSlJnVkdPQkxxclJEQTJnYWJtMkp0Q3N3XzBwd1AtMnExUUdDUlZodVI5X05QY2JRRkwtbUdUcm14bGhlVkdDb1dTRnRhak1HYTZOMDFuNXJlM0dGSXRrdWlaSFA3cy1GUFd4NjYxRmJ3QWMwZQ?oc=5",
-    "https://news.google.com/rss/articles/CBMitAFBVV95cUxQamhQTG9RTm9md1FlQ2ZIeE1BQ0k5VlJzai1GQlRMUUFNT0JGM0dWOEhYQkpzZWZ2dWc3V2djbXFKbUtXb2RwTmQwTFduZEVkUXJyMktBMmhPMmU2WHZDQjc5NGlxRVIySTJzTy1MUWpkc0hkNlpTc2FkRFNuTXk5aS14RHN0SXpkNWtYaUtMMWhfMkRpbnM4SVVOQ3c4QmUtOWR2b09VUEs1a2JRaHpEaDVSUWE?oc=5",
-    "https://news.google.com/rss/articles/CBMitwFBVV95cUxPOGY1dWxJaU43R0t3dTNLeDkzX04yUEtVYy14VGV3aTVlclNoTlNQcTduLTlMZm5FbWRubFZwQ052V1VmWnljSHlOUkFLajRPZ1RfcU90ZGZnbi14aUJfcW5KaGJpeklQS2FHeVRYNXowcWRFSnNuZl8yS19Ec0RoczNsYkotWE1lSHRqTjNTSTJvaDJOY3dBS1FSUHRRSUx6ZEw3TjB1RWJRZHVPaXgxTlhGY0YzMDA?oc=5",
-    "https://news.google.com/rss/articles/CBMisgFBVV95cUxNdzItb3hlTGs4NVFXYkxDTWZXZ0M5TTVNVzh5UGI0N0dEbkVOaVlhdE93T2FPQmVsR2JrZE1DS2QyaFV3UTRrRS1zN3pLNWpzQjNhX0lNbmdMV0FickxVeTFDTkVWZ3lNTXlwcTZDcHVaOGo4blJKMlZwX2RscE9YN3VUWkd5TWR1b0Q3Skt6ZHFieTk0WVYyU2ROYktqdWJibWNRRVU1UXIwYlNDc2xiVE9n?oc=5",
-    "https://news.google.com/rss/articles/CBMia0FVX3lxTE9aUlZPbXlWQ3kweVJEdDN6SHVUdEJnRkRYVmwtcEE4WjBUV2paUVVFNjg5NHdta2dvREFTbHdKVENtV0FKWTVYQ0FfeVRFbnM2ZFdDRm9EbU9QUmJxVGlFQ1MtVktjNjZjRXdv?oc=5",
-    "https://news.google.com/rss/articles/CBMia0FVX3lxTFBlVVhTWHZ1LTBRV3NaaWxFR2FTeTgwM0swckVzQ0tVTlhMTF9EQTlRNjhXTU5hRGZ4eTh1VzV1cVFONG13SVIxckhYMEZhS3BZV3dUZDNwdUNyYi1qUmdtTENhVlgyZzh5dS00?oc=5",
-    "https://news.google.com/rss/articles/CBMicEFVX3lxTE5WSURSY2doTkxpWlZEMUFGNDVSNWRGeTNZbWllTFV1ai1NZDNKVk5xcmtWUkxWTnZTRUtwRkR0cm5MVjJyejJmRE44S2szNFpieGJMYlgtaVEzYnQ4OExGVkY4VUdOdDJKQXBlVVdmMlU?oc=5",
-    "https://news.google.com/rss/articles/CBMiSkFVX3lxTFA1clJxSkRraDRKXzlmaHg1VGRHb1NURGpPMXNvb0k0OEg5T2ZBcG9HWjBzVUFjbkNsZ2FsbFRwTXVfQmJ3NV9CVHZR?oc=5",
-    "https://news.google.com/rss/articles/CBMirwFBVV95cUxOX2RCZ0xpVmFvaXdlOWR0OHFCU25sYXJnUU41aktjd09UT3pMRG5YNVBNMWxNbm1QZzUzWlVic2pQVmpvQlpsS1QwTW9IdkRjdVFYTVJ5azJodHpYM1lHYVBoOHYxYkdCY2pUQkhDbzA5aFFQR0ZlQmVJOEQ5X2JEYnJyeFVDLXEyRmhaT2JJaWtlZ3MzV3d1a1dnV1FscnNlYlVGY1ZvVGpuc1BBLXBr0gFaQVVfeXFMUEZ1YnU5bTRxRkJURTR4RjBvRmxZQzZoN2w5VVIycERkWk5VSXJJWC0yRERTVW13TTFIaTRZaEltMGE3S0VyRVlxMWR3ZkV1X2NIelFKSzVxeG93?oc=5",
-    "https://news.google.com/rss/articles/CBMijAFBVV95cUxPaDBkY0FKNVpnQzVFY1ZkZVpGS2R4ZlJiU0MtTEVEbFJtMlJzVHdRWEtVWlUzWWo1NmNCeTkyRzZCNUJRUDhSa1dBQ1ktNWZYMzI4VU9WTVAyRzdOY1ZKbnBYczRrYnZHZnMyTUIxUTVUOXhrSzFxSmwyQVFCXy1yMDVyVFVxWU5ZN0E4aQ?oc=5",
     "https://news.google.com/rss/articles/CBMitwFBVV95cUxQMVZXU1hLMm9QYV9UWDdyc0dRdDQ0WGxfeGRqWUkwenFDUEtId00tdW50bjlMN2dUdmc3ZUpnd005MldzTjk3STVSMjBibFVFVzRRZkdJbU9BWVpOWjhMaTdXUjE5UFVyZ0JFSVVvVEJkeXRacGExWjhVcjVLa3V2ZUtXeFFzYUlENXZSSzI0MWZHNU03NHQ5b21FenRwZDVxd2d3WUZua0FlYkdSaWJaRkh1U2x1VXPSAVpBVV95cUxObWFzd1JTYkVxY21yT25vX3dMVW5Odl9HdHZ4cFFJOFBKOGVmbnNlMGkyX2w5Sk9oMnktREx5NVlYZkIxU2VxZVkxVkVKN1ZiX29TNDc3WTVNTEE?oc=5",
     "https://news.google.com/rss/articles/CBMie0FVX3lxTE1EeUctMFgtTWRXb1hWVGRDbHVGaFQ2NF9icVo3dDlzSjZUdnhpZTNZd2dfcG52RVNHbHAxVXdaSjY5MVpFX1dmOTZSOERISXFJWnRoZW1jX1hnT2VOeFB3TEktWGtuMTFOMnBlZWVLTlBnTGVDZ1QxdUExOA?oc=5",
     "https://news.google.com/rss/articles/CBMiXEFVX3lxTE56d3BfN3dvVHpOREFzUGxrOXNqdXBKRjlON0k3VzBtYTlqVm5KZ2w5MnZheElwVlJqQnhKSkJHcm50UDI1cTBKYy0yWUphandMQVQwVUNqbUQ2Z3FB?oc=5",
@@ -7999,24 +7984,24 @@
     "https://www.hltv.org/news/46310/genone-overhaul-roster-with-ex3rcice-chucky-and-jackz-as-new-coach",
     "https://www.hltv.org/news/46306/top-20-players-of-2026-yekindar-19",
     "https://www.hltv.org/news/46309/official-huasopeek-joins-legacy",
-    "https://estnn.com/epic-mystery-games-list-next-unlock-time/"
+    "https://estnn.com/epic-mystery-games-list-next-unlock-time/",
+    "https://estnn.com/vct-kickoff-2027-schedule-teams-format/",
+    "https://estnn.com/esports-calendar-2027/",
+    "https://www.hotspawn.com/fortnite/news/epic-disney-mode",
+    "https://www.hotspawn.com/valorant/news/g2-esports-ceo-alban-dechelotte-interview",
+    "https://mp1st.com/news/modern-warfare-4-pays-tribute-call-of-duty-devs-passed-including-co-creator-vince-zampella",
+    "https://news.google.com/rss/articles/CBMihwFBVV95cUxNc2pheWp2S0N0N2VnT3hXSWV5WE9oUWRUT3pLNW82VHltdUMwcmpLaFJ5dXk1R0Y1QXJBUDhwRGx0d2NkVENqSThvUDJ6Wmx2bm55Z2s4N2U5M0ZPQlZEYVA2aUVXbGhyaUwxa21OcjllMjNuR3JQSVl3UGRXaHFueGx3d3FHalk?oc=5",
+    "https://www.esportswizard.com/news/esports/apex-legends-amasses-more-viewers-than-fortnite-in-week-1/",
+    "https://www.esportswizard.com/news/esports/solo-and-two-man-squad-play-could-be-coming-to-apex-legends/",
+    "https://www.esportswizard.com/news/esports/twitchs-apex-legends-tournament-announced-for-february-12/",
+    "https://www.esportswizard.com/news/esports/10-million-people-play-apex-legends-within-72-hours/",
+    "https://www.esportswizard.com/news/industry/breaking-apex-legends-registers-2-5-million-players-in-24-hours/",
+    "https://www.esportswizard.com/news/esports/titanfalls-battle-royale-offshoot-apex-legends-arrives-today/",
+    "https://news.google.com/rss/articles/CBMilgFBVV95cUxQczhQbWFUYS1EMHRJMXMteTE1WnFuOGN0UUI5M3E1QkNVZGhMNXZnOVR2UE9Fb3UtRW1INWRrNEFSQURKdGotVmpEMy1HaERublRQMVBGaEFvcTBPMVV0endEWlhNUHBFX2pISHk4UEZHTXByTUVPZlljTGJMY1RsUF9KbnhWSnB1NXpBd0NLV1FsNXljaXc?oc=5",
+    "https://www.talkesport.com/news/fortnite/how-to-get-nikki-skin-fortnite/",
+    "https://www.talkesport.com/editorials/which-countries-make-most-video-games-why/"
   ],
   "title_hashes": [
-    "c2f10076545acc56213ee164542a31ff",
-    "ed1362ae8157aa6905487805468ebb7a",
-    "213a2a5e505aed47883ca3329ae279a9",
-    "d3cf889cc451c62169acc28630b9017e",
-    "971335d970ef3a3204946c916fe063be",
-    "1bf404d5d02c21a5360f8d6383d84a53",
-    "ee0015988c1ff5222fdac98f054a804e",
-    "ac98ee364a9421504d9fc35a639602bc",
-    "e491151aa742114dd4f179296183835d",
-    "5e38ce2bd7abc9ac71328630011a03a5",
-    "4fe2538a1c50388e2d60f0c26a22318e",
-    "d268319a2106be311d492a0fa6b848b1",
-    "2594db12e685acd40aa7959b431aef90",
-    "dad5f48336854ab34fb635436c524078",
-    "bb0f264cd0ebb963bce27bde12badf70",
     "55b1eca219a81bd64497cbe7c2d01058",
     "f466d6a4362b0bd8e1112f9db77f62aa",
     "5207f2578284f6e3bf3e91c491cab457",
@@ -16001,7 +15986,22 @@
     "ba6d27bc13127625a436723636a5efba",
     "53907d2b2bcbc4760e53978a1ddafd2e",
     "43ee0d85fcd65d6fb72ee3da6943b933",
-    "54cd0719267082e0ae7c58f58d97d48b"
+    "54cd0719267082e0ae7c58f58d97d48b",
+    "0cd7c62a9f71b3d3e93c396ae5d78ef0",
+    "78bd5a7936b1251821878e4ca590496d",
+    "f44094a103902fa05aa657f2c942b70d",
+    "2b5c7c528c6708d6a73d3a652f2d045e",
+    "4b6225020506205530ad514d2b7ed117",
+    "f6a0291df30c7aa4690fdb69778a4749",
+    "232a596ce7c634cb3927154ad4df4ad0",
+    "d9186cb961aa7ada56305e1f65a14b51",
+    "ca560e45697056a888a25213573ef176",
+    "ff97ef7c6e3aaaa3e79ae0b1a959d07e",
+    "b4b0bf0b98d6cb02f900aae338ee372f",
+    "33b5de094ed6660e658acc0416d83b3d",
+    "a1faeb44c561f6668f89198664a62b37",
+    "a50acf0f145cc7868da116fbf487f7dd",
+    "e4d0bb837658d16e9a898a4737bf25e8"
   ],
   "transfers": {
     "pages": {
@@ -20984,6 +20984,26 @@
     {
       "t": "10 2026 213 91 away cost december epic every far free full game games given has list missed mystery next nine now ones see since steam time unlock what worth",
       "ts": 1798152602.7683756
+    },
+    {
+      "t": "11 14 2027 48 all bangkok berlin bracket byes chasing dates format january kickoff masters match matches opening paulo see seoul starts são teams times vct",
+      "ts": 1798152608.0225968
+    },
+    {
+      "t": "2027 algs both calendar cities cs2 cup dates esports event every host invitational lck lcs major majors month more pools prize six vct world",
+      "ts": 1798152611.4046757
+    },
+    {
+      "t": "about beyond biggest controversial development disney don epic fortnite gearing how however its know links mode much one practises release their titles too what",
+      "ts": 1798152614.7034311
+    },
+    {
+      "t": "about again alban appro beginning behind ceo cycle dechelotte esports extraordinary following g2 hotspawn how its mimi new organisation project rebuilt run say shanghai she space spoke team thinking valorant wanted week",
+      "ts": 1798152618.016797
+    },
+    {
+      "t": "8217 china come countries culture else elsewhere everywhere explain first games handful its japan live most movers players post states subsidies united video while why world",
+      "ts": 1798152621.3945622
     }
   ]
 }
