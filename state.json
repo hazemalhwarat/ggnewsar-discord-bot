@@ -1,13 +1,5 @@
 {
   "urls": [
-    "https://esportsradar.gg/malaysias-esports-team-gets-full-government-funding-for-wec26/",
-    "https://estnn.com/overwatch-2-6v6-returns-in-season-14/",
-    "https://estnn.com/overwatch-2-maps-guide-the-best-heroes-for-every-map/",
-    "https://estnn.com/overwatch-2-world-of-warcraft-skins-revealed/",
-    "https://estnn.com/overwatch-2-midseason-patch-armor-nerfs-balance-changes-competitive-drives/",
-    "https://estnn.com/overwatch-2-best-crosshair-settings-for-every-hero/",
-    "https://estnn.com/owcs-2024-world-finals-tickets-details/",
-    "https://estnn.com/overwatch-2-season-12-patch-notes-balance-changes-group-respawn-more/",
     "https://estnn.com/overwatch-2-season-12-adds-juno-new-maps-6-free-skins/",
     "https://estnn.com/overwatch-2-new-hero-juno-touches-down-this-weekend/",
     "https://estnn.com/the-hardest-heroes-to-master-overwatch-2-each-role/",
@@ -7999,15 +7991,17 @@
     "https://www.invenglobal.com/articles/30450/cheonma-avengers-launches-on-pc-and-mobile",
     "https://www.invenglobal.com/articles/30449/wemade-rolls-out-christmas-rewards-across-five-mmorpgs",
     "https://www.invenglobal.com/articles/30448/ember-and-blade-previews-its-early-access-content",
-    "https://www.invenglobal.com/articles/30447/vindictus-sets-january-debut-for-kara-and-february-launch-for-season-5"
+    "https://www.invenglobal.com/articles/30447/vindictus-sets-january-debut-for-kara-and-february-launch-for-season-5",
+    "https://www.invenglobal.com/articles/30446/seven-knights-rebirth-debuts-martial-overlord-teo",
+    "https://www.invenglobal.com/articles/30445/world-of-dokkaebi-fundraiser-brings-in-50m-for-save-the-children",
+    "https://www.invenglobal.com/articles/30444/sol-enchant-nine-core-prices-fall-across-all-three-worlds",
+    "https://www.invenglobal.com/articles/30443/netmarble-says-staff-in-promo-video-still-work-there",
+    "https://www.invenglobal.com/articles/30442/after-kotor-remake-saber-ceo-says-hed-love-to-consider-mass-effect",
+    "https://www.invenglobal.com/articles/30441/the-seven-deadly-sins-origin-previews-its-december-30th-update",
+    "https://www.invenglobal.com/articles/30440/eternal-return-adds-two-skins-in-djmax-respect-v-crossover",
+    "https://www.invenglobal.com/articles/30439/samgukji-nansaegyeokjeon-opens-sign-ups-touts-500-on-500-battles"
   ],
   "title_hashes": [
-    "77986e4a7b16523afc4e9202bbec3b60",
-    "07b784ae79ae959f2a7c8bea3c0ba223",
-    "77986e4a7b16523afc4e9202bbec3b60",
-    "06d0b23519c834642d1eebfb31f91157",
-    "9d6cc840693017b0e594965b1652f9ae",
-    "1d39de86a7ac0a6a565234d5dfe02ba0",
     "ea0f22d957027dc8785949ce2af1de02",
     "17211fd3a9a8cfb37377915b7230eb84",
     "73aea7341b96a560525e72fd815407d1",
@@ -16001,7 +15995,13 @@
     "4c70d657b999182db1589879413de447",
     "05e68d94994c20dfcba4c858bad876f4",
     "154a3ebfced2c3566cab3bda4f60ef27",
-    "7ee963f497eca3a817969a136c155515"
+    "7ee963f497eca3a817969a136c155515",
+    "6d4afe2ce75f4cab0e3b9a05642546ec",
+    "ce0f48d16c985072aa64c5acfcf2862b",
+    "20c2809fdd7fafa5eb3b2d20a40ff267",
+    "00984facb0300bc5fb7742c76b34deff",
+    "7337a867f4222e433bbb7f78620015a1",
+    "f0ab320b1fc5e915a53f89d0e302f161"
   ],
   "transfers": {
     "pages": {
@@ -21148,6 +21148,26 @@
     {
       "t": "2027 29th 5 7th arrives debut february first half has hero including its january kara launch nexon outlined plans season sets unveiled update vindictus",
       "ts": 1798086138.3790448
+    },
+    {
+      "t": "24th 50 50m according brings children christmas december dokkaebi donated event fundraiser fundraising games gifts kakao million money release said save that through toward will won world",
+      "ts": 1798086143.5559883
+    },
+    {
+      "t": "across all caltheon cheapest core enchant expensive fall fell infinity last leaving lindel little most nine prices sol this three week went world worlds",
+      "ts": 1798086146.962076
+    },
+    {
+      "t": "claiming company deceased died employees former had identified illustrator netmarble online posts promo says staff still there video work",
+      "ts": 1798086150.3460774
+    },
+    {
+      "t": "after arts ceo chief company consider discussed effect electronic executive has interactive internally karch kotor like love mass matt remake saber said says something working would",
+      "ts": 1798086153.7515156
+    },
+    {
+      "t": "500 announced battles company featuring game games has hunt mobile nansaegyeokjeon opens pre real registration samgukji sign strategy that time touts ups",
+      "ts": 1798086157.1713922
     }
   ]
 }
