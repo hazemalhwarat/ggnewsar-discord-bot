@@ -1,10 +1,5 @@
 {
   "urls": [
-    "https://news.google.com/rss/articles/CBMie0FVX3lxTE5VcXRJbGJjNWY4SnhjcklmdHRNeV9wanltM3ZwTEhTTUNidU03ZkJneUNXNWh6QW8xY2Mxc1dlOGhRTlA0dVJSeTVaVFZ5amhObGVucVlmbkpxelgyR1dNekd2TTBnNnIxVXhvN2FfZUdmX0RlRzRvejA1OA?oc=5",
-    "https://news.google.com/rss/articles/CBMibkFVX3lxTFAzaHFfbUJ5bEpxTmlEMzZtMzczV2p6eXFoTXo0OFdjT1ZmYVZzNTZzbzVjQndGSFl5TTdaZWNFaURxLVhLcHdtMEx0dTlIZm5WWW01SmoxM3FfdldpNEVHeFgwRElIZTZ1OTJWanV3?oc=5",
-    "https://news.google.com/rss/articles/CBMie0FVX3lxTE51WEhmMDQ4TExpNkJmTk9IYjhLckFVcFFCMVhPRFNMNWp2cGhPUHVmOXdjZE9zNUNyYzZRRjN4OHMzajhoM2k5a2JielRfWHdZYTVLam1HMDNlSEJSaDN4TWNwZ213TlNQYWdkMXk5Unp1UGh0bWtjYzFNMA?oc=5",
-    "https://esportsradar.gg/academy-teams-retreat-deepens-as-cs2-economy-risks-hard-reset/",
-    "https://esportsradar.gg/twitch-ceo-dan-clancy-steps-down/",
     "https://esportsradar.gg/pakistan-prime-ministers-youth-programme-meets-with-tencent-to-explore-esports-collaborations/",
     "https://esportsradar.gg/riot-games-opens-second-sao-paulo-stage-as-brazils-esports-audience-grows/",
     "https://esportsradar.gg/envy-acquires-g2-minnesotas-cdl-spot-and-relaunches-team-as-houston-empire/",
@@ -7999,14 +7994,14 @@
     "https://www.invenglobal.com/articles/30469/kang-dong-hoon-discloses-blood-cancer-battle-after-asian-games-gold",
     "https://www.invenglobal.com/articles/30468/wuthering-waves-debuts-a-stage-play-at-its-gangnam-pop-up",
     "https://www.dexerto.com/esports/rioters-vandalize-team-vitality-hq-and-steal-esports-trophy-during-paris-protests-3419723/",
-    "https://www.vlr.gg/805146/americas-kickoff-oq-recap-srb-2g-9z-and-yfp"
+    "https://www.vlr.gg/805146/americas-kickoff-oq-recap-srb-2g-9z-and-yfp",
+    "https://www.nerfplz.com/2026/12/old-lol-game-modes-10-game-quietly.html",
+    "https://insider-gaming.com/all-games-playstation-plus-2026/",
+    "https://insider-gaming.com/capcom-had-best-2026/",
+    "https://insider-gaming.com/register-advanced-tracker-cars-gta-6/",
+    "https://insider-gaming.com/insider-gamings-best-action-adventure-game-of-the-year-2026/"
   ],
   "title_hashes": [
-    "83f42f577a25fdbb18d788ed935f5cf1",
-    "c31c1cc28a22572c8a5b0217bfc2099b",
-    "2ce74d4d2717340b514b42f7c03c6860",
-    "1beee87de0bd3138e5cd0f3d3e948bb1",
-    "087d7a1b41c521395f182170fc1c4613",
     "69f3facc55ef5ff8183b3f336833841b",
     "aa44939a3d533cb259c5ef41e1259985",
     "43c3fa259d8fe58b216d4c63327a0c09",
@@ -16001,7 +15996,12 @@
     "fe4d0e5d4fa57056bf7cb3bde9dcc8b6",
     "c637a8730df520cb8c84a973f080523c",
     "df8541202e87699775d5a7e4cf589e4f",
-    "366b500f706ae4ef5bdf547403306511"
+    "366b500f706ae4ef5bdf547403306511",
+    "f7295c542c376f69700c3a62f6739109",
+    "10392c599d15811451aec1d5d02c2b67",
+    "fbc5e6cb8c23054b88095286c8c22f63",
+    "c1c7bf6d2fa7d165be1a875ce3b445c8",
+    "65cb7c4ec1976cd6e83322990b969612"
   ],
   "transfers": {
     "pages": {
@@ -20984,6 +20984,26 @@
     {
       "t": "2g 9z americas each journey kickoff recap srb team yfp",
       "ts": 1798135814.8718736
+    },
+    {
+      "t": "10 actual anymore aren better client counti dozens events experiments few game has league lol modes old quietly retired some ten than that them used",
+      "ts": 1798135820.648431
+    },
+    {
+      "t": "2026 added additions all appeared both catalog every free game games here including monthly playstation plus post that throughout year",
+      "ts": 1798135824.051083
+    },
+    {
+      "t": "2026 after anyone best capcom delivered did excellent full game had have hit may one post releases review team that they video year",
+      "ts": 1798135827.8617725
+    },
+    {
+      "t": "6 advanced all best cars game gta how keep post register remove stolen there this tips tracker trackers want you",
+      "ts": 1798135831.283154
+    },
+    {
+      "t": "2026 8217 action adventure best but game games gaming here incredible insider one post released some stands thinks throughout top which year",
+      "ts": 1798135834.9037566
     }
   ]
 }
