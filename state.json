@@ -1,14 +1,5 @@
 {
   "urls": [
-    "https://news.google.com/rss/articles/CBMijgFBVV95cUxQbUc0OEZQQnBDRjVORjcwVTlwU1B3c0VaUHBJM2FENUdRdEoyU1ppeVA1cnJ0ZFdiQmpXcEl1ZVduRUdTOU1QbWlCbk9DLW9iREhQc1ljckNNUkJTQWZ1TGgzLWNBVlU1ZkxOWk9TOVJhU2wyZVJDNEdCdENKVlhid3JqeHBzdTlOT2JDWDRn?oc=5",
-    "https://news.google.com/rss/articles/CBMinwFBVV95cUxOaFhlYkJSRkdiSm5fVFF3V2FfVXJuOV9kNlJEdy1IZFhUUzRkSTlkMUtIQ29CQW5rT3BZQjRlNG8yZ1VlOXFwdGJVMmd5ajRla3Z4M3NGM01UZGtGbFlESVd0TnJwejdlTW1zRlVIclVZcjBBZlNGTDU3cnFudWpEbi1oSS1MX2dTTDdpUm1CLVhDSzViUnd5ZXZsbXFDd2s?oc=5",
-    "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPYlJlOUJ0NTc3d0ZIRlFvYkQ4a3h5eGd2UFdnZ0VtOVlETWFGX2FlV1FpTGJQZ1M0T0I3RHZyeHlZRGlWUWJmcWdRYlpKV0twSVl0V21zUEhoNWsxNDFMSVU2QnM4Nkp5YUZyZTNwa19OM3lDcEdBRk1KZ1Fub1F0OVhfSmlRLVFySkJ5X19vS0NRZnVHMTNDblhiOWZ5MVhEdk1nb040VmkyMy1UNmhJWm5xSFQ3Q0xG?oc=5",
-    "https://news.google.com/rss/articles/CBMinwFBVV95cUxQbU9sSkR2cUJMOGo2TzZFOC1mZWthc2ZGY2RtX2pXTTJFME96enBReDdoUU5yUHAwSTFYTVd5U0JLTV9Uam9GY3E0bjJqbkp2c052eVVGMEYwOHBLU05EbklrdjJyQ0tzNTJLcGdPbFpCYlNfdVViMWdvN3UzUmJTTk5DNDV4UzVVbzZTUURreUNwX3Vwb3doamhTNUg1M0E?oc=5",
-    "https://news.google.com/rss/articles/CBMi4gFBVV95cUxObDQtdjlVcHhMZWJYTDlOTFFxTFA0RWozVm02N0hrTk81bmNVMG9JZFcwYnpwS3RENTFpRHJPRHFZdm9nZGxxMFBJTHhpTnJzb1RZNFRJOHVoTUQtQnJjYnZ3bC1UNVFoM3lFQkNVN0x1dDZrcVhwelVJSEV0ZmQxaWFiYWdEMjlmb0czajZRdy1GdWgxbGs4ZVN2dG5lUmhWQ0FsRGZMOUJmaGttNmw1WWtfNWcyRWIyZVN5T0Z2ZnQ2bEdvZXBnckJWSzJVZXNRNjN0Q0Y1UXZONjl5U2ZpdnFR?oc=5",
-    "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5VYW5zU2NLbnNlWkR2c0FYVWJWWjJXMlU1dktSNXRWSkplUDdWRjJOT2N6dERSc3dsRl9qd0NCcjM2dm1WYlB4TXlMRU9yRlUtbF8wVXhIV2VMR3lJ?oc=5",
-    "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9BNHQ5OVFfMVRESG1WY2h0aElEMUFRa0dnaFlEX0J2R01OQTA0U1VVLVQ5V1lic21SZ01UTzdQaDlHT2xHMUsyQ3l3cUt1Z2N5WE5mZjVB?oc=5",
-    "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5tZC15NGw1bmp4cDRpdVMxdEQtMUE0bWNhNmtseVpqeWJZUlZmS3loaXVqQXYxU1hldGZuUHFGWkd3VlhVSlNhNzZkV2Fya0x2bzFsOW1sUVo?oc=5",
-    "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPWVVGTThDcjk4Y294SDRpZGxGWkhpX2NUWkc1UGMxcTFlaXRqNHpfMFljekFHLW5IaE1kckFfd08zSUdndHNMYTVMcEV4bEFOc3owemp2dXBjRC0yd3NQU2wwTmVWUE9URUl3V3VpR2lRNUItUmNNZGdSM1Z5dThYYjR5SlV5UFdaSmJYaXNmVlJVMlQ0UFJjM2xoakllWkc2NllJVDB6XzVuLU45SDR1Qks2X2lzbEszRjd1R3V3VXhkSUNvQkYzX0xDQ2JMc2pRdUlwcEpqZC1ESW9vTWVXcmxDMXY?oc=5",
     "https://news.google.com/rss/articles/CBMijgFBVV95cUxPWUZYc0IxdnRnd1dBRTRlZE9pOXVBdXB3ekNHRElRQjhXdlBUNHJJMVhpRzNlNFJCY0xIZG5NVFZNUEFncXc0QmJ4dm4zT0hmMjRtZkRaYUw0LUk3RXgzQVd2OVB6TW1vVXAyaV9xaXExaG1VRWxBSXBrRTdpbE5UQk9ZVUptczc5REpqTUl3?oc=5",
     "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBXODBra1d2Qm1uQVhUbUhBNjllNDJjaVpCa2lWUUNVNDh1dFlBSHBQZnlnREtWWU5GWFQ4Nnh4eWpGeUN6MXg1QXNLVHNvRnJ2WTI1cG9KaG42QVl0T0Jv?oc=5",
     "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOT2VzVmFqSndNTWFLdnNMY1pzTWE2WUdNVzdDeW1sdGNIeWNMNWNiYXZwdGxIQTZOSmxrMTNEX3VHampsWFdob08yamExZ2JsZDhyY3lwUDRyTDdpcmpvVGg2MnhBaVQ0WDlncG5EcFl6aElhZjAzVTRuSEFtVUdLaEJmM3RNa1hmRXc3VFVfQTR6TEFNS0VFR2Rfb2E1WTJ2T090dTVKYXRaWmEtOHVEXzFwQmhXc2o1dW5OY1FaV0wyWE5fS0RXVFp5MDg2Z0RpWVlWYV9mYnRJS0lKS2gyTk5GekRBYi1Kb3ZZ?oc=5",
@@ -7999,16 +7990,18 @@
     "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9VVmxNUEM2cU92OWhPZ0JRYUVjTVB5WnMxYU12X3lGMXlldTY2MHVHMGZjSkZIS2Q2RTdNdWhIdVBwVHBiM0NlZlJsZ3dzX20zaTAwMWZNU0tHV1hFTWl4Mg?oc=5",
     "https://news.google.com/rss/articles/CBMiekFVX3lxTE5WZ2E4TFctNV9vZlNzNDAydFR2S0h0a1FKRHdMbGx1ZWZyTWxzS3diS0tJU3l6eldwUTU0N3VIVnNqZ3lwX1duRHk2dURZSGRoOHFLVTRJSWpXakQ4SXF6Zm5HS3JQVHhqeUlpWld4cGVxZFZUSHBiNzZR?oc=5",
     "https://upcomer.com/thief-the-dark-project-remastered-brings-a-stealth-legend-back/",
-    "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPWW1GOFEzeWhObnBLVFozdkNTc0I2clpIZEQ2Yi12TTc5eGxoT0pmZml3VUdQRDJrVGEwYURha2FSVUJSYWVTdFVsS3pZWXpWR0V6eTY1VXNQNVdweG1CY0lMNUhHb3hiRHpHb3dEUWx6Ujd2Rk9LcTY1YXE2cnJuRHg1T2Q5aEJXWmZjVlROUW1NYVNnTVJfUjl0TGdDWFZHeGVfcHI5TU4?oc=5"
+    "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPWW1GOFEzeWhObnBLVFozdkNTc0I2clpIZEQ2Yi12TTc5eGxoT0pmZml3VUdQRDJrVGEwYURha2FSVUJSYWVTdFVsS3pZWXpWR0V6eTY1VXNQNVdweG1CY0lMNUhHb3hiRHpHb3dEUWx6Ujd2Rk9LcTY1YXE2cnJuRHg1T2Q5aEJXWmZjVlROUW1NYVNnTVJfUjl0TGdDWFZHeGVfcHI5TU4?oc=5",
+    "https://news.google.com/rss/articles/CBMipAFBVV95cUxQTU5FMmVpcFVBSW52UXJXbW81dDRvNmtmN25DSkVVN3RkZnZmYW9CUFZ3OXZZa1Y5NGMxNE1lWXJKT0RzOURfb1JUVHRfMVlDTjlIQk0wZmIwWWJPcHVVcE43aTVDRUNEQ1Y5b2MzYlBCQXd6cDY0RHJaakVRWWpZOGNnX2V5WDUyNzJtWWp3Rjg5Zm9TWDQzLXNDWHc0b2JDQU1Xcw?oc=5",
+    "https://insider-gaming.com/tarkov-arena-expansion-hub-coming/",
+    "https://insider-gaming.com/nyt-connections-hints-solutions-december-25-1293/",
+    "https://insider-gaming.com/why-nintendo-must-release-3d-mario-switch-2-2027/",
+    "https://www.hltv.org/news/46311/mpkbk-announces-four-lans-for-spring-2027-including-100000-arena-final",
+    "https://www.hltv.org/news/46310/genone-overhaul-roster-with-ex3rcice-chucky-and-jackz-as-new-coach",
+    "https://www.hltv.org/news/46306/top-20-players-of-2026-yekindar-19",
+    "https://www.hltv.org/news/46309/official-huasopeek-joins-legacy",
+    "https://estnn.com/epic-mystery-games-list-next-unlock-time/"
   ],
   "title_hashes": [
-    "9b69a1e68df6979b902bdf44457daa32",
-    "36040c4f19fcae4658836c795210dcec",
-    "d32ba175857274934448287512a84624",
-    "cc1eb377009be5b3454995acf2fa6853",
-    "8218cd426534ad26e18475be7730ebda",
-    "beb5ce5ea422e9eaa75355378df85ea9",
-    "1bdd320a7ea58a7db803f43eff6afb32",
     "c2f10076545acc56213ee164542a31ff",
     "ed1362ae8157aa6905487805468ebb7a",
     "213a2a5e505aed47883ca3329ae279a9",
@@ -16001,7 +15994,14 @@
     "52e2eced3157eb2059370b7af9e6d4da",
     "292a209e25329e059005a2ab70db42ec",
     "6e6b14fbbdd697257b5e4a7298fd3f42",
-    "4fc75da43e2009a430c34beaab831083"
+    "4fc75da43e2009a430c34beaab831083",
+    "8fde916fef1177834cc181129e1d151a",
+    "6a221436b88b5bd49f8588bc054fe3c2",
+    "a480e7e5c80511c2c8180fccda4d6b24",
+    "ba6d27bc13127625a436723636a5efba",
+    "53907d2b2bcbc4760e53978a1ddafd2e",
+    "43ee0d85fcd65d6fb72ee3da6943b933",
+    "54cd0719267082e0ae7c58f58d97d48b"
   ],
   "transfers": {
     "pages": {
@@ -20710,82 +20710,6 @@
   ],
   "recent_fingerprints": [
     {
-      "t": "arts baki behind content fans its japanese landmark lets make manga martial material memes monetize now officially recent reuse series string that they videos",
-      "ts": 1798086124.5439887
-    },
-    {
-      "t": "already ark around away cadarum came capital expecting had intrigue isles look lost march one plenty political rasamoa real review sacria story suspicious told turns unfold village when wrapped",
-      "ts": 1798086127.952778
-    },
-    {
-      "t": "24th arts avengers cheonma dark december its launched launches martial mmo mobile network rays said",
-      "ts": 1798086131.4487064
-    },
-    {
-      "t": "according across activities christmas dungeons each event events exchange five game has including item its lineup login mmorpgs out own release rewards rolls running seasonal special wemade",
-      "ts": 1798086134.9421017
-    },
-    {
-      "t": "2027 29th 5 7th arrives debut february first half has hero including its january kara launch nexon outlined plans season sets unveiled update vindictus",
-      "ts": 1798086138.3790448
-    },
-    {
-      "t": "24th 50 50m according brings children christmas december dokkaebi donated event fundraiser fundraising games gifts kakao million money release said save that through toward will won world",
-      "ts": 1798086143.5559883
-    },
-    {
-      "t": "across all caltheon cheapest core enchant expensive fall fell infinity last leaving lindel little most nine prices sol this three week went world worlds",
-      "ts": 1798086146.962076
-    },
-    {
-      "t": "claiming company deceased died employees former had identified illustrator netmarble online posts promo says staff still there video work",
-      "ts": 1798086150.3460774
-    },
-    {
-      "t": "after arts ceo chief company consider discussed effect electronic executive has interactive internally karch kotor like love mass matt remake saber said says something working would",
-      "ts": 1798086153.7515156
-    },
-    {
-      "t": "500 announced battles company featuring game games has hunt mobile nansaegyeokjeon opens pre real registration samgukji sign strategy that time touts ups",
-      "ts": 1798086157.1713922
-    },
-    {
-      "t": "24th adding adds announced boss com2us december doomsday global had holdings idle introduces its master otherworld out rolled rpg season soul strike that third update",
-      "ts": 1798086162.3534348
-    },
-    {
-      "t": "2 2027 according christmas december events games january mobile monarch online release run running runs shot three through webzen",
-      "ts": 1798086165.7828317
-    },
-    {
-      "t": "25th actor adds along collaboration coming december details fates game games hangzhou has its jiangnan meet michelle netease revealed update what where winds wuxia yeoh",
-      "ts": 1798086169.1995459
-    },
-    {
-      "t": "10 2027 best brand checklist compare compared fit good guarantees mention plus pricing report reporting saas services should show signals teams what",
-      "ts": 1798086172.647827
-    },
-    {
-      "t": "0 1 2 balance bringing brings buffs changes christmas conquerors endgame exile games gear grinding has improvements improves introduces items just major new patch path released round skill substantial time update",
-      "ts": 1798086176.1261022
-    },
-    {
-      "t": "4 8217 activision addressed after breaks call claims commercial duty game growth has ign mode modern months nearly over performance publisher release reportedly sales silence statement that two warfare year",
-      "ts": 1798086181.5280588
-    },
-    {
-      "t": "8217 after amid artificial backlash center content creator debate defends development fortnite found has himself his hundreds intelligence ongoing popular receiving reposts statement surrounding sweeney sypherpk tim tweets",
-      "ts": 1798086184.9215298
-    },
-    {
-      "t": "account additional despite enabled following hacks has having issues measures occurred players playstation ps5 reported security sending series some sony started takeovers users warning warnings which",
-      "ts": 1798086188.3172572
-    },
-    {
-      "t": "2026 96m fragster nbsp riot shared teams vct",
-      "ts": 1798086192.1052377
-    },
-    {
       "t": "128226 6th business cha chores cuts daily division dokkaebi event everyday games head january kakao live myeong presenters showcase transcend update vision world",
       "ts": 1798112972.9079273
     },
@@ -21040,6 +20964,26 @@
     {
       "t": "back brings dark generation legend new project remastered stealth thief",
       "ts": 1798135869.697384
+    },
+    {
+      "t": "allowing arena days escape exchange expansion few getting hub items its own post spend tarcoins tarkov various you",
+      "ts": 1798152589.1989062
+    },
+    {
+      "t": "2 2027 3d appea crucial decade its mario must next nintendo odyssey post release second since switch why year",
+      "ts": 1798152592.564918
+    },
+    {
+      "t": "000 100 2027 also announces arena circuit feature final first four including lans minsk mpkbk spring stop time tournament will",
+      "ts": 1798152596.033902
+    },
+    {
+      "t": "34 career chucky coach coaching ex3rcice first french genone his jackz new old overhaul roster time transition veteran will year",
+      "ts": 1798152599.355722
+    },
+    {
+      "t": "10 2026 213 91 away cost december epic every far free full game games given has list missed mystery next nine now ones see since steam time unlock what worth",
+      "ts": 1798152602.7683756
     }
   ]
 }
