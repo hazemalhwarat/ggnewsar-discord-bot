@@ -1,22 +1,5 @@
 {
   "urls": [
-    "https://pley.gg/cs2/the-one-aurora-2-0-stage-3/",
-    "https://pley.gg/cs2/esl-lock-in-seven-cs2-dates-for-2029-with-no-major-yet/",
-    "https://pley.gg/cs2/ence-brand-sold-to-swedish-group-cs-return-very-likely/",
-    "https://pley.gg/cs2/singapore-major-viewer-pass-uptake-hits-a-cs2-low/",
-    "https://pley.gg/cs2/g2-vitality-2-1-stage-3/",
-    "https://pley.gg/cs2/navi-legacy-2-0-b1t-overtime-stage-3/",
-    "https://pley.gg/cs2/spirit-astralis-2-0-mirage-comeback-stage-3/",
-    "https://pley.gg/cs2/fut-mouz-2-0-ancient-stage-3/",
-    "https://news.google.com/rss/articles/CBMilAFBVV95cUxNVGo1S3FyaE5IbllSaXYyMi1OUVdtNEdIYUR6eWh2alBqMFFTY1ZOZmI0cXdGaUZxbzJ3SHNYUXRRVTlHRTNoY0Q5RWdWTE1BZ2FLRTBORWdpczIxaDRJcHB4N3NfQm5nMl9mZ2plM1VlQlFGYS1yUDNGeFVhdGMzN1I1VUtTRElUYW9GUk1VVlhSSDBh?oc=5",
-    "https://news.google.com/rss/articles/CBMigAFBVV95cUxNZnhFN1ROX2FpeklMMkdqSy03QXZvTkNTU1ZVc2tMTVFKMGpqMjdCTkNic1NOQ3NnU3ktejBSelphazlUMVdWX0g3NWgxaVVqNzg5Q1gtZXloQVJGT2FCUy0tTHVZZ2FIX1JnR1d0RklVRnUzVzUzaEVjYWZUNWE5Sg?oc=5",
-    "https://news.google.com/rss/articles/CBMihwFBVV95cUxPTmFzZ3FMaXE2XzBaRnppdnRnenlCWHI4T0QwSVRHeGswcmkxdk9kWHVCT290MkJBY3ZxZ3Zwd0xKSmV2Q0JxYUlWMWYxZi1TYzdsZW9Jb2k1LXo0RUZpTzg1LVEzeWloT3I5Z1VERkNTeVJuXzVxMmQ0eGx5cDRwZ3czWmdBTlk?oc=5",
-    "https://news.google.com/rss/articles/CBMioAFBVV95cUxNTWFPUmRxOFFNMnNMdk1BTzEyWkhpeEpoWkxpY0hHMTVqTHlHaG5HWEl5RTBZbExtdU5YRDJSMlJjdlJJeDVoemZ6Z2Z2RHRZbXBENE1TVjNXZUV2U1AyeGM2WW5UeXh5eGw1SHVWUmFwQlM3OWxOMlZzX3p6UXkwd3c5R3FUVllSeE02NFZKRzJENm9MNzdSZ256QWRyamJv?oc=5",
-    "https://news.google.com/rss/articles/CBMipAFBVV95cUxNVzBKWjV1YkNBWDlYWVlTZkszMmg0bHZXMkdMVUVTZGhnVjhCeHBfSU0wd3J1RXVDcHIxdzluelA1X1VyVVlhd092d2lPVEc4bzVxM3RodUVoa0hPQVFXMnB5UW9ZN3NEZzB1ZUc1UGFfVGl3YmM0MFFwUFhMbEl1UGFjQjFEdXNJZUV4TnlseElNSnQ1YmxIdERjZXZ0ZVV4STZacA?oc=5",
-    "https://news.google.com/rss/articles/CBMiakFVX3lxTE1HTEd6YmdxMFhRcGZaRDdIeXdfRElMMVNJaVkwcHg5VkVLVE5tZU5kX0RpVjhrbGFoRzlzMHA5WW5SeGpmTU1EZ2twVGJCczA5LUhPMFlsd1FVdktDbHoxcU1yaXhuMjNfX3c?oc=5",
-    "https://news.google.com/rss/articles/CBMivgFBVV95cUxQbHN6LXdnN3cwREZGTXpmcGFtRWhqX1d0RVd1c1YzUkZZc1NPd25wdkxPSkFQQmJTQTVjYjNwZVRpbGwzb1gxdlFaRkVpdWQyNm1TMVRFMlZpWVJWQW5JTksweXliSUVlQy1pT1hpNDNodE5tLUt1X2hLYUJQY085bUVjcWdXdGRSZVFNVmIyV295N3kwOGJvOWNRMWk2akJKWGI2VUJaeGJGa0NkcnY4czJjajNJdnBRa1UwbUxn?oc=5",
-    "https://news.google.com/rss/articles/CBMihgFBVV95cUxNdTl6NEhEQzYyRUpOZ1JWNmxYSXNzT1FsT29kMHI5V05sZkhfcWpwbld2Nlh4VjNQODJ4bkxNcXBjbzJuV3cxVmxnOGhSUjU5NWR2Z09NTHNkMGQwUUp3Q1JTVS1TZjk5OEo0MnFnaF95TzEzS3J0RXVwdlhrNnp6SlNWcUkxZw?oc=5",
-    "https://news.google.com/rss/articles/CBMif0FVX3lxTE1aN0VHLWUtUDU1UXEtZlpSa2xfd2pVeGhSTWMtU2hIR042ZFJPb00tYW9obERJSzk0M09MSnZOWTludDMyRVdrMnRhRlRzcEJHZW5oYjhoNnRzLVJuU0lxYnBERXR5RnkzSFR1NVJzNlR2Tmh6WFRSUFpIU2hSdDA?oc=5",
     "https://news.google.com/rss/articles/CBMimgFBVV95cUxOUkQ3bXRoQU9JMThMV0hlMW9XenZFVUVORkVsMHdRdzJrU0k2R19hLUNiVXJjN3Y1TXlwcFVibDhDaDNrMlJ1cXMwdjUybWx1czRtUG9aNkp3cHJacWhmVDU1WF9keVpydE1vVzlreVhEaTluRVlWeFVsaWRjbTYyZ1ZZSFpVa0kycnBKc2lKUzlzSTRaM0piVDRR?oc=5",
     "https://news.google.com/rss/articles/CBMijgFBVV95cUxOc21sTl9McVRZWVQyU2hJTDg0TlYtVHpqanNuQzR5YXdDc3J6Y3ZfSFZWQkE4SzJzRVF2X1EzSTA4Mk9wdGx0WE5tay16ejBwMnBwUGlQMmUxMG9Hc1pMeFl5VzNEaXNvaEU4SFA4QzZHMW1iMFFObXNHamtyVEM0Q00zc0FCelZWRFdzMHNR?oc=5",
     "https://news.google.com/rss/articles/CBMif0FVX3lxTE9Qd05BeDJ4UllHdFN4c01heldYaldoMEJrN0JOY3FGNDgtbWpzekhJUEZQRHk5RFY2Z0lpbGRSNWxmY1QtRWZPcHhiREZRR2xXa0w0TUFlaXAtdWZGbGlIdFJ4NC1EREpLajg0M1VETzg5TjVoYUFCTWE4UjZHTlU?oc=5",
@@ -7999,26 +7982,26 @@
     "https://www.invenglobal.com/articles/30453/temppal-overgeared-reclaims-koreas-top-grossing-google-play-spot",
     "https://www.invenglobal.com/articles/30443/netmarble-says-employees-named-in-death-posts-remain-on-staff",
     "https://insider-gaming.com/nyt-connections-hints-solutions-december-24-1292/",
-    "https://insider-gaming.com/league-classic-fun-off-meta-builds/"
+    "https://insider-gaming.com/league-classic-fun-off-meta-builds/",
+    "https://esportsinsider.com/2026/12/staehr-leaves-astralis-after-one-last-pgl-bucharest-event-leaving-no-dane-on-the-roster",
+    "https://www.hltv.org/news/46307/tyloo-bench-jee",
+    "https://www.vlr.gg/805112/pacific-kickoff-oq-recap-varrel-qt-dig-xipto-sharper",
+    "https://estnn.com/overwatch-2-6v6-returns-in-season-14/",
+    "https://estnn.com/overwatch-2-maps-guide-the-best-heroes-for-every-map/",
+    "https://estnn.com/overwatch-2-world-of-warcraft-skins-revealed/",
+    "https://estnn.com/overwatch-2-midseason-patch-armor-nerfs-balance-changes-competitive-drives/",
+    "https://estnn.com/overwatch-2-best-crosshair-settings-for-every-hero/",
+    "https://estnn.com/owcs-2024-world-finals-tickets-details/",
+    "https://estnn.com/overwatch-2-season-12-patch-notes-balance-changes-group-respawn-more/",
+    "https://estnn.com/overwatch-2-season-12-adds-juno-new-maps-6-free-skins/",
+    "https://estnn.com/overwatch-2-new-hero-juno-touches-down-this-weekend/",
+    "https://estnn.com/the-hardest-heroes-to-master-overwatch-2-each-role/",
+    "https://www.esports.net/news/gaming/nip-and-omg-exit-2027-lpl-as-nip-writes-down-its-league-rights-by-41-3-million/",
+    "https://news.google.com/rss/articles/CBMiigFBVV95cUxNQnF3cmNwdnBzZkRMZ2lhN0ctMFVVOFRFT3ZNZHNGYVVpaUFlUFkwXzJmWFQtWFZxRmtiSzNhOFB4Q1o1VzI0ZVpkVXY0d1JhVy02NWlzTG5iS1ZiSld1SVF3RG1oSXYtSzNPZjlkcXJpNVNmS3B5cTBnYUh3UkJLUEl0TzdVcXlTcEE?oc=5",
+    "https://news.google.com/rss/articles/CBMickFVX3lxTE92OUZUR1dfcjE4QVB4N0owOFhMTHZsblUyXzBkd3dHekxocFVmWkRIV1UtZUVwcV8tVjZWaU8zcFpIMjFHSDZYb0xiV3JRMjdvbnRxLUFlMWVvUUNURkZma3NUZWxGclg4OGVsUkIyRUdpZw?oc=5",
+    "https://www.hotspawn.com/news/hs-lp-plain2-read"
   ],
   "title_hashes": [
-    "e82cd754f20da6b457d16524cec545a4",
-    "ac1134fff17413119c9d31d9bd75af5b",
-    "f5473a6c91b116d5bca95f72b2a68cf1",
-    "6feffeda829f719e601297760688514e",
-    "a801af043e221cfce1d29991a01c5a13",
-    "301cb8aabe1f757b65e1c66ecfde0409",
-    "3a8ba2e39dec964e6b31345676413559",
-    "883497690e0a2df94a92ae25337cd0b1",
-    "3ce35017cc61f2683caa14a1368a7d87",
-    "f1316a061e051dc55db89f90e3988f6d",
-    "4cafb0efb4bf2e3ca166cbc46e22e25e",
-    "ea2f8e6e87ecc04f5f5d11411a29b6e4",
-    "ee1ab712fd158260fc2c83840e49739b",
-    "706d7a86a9eefc895ed47b4076369b8c",
-    "c53779dfe1ada693d77bd71e660ef2c0",
-    "8e7787cbc6491491b962ad934397581b",
-    "337d64088c3e07cf65f99e1352c365a9",
     "37d9595d62bbd03cb2d077900c821e5f",
     "a134b2c5142ffcdab5ada96b8446e44a",
     "0da6886d21ce848b79f1e3d353fcdd12",
@@ -16001,7 +15984,24 @@
     "85d9f2ba9230a6908b4c755d1ba28c90",
     "a8f9499d95e52980bff0e685966ecbff",
     "19b31f0384be2d25024ae60ae49ef8d2",
-    "f887603360902edd35dfec26eb4de06c"
+    "f887603360902edd35dfec26eb4de06c",
+    "d63b2191cbe8928ba8f28da7744e31a0",
+    "32d8e1d2530d7c176634004068feb8dc",
+    "2ae2877555f9d62fac81e10fc67024be",
+    "28053e2f97c1a0c47809de229076c1f7",
+    "867c9b19cfc88b4b6085bb99a2f6792e",
+    "ecafabf0c5e3d30337b098b39c9fdfa0",
+    "fb310bcf11ccb218ad17a1f0b9336fef",
+    "84d0d7fe000896e45248dcd2b60c73c5",
+    "44e10781b5c669330087cbd76c4d51c0",
+    "6b7eb1e10c7826dc9d43929dffd44dc8",
+    "af3074636b81c5743c98374e9f29a9b2",
+    "dce87cf92333a886cea640eff450cdf5",
+    "63599e387998d9c57862c3b95005e895",
+    "714b7e036aa271c7e18d730232cc1632",
+    "54076beda5c036980068f2c52787012c",
+    "4705c08820eabb0e6f6e13508adf9992",
+    "ce47a6e01223c6921364dda34baf2690"
   ],
   "transfers": {
     "pages": {
@@ -21052,6 +21052,26 @@
     {
       "t": "appea before builds classic end few final fun game gone here its january league meta mode off permanent post some try weeks will",
       "ts": 1798113024.559511
+    },
+    {
+      "t": "after around astralis bucharest but club dane danish event exit field final him his last leaves leaving losing new one pgl player rebuilds repo roster signings staehr time victor while will without",
+      "ts": 1798113029.6754372
+    },
+    {
+      "t": "another awper bench benching chinese its jee makes move off season side tyloo",
+      "ts": 1798113033.150787
+    },
+    {
+      "t": "dig four kickoff look non pacific partnered recap set sharper stage take teams varrel xipto",
+      "ts": 1798113036.5588565
+    },
+    {
+      "t": "14 2027 3 41 both chinese down exit exits follow fpx its league leave legends long loss lpl million miss ninjas nip omg pyjamas rights rng running season spots teams their two will writes",
+      "ts": 1798113040.063097
+    },
+    {
+      "t": "appeared first hotspawn plain2 post read",
+      "ts": 1798113043.6410737
     }
   ]
 }
