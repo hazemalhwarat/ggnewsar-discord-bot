@@ -1,21 +1,5 @@
 {
   "urls": [
-    "https://news.google.com/rss/articles/CBMikAFBVV95cUxPYXRVeThuX3hHREowNE84a2FSXzFJVlhvUlNzWnh4YjhlM1JkMlZ6UG9YbjktaEM2WF9PTWxtZDNhenhkOEVnOFZEdkN1aG12WEJXRjdhZVVuSkFNRzlYNHpldHdiVFNMcjl5VHRCc1hrdEo5YU01eWlWX3ZwUlJQNEZKanRNMlFpSjJUdG5nUlg?oc=5",
-    "https://news.google.com/rss/articles/CBMidEFVX3lxTE1jNUhwQXIwVXhTbms4eDVkUXZ4YVllNmtOWG55Smc2TmpoQUhlM0k5RzVYdVRpQW4yMmtxdkFYcEs5TnNocVhfX3FacW9IYS1wd0NBejJXdUlBN1FOWDcteUtnbERwazQ0QzNjOWdJV1RUWUVG?oc=5",
-    "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPSXF6OF9EbV85XzkyMGJ1NlB0Z19XUi1yUzFScTZxSktqSERaWUFYNDZNaHV2OVFUWlJ0N0hDN3EyZG1RMWJMckxQUVUxY0ktd2ktZElQMlJyX2NKakx0ZTU2UFFYLWt0cENzeGJFb1RlbHEyOGE5ekRWZG5QZ3huUFNvSXJFMWIxdXNKWTUtZjZBQmRicTlYNHpycDVUM294Y2l3LXdqNEY?oc=5",
-    "https://news.google.com/rss/articles/CBMixAFBVV95cUxPYml6OFByakswbzBzU1RTYXlpQ0pDekJWYWd6ZlVJSUh5OVFuc2pTamNpN2tTRVc2SkRWVzR6cTBkMWxFOFAzTU50OTFGY0Vrd0xwck5NUGYtbTd4RnpNLW5kejU2UnhQV2Vfb3lDYnplOUl6ZTMyY3N3OWw3NlhvaVZsa1IxWlp0T2xmZzlmaVpVTWFDNS1RMW5JN29BcHV5dlMxaEo2Z1FOZ05TbUNOUVU2NzV5QWp2cHNldGdBSHVLRFlQ?oc=5",
-    "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPcXFjLVJwcTBvdmJwTzEyeHJOem5fcFZsNlpFaHp1V1ptbHVUOFlLZ0dlNzJIVU5wUm9Da1BLMG56b2dQWGVlVlZPUEoxc1NlNTZkTDRraG1tUGhRdWtlZDh0dDdPOTNSUk9ubGhjYTVqUFdZQkVQYzYyaEhqbWR5ZDQtTjlxc2F1WkFj?oc=5",
-    "https://news.google.com/rss/articles/CBMid0FVX3lxTFA2QnpCRDZLUmRBZVJLSjVoSEs2SnV3X3FQNlF1X0NOcy1LMTF5dHR6NlZSWEsxWWV0UGxXMWhOVzBmTUFzZEFCQzluUktUWllBWWdmWGhtRkdWMzNQc1liOHBlUkZ2TXhJUDRqMC1NS1ZaWGdheXZR?oc=5",
-    "https://news.google.com/rss/articles/CBMirAFBVV95cUxOOW5pa01RQ0kwZFRRUlh0OGFSWFpYTnVqOTJjZWMyTlJtYVFZdTZmTjBLblpWNkJ1QTlROFR6Y09BR0RsdzlxcXNjOHAwR3QzM3BELU9yaWdGYUFxeG91azU1d1V3SkxKLUROSV9BcTdmVGwwMDYwY3ZtQ29jRXdhUndsZk9XU0JUU1hpNlhRX2pmbnBjWG5JaFZOc242Q2V2b2FyX3lhMFFIXzF50gGjAUFVX3lxTFAxUFB0RWtlRjJZTkQtUUZ2S2JWZXEzN2N3SlV0ZGxFYldpa1BxT054UDdzSENhYXpnUlI1UVNFNDEySmpYRVNMNGhNRzY1RXBOVy1yWV9ibnhjWG9ZWDRnN0MyVkRaeEktX3JCY2owejg0MDNFZGlNS1ZwaWlLMm1sTl92X09OMWhWU0JGZG50MFVLYTB1V1JMWVh1Y3d4RWE5RjQ?oc=5",
-    "https://news.google.com/rss/articles/CBMinAFBVV95cUxPMlU3NDZWUHJrc0IxWFp5TF9mbWI0aU5MRTl3WHNEYUctYVZHOHcyRzloSE90Y1FCNlUyaGJobGZ1WURiTE5OR3V6NHFMUURKUGNPVWxMVDh3QlBuRHh5WWtsbEZ3MGhzMG8wY1U4T2p2T0dsRFlnM2JXRW9GejFUS00tQlRKeFctMU4xNnJzM0tNcERTVU96R19vMTU?oc=5",
-    "https://news.google.com/rss/articles/CBMipgFBVV95cUxPSHJKTW14Qk1MSVN0LVZjaWxPVE1BanBkSHd3U0ktZGp1SkFVN1JmMnFfZ1J4UGpCQkhKV1Mxb19YZ2dteEhwSWhUQWRnTTlmUHZBZEpja2x6LUpyNVBpa1VQQkpvWVY3TTUxZTk1OVhldDlBc2FXcC1rWFQyZlZfQWtOMlpacFdIVUgxaW9aWjM3RE5vVi1BOEpMRU16SHQ3dDgyRU13?oc=5",
-    "https://news.google.com/rss/articles/CBMirAFBVV95cUxNZkpXWFRKTkp2YXN2S0N5cnZRcFE4WkpwZFl1UFBJaHZlUFVWVWxxZjNOMEhDV2xmTFEwMDRxb3hPTDRZVHpVeG5nN1dSNVAteDkxTjdVTUR2UnV3bG9aM1dwQ0s0aEtRTS1rRHdIVGlGRHNfN3BZYmRpV0tUMEdfVmhKMHc3Q3ZnbWFVTVpRWG0xZnRlNkJRbzNxd0V2V01pdnNvSnNHanJSc1RG?oc=5",
-    "https://news.google.com/rss/articles/CBMipAJBVV95cUxOaFhvcG80LTdxeGxrTGk4YXlQZjRpLUd1akJ1d3h5djJESk1uclZPQWxDQUpfZkdWMk1kM29KWGdmTG55d184V0dFU1lOekVIWkh5TktCU0U3ZFNGdVpNdkV3X0wzWjA2VXRnQlByTktLbFBENDM2cXZ1N3ZWWjdTb2FOdnp5aUdfaXVkS2Q4U0diUVh3SENiX1J4Vi1uQjhHMDE3dGtwSWVPeUExSTBSeExMLWdjbWJ2WEVwYTZEOWVXQXVpOHJQbDh0QlRSQUZEam5qTkg0WjRBbER1bWpNcFBUT21EZlJfT2lIQWlhdDNWU3dfQ3YtUkV2MTJpUVU3UE9VaU9DSGVHODB6Qlc1Yk54aG9VWEFSbTFoWEJIUXpTZkpn0gGqAkFVX3lxTE5fY2JVRnV0V2JjSG1yMU1YVUY1VExhT1JLcy1wZkxQdjF6bGdBRXpTaXVJRUYzZ1BKWklac0dIcTRDeGtzRnF5eHdlek1FQnpEVkVaeEc0UlBTZnV3ekNOR3NCNFBnU1IzRGhDbDFBRGRweE1FQ0E2YlN1X0NSS3lRclBsa2JUWmNJbnN6QUpGZEtFdWNjRVdORl9BSVFiUTNoOGcwOEFSWmtvVUUyallMNU53dVNUQW8tR1BEaW02cFFJbU93dkRiNXZRa29VZGI1eEtfZ0RGY1I5dVlBRnVQS2tfaGxzcVZYdHZKWHhZU0dTaXNLV3BHNmJQSU0teVJDS0J6aVNiSXZZSFJRQ1d0anVLQWV6a3FsYXNCUm5Cd3kteTB5YzJMT2c?oc=5",
-    "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNMWY4Q1ZOZk55dGF1TFdCNy1oV2dTWHNWVl9NeWhVZTFkRGJUMDg5SUZ4eWN2NjNzNmNTYW9fNldGX2lHclJIdGdVQkQtYnhOc0JQZlkwZ21rZDRCLVprRTNBZUthTGVzUzFJcHBmc3YxRVE0Y2VZWnJDa2NIMkswSGNIR3pBblh0OW5HVHkwMnN3NEllR0UtdmlneVZCakJFT3dEUjVEZUQ5Zw?oc=5",
-    "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPc2VoZkVBQ0QtSkptY3l3U0dWWGNDQTc2UXZZa1gxZWl3cVNwRjc2dVlTWTFmNTduUGFORlB1ekxGRFhRUjgzU3lzTFdVVDZPSGVfZFdELVdUYlhCN2hUaFR6Q0RLbWdHZnJXQ0dUVV9hdEZMbU4tTGdfeDJ2TU9XV0R3WXZLNmFvb2ZNMVlhS09ZSVpCcWV6SzNqenRCb2hyNTBpdXFIMHc1NElPQjhINGkzRm90VzY4eWx6Z1lUZ2p3UQ?oc=5",
-    "https://news.google.com/rss/articles/CBMitwFBVV95cUxNUVltU193WGxsM09BVlJOTXJUWEtXdVJUb3RqVzNyVzM2aW9ycEIzUmxLeV9Rem1pQ09YUEMtczRlNlYyT3M5UDlzZUtfU1FYbWxOREU0WmlWejBhUTd4ODZGRHE5M0txcVl2YS01N0VhZjhtM0tTWUpIUE5RUWoydnRpTnBGWTFzYmIwQi1zcktGd2pRaENjaEd5QXdkdC0xOE5jelN2S184d3dhRW00enRhMXBkUEE?oc=5",
-    "https://news.google.com/rss/articles/CBMisgFBVV95cUxPeWo0cktxWHFHTE5kSnBucXZtd3lzTjlEdm1YQW9uNlh5WFRzMGZIRkJjbG0xUUdacndlT3lMTUpaYzhIcW5ScTZHY0xDZ0JoWTA3Q0M1QVV6em5WdmdadzhtdnFlVGtuNXUyOURKRld2S0RrY3V0bzhEMVlrLVZzNEhkSkF2XzBBZzB6WnR4X1NPRklxNWhPclloQW9ZZTRfSUtPVjdfQ0ZJSmpKQTJTaWJn?oc=5",
-    "https://news.google.com/rss/articles/CBMiigFBVV95cUxPbnpxa2ZJT3R3bnpKZHV0MmFVdTB3UzVzRHZfaTA3ajZTcFJvZFZQMGNiYzlMYkUwQ0tPbUYwOUZFVThRTVVsN1dXS2Y0dU9qTnNhLXdhUTBOWGFIRE1jZFFnQnlMWTZ6eGx1R1IxT3N4TEdkMjc5RlJXOEhyWWtKc1ZiLUhmTlViM1E?oc=5",
     "https://news.google.com/rss/articles/CBMigAJBVV95cUxObjZ6M3FvSHRGbDN3M0NhYzBpOTBIZnBGVWNpRlh2WlRfbW5CSUJiREEtaEdPUWtnWW1qM01YMHZHU3FRR1Y5V1dHNHdhRFVsNHZ1SnEzVDNCUGJ0aWZhOWZRaXdLZUJ3Z24xeUZRQ2lQTU02ci1URzZ2WmlmNjlNR0daZlc3eTllY0lsN0ljXzltY3A5MVd1RjUxaVlBdlIzSXBWemF2dXRkT0JyNDJrQlhHd0RNOGtwaHM1WU9XemdFeC1nNURyOGl6anFkR3lEb0p6TkhZaVpmSUcyazdFbmhIbE91YTRTZXNWRjkzMTR3UlVIMDRoX1hSRVJuUWg4?oc=5",
     "https://news.google.com/rss/articles/CBMidEFVX3lxTE1VQkFmT0NBNUx1bmYtOXhweHNtUjdHbTZFUFAxNjZNRmFuZ3lTVGo3SkotRlRPdS1FNEt4TGVvbzBHTjloU0pwUVdpb09wWkpqNFdoWGxWX3lESEdkTHlLc0RLT0paREtyVEJaTmc4bVA5dlFQ?oc=5",
     "https://news.google.com/rss/articles/CBMikAFBVV95cUxPczRhNU1Ba0tTdW1DMFZwV2UtN0lvazZpZG1mdnd6dDZGdXVWZjF6a0tTNzJoYkZaN2xTWVNmbUkwZVhwanVJZF9DOFVQbWxpNEhiTGJYZHdqT2puTUdxel9Jd1lrQ296MjZDN0NQdnZZeVdkcFZubk5CMmJyXzFUbHVqRXcxOXgwQ2lib0stdDU?oc=5",
@@ -7999,25 +7983,25 @@
     "https://gameriv.com/fortnite-ftc-48-million-refunds-december-2026/",
     "https://gameriv.com/playstation-ps5-box-collector-backlash/",
     "https://insider-gaming.com/primogem-count-genshin-impact-7-4/",
-    "https://insider-gaming.com/best-shooter-2026/"
+    "https://insider-gaming.com/best-shooter-2026/",
+    "https://insider-gaming.com/all-escape-from-tarkov-codes-rewards/",
+    "https://insider-gaming.com/esports-stars-who-won-titles-after-announcing-their-retirement/",
+    "https://insider-gaming.com/vicki-gta-6/",
+    "https://news.google.com/rss/articles/CBMibkFVX3lxTE1tZC1zU3JyRGx4am5ncjhsTjZfWjc1NXdDdGFNclVpT3AwRUNrSEQ0b0psZXRDODZDNWZXUld5Z0pTa2l5bWRCLVd1VEFoZXZZcHlpVk1IRUl3QWdraXVNZFdnN0NTZThsVGxyaVF3?oc=5",
+    "https://www.hotspawn.com/valorant/news/when-does-vct-2027-start",
+    "https://news.google.com/rss/articles/CBMifEFVX3lxTFBheWN5cURSaXRPb0hheVUtbWRCM3k4WkVSMWhlUGJGNmxxSGxGQ05lM2oxUU5BbVVOUmFqN1M2eS1XbHl1TFNMZkNIbmxYUmtPY1FWa3l4VFJSNWZXTWcxTlVjTVBtbW9IazlMR0wtQ0FFN0ZPSFcwaFh6Nnc?oc=5",
+    "https://news.google.com/rss/articles/CBMijgFBVV95cUxQNHFiM0dMRTRPYVVScFB2anUxZjZfaG5COTZTWVgxcC1YLUxfNTJDbmZrSmNCZnMzaEpoRlZvRXdFSHQzcnhPYXp4OFFNTlBiRlhTNk5ldVh3Z2FUY2VVWGM0Sm1VUEotUkRkV0Y4U2ptQS15Y1JUcy1hM2pDdG1TbG92eGpBdGF6eXVVTXRR?oc=5",
+    "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPMWVKbHFiXy1kQVR6eUhlSzZCLThSd0NQT1pmaWF2T2xqdXFMMUVOUkJhUGc0aVNLYVNCSDRtSmk5XzkyMHVreUFhVk9QNUk3OC1oYW1JUWdEamQySWc0czU5dkU4U2pSUTF4TFJ3TU9zVWotYTA1RU91T2lScXExRW4zT0t0UEFQ?oc=5",
+    "https://news.google.com/rss/articles/CBMijgFBVV95cUxOM3pTRkRJdVBHLXNJb3lfSk5oVWpFb2R4RHdRRzc0UF9EOE12NWdvX01fWWZIenFmQlVKMl95a2JNVTY5M0RvNmJrR0tIZ0JfeG13WFRaQTgxRnBHVmMyMnVZZkpLOVh4M0J2aHJCRDFReC1vNHVnQUlvbUVWc0k3RGtJcmZXdXJFLTJHX1NR?oc=5",
+    "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1BWGpfRDl6SmlQeXNiWXd2Rk8yOU1TUFB3WkRYUEFxOVVja0JIWU1OLTE5SGRjd2ItalVfQWtZcWttNG9zbVZ6R1RiUWU2RllkZUZtRmRxMUFRSGxpWEJ5OU4wa3R4Zw?oc=5",
+    "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNWUpqQ0taU1BHcEhKSVFNNkpibWROYlRCaGxVVEhRbE5ISnZvRHA0ZktheTdGUEs5M1FLaWs3UGFsTXp5dTFYZG5PN0FONTg0X0pCaC1jMnRnSXZhbnlWaHdvOEYxRTNlelNieWR5SFhESm1Ud3htU1hwa1JlRnk1cFY1dHV3SEdxYndF?oc=5",
+    "https://news.google.com/rss/articles/CBMijwFBVV95cUxQcjFJelNZOUhnTXV2YXlZOFRBZzJEelhiSjd3ZjZZQWJ3Y3lrMlhkZmZvc3JFNWlHaFpNTWx5UWxrV1hFRk5kTTFBeXktOGo5S0NuRnBtLTA4TzRacmNkU09TaklzRVY5Z1REYldVOUc4aUktb3BLRE1zbWlBYnR6OWt5Um9oTU10M1ExTnRDaw?oc=5",
+    "https://news.google.com/rss/articles/CBMihAFBVV95cUxOaU5XaFBBbDFVMDZWNVZaLW13Vzl5QWpFbWgxY2VWVFJxOU1kTDdIWVdGaFlydVBRQ0J0MDdJNkdFQnFURW1MbDFHT19nNjVqNHZsNldSMkY3MndEbktiS2F1RTNyRWdIdTRWcFpHRDY1ckN1dFRSSVBjLW9JczRveE54aDE?oc=5",
+    "https://news.google.com/rss/articles/CBMia0FVX3lxTE1wZ1E3SkhSbm9iRG5JZThVRW1ZUDZpUUZLLWxLdlZ1MmMzREpLMlAzaUNheU5Ybmp0cFhiM0t0cm9uaXVnRHVzRmF1eThlMjJEUU5OanlOckxWUjdJY2pSeDlzcVlQcmY5SkJN?oc=5",
+    "https://news.google.com/rss/articles/CBMiT0FVX3lxTFAtaEhvSDV0OG9KeER6bUpreUF3UzdrOXBqU3g0Mzl5Q0dRWXdEUDNUT0doblZaa1JQdU1kMGhiTGttSEJYVXFuLUs0QmlzOE0?oc=5",
+    "https://www.talkesport.com/news/esports/sam-mathews-fnatic-stake-fnc-holdings/"
   ],
   "title_hashes": [
-    "3093e4eeaf9ffd10e411eceb2351797d",
-    "150317a129e41f3eb79110ef256ab7e8",
-    "320e243b8acaa63c7603d24367947075",
-    "0437fb6c36346f22d141fe4953d5846f",
-    "b4398e8416f8d6467bc4465b2e25a18f",
-    "4bbf00d609404aa59c6834a93b082f0f",
-    "ecb59278bfa3baea5cbc1779d6b29ec5",
-    "0d7372a20d518753b4e25f6d7b670246",
-    "bcb0abe89c6bd399f667cb6bb4da9c4d",
-    "bf8784191a70ce2c9e09f5fd4bb64134",
-    "57d94305868bb2e6f27a4e63fcdb8bb9",
-    "5f2a9d2622f630a726509422c0e93933",
-    "c321ca432dfce4821ccd93e069b09752",
-    "0eddf3d135ae5e1335a48228a4180fa0",
-    "09780ea052e689df2704ef58e9ccd817",
-    "cea04d953b77746bbd36bfc2b3b949fc",
     "e486c028872610a5cf158144023f0a1a",
     "61bf9d608f650df05b9acd477e59cb64",
     "0e770fa512a39521fcdea2b18c9925e7",
@@ -16001,7 +15985,23 @@
     "efd63a0390f41210441b8f1dac92f762",
     "371894066daf1b9c5edf4e7e01ca7820",
     "21ce1f5ccbff2cf39ca72db3d2731af8",
-    "5214457b0fe1d86ce9ef45d89d805d94"
+    "5214457b0fe1d86ce9ef45d89d805d94",
+    "b0860e372fe6055ba4e63a0163240dd9",
+    "294a31d716907440a0da97f76c2b8b77",
+    "501ce778ec698d60725756948afe774f",
+    "121e7053bd872eed85ad0ab9c3bd1fd2",
+    "5024123c870c1590278ceac0ad9f1496",
+    "d05c77602128418c55058fa85abb0cec",
+    "c21080841fa52fa5d85c630c971c48aa",
+    "bf98e6e9cb4080b7381df62eeb546d10",
+    "8092bd67afe016bda3a7289f5e92bad2",
+    "60432f3f5ff6c39c64afa303774041f1",
+    "ba0636bcbc4e5e8989fe838e5bad141a",
+    "b4ca84771bdbae7d5df4623cf90b963b",
+    "fbc6699355ba15c03d3dc5bb5fcfc6f4",
+    "b2731b6b41caf03d0b82653368a6aeb7",
+    "10ea86996ca38b41cb539bdecff5e22b",
+    "b95dd1c06de1f55a1ff7c6fb1cc198c5"
   ],
   "transfers": {
     "pages": {
@@ -20864,6 +20864,26 @@
     {
       "t": "2026 8217 appea best competitive game gaming genre here highly insider nominees post shooter this winner year",
       "ts": 1798296917.2256014
+    },
+    {
+      "t": "active all check codes escape free guide has hunting items more need out post reward tarkov this want you",
+      "ts": 1798296922.1739736
+    },
+    {
+      "t": "after announced announcing appeared esports gaming has have insider look only post retirement some stars their titles who win won",
+      "ts": 1798296925.5399117
+    },
+    {
+      "t": "2 6 amp anything can chapter club deta details else find gta make naked one out post relationship romance romanced scene she stars strip vicki you",
+      "ts": 1798296928.8837729
+    },
+    {
+      "t": "2027 behind concluded does esports events fans find have having matches may next now off season start their themselves they thumbs transfer turbulent twiddling valorant vct watc when window wondering",
+      "ts": 1798296932.262729
+    },
+    {
+      "t": "17 25 6 after bigger cent club company filings fnatic founder holding holds mathews more new now old one per post sam show stake takeover than",
+      "ts": 1798296935.6178057
     }
   ]
 }
