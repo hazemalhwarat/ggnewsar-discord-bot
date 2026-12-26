@@ -1,10 +1,5 @@
 {
   "urls": [
-    "https://news.google.com/rss/articles/CBMipwFBVV95cUxQSU1CaktfX2pjUXpSVzZxSC1udWZieXVDYU0ybkVHbDNKNnBuMlEyZHU0dUh1TWFtUG1Dalc1LTVVN05lc1lSZDlMTERfY0hvTWdTNWltWWFlYW9mdUFWR01MTEZhTVdJcjdrdWtoM0tqYXNUOFRRQzY3Nnppel9tUHFlbkw3WnpkMGZ3Zk84T1BjMlB3YW9UZl9wMUcyZjNZMWxWd1lJbw?oc=5",
-    "https://g2g.news/online-gaming-laws/forged-high-court-orders-used-to-block-129-illegal-betting-websites-in-india-reveals-reuters-investigation/",
-    "https://pley.gg/cs2/singapore-major-stage-3-day-four-matches/",
-    "https://pley.gg/cs2/aurora-100-thieves-2-0-nuke-dust2-stage-3/",
-    "https://pley.gg/cs2/furia-the-one-2-0-playoffs-stage-3/",
     "https://pley.gg/cs2/fut-spirit-2-1-first-major-playoffs-stage-3/",
     "https://pley.gg/cs2/betboom-astralis-2-1-dust2-comeback-stage-3/",
     "https://pley.gg/cs2/vitality-navi-2-1-cache-overtime-stage-3/",
@@ -7999,14 +7994,14 @@
     "https://www.invenglobal.com/articles/30493/harry-potter-scores-81-with-rotten-tomatoes-critics",
     "https://www.invenglobal.com/articles/30491/higgsfield-releases-tordam-a-3v3-shooter-it-says-took-3-hours",
     "https://www.invenglobal.com/articles/30490/sol-enchant-crowns-new-gods-on-22-servers-in-final-2026-election",
-    "https://www.invenglobal.com/articles/30489/soop-previews-2027-platform-overhaul-with-four-stream-multiview"
+    "https://www.invenglobal.com/articles/30489/soop-previews-2027-platform-overhaul-with-four-stream-multiview",
+    "https://www.invenglobal.com/articles/30488/soops-hong-gi-seok-makes-community-a-priority-for-streamer-growth",
+    "https://esportsinsider.com/2026/12/spirit-drop-zont1x-again-leaving-a-four-man-cs2-core-weeks-before-pgl-bucharest",
+    "https://estnn.com/lck-2027-schedule-format-teams-rosters/",
+    "https://estnn.com/forza-horizon-6-series-9-legendary-explorers-cars/",
+    "https://gameriv.com/mizkif-emiru-see-you-in-court-lawsuit-update/"
   ],
   "title_hashes": [
-    "c4b2b500197717d59e5be1ec9eabb4b5",
-    "39ed9d89b147ac88d43d6b27cf73630c",
-    "c5972485154cec03c8c8ebb7861a5ec1",
-    "a9ff779e2b6a1a034123a2e678cc0703",
-    "492ac1f5b937e6771f86d01eb65a33ef",
     "3ffb9673d23de2cd2936224d733dbaa8",
     "c34b2f1a2872b73ed30e6020fd967e2c",
     "f14f9d5ad124dc79144ff580b48797e5",
@@ -16001,7 +15996,12 @@
     "d2789642c3f1bae77c09b3160a4590f1",
     "230e0d827ee8a1c49bd574f5fb6a9321",
     "ecb85d7636d902ca38d2338e8fcdecab",
-    "9ac2dfcf117845291919489f2b31f088"
+    "9ac2dfcf117845291919489f2b31f088",
+    "ec170f7253a95648ec4df54ef2ad9709",
+    "8cff36e36f59006b32b219d87bf6cceb",
+    "6d4ce106216c84a2b4840bf3ebc0482b",
+    "7f6ea509b13be57a576fc16ad2386af7",
+    "72e716ba4e1175d95661b368b3c37cc9"
   ],
   "transfers": {
     "pages": {
@@ -20824,6 +20824,26 @@
     {
       "t": "2026 2027 awards broadcasts ceo choi entertaining four multiview opened outlined overhaul plans platform previews putting soop stream streamer streamers streaming thanking throughout woo year young",
       "ts": 1798296879.5595956
+    },
+    {
+      "t": "16th 26th annual awards colosseum community december growth hong makes place priority sangam seok soop streamer took",
+      "ts": 1798296884.585903
+    },
+    {
+      "t": "2026 2027 again before begins bucharest core cs2 drop fifth fill four have head into leaving man myroslav over pgl place plakhotia second side spell spirit team their title under weeks whose winners without yet zont1x",
+      "ts": 1798296888.0983589
+    },
+    {
+      "t": "150 2027 30 about cup date five groups known lck legend matches per playoffs returns rise rosters round rounds season see start still team what",
+      "ts": 1798296891.4576464
+    },
+    {
+      "t": "26 28 31 6 60 9 can car cars december each every expect explorers forester forza grabs horizon january legendary points puts safely see series skip starts sti week weekly what you",
+      "ts": 1798296894.857658
+    },
+    {
+      "t": "30 addresses addressing against allegations claims content court creator defamation emiru former girlfriend has his lawsuit life minute mizkif nearly new once ongoing popular released ruined see streamer titled video you",
+      "ts": 1798296898.3164303
     }
   ]
 }
