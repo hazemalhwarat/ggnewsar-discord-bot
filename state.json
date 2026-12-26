@@ -1,19 +1,5 @@
 {
   "urls": [
-    "https://news.google.com/rss/articles/CBMijgFBVV95cUxONUdQcjVjaTlCVHhFcWp2Vlo5TUI5a0FTUk1YVHc1cS1TelJBaG5QU1ljZzN5STRJVnJfY25UdUJucmpHTlpjS0JYSm5oZHRocEIwQVRWa3VtekIxc2VyXzkzUnJVQVdLa2trc2U0amY5YzMycUY5Q0E0MDNNLXhORVZWUDdHRjV1dk5yTERn?oc=5",
-    "https://news.google.com/rss/articles/CBMigwFBVV95cUxOa1FKdHNST2t4TENtcEplQXpiemt0VUNoY05hYTd1aTNfSzU4SmppNjlENVBQQkdNZVlSRmF6V09UTndPUzhjOEJyVzNrWTJzcDlTMURPSXpIYXlFY2lOTzF1blhNX0VqSjM3UHBaaVNjV25aYmVHQ2J1ZjdaVEFsYXlQNA?oc=5",
-    "https://news.google.com/rss/articles/CBMid0FVX3lxTFBROXJyTndyallsNHEyT3lDU3F3a2VzUVBrYk1Ya3YtM1ZKUm9DcllrTl9IXzJpcm1CNWlnX3B6X0RWU2trWW1XUFZES1pFRTY3aU9acmliVFIzN2JVcDk3R2FYUE5IU3UxdllyV1NuREFHWUMwWHAw?oc=5",
-    "https://news.google.com/rss/articles/CBMikAFBVV95cUxNM2VtSWd0c1FlX3NRRDZWRVVrMzJ1V2JySlhwVkpwVzBObzRENnB3Yjg3V0tLY3Rhb1ZQd3g3VHN5UlhvcWxHZy0tdERZOVZMSjlRUEgzU1R2cHNsSUFuTEtBV2tZbnNmc1FGbC1rUXl2Nkx5VllEYS1hSE1GbWk4RDg4eXd4ZDBXR01fN2FYeXU?oc=5",
-    "https://news.google.com/rss/articles/CBMid0FVX3lxTE9saHNPMHFCUkNMRGlCU2VoVVFBTDk1QjlzS2k1WGktRXFwdzBPdVBLTkVMcTF0Zlc1R3FXT3hyd2FzM1lyUXJ3MUZhbWY0SWh6ckFIZU9NZDhnaHZjU0hraXBia1NRWnVLT3hLUU5DcTc3TnpvSS00?oc=5",
-    "https://esportsadvocate.net/2026/12/cloud9-quits-valorant-open-circuit/",
-    "https://esportsadvocate.net/2026/12/g2-exits-cdl-closes-cs2-academy/",
-    "https://news.google.com/rss/articles/CBMiakFVX3lxTE9mODRsaW1fWnZxWWpOdzRpLWlTVlRKT2lueFIxaHBFMlBvbmJtendtQUN1VW5XaUt6X3lJdlhMZ09rbE1UTmRMV01OSjRKdGVWSTNfUm9heEdTOWZIak85SDJtWjJiRXJpT2c?oc=5",
-    "https://news.google.com/rss/articles/CBMipgFBVV95cUxQcm5TX0dhR1pkd3E0OWdZQ0xJRkx4cGhXMWlGOU9EN1pUbVM3V3ZqT0VWVGlYUVB1Rm1ZaGtXaXdPMWtuaFNGblprazRKU3lGM3ozNGhadFo5VThpZkExRWVTZzY2alNKbVVKRHZ2TF9BekRsNDl6ai1IZ2ZUVVFhMWFYOUJlajdVRnViTmJ6TnZmZjMwUEVNVVduNE9hejgwNzBNUEtB?oc=5",
-    "https://news.google.com/rss/articles/CBMirwFBVV95cUxPaWU4d2hCRFZ4VWlwcW9fRHBTbE1DZHZyYmJ0RzN5dWd4a3VUeUVZaEVTazZtMlQzY3lnbWhVM2tnck1Qb3J1clNUV2xkbHdqbzY4U04wMEZuMHdVc2VZTEhuVk9UU3pvX1dHbDFSWWFMc2l5eTlXWkZFWFpESjdOLWZBS04yZGVkWkVaYzBqSkZTd3pFdE5mNlJuRWc2WW4yOWJQdFRha21GcTFyQ2FV?oc=5",
-    "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPX2VOX2lqSlZQNTNUTm1BVlE5djFfSTJCSWFjQzVxeExoTm5EVDNweEQxNm8zN2xTU0JWRExvUldyOHRZMEl6Wkc5MFZGUE5GVklfb2RPc0M4eWZpdFdoSlpNWDIzUUt0cS1SNS1vZVBrTi0zVFdna21lRFlaRDlyNlYxWHdaU21HZFVVNDBncVlJTUFIMDEwMm1SRktBV0tmWURNdm53VnpoalRUckNSdEJJUG9WQlYwbHFjRkRheGp6Zw?oc=5",
-    "https://news.google.com/rss/articles/CBMimgFBVV95cUxObGc3aktzY2trVGlBdXB5b2VzenpoaEhBdFd3OHNaZXVOM0kyS3o2WGN5bGlFaTJ3cGlvcUV5QzJGdGRyeVlBYXhpdHNqMWlGLXMzRzVmOER4MG9YSHVZVE1LbEdlM0xTUU13QkFhQ2VGMTZCUzByX3VGUG1VUmFfU3M3VllPTldfR0E5TFRhSXI3QUhDelNQMHp3?oc=5",
-    "https://news.google.com/rss/articles/CBMibEFVX3lxTE14RWNkWE1pSy1ZTzdvWkhKU1VmZGhtRmFpcmVIckZDTWxsN1lrX0xzS2lpZ0t2Z2xfMEhwVWNFSGhSeG1nNS05aklEYXBRTXVlclVtZDlaTGRSX1NqM0twbDlMS0VtakZLWVJoZw?oc=5",
-    "https://news.google.com/rss/articles/CBMirwFBVV95cUxNLTRNN3o1aHRQWkVRZ3Q4YlR4RHdoRWV6VDFjSWRTWUdSOFZXLU9UQ0oyajZZYk1Hc3FiWmFHVElJTWpqencxY3pXbnZIbksyWU5BWlRXRXhKbTNBWGhQZ0F5UnZhdE1EejNGbzVLWG5mY3J0OGNtZWd5czlaNWJISy10dHJUTnRBemJ4NlY0amNhR1F1bG4zZUNQYjZKYWxGWGNaZ29uanJwdFluMl84?oc=5",
     "https://news.google.com/rss/articles/CBMifEFVX3lxTE1nRGdmZlJwVVJJMllyTTF1UEY3Ulplb1M0WWRZaW5kdmsxOEhlSTNsUmtwSl8ydXNWX2R4ampMdmRPdHdqWHFsdkUzMUlmdGt5cVhrWW5RTV9TUG9zbWRRZHRBMWVwRkdFMTExUFlSTHU1ZC1POEJJMWQ4WDM?oc=5",
     "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPTjJiS3FwYzNvYW5qbkwwb0w4ZjNFTkRTRkY0T0M3dHhZektZdFYtdWNnUmd0N3hMWS1YTUktbm0tZDNQRmR5bmtnZ1BvS01pOUMyd3RKR1ZGejdVSUJ1blA2aXRjV1duSFlxTEdoQ2t4WkdqN0V3RUtBNDJOczdGZzgtNFNlNmg0WGJoLXhnZWJUbjI1Ym9JdFlpRmZvVmstZ3NjV05JZVV4MkctRWFvQ3NpeEVZX1BzM3RWS0NnWlFNdzBseFJNNUl0aWlXWGZtVnhXcm1aanhHRmJwU2ZxdzZPYUg?oc=5",
     "https://news.google.com/rss/articles/CBMiswFBVV95cUxPTVhlVDJWVVhWenJmTXFZczZUSWtPY1dCVnZMNEEteTdha044ZTB2V1VTd2E4Zy1sbHFKU0E1WUZlRjNkRlYwX20yLUl4eVZTRy05MEN0QUg4SkpYMzB3QTEyMld1c282al9tQmJuYko3WUdDYmVnMTB2TFpodlcxNlpGeERYUC1EWnc0bXNtcWZBejFJNkZiM2hQZTBqSk5HbnE3V01Qb3RiRG9YRXdUcVBKY9IBWkFVX3lxTE1PLXBfWDdvMnJibmtpQTd2blZ4d2x2TVpuYWlKNzRMbV9NU3dRR1hYWWlFN21HeUtYSml3OWRzQXMzRGYtM0g2SVZudmR0Wi1uTnNUOU92RVF5Zw?oc=5",
@@ -7999,22 +7985,23 @@
     "https://www.invenglobal.com/articles/30494/got-me-verified-in-5-minutes-steam-developers-say-new-sumsub-checks-end-long-waits",
     "https://insider-gaming.com/where-to-find-all-of-randys-wishlist-supercars-in-gta-6-car-locations-tips/",
     "https://insider-gaming.com/all-games-added-to-nintendo-switch-online-in-2026/",
-    "https://insider-gaming.com/year-in-review-licensed-video-games-ruled-this-year/"
+    "https://insider-gaming.com/year-in-review-licensed-video-games-ruled-this-year/",
+    "https://www.hltv.org/news/46315/top-20-players-of-2026-latto-17",
+    "https://esports-news.co.uk/2026/12/26/titan-esports-club-sweep-4am-to-snap-losing-run-at-six-invitational-china-lcq/",
+    "https://www.dotabuff.com/blog/2026-11-12-unshackling-dota",
+    "https://estnn.com/tarkov-1-4-patch-notes-season-2-modes/",
+    "https://gameriv.com/apex-legends-rp-refund-system-season-32/",
+    "https://thegamehaus.com/fantasy-football/fantasy-football-week-16-tight-end-rankings-and-updates/2026/12/25/",
+    "https://thegamehaus.com/fantasy-football/fantasy-football-week-16-wide-receiver-rankings-and-updates/2026/12/25/",
+    "https://thegamehaus.com/fantasy-football/fantasy-football-week-16-running-back-rankings-and-updates/2026/12/25/",
+    "https://thegamehaus.com/fantasy-football/fantasy-football-week-16-quarterback-rankings/2026/12/25/",
+    "https://news.google.com/rss/articles/CBMicEFVX3lxTE9fb2ZfTVJIb0RYVDlwVkJkaVF5NlRLMVd3UDhOZTJzSlBzMzltbzVITnkwaTlCQ3hPNFdfWkxhZnp2TGFfVVRnQXN6WEdzV3BoclNnRkdPdm5KZU1fRFM4emprVlNYc3ZoQTBfYzdtZ0c?oc=5",
+    "https://news.google.com/rss/articles/CBMilwFBVV95cUxQcU5qSGI1Ri1mblpUNUoxLV90REFwMTR6SmRnOV83X0xJRUllTmVRa3BTWVNBcjhHNl82bDI4aGNtSGo5VTJxSllQOUFOeWZvNnp6Qm93NFhFQmZ1N0pHWnpfRTdTQWNNQVpJeGJESWp3am1BVTRsN3pmZGF0THJkZWdPUWZlMzJpTEJfdEtMa0NmdVJlZXlB?oc=5",
+    "https://g2g.news/online-gaming-laws/forged-high-court-orders-used-to-block-129-illegal-betting-websites-in-india-reveals-reuters-investigation/",
+    "https://www.talkesport.com/news/cs2/nstlga-2027-cs2-circuit-dates-prize-pool/",
+    "https://www.talkesport.com/mobile-gaming/bgmi/how-to-register-for-bgis-2027/"
   ],
   "title_hashes": [
-    "26a490260e7fb09bdcfb1828d8e1ecf6",
-    "d02d7ec80cb06ca75ecf1f6013c6f84c",
-    "b4ba8861fee2e276397a8891689a94e2",
-    "a8ed00117bb82b77d0e0fb86bbf125d7",
-    "155b72eafd452812d72cd8698d34d76c",
-    "c9a63c1d3bc24eb23200daae6a58eca9",
-    "0ee0b66f101fa141a86f749e6d0630da",
-    "e5d08d750737195241e36d196188b50e",
-    "8e91bc6a7c8040da978a282116cb0ecc",
-    "b71fb29d6b403a2b2ed5578c40e3632c",
-    "d6c456e9c2787a6f758ed5125993b3bd",
-    "53fe1a83f562ee5eebc3abe277614aa1",
-    "dbef824b2fa9aab2de3b4653007b463f",
     "ff6a7983ef0ecb8d33084aaf92a92292",
     "bc307a4f41390a0e8e72c10cb8f36e52",
     "bad077cef1d8290bc1266d31bdff9e40",
@@ -16001,7 +15988,20 @@
     "51099e9c32c581290916bdada299c643",
     "e3f718ac1cb9ae1915c4c77e664b3e99",
     "2355ea069734bb213e1f043406431300",
-    "44f095637e763c9d3796cf32c14ca8dd"
+    "44f095637e763c9d3796cf32c14ca8dd",
+    "fb254506146211d651ae67582e8b4ea1",
+    "3b8a49623266b48bea54206cf20aa9dd",
+    "4c595e182f2cf7c03461d1c3b88ce6ff",
+    "c6e7d85642a6e94eda4f50319a52db5f",
+    "427730f17c0c65f613f2fda6541204e5",
+    "31590e1b1a0fb5f946b1eac4564ab629",
+    "040ea71b566a7309610ac6f8f476c476",
+    "6ae33568849f4848d3c0fcf1f4d0b2e6",
+    "f3ecd1e6e9971d6f3444244312fc905a",
+    "f3621a07ba7a973b623ab9528df5ce27",
+    "d3634d67b83f5be6cc660009a7567def",
+    "cda025566d648517a79f81599df00497",
+    "9f25a411ec4d649ec4a2126162168da8"
   ],
   "transfers": {
     "pages": {
@@ -20888,6 +20888,26 @@
     {
       "t": "2026 5 appea check games gaming insider licensed most numbers out picks popular post prove review ruled some this titles too top video year",
       "ts": 1798312582.799848
+    },
+    {
+      "t": "0 1 2 2027 4am angry beat bracket chance china club continue esports four invitational last lcq losing lower men qualifier reading round run six snap sweep titan",
+      "ts": 1798312588.160884
+    },
+    {
+      "t": "32 addition allowing apex cheaters compensation currently developer entertainment games introduction legends much players potentially ranked refund requested respawn ruined season system targeting want working",
+      "ts": 1798312591.5746038
+    },
+    {
+      "t": "15 16 2026 8217 books end entering fantasy final football landscape leagues most nfl playoffs rankings regular season start stretch tight updates week weeks",
+      "ts": 1798312594.9669268
+    },
+    {
+      "t": "000 100 2027 30 american brings but circuit cs2 depends eight events fan finale funded guaranteed league north nstlga only pool post prize promises rebuilt that turnout",
+      "ts": 1798312598.3439617
+    },
+    {
+      "t": "12 2027 27 anti bgis build can cheat check dates december device get here how kie noon opens post register registration rejected rules set squad steps that your",
+      "ts": 1798312601.7006748
     }
   ]
 }
