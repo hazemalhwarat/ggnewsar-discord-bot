@@ -1,15 +1,5 @@
 {
   "urls": [
-    "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQS3M0RTN5eGxvcXYwcUc1ZHBQVTFyRHRrRTctOHhhdGFoSlhSWG51SW1lQm9GNjBhcmtmUHN4bmhXV3premd4bVJQUFFjZ2tTZzc4R1JWU1plN3MwOW50QlByZFJmRVhfZ205YVpjbVptSHlBdVlpZk5iYk02T2FEX1NtTXRGOW11d0Z2bTRwekNUMWMyeDhIV1g1elEtTXdUcnJvZVByNVQ1S3htck40d0s4T09vanJnSzJfZWJqd2VYaVZBa2ZWQ0RCVTVobzVO?oc=5",
-    "https://news.google.com/rss/articles/CBMimAFBVV95cUxNVG8yZGQ3ZzJwZVJ3ckJaZXlRdm55Z3VlR3M1amFBdlhQRnJlR2puRVF5TGhYbEtoZnZ4RlNuWC1Yclg1WmZtdUxMYVBycXFtWDAtT2hwOG53elFRVG00WkN3RFZZSzVKSmotZngwbGJueTdCN3NrT2l2UkFsN1lfaFRlbnFnM3hyNVNUM0dtM3k4MW0zQ0dkMA?oc=5",
-    "https://news.google.com/rss/articles/CBMiigFBVV95cUxNY0xBSjlzbDRLaEpIWmtaQzdYOHJFX0FFLXlOS1RVOVdEV3NTYXBXRE9HSVEwLXVVVjV5eEFVWktKTnZSQVJXMVBmU2dPNkk5ZUFFLW1ZT3QtaURTV0ljSFBJY0FXMkQ0X3hJaUE4ZWpKZnpiR2s4S1BSdHdCVktkUU5FcUpuTUw3aUE?oc=5",
-    "https://news.google.com/rss/articles/CBMiogFBVV95cUxQMlY3bXRUMGtXM25wVVJLLW05OUFKbDRSdVNndzVsbWt4WXc5dWVBaUhaaWprVzQyckxkX29EM2RBLWJPSWRRdTExYmcwNWhRS3V1SWhILUdzd2hDT2ZkOXIzTnRaMnNYSnlwOVRZUzBGQ2habWxvS1EyYUtYaXE3NTkyVzMycnBYNkhRUWYtRG16U3lVTmJsQjhLOGNKeUFQSnc?oc=5",
-    "https://news.google.com/rss/articles/CBMiugFBVV95cUxOLTE2XzR1V3hIdGhNTWl1QWFFdE1LWlNGakVKYU1IQlVqak16UmFWdGhfU0RlSWtQY3JkMkM2N3JOWVp5clZNS1VQOWhrSnJnQkxuYVR6SVVDYmtvT2pPeXU4bjdfU3dSU1MxWjdlYUFhd29UbmZKY1FwalNSc1hQTkpnaTZvLWkxakl2VXF0UXRHU0NBb20wMzgzZW5EN1FOYUstUkxuVFE5S1JGNU85c0xTUUpKYkZhckE?oc=5",
-    "https://news.google.com/rss/articles/CBMilgFBVV95cUxNNE40aHBSUVhENkZEcWV5RjBTV0MzRVFLLV9ka2t1Nm95eThVMC1XclB3b2loZ2hFUEF3SmhjaEdWd0NfVnBQSGdQSm9aZjdwSldmNGpHMXdLOV9mYjJPOVRhbmN5MENtOTFROUpTSllyRkpXUnM3dU5GVUZ6cHpQcFhVNzZ1LWNuRnhsUEZtd2sxWEdDV0E?oc=5",
-    "https://news.google.com/rss/articles/CBMisgFBVV95cUxPNVFkWFJMdndEX3UtMUdLdGFKQzVNYVNkU1Y2aXBycUxDdTBaM0I0RDF6akpGRnRVQk5xUGx5eDNvWEdmLWhySVVOM1pzNXVLTTNsc0o5RlU5RktmTVhEazE2eHlhNmFmUDFDQXNPUXh6UG5GVjludlJEUGRaRnl4aXVLeVlWTzVnNEpQa1hGUkRYUlIwdEtOX1Bxbjd6ZjR6Rjg2TDhmekhYVERXeWo4STBn?oc=5",
-    "https://news.google.com/rss/articles/CBMinAFBVV95cUxQS045QkVGakU2clRrYXBiUU5vNmo0NXR1MHdGMVhLckU4VEphWXdrSlJKcWxnUDQ0REh0eHN3TVhiTVZqcjdHRzlTZVRxaHpHWV9Nb0hhYnRYRTZ0QzFrMVJGNlJmM1NKaG1vU1k3dWVpaks1MU1rMHVkdUo1a1NlbkVxYXpCSzFlVjc1UmVxbEoyMlltWmRacmh1N3E?oc=5",
-    "https://news.google.com/rss/articles/CBMiogFBVV95cUxQaDZtMWZkVXZSdWRpaU1hM0RlY1UtRWlGV21weGN2MlRfbVo5RC1vUEowWnF5MW1BLTVmQXpqanY5SC0wSEx5UEZxdXZQLU1tQ3BNNTVVWUlNRWNpN3ZlMFhMeVVST2tsckxRSjJLZ1ZYODVDdmxWNmFFQlFYbXNnSTVPejI1YkU3eE9jYy1ZVl83eGp0aDZmdDBDY1BuUXFLTUE?oc=5",
-    "https://news.google.com/rss/articles/CBMiUEFVX3lxTFAtOVUtNzlXQS03T3l1WklZNHJBeU1aQ0dPSUxTdWd0bm9Mdl9aRTREeDNlOWhQZGNNVXNZcm5NbmZ6MXBXYk1FRmpFcVBnQUpG?oc=5",
     "https://news.google.com/rss/articles/CBMilAFBVV95cUxOajhENVQ1WllXeURjMzJiZWNmd19aWHBpRFpjSzFtN1JFUllDR1A2am9FajZ2b25DNmhaeHZNSEhQc1hmN0xwTE5qRDhHQkY4M3kxX2QyMGVYRUFnSzNYWWhjcFE5SDk1WHVvMFVBeDZsNTFOR28zRWM4WUQxMHBiMmFqdUtjXzNNemI1RVotVDBpNXBR?oc=5",
     "https://news.google.com/rss/articles/CBMihgFBVV95cUxNS1ZoUzNzYUliYV9pVUQ1dmFHVGVWSE1TU09rRUtid2JndFM1UXZrV1pfeDV5VTVubkc1eS1lYkpDUl9TeXJ2UFp1WGVURjhacjg2aFRGYlNXRkRiUlFwcHZySGFkVW5WSkdQdTBUQ3RFUFo1M0FSRDA0eUg4bmpQM1QtZ2RuZw?oc=5",
     "https://news.google.com/rss/articles/CBMicEFVX3lxTE54NkR1VHpJOUw4Q0pDN25HWEt3MWk2TWFuT0liaUFDeVQ3YmNXaGFhOWQ2Rkh1LUc2QnQwel80MHd4M2tYd1FKNnFVLWpsdnpiR3l0LUh0UDEzRklNMjJiVHVNZkx1QWtrR3pLNHlGelM?oc=5",
@@ -7999,19 +7989,19 @@
     "https://news.google.com/rss/articles/CBMimAFBVV95cUxQblU3NFdBdTdiSFROZFE1YTlXeXhzT1B6YU90bWxDUmRudUlCYWd4aThseG1KTUVqanFGTDNCcUZjOXphVi1VeDZ0VzluT1ExeTkzc3RDcFNZLVd1SFZ6UXBXSXNUTmxXTm54UFlpVjBEQ3M2QnR4SGZtbG9KU2JkY2o1YUduV0w4a2xJMS02S3ZUYzBJYWNiXw?oc=5",
     "https://news.google.com/rss/articles/CBMie0FVX3lxTE9XSWF0UHFRQ1MtUW9Fb2c2RkdCd1VsUWlJTnlvR3ZDa3o4MFlobFRWam51a3l3UXl2RWl0SXFTb3U3OGx1S0laRjllQjVfZUFvcHF5b0huemJ3LVYwYXBuTDBidEoyVlA4N2ozdWZNX2x5bTh1Rkdtcl9YSQ?oc=5",
     "https://news.google.com/rss/articles/CBMikgFBVV95cUxQUG5iTkpJMTZpQlplZnN6XzVROWstSVFjQWNsTjl2dHpCbVR0ZllsakxpRmozZmRid0ZVNWl4NFM2SzJadmNwLTdNTW81dkNfY2M3eWdaUXF0Smx6QXBKOTFOQXlSaVc5R3hLMjktWTBNU1JkUlc4dWd6OW92cDhsakVQRkVaV2JnUDhXOVJGSVpuZw?oc=5",
-    "https://news.google.com/rss/articles/CBMif0FVX3lxTE1ZWFQ0NFZQUjBHWTNvNS1TUVFDRFRwcnFwb3JPYVRsVGZ6ejdRdERncFk5Q0MxX0xISHJqRUY1dloxRDRDNWdXdnlRSFYzVUdRTkdzbVFwLXUyLUxYQk5OUDhEVi1DT09Hd3hMUVFCellORmxKc3FJa2lmX0kwNUU?oc=5"
+    "https://news.google.com/rss/articles/CBMif0FVX3lxTE1ZWFQ0NFZQUjBHWTNvNS1TUVFDRFRwcnFwb3JPYVRsVGZ6ejdRdERncFk5Q0MxX0xISHJqRUY1dloxRDRDNWdXdnlRSFYzVUdRTkdzbVFwLXUyLUxYQk5OUDhEVi1DT09Hd3hMUVFCellORmxKc3FJa2lmX0kwNUU?oc=5",
+    "https://www.invenglobal.com/articles/30499/lineage-m-player-bigbossv-crafts-the-games-first-unique-weapon",
+    "https://insider-gaming.com/nyt-connections-hints-solutions-december-25-1293-2/",
+    "https://news.google.com/rss/articles/CBMilAFBVV95cUxNa0JBWGFTbHZfdW8xUnVnU1c4MU9oMDJzcVpXOUtfYnF1YzRldWl0VFBIVmRsNURmNjI0dUt3TnNFaDY1eEhnWV9PSDFoQmxTanVTbzJQVEdud0VpNlJocVJJVkRSWkVvUXk5NUtrZWowZ3pxQU1NZV9Eb2ZNcVNZZUVkbEVxTTNnSDhuRFBLT3ZxV0Fq?oc=5",
+    "https://news.google.com/rss/articles/CBMikwFBVV95cUxQRzd4VTl4Q3lfOTB0elQ2Z1J4akR4d2VkVmNWbmsyWUh6ZmlWS0hFcFdEZHJQaEdvS0IxeC0yMERCeUh5b1R3WFVIOXdvcE9hV3JYTHBiWEtTRElfdmh4LVo3V0I3MUhJNjFJQUswMjBLejhoT29xQnR0RjRmVzJnbUVaQnRDSVlzSjRjeGhyMEZuUXM?oc=5",
+    "https://www.esports.net/news/gaming/legacy-fills-open-cs2-spot-with-9zs-huasopeek-ahead-of-pgl-bucharest-debut/",
+    "https://news.google.com/rss/articles/CBMiTEFVX3lxTE50TEkwLW1YWmNtMXl3UUxTamZFXzRRdERvc1NNV3J1cnhmN0NkRDRlMVdRcTJUQ0FmSWk0bU43VjVVLVhGSnp6bU13bTk?oc=5",
+    "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1VTW16Z2hTQU9ER0RLQlpKRFY1dmktLXhPcllZZmczV1R2Q2JrOVIxMGtjWXVxYzNLRVB6bXpVaTNTdGI5VWUyMXhKSUU?oc=5",
+    "https://www.talkesport.com/news/gaming/roblox/forsaken-combat-fighting-roblox-removed/",
+    "https://www.talkesport.com/news/gaming/hello-games-profit-no-mans-sky-light-no-fire-accounts/",
+    "https://www.talkesport.com/news/cs2/legacy-sign-huasopeek-9z-pgl-bucharest/"
   ],
   "title_hashes": [
-    "63d82b72bd95d6524a313bf400f7d9cb",
-    "f0efe518775a46a6ccc1a6e8f3341972",
-    "529475490d2691678f1b0e4ba2c6337e",
-    "3e9b45f867b0e97b9866627d8441ef9e",
-    "eb59f4e00cd098df1321666a4eb5260d",
-    "8b28d959df4b59687823b5c96a8f39a3",
-    "a93a08b091a47abe0e9016695b071f69",
-    "e94b3ba6da6300afb6063b11361e8b7d",
-    "18a13f8a31630c5af1bfa3a7868aaf7a",
-    "dd49de9abc4c8db90143a5f20db7b070",
     "3a72e3a9d37bf91aa14f53a583d3cda9",
     "1be705f2d19ab8b88ed76ac1b0e99866",
     "37345d85cc84e44d921f6d62cb65e07e",
@@ -16001,7 +15991,17 @@
     "1e7a5304329b3d4f18e1c09f6b667f5a",
     "19fc1ac39b19a3d52aa7bb7288d560d0",
     "6ffe00146f30cefade854c85ccebc054",
-    "f97ab594ddd5580595f58eac65143bd0"
+    "f97ab594ddd5580595f58eac65143bd0",
+    "85bbff79103c3e6b69fbd4aa93548f30",
+    "0e8f75ea3cd1db19ab8ab6f05d15e9f3",
+    "d965d842737227811a8f9cd139a2fe7f",
+    "b4b593ce89893bca773f419f0989d766",
+    "f7b17b7b20ff64645a2ae08e980ca8e6",
+    "27d290f70b4bb7dd748b1c88d82aa102",
+    "b1a63aeed6b9851b1c7c4ec7c686a0f0",
+    "aa919e8860acdf12d83b277159e6cc20",
+    "8ed9dfaadcc28e3605a0dccca1c9ef76",
+    "25af0b2e611d88fe76bd20e67c65759e"
   ],
   "transfers": {
     "pages": {
@@ -20920,6 +20920,26 @@
     {
       "t": "2027 cup esports game joins nations nbsp rivals roblox smbtech",
       "ts": 1798337468.6267617
+    },
+    {
+      "t": "07 1 26th announced bigbossv crafted crafts december deporoju first game girtas grade handed has its lineage player server sword that two unique weapon",
+      "ts": 1798361204.5868378
+    },
+    {
+      "t": "9z ahead benched brazilian bucharest chilean completes cs2 debut filling fills has huasopeek left legacy move n1ssim new october open pgl rifler roster season side signed since spot",
+      "ts": 1798361207.998482
+    },
+    {
+      "t": "000 11 33 4 about after copyright dark days empty explain game goes kicked match mid million notice once out page people post removed roblox should that visits why",
+      "ts": 1798361211.4523597
+    },
+    {
+      "t": "30 8217 accounts british earned expansion fire free how light made man million much new post pro profit selling show single sky small stayed still studio team that updates while without works",
+      "ts": 1798361215.1307197
+    },
+    {
+      "t": "16th 2026 2nd 9z after award brazilian chilean falling filled first gap has his huasopeek its legacy line months mvp post ranki rankings rifler sign team two who won world",
+      "ts": 1798361218.5017083
     }
   ]
 }
