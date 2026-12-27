@@ -1,24 +1,5 @@
 {
   "urls": [
-    "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9MOThoQm9DbWxGanRQNFJuZ3prYzdLQVdjSUplQnc2R1BXN1NXNVVFYUdQcGk2dk1KZWszck5lMHdWM2lZQjFjbldOTWdnWEZuMVZ2NGRYU0lWT3Y2REVYSEZOLWs3cDg?oc=5",
-    "https://news.google.com/rss/articles/CBMimAFBVV95cUxOQmNnejJfUEpfbDFQMEkwYTdraGgxWFhfRkRZakxqSTlTOGJoZk8tRWZlUWctNkhnb002c2RsZ1h6REk0b0pQeG5qLVhVMnBSM01hencxZnFSa0l4M0l5TWY4UlBoYlRSZXZhclU1Z3VVazFSOWtFUEtReVZEeHloR1ExY3pqV3F6LTRqRTdycURrSU53LUtNWA?oc=5",
-    "https://news.google.com/rss/articles/CBMivgFBVV95cUxPeEFybWpHUDBhNmNQOWdoWlNReTQ1RFhMMGlzRWlxSE5Ld2NmLWFWVWxxM0pLWjROY2c2ZlplRmhYUUdJWGRrSk1lQm1vWDZ5bkRnUS0yZ2ZJYTFmN1IzcEh0ZVZNVVcyX0dZWnFCVnlPYXNiX1RIcmR2VUk1UzB1RmxLUDdwTUpGUzFScUlqcnBlOUFfRGZvb0xTd0JFSFRfOUpXaWlTU2ZTM3c0STZqd0EyN2JvV3BzSExueHhB?oc=5",
-    "https://news.google.com/rss/articles/CBMihgFBVV95cUxPRWthUGlDWFFRTVNqejVySl9XQnNNNnFsX0tHNjdON29DSTUtSlNEcEF2OWJ0VDU4T2VZYXBMdi1WWlY2SjZOOFRaaURudVpKbzJPNlU4dHB0Z2RjSXc3ZnJ5dWFXRmFZU0lzblk0bTl1OWlkOWVDY0M3N2dPeHlpY3A5b3RKZ9IBV0FVX3lxTE9FcG41eG1uMDdLMmhDb3NtcUFTek5hOHN6VVEza1dOWXIzaGhQRXdINV9odXJGemRSdE9oTW5GOXRQZlMzbUY3WVlYLW1LNU5OSlE4SFRPWQ?oc=5",
-    "https://news.google.com/rss/articles/CBMieEFVX3lxTE5rZm90Z1V4NUVVdGJ1SGlqcVRuZ1NJVzlvUnJmeGg0Q3M1cnVVdzc1SDQ1Q0JJTDFFdkM2S3Jnb0lBS00yZW1RYlRiTXFKdFU2YUM3UjZWOVdSSW40TkcyOG5wVk9UZE5zWDlPVVU4RWJ0cUJiZHVNWQ?oc=5",
-    "https://news.google.com/rss/articles/CBMickFVX3lxTE9JSDZhM2Y5cThoaS1ZYlJpN0l1djVBYjIxbnBETFlaOFYzcHdIbHN5enpUYlVqeVVZeDBrQ3ZFdVhjbGdHMXJHdHpxd3d0TEVKaHluZFNRVy1uekZkZ0daZTJLdnppclZwREtRcngtVFdHUQ?oc=5",
-    "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5TTlN5XzlVczhJMW5XU29GTUN0eFNTWHhraUY5T1NWT193MjhQQjV2MFBNdl9xbi1TSGZ6ZVFfYmxzN1B0b3NhSnI2MXFqLXJZb3RUNDItOWNFbzFkbklfaF9idGxYY28?oc=5",
-    "https://news.google.com/rss/articles/CBMieEFVX3lxTE9sZlEyT3FRb1hHRFRFenZHb2NXSDJCYmpOVEQ5T2JVeHBjUTFHemVkLTN5eVZhcndpaXhpci1PbHJfcFpBa1I4Sm1PaEtkUG1OdWpJLW9RMlV2WU44bmtZUUk1aFpyZi1Ud200NU1mNUJVMHpmckVmNQ?oc=5",
-    "https://news.google.com/rss/articles/CBMirgFBVV95cUxPTzNkdDZJX2JKeFUzSkd3U01oWEc1ZXJzZlZsUkNaaU9JWmN5M09ZczlRT2cwaTlhOE5yU3lob1FyZmhMUVdKdnctdEZIX1RDWjFiaXRMek0yeURHYXpTUEI2RnlmcTJIVzFGWGNUenhwaEhnemJFOGU0TG9mTkpQUC1JNTBjSzE0ZVBua2lfSmxRamp6WUEzeTZFa0hsNVhGcXAyVkgybzRYdXJvcUE?oc=5",
-    "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNcVVFNlNvUzlPa1U1RVc4dFNhd3p3d3RaVlJsbEpTcVJENWV0eWU4bDdEdFpNMkxRQTcxVGFrS0hqQ2tZWFJnY2oxLThvYWoySFA5NXd2TW1jS1UwblV2NUlVZVljYi00X0ZlMEN3SnBlMWFYUUlRbjctUVVXcVN1aTEzWXFNYXFOeGZBQU9nR0hNSGhMRWVFbnd4ZnVDc1VBck83bnFBYmlJemJEbjVFU0J0YzZJOWtSR2ZwSEtvcnk?oc=5",
-    "https://gamerstyle.com.mx/2025/06/06/pokemon-international-championship/",
-    "https://gamerstyle.com.mx/2025/06/04/cobertura-ccxp-2025-ciudad-de-mexico/",
-    "https://gamerstyle.com.mx/2025/03/06/maksym-krippa-esports-broadcasting/",
-    "https://gamerstyle.com.mx/2024/06/13/chivas-y-cruz-azul-triunfan-en-la-eliga-bbva-mx-2024/",
-    "https://gamerstyle.com.mx/2024/05/28/telcel-gamergy-2024-el-epicentro-de-los-esports-regresa-a-ciudad-de-mexico/",
-    "https://gamerstyle.com.mx/2024/05/17/santander-mexico-es-nuevo-patrocinador-de-la-liga-regional-norte-de-league-of-legends/",
-    "https://gamerstyle.com.mx/2024/04/15/h4ck3r-pro-eleva-tu-juego-con-el-boosting-shot-oficial-de-las-ligas-de-esports/",
-    "https://gamerstyle.com.mx/2024/04/02/gran-final-lla-apertura-2024-estral-vs-movistar-r7/",
-    "https://gamerstyle.com.mx/2024/03/13/valorant-championship-tour-americas-2024-preparate-para-el-torneo-del-ano/",
     "https://gamerstyle.com.mx/2024/03/04/playoffs-apertura-2024-de-la-lla-de-league-of-legends-los-equipos-se-preparan/",
     "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNb1hJZlBZNEd3ZXVjMTBuUHpDazdwOUlZNDNsSk5YQkJtXzVuWWZGU3drY1B4Tm92ejdZbENidWExaVRkQk41NHdOWk5JLVRCanJYU0ZzZDg1T2lUMUN0R3pPOS1acTFIV05kVlk2ZVEwYmdsYk1hY1ZRX09kNmtRZTR2b3FqalMtT2lrN2k2bG51cl95T2ZoVGtVVFI2MlNWUlVGbjg0OUVxTlhrak5uQ25oS1FuM0d0?oc=5",
     "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQNC1CNUxxUDJ5WERnZkw3djZTUDZ6SVdHMHppd3NMSEd1ZmYyOExsY1hTOW1YR1VqTUhkVDd6SWhyTlg1NDY0cEUwRnE4WmhXUDBZR0VxZUNnQ2s0N2pzel9UeHdFT3FCVmdHSTFVX2RHd01uZjFuQWFSdmxLMG5ZWXY1Q1Q4YVpiWi0wNWhZZzFOUVY5RllQcHBMV29rSlhudDJIemI4eTNXS0N6d1hRYXMwYjhwcHZRclpaZld3SXhfc1ZZRVhpQw?oc=5",
@@ -7999,26 +7980,28 @@
     "https://gameriv.com/doja-cat-square-enix-account-issues/",
     "https://news.google.com/rss/articles/CBMinAFBVV95cUxNRWQ1RldqX3ZJZTRBSGJOZHQ2ZWlqZTJBamROVTNKMm0wUFJIVi1EdkUxMXF2RGluSDVHaDFpSEtSY1F1NWZmVGRubjlSZ3lKT0E2bkxoaUVKMjV3OWh6SFFWR0R0UVRBcVpjVlFyRFVjSDZhM3hyYVJwZEcyNHVGeTgxRDhsczNtWHpCemItaURyN3plOVRXcXVfejM?oc=5",
     "https://esportsadvocate.net/2026/12/geng-virtus-pro-pubg-rosters-partner-seats/",
-    "https://esportsadvocate.net/2026/12/south-korea-esports-teams-costs-revenue/"
+    "https://esportsadvocate.net/2026/12/south-korea-esports-teams-costs-revenue/",
+    "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9nRkFNM0VSMnZmZjdjNE90am1KSkhfRnRBc2w5QTE5bjI2VDg2aHRtNE9Kdnprd1lqMTB3WDJNZGZrb2NpX3Y5TGlYODdpVm5JdUx4aHIyaDc5RWVVc2Nz?oc=5",
+    "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5mZ0hOUzFVNFdBMy14dmE1TUh3VENLaWdQcG5URk5IbVEtZnhGV3FFRkxiOWhtYlJRcDhUTEdGdnBrbjE1dXRRU1lYYTY3OERHYnBnRzdWMjAzc0dpNjR0WHBXRDF6WkUt?oc=5",
+    "https://news.google.com/rss/articles/CBMiggFBVV95cUxNLTR5Vjg0elV1aUIwamV5Ym9LcEhOenMxMjJVdG8xNTJIUTlleWRBeHBlZEFxMEYxOFVhNXVIMU00VXU3TW1BNGVsa0VsLTNPSGlyeGx1a1VWODU5QVRubk9kRWlCb1BiVm90LU1CQjNTVk44UTJiWURIMUpmU2dVQTdB?oc=5",
+    "https://news.google.com/rss/articles/CBMiWEFVX3lxTE44WHVqWHY0LUxValFNbWJKNzVWVEFtYl9TaFBBTGFWVkNYTEp0VG80eW1DbXhjc0FVWUJIMGN1LUUxQ3o1Z2NkaHZJOV9aSnVadFBiYWVzRTI?oc=5",
+    "https://news.google.com/rss/articles/CBMiaEFVX3lxTE56SnVWMUx1OFNVaHh6OVhMcXRnTHJOeEd1UEdmblZDUkJOSnhfemdTS05nams5ZVBlemVZbnFtY3dPbWU1eldBakpqSjZrVldmLTdhUEZIQVJYR1FNWXdXOGNtRHg4ZnFP?oc=5",
+    "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9Gbi14REFuOEZWZFdWZ1ExUklocS1tVUhuTUQ2MGFLOFhHLUY2b1RjR2RJQ19FTTZJNkotMjZGT2lWWEcwRVRhekRfUUVEYk5LMlJjYTdYcGtkSEM5bVZ4Uzk4Qks?oc=5",
+    "https://www.talkesport.com/news/cs2/hltv-top-20-players-of-2026-leak/",
+    "https://news.google.com/rss/articles/CBMiggFBVV95cUxPZm81RVIwLXhBdThpanRHaE1PNXg4ZHJSRGZRRnVxdFJPeWpaWjUwNkVITDFzZUN6dTF2WGhyZHdPSGlHWlpudWFEcVFMRnU1Q2huZ3NHMFFhcktyV2h1LWVYb2ZFYlpEVVJIdGhlQnhGdVlDVXB0UGdfVVNobDJsRjl3?oc=5",
+    "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNcmI2cmhTRUpjTkZ4SFI4LXRJV01sNFRvT1NGVGxpUXJrNTJRNkJiX0dVbkJ3UVpDMUg4WW93R1NYc28xRWNhUnZBaEduUUVsV1FlMEhmVVVORUR6X2pwaDdXQlh4LVpHVHliTFF5YUtzRWl5ZUxVS0dZc0RkN3A0a0JPMzdoajltUlBONENqWG5qVF9qV0I5TjFUVHh1ekJtS1A4ek8xeHc3Zw?oc=5",
+    "https://news.google.com/rss/articles/CBMitwFBVV95cUxQcFpDY3V3VVp3djVWZl9KRXVCTjJBWk03T0hMenNpVXRUSlI4ZG5VV3hHdGM5TXJiUkFPVmxXTW9CS1I1S2tVQ1d4SXZMRHB5Sm41X1p6V2FJLTR0Q3BKenBmUlI3Slg5eThGMEYyZjlhMzV6b3lVVjRXUkRoT3BmV01JVGcxMkt0SEt6UFZHQ3ZGVnZDNnVpVUpuZjlmSnptWHI3TFFQbkJpVkJLdUp0UEFZUUV3R3c?oc=5",
+    "https://pley.gg/deadlock-winter-event/",
+    "https://news.google.com/rss/articles/CBMijwFBVV95cUxOWWV6UGs4Tksydk1tMzZWS25VRDhqVTlXSVQ3dDMzTFJaWmV3dzZJOTdQb0FwRElNNTlLYllGQVN1YjF5OHhPQ3d4SDJ0dEw5VXlyVTFlWE1rRU9xTzJrSHNjUjRZdEM2eHI5X1VneFMtZkpSZ3pFS05wb2Y5VVpCZk8tcDF5dTVIVWtBMExlY9IBlAFBVV95cUxPczdoMV9qbkM0UTU2T25yWnRnOGJfal85Rk9zdEJCd2c1YjM1VzZaVDJFbi1pMFlTMXJKZUdZNzI0dVh6YmYyY254dG5OS2FjbzVPb0hoUzE0R09SWFVXSnBKNHV5VzN3TmNBRUM0ZnFJV09VRGsxeC1QQmNIcXBfa3hfSXJ3RlZvQkY4Q29JNXVKakZn?oc=5",
+    "https://news.google.com/rss/articles/CBMingFBVV95cUxOYUxfX3ZnYkszTmhIWUdLZU5OTVB5RG1HakV6R2s2ekVKS1NkWTg3TUlwTzRkU1I5b0I4YkdzVHh1MHFCOTFfVm9xWnFCVWowSGVfSVpkbXVuTW5KaHJFS2o5YXhldlNLQXpEdkRsclFCX0NQZ3o4Wl9ZWUNMSXlnN01ZbDBvYXpDNzhEa2hRODM1dnl6RUZrM2p4Q3VvQQ?oc=5",
+    "https://news.google.com/rss/articles/CBMisgFBVV95cUxNVmN5YmpvWWpYazdFa0ExWVlrQ0dLYU4yeFgzRElTTG1sODA1V05FUTlQTEhYMFlpcTZWSE9FQjBHTWtQaWluTkRGdk9NWF9EN3BYRjNSajFvR1M5cF9Fb2h3a0hRelRSRndLemFkMTZQSDl6MllNMG8xcGVFS1NKT3M1N2RJV3dQLVd5YXc0VDk2bmxwUk9CVHNHSHlvRDdSWnhjcjdHS3E1SUt5a21HeWdn?oc=5",
+    "https://news.google.com/rss/articles/CBMilgFBVV95cUxPWnNGb0tVMEVyeGZaMmlaS2U5Q1NzZWRON1hoOVJlTVp4LXpWSWxCTWRWRHFSZlRMU3NWekpqSjlqOFBXNDdyY19fMDNua2h1MjJuYWVUSEJsZnI4LV9CSmMwUGJ0ckpLVHBkcG83SHROLUFXTXFfVTZEU3BsaUpKRWxCVzVYeVZ3b2I4TngydjVTdnNGUXc?oc=5",
+    "https://news.google.com/rss/articles/CBMieEFVX3lxTE5SVEpWdm94M0o1RGJHdUlBN0V2MlNhbTVhcDh5WnI3eFFxeVFvV2tJYzFTdTVrVUY1WWszQnRnRjBxNFFUeW1EUUFVWjYtUDNabm9XT2xSNU83ZnlfNC12Sm1mdGZuQU1CbGtFNEJjUldDZjJKREY1MQ?oc=5",
+    "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOX3VoTlhQejRQR1k1dzg1TnFPSnRYa3dSUWVnTjRVMVlPZlVCZGVLbWV5Mlctalk5TW16ZEdTd1c2Y25VZGI3aGFGdERKNGlfaHEyVWt2ZGpOci13RTZ6RDVhZ1RqYUVnNmZEcm1HSl8tUnNQZXVScUF5ZWo5T3BKdURCUlgxRXZQSlpOUktYRjE1ZmFqZDNQWjNaNGJrdWZfNVk2RDA4V05lS0E3N1Fnc2J4NzFDX0VEOVJQTGZlalBZdGQ0UkZSZmhubXJsOGFNYmc?oc=5",
+    "https://news.google.com/rss/articles/CBMivgFBVV95cUxNbnJ2NU1Ncy1URUtkaVJtc1g5NUlzV1VwSFpxNC1raS02cGJaVjFRS1p6T3dzNVJ1anV3c2Q2Mzd5VXUyNGZzTFBUN0IyNUhlV2RGS1ZtNlFhWFY1b3FBUVR0VXd2eGNRbVZPUXhzaHNadkUyWW9YM1VzZGoycnBVMHZQZ2c5bkl0dHQ1RG1WZWMzSzVOemJSMFpoX2p1R2t5MzlOTThRczRmRC1wdDJBMEdSbHdZS3JNOENVQllB?oc=5",
+    "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOQ2R5ek41MlkzeG1pWUFJMDJwSjJDVHYxY254b04zNHpSMThuWDJmRGlJTWlfa29DUmU2VFVlQXdTa3RvNzZPdGttOVJfY3UtdGZSTzRVUnJmNGIxWTFVbVJfd0NaVlBiQ08zOXJpWFBCZjRud2k5ZWVjdVlpSENic1B5M0hmcHFlTXlF?oc=5"
   ],
   "title_hashes": [
-    "7c5fd893567587db85651a8a7245542a",
-    "eb782c2b7224e76fd46c052d5d08ba1b",
-    "14df0029ce675b712fb5c7b8f2ec179c",
-    "700656170de936aaed3853d63de8e2b6",
-    "06579fa8f9e67d3ca98e25289eb78d97",
-    "73a428d3bae847dbec931b59c218975e",
-    "48a49fc0b73843ff410da026655d730d",
-    "9dd96a54a6de694f43b42a05a609b5a7",
-    "e094e3722a1499b072ee958c7403e150",
-    "3a29994d93a77d5fe0d5470025f40768",
-    "fc5494614438199c41567ebc9ccb250c",
-    "dae287c5886397066f0ab58072fd852f",
-    "b22b963b7413da5cdca393be2d15f102",
-    "ca0f98862618fa368be995255932f573",
-    "15546c81154ef1c56107dbde19ff7ba2",
-    "e608ee474763aa2dbae327105f2ff17d",
-    "0e52b302f43975331d9c2e841d303e29",
     "c4123ecf502ef7cc55f99f0efb40494e",
     "0ce7a6eb4228eb1d003f8e8b531a74c0",
     "f31217ae913eb3e573a990454ca0940d",
@@ -16001,7 +15984,24 @@
     "92c74008e232777114da4bb8738da136",
     "f690ef251f8ec947354d8fefcc604a2a",
     "aa804fad0c05f8157d3d9b8a73b7de26",
-    "35933c5b68c774cbf47a4a73ee9b7622"
+    "35933c5b68c774cbf47a4a73ee9b7622",
+    "6171a41f30af9648c598264a81815b8f",
+    "d89f4a5353b06829e9f9ad108b437c45",
+    "25e314cc25320794da1bcc66380de7a2",
+    "71e8b60444d75ec503e3464e9e66e8a4",
+    "3cf6f4551c12d87656619d44a048b139",
+    "427bf9eecc445fdafd2f59548b064962",
+    "0592bcc41783ba7fdc7f2076cf6279c1",
+    "7dc705cb3da6f6e3c8194928b522f7e3",
+    "3d51b99abe8fc1a418a1e0a43152d3fc",
+    "107bfcdf14ea5e2aabdf5894cb6a1ddb",
+    "94ed5073ae5cc5330f6f7ee86d69cf52",
+    "def850ede469b740c2152721a14c0a0a",
+    "1dc31ecdb0a3c281e24525272bdcae94",
+    "2b9ae222ec18923b10d8dab18344cae3",
+    "f898dd86a3885c2988a08bbd7ffea183",
+    "4bca4dcb71e1b919f7b142464f575d11",
+    "f2ab5fb218da8b84623f45579aa4ba11"
   ],
   "transfers": {
     "pages": {
@@ -20916,6 +20916,14 @@
     {
       "t": "1 122 128 163 171 2 2025 3 4 8217 according annual billion brought cost earned esports estimated estimates korea korean krw million more run south spent survey teams than they usd",
       "ts": 1798415369.739382
+    },
+    {
+      "t": "1 2 20 2026 alleged allegedly before countdown cs2 donk forum full have hltv leaked m0nesy may official over players posted ranking rankings today top zywoo",
+      "ts": 1798415374.871619
+    },
+    {
+      "t": "12 25 broker but christmas closed deadlock december earn event free gifts has have his items january left modes normal players runs three until winter",
+      "ts": 1798415378.3773537
     }
   ]
 }
