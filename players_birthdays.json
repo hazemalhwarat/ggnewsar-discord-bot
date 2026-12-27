@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-20T12:40:29.301299+03:00",
-  "count": 661,
+  "generated_at": "2026-12-27T13:28:05.306104+03:00",
+  "count": 668,
   "players": [
     {
       "name": "Ninjas",
@@ -21,6 +21,16 @@
       "month": 10,
       "day": 22,
       "url": "https://liquipedia.net/counterstrike/OSCAR"
+    },
+    {
+      "name": "VarK",
+      "wiki": "counterstrike",
+      "game": "CS2",
+      "country": "السعودية",
+      "year": 1997,
+      "month": 2,
+      "day": 18,
+      "url": "https://liquipedia.net/counterstrike/VarK"
     },
     {
       "name": "WeZ",
@@ -51,6 +61,16 @@
       "month": 1,
       "day": 7,
       "url": "https://liquipedia.net/counterstrike/TTyke"
+    },
+    {
+      "name": "Waloooou",
+      "wiki": "counterstrike",
+      "game": "CS2",
+      "country": "الإمارات",
+      "year": 2002,
+      "month": 4,
+      "day": 18,
+      "url": "https://liquipedia.net/counterstrike/Waloooou"
     },
     {
       "name": "3ARK00Z",
@@ -91,6 +111,26 @@
       "month": 3,
       "day": 23,
       "url": "https://liquipedia.net/counterstrike/REAL1ZE"
+    },
+    {
+      "name": "Viper",
+      "wiki": "counterstrike",
+      "game": "CS2",
+      "country": "الأردن",
+      "year": 1996,
+      "month": 10,
+      "day": 30,
+      "url": "https://liquipedia.net/counterstrike/Viper"
+    },
+    {
+      "name": "Zerocool",
+      "wiki": "counterstrike",
+      "game": "CS2",
+      "country": "الأردن",
+      "year": 1990,
+      "month": 12,
+      "day": 20,
+      "url": "https://liquipedia.net/counterstrike/Zerocool"
     },
     {
       "name": "CheK (Kuwaiti player)",
@@ -231,6 +271,16 @@
       "month": 4,
       "day": 1,
       "url": "https://liquipedia.net/counterstrike/SP33D"
+    },
+    {
+      "name": "WAti",
+      "wiki": "counterstrike",
+      "game": "CS2",
+      "country": "العراق",
+      "year": 2000,
+      "month": 1,
+      "day": 1,
+      "url": "https://liquipedia.net/counterstrike/WAti"
     },
     {
       "name": "BLACKEAGLE",
@@ -391,6 +441,16 @@
       "month": 6,
       "day": 17,
       "url": "https://liquipedia.net/counterstrike/Thyx"
+    },
+    {
+      "name": "Zboub",
+      "wiki": "counterstrike",
+      "game": "CS2",
+      "country": "الجزائر",
+      "year": 1989,
+      "month": 6,
+      "day": 3,
+      "url": "https://liquipedia.net/counterstrike/Zboub"
     },
     {
       "name": "Bramz",
@@ -2061,6 +2121,16 @@
       "month": 8,
       "day": 2,
       "url": "https://liquipedia.net/valorant/Chwepes"
+    },
+    {
+      "name": "Darxcio",
+      "wiki": "valorant",
+      "game": "VALORANT",
+      "country": "تونس",
+      "year": 2008,
+      "month": 9,
+      "day": 14,
+      "url": "https://liquipedia.net/valorant/Darxcio"
     },
     {
       "name": "Dryson",
