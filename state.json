@@ -1,13 +1,5 @@
 {
   "urls": [
-    "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOal8wcXhybGV2cUtxQUFMRW50a1piNENBNGJwUnNFZDFvUGl4V0NIMkJjVjNXX0tuQi1WMUU2TEpvLVZPdGRfOG5YYzhCY1N6M2RsZzNPOVVjT0VPYnM5SlVPMmdMMWlqajNBMmN1YWVWNXFSdkwwZXBZQmVIU0YtWlpZLUJqQnlUTkJJUlpnQmdaQ3Ftb2lwNGtFbDVCVTJTN1E1VUJNeXVOQ05FVjZLd2tGM0RuRTJOSHBXVEhsS0w?oc=5",
-    "https://news.google.com/rss/articles/CBMibEFVX3lxTE1QN3BTNTR3Y21sRjNBOWJGclhpdHhCUmpqZmNVQ1hZR3o2TTBuanY0VzljNUxFbzVzVE9lanJRclhpZ2Y4aDBad0t4UW1RTUptNW1LNDJjYTkzemlCckxJWTQzU2lTSG5ETnFvUQ?oc=5",
-    "https://news.google.com/rss/articles/CBMiggFBVV95cUxNeTBKT051aXI3TlZ6dlhhZld4Z2FPd1VjRHFuaVAwNWstVWNZTDliUVhSWGJXX21vRkM0NF9PTXI5Z2JOVGM5Z05GTGRFWGlKbVFzYWxyM0xPV3pYTDNYNUdOQTJDTUFSNTJYSnd6bFRIelItdmJPeFFodEhhQjYyYVhR?oc=5",
-    "https://news.google.com/rss/articles/CBMipAFBVV95cUxNdzFxdWJaeGdzMHJ3TUpveHFrVlpwV2hYbEZUb1lGTU03N0lzcm5YMVh2VlZ6U3lFUGFTY1IzUmNhMnFaWWtvMFMzR1RBakNCV1o0bGQ3ZmJxc1U3UWxVSDRDWGZiWVBBQzMxVTVBQThKeVJFUFFZWkFIdmgtb2hVbjdDX19IeDluY0M3M3hqd2paVjJGa0tteXk3T3FVcmJVVnFCMA?oc=5",
-    "https://pley.gg/cs2/pgl-major-singapore-2026-live-stage-3-day-5/",
-    "https://news.google.com/rss/articles/CBMipgFBVV95cUxPR2VSX2VHcnhoRXVhNTJaY2RkYzQ0UzNjQ2diakpvUjM2dDZhSU9jMzlYXy1yNUM1MFlOS19rbnY1VDc2YV9EV09RTXduNHhBaEl3MVM5OUR4WFVscy1rRjJQSWtRY2t2QktKTlVVdmJBRy11eENBQWQ2RHRWTmN3VjVLd0F6LXJhYkVpY25RSEJ6UXpYTXdaV25Pa3c0cjNMMEotaENn0gGrAUFVX3lxTE5BT3dfZU0zSW5WMGk3NE9wNEY4SnBMaDJ4dFVpaS1ENnlGQjdTUmtPZlZVOHBFY2duUGJMcmxEM25fTzFvcHZCem52ajNZOXc2OXBkb1RRX3JVYXRTbDktTlo0MXI2d0lMcVhVX2ZzeFItWGJSUkh0RUhqRlJiZGljeXBMMUNWVUhxUjBUR0xBLVFiZHZvcmRNVkJwTGFSUVdoNlB0Z0xMNmpqZw?oc=5",
-    "https://news.google.com/rss/articles/CBMie0FVX3lxTE0tdmNCWVNzSW90OW9TYTRIZkxDRXI0UEZHWWhuVHFZdGRmakNxbENWVzRYSVkzeURUQ25qYUx2NUZnOEZocEJRNFhoaTFzSG00MW45N2lPcVZLTVJ1aHIydUpYNk8wTzc3czRnSHE4Y3U3N1NCVkJXdGlrRdIBhAFBVV95cUxPcGdGWmg2UmdfWGRHdS16SFdreGtuUzloWW9Gek0xMUp3TF9pb2pocWgyZEIzbndLUXpnSkVHWXJkZWczX0pwSmZpVEZtRFhHTUp1QVYyVkNOdWxrXy1ESFRyamZ1X2ZPbTdTVHZVRWJvbl9mdXRTaE5EY1R3eEFPSllWRUk?oc=5",
-    "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPbGN1cTFhY1BTb3ZEV3Y4SXROU015N1BObE9zcUE5VjZtMXM1cFdLc1VsMHEtV0JPekJTY1A4V3JsSEd5Zk9BNkVaQmhPWURGWnhvN0ctY0hGanFlSFVXTmxHbjRieGxFa2RXNWRUTjBUN240TDRRZEItV0EtVkNNVm4yUm14aWNRbVh1b2cxbWU3OW9XWGtXSkhfNy1ERDRKdGVhbXpUT05KcVpMcUh1Z0daTmc1WUdTU0YxSENpV211aUZkQzRRS0QxY1NWdkUwZ2ExZk1n?oc=5",
     "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPMno3eEx2NnYwVGhHZGZqMzE2VFFuX2xMenVPdEtXSmZ0MW93OTB0R1RZRXNZMVl0LVRkU09JWnFYb0FJWGxlWmY2ODFsemRqME9OYnlSb2s3Ul9jRlMwamdHTmdXYXRmdWp0Q0ZNTUx3VUx6eTM5eHZLdGJZOGZURUhOZWlKSUlodDIw?oc=5",
     "https://news.google.com/rss/articles/CBMijgFBVV95cUxQZE82aVJTSllwREZCVUhsN2FGcFBmT3JCZ3RWamdQUThCZEREbFBGdVJ4WnFRSGplaG10a1lmdGlESDlybzJZNUxHbkR6RndOWGpGMXFrMUZ0ZWZRcHo3VDVkZF90R1J1YzVJX2ROVUFRWDk3bFhkdW5QTGhqT29SWGF0YnV3a3ZJX2dRQXVR?oc=5",
     "https://news.google.com/rss/articles/CBMijgFBVV95cUxPbnZYYmNKM2N1OHlSVWkxb3Jrd0hzdnVhQlFyMGJyRFktZFBTcThMMjdJeWtTS1phWW05WG1ma0RXTFFDaGNSU3F5WXlzNFZwNHBPUUJLZjduRTMwR2UzR3NKNktKUll0STBadUhtbXlwei00NGw5c0EyM2hRTWN4YlNzTDBVZDdRVkt6NXV3?oc=5",
@@ -7999,17 +7991,17 @@
     "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNVmtvd0hQZ25VREJnMUR5OGZZb3ljWnZmd0NQdEF1LTNBdTl0OF81eUJjMkYzSmlPdEwwYWxmaklNcTJaLVk0U0FiUGRTc0ZKUFVacDBHb2R6Zmk4Zjg1MWNLMFpoUVJpTW9CNHFqbDhVazlwdkZTcWtNWE9VaHN3cmVwMVlWclJCbXhhcE9fbGhtMzA3Wld6R3ZwbTZMTnM3anJpLVd4N1ZpZUlVNElXVWNIYlZ1bHBY0gG8AUFVX3lxTE5meUhIMmlVRXJYRkFmTkp6VzJzQkRha0JjOXVmb3I0WlZsdjVfb1BMdEY0TzNBWV9vQzNJTDFBU1hYR1BHakhHSE11bjkteUtGY2RiTnh6eVJjYTA0Qml4VG04VlEtaTRYTlVYMHREd25JSlY4WVA0TEJfRDRvWE5XOHVaLVhvUlpFSFRTTnhSMGpOTkVxbkItTHZKZ24tT0YtZkFIUDJmT2FiQS1wc0wwVVFQWXN5eDM2ZmNL?oc=5",
     "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQR0puT1pDYWxsaVhHVmR1R3dvYnlnRWZTX1pBTjc0ODNjOEhZOXEyalJJM2tTdV9QcVIxOXc2VUJjMjcxZnRJd0ZmN3lIRi1jcXpIRE9rWHhqWldGVXF2b0ZLWVpja3o1SkFDNms1ekg0QUJxNlpteGh6TE5yaERzZmNXT1hzZU12OVFJeHI0QkNCUlN6VmRNZXpvLWdfN3B4ejR6RTlwSlpVT2tkYmc2dFVCOWdBX01k?oc=5",
     "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNUE1FTnlrMmltNWtPYVZJS1RhM3RWeFZtNFJCdVRFUDQ1dkpHMXI5WUR4amtTWW1YcWJpOWtjdmZYMEZkYldvUi1wUXVLSEhMSTRaUUZnV1ZFV1FxOXdBZWdGX0NRdndETXc1cnk4OGN3OUp0VDU0NUxaYXA0ZU9BT09oQkp2a3BiRHF6Q1JNUDBmeVVWZzFoR2ZZUDMyUWVCNDZuZUZTempRbVBuNkNUTnpIVjBGOXp3?oc=5",
-    "https://news.google.com/rss/articles/CBMickFVX3lxTE8xZk1rMDEzR21SdFlieDNaTDIxTFBHajZzeDBVcHNTYncybTlPS2VVcnN1QjFyRzhBbjVSdkdwbldyam5neHI2MDFOaE12MFpkWWUwaDllYW56enpLYjRhMkgwTzUzZ1pTdnVuVmpvZXBMUQ?oc=5"
+    "https://news.google.com/rss/articles/CBMickFVX3lxTE8xZk1rMDEzR21SdFlieDNaTDIxTFBHajZzeDBVcHNTYncybTlPS2VVcnN1QjFyRzhBbjVSdkdwbldyam5neHI2MDFOaE12MFpkWWUwaDllYW56enpLYjRhMkgwTzUzZ1pTdnVuVmpvZXBMUQ?oc=5",
+    "https://www.invenglobal.com/articles/30525/nexon-brings-game-ai-findings-from-76025-reviews-to-gdc-2027",
+    "https://www.invenglobal.com/articles/30524/pearl-abyss-brings-three-crimson-desert-sessions-to-gdc-2027",
+    "https://www.invenglobal.com/articles/30521/a-win-for-team-jensen-epic-ceo-tim-sweeney-cheers-trumps-chip-stance",
+    "https://www.invenglobal.com/articles/30517/nikke-and-zenless-zone-zero-lead-a-12-game-new-year-banner-roundup",
+    "https://www.invenglobal.com/articles/30503/lineage-classic-closes-2026-with-three-siege-war-sweeps",
+    "https://www.invenglobal.com/articles/30500/nikke-reveals-dorothy-goddess-and-at-least-115-free-pulls",
+    "https://www.invenglobal.com/articles/30493/hbos-harry-potter-earns-81-on-rotten-tomatoes-from-26-reviews",
+    "https://esportsinsider.com/2026/12/for-a-third-june-running-cs2-major-and-valorant-masters-finals-land-on-the-same-day"
   ],
   "title_hashes": [
-    "3f28286140602caf890380129ba76bda",
-    "bbf5b446c55832da0f16a0f19b5da8dc",
-    "4d0bd6403ae46a3434fd2ab4ed2e9400",
-    "7d0eb5bfa1aa1bbb50b4dcb282f88fac",
-    "5f44275daccdf8e2ec099f9177ea4558",
-    "2921d285e0ce43eb0045b95211b536b0",
-    "3f418b9b9ebedfadfe2fa6f9a1eccb79",
-    "e607db4c830cd0e9c57effa841db4338",
     "ee00f3c16c07b337a4efe9ac88faf303",
     "b4d871db65d61c1ed4a2570a9852bbf0",
     "bcc656b28ec9e00e76c204247cbe04e3",
@@ -16001,7 +15993,15 @@
     "42fdc8d280e33930dcf633ff9ab618c7",
     "346f590af2cfb8c8d0ff0b915c34fc8e",
     "834973e5fc26257d7cdf5dfbe2c0aa9f",
-    "dc5fe16b17a8e2a7c9f6c33aa52224c6"
+    "dc5fe16b17a8e2a7c9f6c33aa52224c6",
+    "ee76afa122934b2b157b926f28660a50",
+    "e265b88360dcd3d40e0e82b950c47925",
+    "02c754a0b3a61c3a9bb2867d9f7d62dc",
+    "ce581ffa24a8300e4583697e0f57f823",
+    "9a3c37ffaa1f3671cceeba55df8c44e1",
+    "5f7bd8c255b0e1f1945afd598fe7230c",
+    "9ef2db2541cf59cb4f3a9e7175582b36",
+    "981fdea70524d1bfc23b7e5ebfce9c59"
   ],
   "transfers": {
     "pages": {
@@ -20710,82 +20710,6 @@
   ],
   "recent_fingerprints": [
     {
-      "t": "2026 28th all alliance castle castles classic contested ended ends four holding last lineage main one servers siege sweeps three war",
-      "ts": 1798386165.6714132
-    },
-    {
-      "t": "1 2026 27th 3 beating colosseum december final gyotomsago jamsil kim kyo league legends min nakguribangbeomdae nuguri sll smeb soop tournament victory whiff win winter won",
-      "ts": 1798386168.992747
-    },
-    {
-      "t": "115 27th broadcast channel december dorothy featured first goddess held its least new nikke official pulls reveals special sunday victory year youtube",
-      "ts": 1798386172.3368
-    },
-    {
-      "t": "academy after been has impressing loan main nemiga promoted roster spirit starlet syph0 team whilst",
-      "ts": 1798386175.6933248
-    },
-    {
-      "t": "2024 2027 3 41 after another bitcoin both china closed days deal down exits five god gone group its league leave listed lpl million mining miss nasdaq ninjas nip omg organisations out parent pyjamas rights season sit their will wrote",
-      "ts": 1798386179.0561168
-    },
-    {
-      "t": "2026 8217 appe best check enemies game gaming goty horror insider jump limited looking love nasty out post resources scares then year you your",
-      "ts": 1798386183.998051
-    },
-    {
-      "t": "6 according auto cla claims dataminer effect enable fixed grand grateful gta has hidden might next players post secretly setting that theft update very vignette will",
-      "ts": 1798386187.3344684
-    },
-    {
-      "t": "2026 appeared back best esports firs gaming has insider look memorable moments most post reflect some valorant year",
-      "ts": 1798386190.6477633
-    },
-    {
-      "t": "0 2 2027 beat bracket chance china continue esports final invitational last lcq leviatán qualifier reading semi six sweep trace upper",
-      "ts": 1798386194.2890155
-    },
-    {
-      "t": "1 2027 4 9 builds closer curfew every expansion fixes leak lighting map memory new next off out rebuilds respawn road schedule slows turn tvgs update upgrade v0 visual what your",
-      "ts": 1798386197.6895869
-    },
-    {
-      "t": "8220 8221 academy ageyev announced bench daniel has have his loan long main moved nemiga now promote promoted replace returned roster spirit syph0 that will year zont1x",
-      "ts": 1798386202.6965127
-    },
-    {
-      "t": "bet better credits denominations explained figures higher how machine official ones pay payouts players post really set size slot stake what whether",
-      "ts": 1798386205.9676712
-    },
-    {
-      "t": "2026 after championship could day decision follow gdr hours its leaving more opening out outrage post pull reports ringing skyesports suggest team teams them",
-      "ts": 1798386209.4079678
-    },
-    {
-      "t": "13 147 2026 39 79 845 air airports american days flights his m80 miles north pro shares swisher took travel year",
-      "ts": 1798386212.7472246
-    },
-    {
-      "t": "1 2026 2027 832 836 aces clutches finished first four jinggg kills leaders leads over paper rex see something teams their vct",
-      "ts": 1798386216.026343
-    },
-    {
-      "t": "18 2027 back before bring bucharest have his loan nemiga old pgl promoted replace spirit syph0 three weeks year zont1x",
-      "ts": 1798386221.0039036
-    },
-    {
-      "t": "2 code cs2 dataminer files finds have latewarp links nothing nvidia off pipeline reflex rendering said sits switched thour ties valve",
-      "ts": 1798386224.2938433
-    },
-    {
-      "t": "2026 64 below big bottom cologne count cs2 eight esl events every fill fps had lan lans lowest major places ran seven singapore tier",
-      "ts": 1798386227.5962298
-    },
-    {
-      "t": "6 betboom called ceo credited drop income lewis massively million misreported non pass practically quote richard sales singapore sticker stood viewer when",
-      "ts": 1798386230.9270856
-    },
-    {
       "t": "2025 2026 21 about boiling compared complete december deck disaster drop estimated estimates fell fold following four gaming handheld inc linux price sales shortages site steam supply that valve",
       "ts": 1798401737.8889637
     },
@@ -20952,6 +20876,26 @@
     {
       "t": "brand esports expand google nbsp new partnership play soop starlight 조선일보",
       "ts": 1798430762.2853222
+    },
+    {
+      "t": "025 2027 76 brings conference developer explain features findings francisco game gdc march nexon place players reject reviews san separates taking they those welcome what will",
+      "ts": 1798462877.8035543
+    },
+    {
+      "t": "2027 abyss brings combat conference covering crimson desert developers each francisco game gdc give march one pair pairs pearl present san sessions six talks this three will",
+      "ts": 1798462881.2832882
+    },
+    {
+      "t": "2026 27 act although become bill ceo cheers chip controls december donald early epic expected export january jensen law modernization not president said sign stance still sweeney team that tim trump will win",
+      "ts": 1798462884.7255454
+    },
+    {
+      "t": "2026 28th all alliance castles classic closes contested ended four holding last lineage main one servers siege sweeps three war",
+      "ts": 1798462888.6391127
+    },
+    {
+      "t": "2 20 2027 aires both buenos champions counter crown cs2 day end finals global june land major masters row running same strike that third this titles two valencia valorant will",
+      "ts": 1798462892.9932837
     }
   ]
 }
