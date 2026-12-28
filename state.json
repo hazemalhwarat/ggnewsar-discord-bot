@@ -1,14 +1,5 @@
 {
   "urls": [
-    "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPMno3eEx2NnYwVGhHZGZqMzE2VFFuX2xMenVPdEtXSmZ0MW93OTB0R1RZRXNZMVl0LVRkU09JWnFYb0FJWGxlWmY2ODFsemRqME9OYnlSb2s3Ul9jRlMwamdHTmdXYXRmdWp0Q0ZNTUx3VUx6eTM5eHZLdGJZOGZURUhOZWlKSUlodDIw?oc=5",
-    "https://news.google.com/rss/articles/CBMijgFBVV95cUxQZE82aVJTSllwREZCVUhsN2FGcFBmT3JCZ3RWamdQUThCZEREbFBGdVJ4WnFRSGplaG10a1lmdGlESDlybzJZNUxHbkR6RndOWGpGMXFrMUZ0ZWZRcHo3VDVkZF90R1J1YzVJX2ROVUFRWDk3bFhkdW5QTGhqT29SWGF0YnV3a3ZJX2dRQXVR?oc=5",
-    "https://news.google.com/rss/articles/CBMijgFBVV95cUxPbnZYYmNKM2N1OHlSVWkxb3Jrd0hzdnVhQlFyMGJyRFktZFBTcThMMjdJeWtTS1phWW05WG1ma0RXTFFDaGNSU3F5WXlzNFZwNHBPUUJLZjduRTMwR2UzR3NKNktKUll0STBadUhtbXlwei00NGw5c0EyM2hRTWN4YlNzTDBVZDdRVkt6NXV3?oc=5",
-    "https://news.google.com/rss/articles/CBMia0FVX3lxTE5MaHhENWE5Z0lGbHhDU2hQYVhCSHAzTENVMzhacDNRVWJXX19oYmV1cVIzc01OcklHYjREN0t0UnNQazBvTnMwSER3blM0el9iRy1nQ0g3dDFqRVJNREZLUTJKcGQtUnhheEpj?oc=5",
-    "https://news.google.com/rss/articles/CBMia0FVX3lxTFA3N3c2YjV1RFpzRlVzNHlYVVJqYzhiNWFZSUx4aE16b3FBWm9VXy1heUlrOW9MR1Y2UFdDRGdpdUhEam50UmtJRE50bXl2UjRZd1Y0N25NdUMxa2dLWmpxNC0xRGd3TjBJTzk4?oc=5",
-    "https://news.google.com/rss/articles/CBMia0FVX3lxTE1mRHQzN2xLN0J6cUdwbnpzc0Rjbm8zbzJSZXFScUhGVFROdVNRTGwzM3VKeXh2MzdtMnRUUTJ3WWd6UGJOeFZPOUdLOXlQOGFXRGVTVkFYTW9FVS1Id3NyTVJYejdIaEJXY0Vv?oc=5",
-    "https://news.google.com/rss/articles/CBMia0FVX3lxTE9NOGI1c3FNMmZWVlM5ZjlaY3E3Z2FrVzl0dmhyV0h3NE8wQzBkVnVxVFUydUVUd1dfa05mUEdSSGl5R3BNRWM4WXNWVTZhUHlsbTMzbXoybVg5ME85OWU0RjF0YzE0MEFmODNr?oc=5",
-    "https://news.google.com/rss/articles/CBMitgFBVV95cUxOSEpJcHc3V3JOczlmRERoSTRIMnF6SV9DeWhyY21BN2xiVEFvZjV5eDZqQXptQmVVdFVvUHJpUlU3ZVE1cWpGWEIzUlZBdG1NanczbW5Eb1R2cXpqWEtTVi1IU2x3Z1hyaVlqX2hoV1ZQMFBBMDE3LXRtbF92LUpTYlFfWnZxcVFPdGFZQ18xU1F6ZUowc3Nud1pUYjdyQmdJOGo5cFcwRWlodjB5TmNKMkhON2pCdw?oc=5",
-    "https://news.google.com/rss/articles/CBMiigFBVV95cUxQQVdRbEtzblRKX2xkZURWQy1vdHJIdDRuYkRtbWdZX18yUF9adjl0S1lkYjMtOXprcFhGS3pDMjllMElFVU53VDI3aE5PZUFCRGZrS1dhX2d3NXBfQ3R6OU5FNjNmSTBVdXRjR3kyX0hPZWhraWtVamJQN2JoMmRleExVTTVCYTJsTFE?oc=5",
     "https://news.google.com/rss/articles/CBMilAFBVV95cUxNUUNfTUhLdDN1YmJoQmM5amhSd3g5WEtaREpIbVZuUURtYS1yNXJ5azRxV0tyTjJ2QjRhczd4cS1aWkc2bjZmV080NjNYbmM0X1lUaXh5dm1tSUk2ZHZ3LXJ2WWJESU9fOVp0d1N5ZmlXcU03c3Nua3o2LTdIRUxxZU9ZcVZ1YTNvbVppZDFwRE9KQmJL?oc=5",
     "https://news.google.com/rss/articles/CBMitwFBVV95cUxQMURqTWdGc3FDbFBrRHI5dWhVcVBsaFJ3eFl1VUZkX01pcTBEX3RHTFhadkNsTU5qY3RibWZaSUFNM0xRekhZMFdlcHhzU2FfOExEek1uckpheVZLbmdmeTdVcFY3YnF6bFloN2NGa2t2V3JFM2g1OGFvSkJIUFFJNUR1LVFJM3lubUw3ellIWWtybUZsVjVCSzN2QUc0Tmp1TENIMXBmV3h5VmtqQWI2bm5nSnlaVW8?oc=5",
     "https://news.google.com/rss/articles/CBMikwFBVV95cUxNNFAyT3lhN3o4WTBfMGNTY0tHMGNib1lXcXJpZGlabktpaUx5RUNSdFMtZFdNc2dtMGplelZlVENSZXlBelAyWEdadnhabVoybHJQbHdEOHdNUEJnVHJWNGl1SWpSempzaGVwUDJqaXZRRmNSNFdwT2FEa3pFTXdCZnA1UjZMNkV2QVdMam5FU2ZNdlU?oc=5",
@@ -7999,18 +7990,18 @@
     "https://www.invenglobal.com/articles/30503/lineage-classic-closes-2026-with-three-siege-war-sweeps",
     "https://www.invenglobal.com/articles/30500/nikke-reveals-dorothy-goddess-and-at-least-115-free-pulls",
     "https://www.invenglobal.com/articles/30493/hbos-harry-potter-earns-81-on-rotten-tomatoes-from-26-reviews",
-    "https://esportsinsider.com/2026/12/for-a-third-june-running-cs2-major-and-valorant-masters-finals-land-on-the-same-day"
+    "https://esportsinsider.com/2026/12/for-a-third-june-running-cs2-major-and-valorant-masters-finals-land-on-the-same-day",
+    "https://www.dexerto.com/tekken/13-year-old-tekken-player-beats-pro-pinya-at-tekken-world-tour-event-3428240/",
+    "https://www.nerfplz.com/2026/12/formerly-op-29-old-ashe.html",
+    "https://news.google.com/rss/articles/CBMiigFBVV95cUxOSFNhTlp2M2o3dDN6SVhaNWY1ejhtRGZIU0RGel9KWFE4bU1BOGdUbl9WZjY2bG1XLU9qVXVWM1ZyQWwyZy1HWk01YnkzUDh4N0hQN1R1cm4tMFZzSGNxQlZ5bHhpanE1RlMzNUV4QWlhSV83ODJLc2tiZUN0N2ptNnljbWVGc3VzYUE?oc=5",
+    "https://news.google.com/rss/articles/CBMiR0FVX3lxTE51OXYzWG5hLU9tYTF4ejZtZFhaUzhwZ0FNRkxVYkNIaGlHMlVuV3ZnRllwZWk4SkFsZ00yZ1BCXzJkZ201R3Zr?oc=5",
+    "https://news.google.com/rss/articles/CBMihAFBVV95cUxPaGJsN0R6RnVITTJTa2JULV92TUtsMC1WeXZHalNjZlFWUnpxWnp2QWo0MU96NkN4MFpUZXpvRmNWNlVSeEFZeG10OFFpSDRGTW1ZdDFIRG1sUkV3azg2dDNWOTB6R292SHF3Y3Fyek03NWs4cWk5UWFyZVYxVHk3eTRDcV8?oc=5",
+    "https://www.esports.net/news/gaming/t1-to-face-rebuilt-weibo-gaming-in-nanjing-in-a-rematch-of-the-worlds-2023-final/",
+    "https://insider-gaming.com/the-best-moments-in-counter-strike-of-2026/",
+    "https://insider-gaming.com/mutated-strawberry-gta-6/",
+    "https://estnn.com/steam-sale-dates-spring-summer-next-fest/"
   ],
   "title_hashes": [
-    "ee00f3c16c07b337a4efe9ac88faf303",
-    "b4d871db65d61c1ed4a2570a9852bbf0",
-    "bcc656b28ec9e00e76c204247cbe04e3",
-    "a6a57c79aa9e76a57cbdadef2503461f",
-    "737e04032c8707bf6a526817a6c9984c",
-    "15f9976d7df15fca7a3b8409cd6fd195",
-    "8e767136d32c87dfc8bf7a8bf136fd2a",
-    "0fdbb05ed815ef40df291b6a72e0656e",
-    "d998c1f98606c579180932e745eb4df4",
     "5c11486215737185c93081114de54543",
     "4456246233dafc0448e6316163685a2b",
     "f963511f1206fa6b9983ef6642db29ee",
@@ -16001,7 +15992,16 @@
     "9a3c37ffaa1f3671cceeba55df8c44e1",
     "5f7bd8c255b0e1f1945afd598fe7230c",
     "9ef2db2541cf59cb4f3a9e7175582b36",
-    "981fdea70524d1bfc23b7e5ebfce9c59"
+    "981fdea70524d1bfc23b7e5ebfce9c59",
+    "4a35c3efbd35817fd90917e0c2968627",
+    "7f7df6fa4b5b4680ebd9aea257178f85",
+    "e24cec28b8f4ee86ddf3e38fc736aae3",
+    "027fe220385f2d448300f791e23f6fa9",
+    "4686e9fa503cbeac3f8fbc29610f3444",
+    "59e0ceb6a3c2b00b477c0b483950ff6c",
+    "ae64897abfdaea41fbefe47990c56734",
+    "c4dad2f2d107605c2180932856d52443",
+    "2ebbcaa865d98c807d1da459c3bb2cae"
   ],
   "transfers": {
     "pages": {
@@ -20896,6 +20896,26 @@
     {
       "t": "2 20 2027 aires both buenos champions counter crown cs2 day end finals global june land major masters row running same strike that third this titles two valencia valorant will",
       "ts": 1798462892.9932837
+    },
+    {
+      "t": "29 already anything arrow ashe attacking every formerly had her into meant not old one openers out passive purpose rewarded she still stood that time turned you",
+      "ts": 1798462899.0775223
+    },
+    {
+      "t": "2023 2027 against bring china city ends face final full gaming including its january lineup meeting nanjing rebuilt rematch repeats returning showmatch t1 that tour two weibo will worlds zeus",
+      "ts": 1798462902.4844208
+    },
+    {
+      "t": "2026 appeared back been best counter first gaming has insider let look moments post quite some strike take treat",
+      "ts": 1798462905.8861628
+    },
+    {
+      "t": "6 answers both dilemma eat explained gta hard know kyle mckittrick mutated posed post should solution strawberry thanks this very what you",
+      "ts": 1798462909.298303
+    },
+    {
+      "t": "18 2027 30 dated dates every february fest has march next off plus sale spring starts steam summer valve",
+      "ts": 1798462912.7078834
     }
   ]
 }
