@@ -1,10 +1,5 @@
 {
   "urls": [
-    "https://esportsadvocate.net/2026/12/china-esports-revenue-2026/",
-    "https://www.talkesport.com/news/esports/pmgc-2026-grand-finals-teams-schedule-where-to-watch/",
-    "https://www.talkesport.com/news/gaming/poppy-playtime-chapter-6-leak-euphoric-brothers-garten-of-banban/",
-    "https://www.talkesport.com/news/gaming/source-engine-rce-exploit-tf2-csgo-css-servers-warning/",
-    "https://www.talkesport.com/news/cs2/cs2-viewership-records-2026-player-count-decline/",
     "https://www.talkesport.com/news/fortnite/unreal-canvas-uefn-api-key-bug-model-connectors/",
     "https://www.talkesport.com/editorials/sourav-joshi-grandfather-pool-video-apology-editorial/",
     "https://www.talkesport.com/news/cs2/navi-singapore-major-playoffs-insani-im-rumours/",
@@ -7999,14 +7994,14 @@
     "https://theloadout.com/gta-6-er-doctors-ask-rockstar-to-remove-hospital-violence",
     "https://esportsafricanews.com/breaking-barriers-faith-dritiapura-and-the-rise-of-female-gamers-in-africa/",
     "https://esportsafricanews.com/building-the-future-of-african-esports-from-grassroots-communities-to-global-opportunities/",
-    "https://esportsafricanews.com/falz-joeboy-and-fc-27-lagoss-celebrity-tournament-is-a-test-for-creator-led-esports/"
+    "https://esportsafricanews.com/falz-joeboy-and-fc-27-lagoss-celebrity-tournament-is-a-test-for-creator-led-esports/",
+    "https://esportsafricanews.com/accras-game-makers-filled-the-room-next-they-need-to-fill-the-feed/",
+    "https://esportsafricanews.com/one-medal-and-a-seat-at-the-table-africas-world-esports-championship-report-card/",
+    "https://esportsafricanews.com/lagos-stages-a-double-bill-berserk-generation-win-the-detty-royale-showdown/",
+    "https://esportsafricanews.com/a-continental-cup-on-a-shoestring-faruk-wins-the-first-cade-champions-league/",
+    "https://esportsafricanews.com/pardia-runs-away-with-ghanas-first-elite-super-league/"
   ],
   "title_hashes": [
-    "4bd02eca607659886b62b272fac866b4",
-    "d4e238851b8abb2f86ff45c207920e7c",
-    "5db35c77e6814d319a0048688fd57927",
-    "01b2dd3da52d7785fbd084254310c08d",
-    "01c7b6ef30d48d7de3ff8b4c6a443f4e",
     "b69d45f41fb31fc7291ca46f6bbb284d",
     "8169a407bf81782f72667e4d7cc4cd49",
     "21d73f2069bc563a412b1b4a0d03314d",
@@ -16001,7 +15996,12 @@
     "42081175c01eb0cb90007cd1c11b3812",
     "09604ef791432bdf1d89d298bd628a0e",
     "157ad5b9dd9ece410897574514d8f339",
-    "de2249998abbfdb23617943df40a1a96"
+    "de2249998abbfdb23617943df40a1a96",
+    "e9ba0fb7746937dc8ff79caaa1f12a13",
+    "b29365e2e9cd8e7e92df43ef323629e6",
+    "bfba1d234c00241f4b11a74d12d5b026",
+    "72c15bc3b2f5b50fe14efd8936f3f743",
+    "a42e9c81008cc1f51342158eff6dcc08"
   ],
   "transfers": {
     "pages": {
@@ -20928,6 +20928,26 @@
     {
       "t": "0 2 27 28 akunna big brings celebrity creator december esports falz free gaming get joeboy lagos led players sponsors test tournament what",
       "ts": 1798499802.8646114
+    },
+    {
+      "t": "accra arts crowd developer drew feed fill filled first game games ghana its leti livestream makers need needs next room scene shows spot strong summit they weak what",
+      "ts": 1798499807.8205264
+    },
+    {
+      "t": "21 africa but card championship esports federation indonesia left medal medals one recognised report seat silver single table voice wec26 won world",
+      "ts": 1798499811.0497906
+    },
+    {
+      "t": "4 4m berserk bill days detty double february finals fire free generation grown has hosted lagos lekki not pool prize royale showdown since stages though took two win",
+      "ts": 1798499814.323091
+    },
+    {
+      "t": "3 4 african beat borders cade champions continental crossed cup did faruk first football jesse kenya league manzo money nigeria not pan shoestring win wins",
+      "ts": 1798499817.6857398
+    },
+    {
+      "t": "14 15 away elite first format ghana league margin matches matters much pardia robin round runs sports super take won",
+      "ts": 1798499821.1382554
     }
   ]
 }
