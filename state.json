@@ -1,12 +1,5 @@
 {
   "urls": [
-    "https://news.google.com/rss/articles/CBMipAFBVV95cUxQWnJsNWhnREp4cUM3TXhPR2RrU1YtdFhXLUkxdGVESXV2NGRINlIwS3NNWFI5ZlpRUnV3MFVCQUtQLTkzcXkwRFh3cWVGMjN6VkxWZnVzUV9rc04xWVhqcDdNTVhlaXIzX0NsdHVOVHBHemdLRE4yT04yQXhqV0pCTUtQWmNFaWNsTGlUUW9hV1ZQeFlFTHBlekpTSUs1bllNQlVIWA?oc=5",
-    "https://www.invenglobal.com/articles/29622/show-your-cards-and-play-mind-games-lunar-pulse-hands-on",
-    "https://www.invenglobal.com/articles/29620/beginner-friendly-hands-on-impressions-of-wei%C3%9F-schwarz-online",
-    "https://www.invenglobal.com/articles/29618/main-stage-1st-place-pocheon-high-school-takes-final-championship-in-finals",
-    "https://www.dexerto.com/tekken/13-year-old-tekken-player-beats-pro-pinya-at-tekken-world-tour-event-3428240/",
-    "https://gameriv.com/overwatch-hudson-abilities-perks-release-date/",
-    "https://gameriv.com/bethesda-elder-scrolls-6-cancer-fan-early-playtest/",
     "https://gameriv.com/fortnite-2027-competitive-roadmap/",
     "https://gameriv.com/apex-legends-snip3down-controller-softwar/",
     "https://www.vlr.gg/797977/vct-pacific-kickoff-heads-to-centralworld-live-in-bangkok",
@@ -7999,16 +7992,16 @@
     "https://www.invenglobal.com/articles/30514/t1-opens-2027-membership-sales-with-a-new-premium-annual-pass",
     "https://www.invenglobal.com/articles/30513/gyeonggi-content-agency-publishes-four-guides-to-ai-in-game-development",
     "https://www.invenglobal.com/articles/30512/madngine-hosts-ai-recap-with-17-speakers-from-across-the-company",
-    "https://www.invenglobal.com/articles/30511/wonderpaws-opens-first-steam-beta-sign-ups-through-january-15th"
+    "https://www.invenglobal.com/articles/30511/wonderpaws-opens-first-steam-beta-sign-ups-through-january-15th",
+    "https://www.invenglobal.com/articles/30510/webzen-prepares-a-2027-closed-beta-for-tdg-last-stage",
+    "https://www.invenglobal.com/articles/30509/sensor-tower-tracks-seasonal-revenue-spikes-in-mobile-games",
+    "https://www.invenglobal.com/articles/30508/steam-next-fest-returns-june-14th-after-february-cancellation",
+    "https://www.invenglobal.com/articles/30507/call-of-duty-leads-a-look-back-at-five-gaming-memes-from-2026",
+    "https://www.invenglobal.com/articles/30501/nuguri-and-smeb-take-sll-winter-title-with-3-1-win",
+    "https://gameriv.com/rtx-5080-gaming-pc-call-of-duty-hardware-ban/",
+    "https://gameriv.com/marbles-on-stream-ai-backlash-twitch-boycott/"
   ],
   "title_hashes": [
-    "681e6ffc0148cdc6add650a034e51c81",
-    "bdb4e78577754915b1b009113aac0194",
-    "6fa6f06c52e22f83b530aef8d2dc4d53",
-    "3ec7cbd439679923f7a599dc563fdace",
-    "2da1bf6e5c6cc0e67808fbc0810d5fd3",
-    "f97255aa515cbe6dd1100d3574aa07e4",
-    "e03c80847cd8eaadbe8c563e960b763c",
     "3bb487924cce44d3dc909a62a5cc4ada",
     "ccee06b4666817391794585557d28e01",
     "882f058dc709d09e082221626689b79e",
@@ -16001,7 +15994,14 @@
     "33897ed0a78c1b51ed0651487aa4c8a7",
     "ee3e57d8de683a56defe0d3497195fa6",
     "3ba994801478accd0fc432cac94bac4b",
-    "6f90e4f16a53369056ad3295c071fd6c"
+    "6f90e4f16a53369056ad3295c071fd6c",
+    "68687f8b6da9c913a864d66d44f5124a",
+    "a24b46ca7f14bf865968e8c587a39395",
+    "6d54efa4e49916c85a1a7dcd43ad78c2",
+    "7c23877df3d604d5ff7992fda21604f4",
+    "6b92eef100e1441d0a0384cfef733741",
+    "9f960bb59cfedabe1509dc552b98b3ec",
+    "bd44df84827a0c327e269592b3a7ec80"
   ],
   "transfers": {
     "pages": {
@@ -20916,6 +20916,26 @@
     {
       "t": "15th 2027 animal applications beta city developme featuring first games has january life lilith open opened opens pawty residents sign sim steam test through ups wonderpaws",
       "ts": 1798430727.6925752
+    },
+    {
+      "t": "28th analyzing december events game games how mobile released report revenue run seasonal sensor spikes their tower tracks",
+      "ts": 1798430732.851074
+    },
+    {
+      "t": "14th 2027 21st after canceling cancellation edition february fest first hold june local next returns run steam time valve week will",
+      "ts": 1798430736.3501759
+    },
+    {
+      "t": "2026 awards back call communities duty five game gaming got inven leads look meme memes talking that this year",
+      "ts": 1798430739.738254
+    },
+    {
+      "t": "5080 after ban buying buys call can claims component discovered downside duty ebay especially full gamer gaming great hand hardware high however keep let money one prices purchasi recently refund remaining rtx save second them unexpected unusually way",
+      "ts": 1798430743.2225761
+    },
+    {
+      "t": "after among backlash community content developer disclosed disclosure facing following free game generative growing hit its marbles negative overwhelmingly pixel play popular reviews several steam stream streamers studios twitch use",
+      "ts": 1798430746.683978
     }
   ]
 }
