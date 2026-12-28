@@ -1,10 +1,5 @@
 {
   "urls": [
-    "https://www.invenglobal.com/articles/29628/korea-game-science-high-school-wins-valorant-title",
-    "https://www.invenglobal.com/articles/29627/lol-champions-eunpyeong-meditech-high-school-we-hope-more-students-participate",
-    "https://www.invenglobal.com/articles/29626/eunpyeong-meditech-high-school-crowned-best-middle-and-high-school-lol-team",
-    "https://www.invenglobal.com/articles/29625/what-makes-sonic-truly-sonic",
-    "https://esportsinsider.com/2026/12/aurora-end-falcons-major-defence-as-meziis-vitality-reach-singapore-playoffs",
     "https://www.hltv.org/news/46199/media-kyousuke-to-be-benched-by-falcons",
     "https://www.hltv.org/news/46200/media-legacy-and-navi-target-insani",
     "https://www.hltv.org/news/46196/pgl-major-singapore-playoff-bracket-set",
@@ -7999,14 +7994,14 @@
     "https://europeangaming.eu/portal/latest-news/2026/12/28/220597/austria-sports-betting-federal-law-proposal/",
     "https://europeangaming.eu/portal/casino-games-api/",
     "https://europeangaming.eu/portal/latest-news/2026/12/28/220575/uk-unlicensed-gambling-sponsorship-ban-2027/",
-    "https://europeangaming.eu/portal/latest-news/2026/12/28/220571/gambling-stocks-weekly-21-to-25-december/"
+    "https://europeangaming.eu/portal/latest-news/2026/12/28/220571/gambling-stocks-weekly-21-to-25-december/",
+    "https://www.talkesport.com/mobile-gaming/bgmi/skyesports-championship-2026-bgmi-points-table/",
+    "https://www.talkesport.com/news/cs2/new-cs2-case-nearly-21-months-fever-case/",
+    "https://www.talkesport.com/news/cs2/pgl-lodz-2027-teams-dates-prize-pool-format/",
+    "https://www.talkesport.com/news/esports/google-play-soop-starcraft-team-league-astl-2027-flash-return/",
+    "https://www.talkesport.com/news/cs2/is-flamie-making-a-comeback-to-cs-following-his-latest-cryptic-tweet/"
   ],
   "title_hashes": [
-    "8bb037f40b962ec2647a23b8fd1e9fb1",
-    "4016aecec7a7307236e89d3353971cfd",
-    "edc51ef3f7e5b3d7671251536d96b477",
-    "1ebae77514fcbbb7701bdb2827aa33bc",
-    "54992b8a6c819825516c5bf78721d76e",
     "22767fe9924b3a85a0edc169ae31681b",
     "f5ba98665486d840cd25ac740f8685f6",
     "43078db31a51c36954c7bd212d41605d",
@@ -16001,7 +15996,12 @@
     "24b58d2766594354f80a400944b9dcaa",
     "4ea66829b2df76650d7ee90db1ebf01b",
     "e00e13e3008aee217dcc5d16239a15bd",
-    "07345a167509171af1de39b1e7c50e34"
+    "07345a167509171af1de39b1e7c50e34",
+    "d603cc67a49a4e248bdbc422267e9e10",
+    "7017caf369fc35b4939498c0bc841796",
+    "996caca21d4522d18f178c4f353df475",
+    "31dcab086ea870ef9be10572d7e2f0a6",
+    "488168cfc765eb5ae37cfc630b91025c"
   ],
   "transfers": {
     "pages": {
@@ -20936,6 +20936,26 @@
     {
       "t": "100 2 21 25 37 beat but christmas cut december eight flutter ftse gain gambling leads only post rise rose short sportradar stocks ten week weekly",
       "ts": 1798462931.23021
+    },
+    {
+      "t": "1 16 2026 7 78 after all bgmi championship covers day esports gauntlet lead live match points post skyesports table teams unsigned",
+      "ts": 1798462936.8948596
+    },
+    {
+      "t": "2 2025 21 31 armory case counter cs2 ever fever has january leave longest looks march months nearly new newest not now post released set still strike valve wait weapon",
+      "ts": 1798462940.7243054
+    },
+    {
+      "t": "14 2 2027 among cs2 dates directly european feature format furia has invited lineup lodz more mouz named navi open organizer pgl pool prize qualifier spots still teams through tournament vitality will",
+      "ts": 1798462944.1038213
+    },
+    {
+      "t": "8217 again comeback famous flash funding google his january league met most nearly play post return revealed rivals says soop starcraft starts team that time too",
+      "ts": 1798462947.4910984
+    },
+    {
+      "t": "8216 8217 comeback counter cryptic egor faces familiar flamie following former has hinted his latest making most natus one play post professional star strike tweet vasilyev vincere",
+      "ts": 1798462950.9237807
     }
   ]
 }
