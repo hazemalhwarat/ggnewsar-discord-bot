@@ -1,15 +1,5 @@
 {
   "urls": [
-    "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOenhUMUlQVnBRYUR2X3VCWl9SajZRU0tLWVJDUG9TdnpMeGJHQ3FGYXVyWTNsdU8wb196aGE4THV5SHM1UE1ja0lSaDFZbl9ZeUVqLVkyR1pGYUstZlh6QjVEZzE0WWdxcmJNcWc4NFJ6OXB6OU1pNGlnUU1tal9OeFh4dzYxMFZ0NFI3QU0zS2lyaTlkWExxQk5MQ0xJNklJNVNweGFUY0lGYUVNUThsaHJJdGs4UVZMZ2lMTG5ucElWdw?oc=5",
-    "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBYUWNQWk9PQUxXWUhBYWFzYThMVFd1QnYzbzNqWmh0YXVicnpLYWF6UlBVMVJqck5jUi1NMzN0UGotWmRJZ0FJVWhLaXNYNW54VllUQ3ZGNmVOdDR2WEVkLXN3?oc=5",
-    "https://news.google.com/rss/articles/CBMicEFVX3lxTE8xb3RyVF80dDFDY28wN1FzdmxzeEZRMVNWWUh4N1Rya3BaeW9haHpFM05Zc0VfOFdDNS1QWXNWQnUxdldaZ0NfUGFDLVJYSGNtbVdtcWxGcE9SSm9pclVFRHl6QjkzQ2FsSVc0TFpkbHA?oc=5",
-    "https://news.google.com/rss/articles/CBMicEFVX3lxTE1UVmNKWWIxRGM1bk9TdktSNFhDeWI1RDUzWGpRUzhPaF9QR29ldFAwYWFlS1BtWHJrYVJlV3JCb3BTeE1NWXJmbGxKSzBNYllkbDBsQ3VpbDNBRmNrQlpLVXZFNm5XNzloWkpaWlZuWlM?oc=5",
-    "https://news.google.com/rss/articles/CBMirAFBVV95cUxOT3h5ejY5S2NjQjQxS1FBT2l5THY0c0NuX242QV9oMmFnZ1RFUlBrcE16azRyMjF5d0tnNXBUVUlnOFVVUXJJakl5MlQ5Y0RGd2J1dElaa1Q4YktQYks3TGVtNUVybFVyTDNTVzNNMmJJcklEMlZHS1hLUTlNVnJudFJHb1JuUGFPSkJ4OTVPWFA3WU5PWmFVcFEyR0s1THNwMjBmUjhjSFRhZ0Rl?oc=5",
-    "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQUVVoSGE5WXdSd3lxWWNVMmdEUUlXVUV0OWdUWlNlWXprVFdSbGpVejRVbG8wUEpkMUhvcC01MnJlNnhqbGZ3LUFDMXY2V25nV0ZlelktYTlicHRWdFhzMVZpeFA0X2xCME1nbVdleWVYQ2Q3QlN6c00xZUZrb0FyRWFPaGZ4cGZLMVZFSGRIREppNThxVFpHdlFURC0zZjJFMk1MRzNrZ3RfNlh1MGpQUGtlaUtUZUZ0cENubVk2Q0x1cl9HUHFZUWJwSmxrMWl6MGMwVW94ay1fTUZWelRWcVJmNFYtZw?oc=5",
-    "https://news.google.com/rss/articles/CBMifEFVX3lxTE9LUUdvdHBLc1J3aXlUb1hOS2hwNDR5OXgxMEZtdlh2VGU1dXlGV1hsREZTTGVuaUE0Ri12SVBNYVFaeWpWTTBnVjlDZnk2ZFd5ZHc2bTFSWjNrT0NfTXpGVkZQWGlEbmg0RzBUTGxMOTZrWUdZa1JGZUx5RVU?oc=5",
-    "https://news.google.com/rss/articles/CBMioAFBVV95cUxNYU1ZRk9yU3JKRkZzRlBfUnJRSjFZMnNBc2h4aWk5ZnRzUEVxeHcxekplS3ltOEpsYndJUGFla01Ka0UxWU00QWZfQ2FEbm96NGM4WDdPUkd1VG5aR3lFVzRiQi1rZUQyZXVJRFBLeEhCWEhkODNnYjdqRHRFcXY0QXAtYlp6eUV2bDFBRkpGQ0EwVUU3ZTJNQ0NiSkFkS0k2?oc=5",
-    "https://news.google.com/rss/articles/CBMickFVX3lxTE9lbUx1V2lheEU0NTU2TjROVjFrYmhET1B6WVE5WHRpcXl1QXJLSGY3M3BBaFIxcVpWWElIWFNseVlRUlZhWmgySDFKQksta3JWRlhuUW4xcnJpM1F4Zmx2T2FOZVdrenlfVlZ3NnJqMjd0QQ?oc=5",
-    "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPbWdka0lnTDltUmlKc1kzQllMMDNKUDFFZGtfTWJTV29KZTZ2SlBEZDJUWmxRVmpmcWlqMFc0ZUQ2aG9oUlZtM1FRaGg1OE80U3dsNmtMUEo4TkFZS0k1TERvUDVJdWVlbVN2aHYzMFBEWGlMeXdwcjlvSnp2RFlSbGVNYzZzc0otLV9FaThZS3B4WlN2TnAxVlhEYTBJTHA0dF9pTkxNc1d6aTdKMnpVbHBtb29ROWJSN2I3dHg1MkppQldsRjczQ3c1dXUtYnJj?oc=5",
     "https://news.google.com/rss/articles/CBMif0FVX3lxTFBDcF8wbGw4c1piQkwwQlhyN0FiajliREl3Z3FWakR2aXlLdmd2bWVQTkRCcjlucXZtM0F0WlNrODdMUjdDSGNUTldWb2pZLS1aOTI3UFNpTmUyclRnR2ZRdjhUVnVzRzlpMWRzUXlFYnBsVkc5TFJ0UXRCOHV1VzA?oc=5",
     "https://news.google.com/rss/articles/CBMipAFBVV95cUxPbmtDUDVaY2xXcGtPSHljTTEzSW9WSVdXWnk5aUNaLV84bkFGemJ4dUZEMHNGZ2tqdm5WNjNQUVVPUHV3M2dBbEQ3VnQtdWIwNVV5NThyQURfYTMxVkFjUlA5ZTc5OU9SVEpDWlpZZVZuVDFCQnlabXNIRzFPOXIzZ2drOFZscHFqOTI5eGFpd3hVOE9JVU1haEItY1hrbWdVcm1FOA?oc=5",
     "https://news.google.com/rss/articles/CBMiowFBVV95cUxNd28tYXNzdkd1WVdmTm5majdzUDQ0RWtzeHlhMmcxVElGVFU3ajFvdXA1cnpWdC1zcjJJWDVVbUxNMEtMRUxwekRGbzVDYXEwV1J4NDJqYXhQLWd4VFVaNFBUcnhEWkNSZ3pnQnR4TmUzSnJ2U3R3T2tBY2tfdVljVlktdzl0MmxZbkNiZ24yb2RsdGFWS1kyaC03Z0lGNHNhVUs4?oc=5",
@@ -7999,17 +7989,19 @@
     "https://www.invenglobal.com/articles/30530/golden-ages-feel-golden-microsoft-ceo-satya-nadella-questions-who-gains-from-ai",
     "https://www.invenglobal.com/articles/30529/i-want-to-see-them-suffer-asmongold-cheers-ai-replacing-certain-game-developers",
     "https://www.invenglobal.com/articles/30528/xenoblade-zelda-and-splatoon-fill-monolith-softs-2026-switch-2-recap",
-    "https://www.invenglobal.com/articles/30527/youtube-removes-103-minute-demon-slayer-ai-fan-film-after-sony-copyright-request"
+    "https://www.invenglobal.com/articles/30527/youtube-removes-103-minute-demon-slayer-ai-fan-film-after-sony-copyright-request",
+    "https://www.invenglobal.com/articles/30526/bonkworks-chaotic-airline-demo-all-passengers-buckle-up-passes-300000-on-steam",
+    "https://estnn.com/mlbb-m8-world-championship-schedule-eastern-time/",
+    "https://estnn.com/january-game-releases-dates-prices-unlock-times/",
+    "https://esportswales.org/esports-wales-statement-on-national-representation-and-the-future-of-uk-esports-governance/?utm_source=rss&utm_medium=rss&utm_campaign=esports-wales-statement-on-national-representation-and-the-future-of-uk-esports-governance",
+    "https://esportswales.org/18-years-of-uniting-the-world-through-esports-iesf-celebrates-its-legacy-and-looks-ahead/?utm_source=rss&utm_medium=rss&utm_campaign=18-years-of-uniting-the-world-through-esports-iesf-celebrates-its-legacy-and-looks-ahead",
+    "https://www.hltv.org/news/46326/top-20-players-of-2026-niko-15",
+    "https://www.hltv.org/news/46325/short-news-week-50",
+    "https://www.hltv.org/news/46317/hltv-prospects-spotlight-syph0",
+    "https://www.hltv.org/news/46324/pgl-unveils-teams-invited-to-pgl-lodz",
+    "https://insider-gaming.com/safehouses-gta-6/"
   ],
   "title_hashes": [
-    "00f08e633ebf75169ba86979695e0d4e",
-    "4fb666601a54145fe44fe26402cdc362",
-    "04c86e6a953b07b1bcbd0217624820c9",
-    "87ec06000019a8fc0c71377c67ee7458",
-    "b03343cb37ad5c47a84f3b91d0f6b028",
-    "a63ddf009879e2462a6378febbca4783",
-    "49facf1bae6ba5cbdb9e01fb08ae9460",
-    "db8616c28b56e1aa91250dd319d5d8e2",
     "d80c4b7ff6f3b17d1d8dfb0484bd1e9a",
     "7d9abdd7388b50d41db4971baf773551",
     "6ac44cfa78215091ddc9c246aa13e196",
@@ -16001,7 +15993,15 @@
     "e7072ea1e7e6d6561ce62570ef932f4e",
     "8a87de5015b5f0f24a0e619a13cfeafc",
     "29ba79db88f2e925bc8a35667db26d72",
-    "f9b2f714a59756019c1b26a6cef87dfd"
+    "f9b2f714a59756019c1b26a6cef87dfd",
+    "52567be4ade2e020aeb6452a6608675a",
+    "51f94c5d27c775aee82bd7755ac3c930",
+    "d15a1b2e575849457c27d1b45ad2cc0c",
+    "76e653b97704e593629ca1a06c5acd3f",
+    "f800ff573fb6a5c815f601da8a19d89b",
+    "e1d81fe04b9044b36796fb2dfc23b5f7",
+    "0a6ec18b51012b9d51a184c82d350f1e",
+    "128a1e654cb054d10b35a294e69aba5e"
   ],
   "transfers": {
     "pages": {
@@ -20848,6 +20848,26 @@
     {
       "t": "103 according after copyright demon entertainment fan film following generated has inc japan minute music notice page removal removed removes request slayer sony video youtube",
       "ts": 1798499728.8374636
+    },
+    {
+      "t": "000 2026 28 300 303 682 according airline all bonkworks buckle chaotic chart concurrent cooperative data december demo free game most passengers passes played players reached steam",
+      "ts": 1798499733.8955162
+    },
+    {
+      "t": "16 23 3 47 5 all championship clock eastern every final format grand has hour january m8 match matches mlbb new off official opener plus schedule teams time world york",
+      "ts": 1798499737.2268596
+    },
+    {
+      "t": "after breakout call got hltv loan nemiga new our prospect prospects ranking season spirit spotlight start syph0 top will year",
+      "ts": 1798499740.4976263
+    },
+    {
+      "t": "aurora declined have invited invites lodz notable pgl spirit teams unveils",
+      "ts": 1798499743.8243787
+    },
+    {
+      "t": "6 all amp appeared can find first game gta jason lot lucia need out places post rest safehouses sleep there they throughout where",
+      "ts": 1798499747.1130543
     }
   ]
 }
