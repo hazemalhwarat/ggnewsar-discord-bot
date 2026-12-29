@@ -1,12 +1,5 @@
 {
   "urls": [
-    "https://www.hotspawn.com/valorant/news/edg-vct-china-2027-roster",
-    "https://www.hotspawn.com/fortnite/news/fortnite-infinite-ai-tim-sweeney",
-    "https://www.hotspawn.com/counter-strike/news/pgl-singapore-major-playoffs-predictions",
-    "https://www.hotspawn.com/valorant/news/srb-2g-vct-americas-kickoff-2027",
-    "https://www.hotspawn.com/valorant/news/galatasaray-mix-my-miks-vct-emea-kickoff-2027",
-    "https://www.hotspawn.com/valorant/news/2026-vct-awards",
-    "https://news.google.com/rss/articles/CBMilwFBVV95cUxQZnh5V3lrYUlBYTVPRTg5bWpSRkFYX1lOeUdMTGVuZTJOTUQxMHJtVHRUNHcxRUE5YjBWQ21EbFd5ekJMSjlOXzFZTmhKV1RRUUctUnBkNnEwVVFRbWVJcEt0UDJrTlVFSXlIcTNlRzNKQ2JiNENJbEZhYXA2STc4NDkweUtTMnVhSDlSMFpuYnhTY3I4Zm80?oc=5",
     "https://news.google.com/rss/articles/CBMid0FVX3lxTE1LNUFiY2h6ZFo2ZXEzSk9LTzFKQnhpOENMc0NyMTBtY3lCcFFtaGhWbjdUaHFYcEhpOFYxdUdiV1FWdGFXbG5BX05DZWVfUVg1MC1TOU01MUFWeTlsSnd1VFRYd3RvbkVocFVNVlBoaUFLQndwQU9V?oc=5",
     "https://news.google.com/rss/articles/CBMijAFBVV95cUxOaDdGbUh2bDN6U1c2TkVRcEdYZUNkOEtLOHBxTnowaFFwNFV1aGc5bnJWWHRtTmh1TWlqSXoxeEN4XzhTVUlDeTBGekRjS0ZlaG9mMlM3a0U2VW11MUxCR0VnU0RhSS1lRWJvZEZjcjZPcHlpQkJJOW9Gd21jNXU3WHRtbHY2UHBoRnlSYg?oc=5",
     "https://www.esports.net/news/gaming/g2-rebuilds-valorant-roster-around-masters-london-champion-kingg-as-in-game-leader/",
@@ -7999,16 +7992,16 @@
     "https://www.invenglobal.com/articles/30556/kocca-urges-studios-to-track-player-demand-as-koreas-play-rate-dips",
     "https://www.invenglobal.com/articles/30550/2027-will-be-the-year-we-unveil-it-final-fantasy-tactics-director-teases-prepared-content",
     "https://www.invenglobal.com/articles/30549/kang-yu-jung-launches-korea-china-culture-task-force",
-    "https://www.invenglobal.com/articles/30547/lost-ark-draws-383-more-returning-adventurers-with-winter-update"
+    "https://www.invenglobal.com/articles/30547/lost-ark-draws-383-more-returning-adventurers-with-winter-update",
+    "https://www.invenglobal.com/articles/30548/genesis-war-mobile-debuts-delta-and-two-anniversary-events",
+    "https://www.invenglobal.com/articles/30545/gop-brings-three-days-of-last-origin-programming-to-comiket",
+    "https://www.invenglobal.com/articles/30546/bang-dream-our-notes-offers-70-free-pulls-for-new-year-and-fes",
+    "https://www.invenglobal.com/articles/30517/nikke-debuts-dorothy-goddess-as-zenless-zone-zero-adds-kafka",
+    "https://www.dotabuff.com/blog/2026-10-22-is-it-time-to-change-buyback",
+    "https://esportsinsider.com/2026/12/xtreme-gaming-beat-tidebound-twice-in-two-days-to-take-esl-challenger-china-title",
+    "https://esports-news.co.uk/2026/12/29/pgl-lodz-2027-invites-spirit-aurora-mongolz-missing/"
   ],
   "title_hashes": [
-    "befc445b5427dbaef1cd2532347b9be6",
-    "da37e30a19e3b8dc0fcbf3c9dd36f8e4",
-    "7b31b8e18ff33efb68c30ae685088743",
-    "a8b82b25e8445737b436e2853706be91",
-    "cdfd6370880caf95436860459221b805",
-    "86c8fdeb23ab194c351e976f3aa5ddcc",
-    "2a4fe497a0b41c63f6b774a4d71c9732",
     "5df81fe21698349a8ee466f07c73fcb2",
     "eb0bdb2740e52877db5cd0c86dac53c6",
     "4b953a272183809bffece091d8f3a965",
@@ -16001,7 +15994,14 @@
     "12b906bade9ac0ce31acca773179ee26",
     "52430a11a7add3bb46a39d95affa1d35",
     "9d2c4de69fce06c1192e60263594cd05",
-    "b3d48b3309ef4ff6b35dc8b6bbb4aa66"
+    "b3d48b3309ef4ff6b35dc8b6bbb4aa66",
+    "35db2c522520b397416944b1b5b791a6",
+    "b8c0f33cd66fa9315000de4cd72c2f14",
+    "f3ce425bfe66eaa4f2a664196cf32b15",
+    "c6fbd6834a3588a0f548faa6c7f1178d",
+    "e382c1a43f0583bc033d53372622c0e7",
+    "753f8c9bca30ed69ffb481529bec36e2",
+    "3061387f454853a1c1d3659782cbe024"
   ],
   "transfers": {
     "pages": {
@@ -20952,6 +20952,26 @@
     {
       "t": "2026 251 29th 383 adventurers ark december draws drew gods its lost more new release returning said smilegate summer than that update war winter",
       "ts": 1798549584.8661537
+    },
+    {
+      "t": "29th added ahead anniversary character debuts december delta develops events game games genesis kicked legendary line meerkat mobile off rpg strategy third two war",
+      "ts": 1798549589.828348
+    },
+    {
+      "t": "29th 31st announced big booth brings comiket days december its japanese last origin place programming running sight subsidiary takes that three through tokyo valofe which",
+      "ts": 1798549593.2476926
+    },
+    {
+      "t": "29th 70 bang celebration december dream event fes free game global its kicks new notes off offers our pulls rhythm server year",
+      "ts": 1798549596.7042232
+    },
+    {
+      "t": "2025 4 all beat both bracket challenger china days dropped esl final gaming gives grand international map one runners season take team tidebound title twice two upper week win xtreme",
+      "ts": 1798549600.121242
+    },
+    {
+      "t": "14 2027 20th among aurora big continue cs2 event get has march missing mongolz named names not pgl place reading spirit team teams them łódź",
+      "ts": 1798549603.5100238
     }
   ]
 }
