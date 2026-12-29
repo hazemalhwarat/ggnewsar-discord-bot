@@ -1,10 +1,5 @@
 {
   "urls": [
-    "https://www.talkesport.com/news/valorant/ns-redforce-miss-vct-pacific-kickoff-2027-varrel-korea-qualifier/",
-    "https://www.talkesport.com/news/fortnite/fortnite-competitive-roadmap-2027-dates-events/",
-    "https://www.talkesport.com/news/fortnite/wall-walkers-in-fortnite/",
-    "https://www.talkesport.com/news/valorant/valorant-night-market-december-2026-leaked-skins-list/",
-    "https://www.talkesport.com/news/gaming/ps-plus-extra-december-2026-first-game-confirmed/",
     "https://www.talkesport.com/news/dota2/dota-2-1-million-concurrent-players-2026/",
     "https://www.talkesport.com/news/free-fire-daybreak-anime-free-youtube-april-2027/",
     "https://www.gamesindustry.biz/more-than-200-studios-have-closed-in-the-past-four-years-with-89-in-north-america-and-europe",
@@ -7999,14 +7994,14 @@
     "https://news.google.com/rss/articles/CBMinwFBVV95cUxPZFUxZWI5UzRiMmFpYXJoSk9TY2w1YVdyTFVMUjFDWl9kRjRFNWx3b3M2TkJnMllIWmM0ZXpBXy1HQXpNNmROUFRVMU8zNXhqdV9hTWYtdU5FXzZPUGYzc2xRMzVKUDgzYTdjT09NTVE4bFRzT3E4UTZpc1FwZFFkdzQ3OV9wMVdFdi10NzM1VTJ3VWVYOUNqNmxBd3lKS3M?oc=5",
     "https://news.google.com/rss/articles/CBMic0FVX3lxTE5kVkZTdVB0S1dIS3UxLVRqNG95OXpRQWRKd2R1VGw0OGtMNVBDS0duOTNYd1lNaWRJazA5MTNPQ2NzSkEzcjRXR29fVFNqUi1CT1dWbWgyU3lsaGxBSEh3SThWOXJQLUhfRWpsaTJFRzhsUXc?oc=5",
     "https://news.google.com/rss/articles/CBMibEFVX3lxTE1hc2xDMG50X3NXbVZhVkhCR2tMLWI0Nm0zVU9TVGItY21zXzRpQlp2ZmQtQl9VdTlxRTBoeUxCM1pRMTk5bUViUW1vUkxXSUF0REtBakFCcnltYlhhSEJ5WHhYVkFxVFk1MlowRg?oc=5",
-    "https://esportsafricanews.com/ean-brief-2-one-silver-one-voice-and-esports-on-prime-time-tv/"
+    "https://esportsafricanews.com/ean-brief-2-one-silver-one-voice-and-esports-on-prime-time-tv/",
+    "https://esportsradar.gg/under-the-radar-10-esports-developments-you-might-have-missed-in-2026/",
+    "https://www.talkesport.com/news/halo-mcc-rce-pc-multiplayer-safety/",
+    "https://www.talkesport.com/news/gaming/roblox/roblox-rce-exploit-warning-windows/",
+    "https://www.talkesport.com/hardware/ces-2027-gaming-schedule-ist-amd-intel-rog-take-two/",
+    "https://www.talkesport.com/news/lol/logitech-dplus-kia-three-year-deal-2029-unpaid-wages/"
   ],
   "title_hashes": [
-    "2f0d2ac580c24684691235454ab9d79f",
-    "a72b8cb41a0782c869411b50747b81f3",
-    "fcadba356f7311c313990bacd13fed4e",
-    "6bdb8c33d0b153297efdde18966eb931",
-    "c23399636c73143f8b09375a23278274",
     "404d3df5b4f997423f417a598b62ef01",
     "cdf6ef4174d5a820ccd13b2b20952971",
     "36dd8be33bcf17ff1f39496efdd1d6f1",
@@ -16001,7 +15996,12 @@
     "f49c20fc67111f8fb0ce2af2ec4fb75d",
     "3e2908bbafb4a5df49af46811d92ee10",
     "a586772b199f15066b9264b7b2eafc5e",
-    "06c07113b49fe89b889cce0198d5af28"
+    "06c07113b49fe89b889cce0198d5af28",
+    "07c815a63722ead1583556e95c8b28db",
+    "40b1faa51a4a2a1bc3343798b066ce5c",
+    "1311b04f671971fad5a1310ef2c9e139",
+    "e66998794d42c9d63413ff0779e2234e",
+    "161b12c66ed2ef17236b6cd1c0238cd6"
   ],
   "transfers": {
     "pages": {
@@ -21012,6 +21012,26 @@
     {
       "t": "2 30 africa african brief card championship christmas deadline december ean esports game ghana league one pan prime report shoestring silver studios time voice won world",
       "ts": 1798549641.4309475
+    },
+    {
+      "t": "10 2026 8217 across biggest countries developments different dollar esports have industry might million missed more most much multi organisations partnerships prominent radar regions shaped than tournaments under you",
+      "ts": 1798549646.3295121
+    },
+    {
+      "t": "3 affected after command computer concerns dedicated during halo have mcc multiplayer opened people play player prompt rce report reported safe said server surfaced that their windows",
+      "ts": 1798549649.9869533
+    },
+    {
+      "t": "accounts alerts among certain chat claims could discord exploit games invites joining pcs play point put rce risk roblox safe sent spreading that through users warnings windows",
+      "ts": 1798549653.6778994
+    },
+    {
+      "t": "2027 6 amd boss card ces confirmed every gamers gta india intel ist keynote matters new nvidia post show stage take that time two what yet",
+      "ts": 1798549657.0558293
+    },
+    {
+      "t": "appeared club dated day deal dplus first kia lck league logitech more over post said same sell signs slot talkesport three unpaid wages would years",
+      "ts": 1798549660.9405124
     }
   ]
 }
