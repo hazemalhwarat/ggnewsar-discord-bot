@@ -1,10 +1,5 @@
 {
   "urls": [
-    "https://www.talkesport.com/news/dota2/dota-2-1-million-concurrent-players-2026/",
-    "https://www.talkesport.com/news/free-fire-daybreak-anime-free-youtube-april-2027/",
-    "https://www.gamesindustry.biz/more-than-200-studios-have-closed-in-the-past-four-years-with-89-in-north-america-and-europe",
-    "https://www.gamesindustry.biz/epic-says-drakes-fortnite-concert-attracted-over-19m-concurrent-users-becoming-largest-event-in-games-history",
-    "https://www.gamesindustry.biz/rockstar-donates-unique-body-of-gta-6-development-documents-to-national-library-of-france",
     "https://www.gamesindustry.biz/uk-employment-rights-act-2025-unfair-dismissal-reform-is-almost-here-and-it-will-change-how-games-companies-hire-manage-and-part-ways-with-staff",
     "https://news.google.com/rss/articles/CBMiU0FVX3lxTE80LUlZOGRmc2NQamMyWTBIMUgtYXRkNlFxbVJwRlNkX0g0RGlTanZPa0wzbnk1cHBxOHlMblNiZVVRcUg1VXZERkdzS2p3cHExUjhZ?oc=5",
     "https://news.google.com/rss/articles/CBMixAFBVV95cUxPSWlkQ2dLMXN6NlI1OFItQVdWUHgzQ1ZKYTVPSHhCTXQ4ZVFVbGxyU2lsY1loc1E4VU04Z3pkVGdxV0g5eDhKTDN3QjRmaHhvWkFqMXlSRkloNUQ3OVF2VEszQWp4bU1kOF9ISEFjQ3NIV2RnS0YtRVBsQzhDcUhVMy02dlFoWmRjbG1aTi1WeWFNemM4aGNPdmVsRVBuUWRna1ZoVTJQMzM2ODVyQ0hzTURoUWNDOWYzRWFYMHUza3VfMUVU?oc=5",
@@ -7999,14 +7994,14 @@
     "https://www.talkesport.com/news/halo-mcc-rce-pc-multiplayer-safety/",
     "https://www.talkesport.com/news/gaming/roblox/roblox-rce-exploit-warning-windows/",
     "https://www.talkesport.com/hardware/ces-2027-gaming-schedule-ist-amd-intel-rog-take-two/",
-    "https://www.talkesport.com/news/lol/logitech-dplus-kia-three-year-deal-2029-unpaid-wages/"
+    "https://www.talkesport.com/news/lol/logitech-dplus-kia-three-year-deal-2029-unpaid-wages/",
+    "https://www.talkesport.com/news/steam-ai-games-2026-top-sellers-disclosure/",
+    "https://www.talkesport.com/mobile-gaming/bgmi/bgis-2027-ringing-rule-squad-ban-prize-money/",
+    "https://www.talkesport.com/business/krafton-china-direct-game-operation-tencent-pubg-mobile/",
+    "https://www.talkesport.com/news/why-are-professional-counter-strike-players-upset-with-faceit/",
+    "https://www.talkesport.com/business/marvel-rivals-revenue-402-million-royalties-netease-uk/"
   ],
   "title_hashes": [
-    "404d3df5b4f997423f417a598b62ef01",
-    "cdf6ef4174d5a820ccd13b2b20952971",
-    "36dd8be33bcf17ff1f39496efdd1d6f1",
-    "fe88bfb43c82c98250a0ddcc09c1ddf8",
-    "2170bcd55c0e3844ecb4ef13fef29b01",
     "9f390d3c7eca88d5b8db183d23d2b4f0",
     "62b0379e7e8229a7ef4dbc64a27e8f27",
     "c14c5e03fa5eda384316a55f664cc946",
@@ -16001,7 +15996,12 @@
     "40b1faa51a4a2a1bc3343798b066ce5c",
     "1311b04f671971fad5a1310ef2c9e139",
     "e66998794d42c9d63413ff0779e2234e",
-    "161b12c66ed2ef17236b6cd1c0238cd6"
+    "161b12c66ed2ef17236b6cd1c0238cd6",
+    "9e33e974bf1567e746b79edc51149cb5",
+    "6a6b67c3d60d80ece04c4d44f65d9a12",
+    "37528031872c6f998dc2dba380efdcf5",
+    "a1c91a005078be06dfc30116d6abca0d",
+    "8a7a08926bac4c67ef277eea590441cd"
   ],
   "transfers": {
     "pages": {
@@ -21032,6 +21032,26 @@
     {
       "t": "appeared club dated day deal dplus first kia lck league logitech more over post said same sell signs slot talkesport three unpaid wages would years",
       "ts": 1798549660.9405124
+    },
+    {
+      "t": "15 39 7 8217 860 barely bestseller but carry denting flooding games half just label launches list more new november post steam than top valve",
+      "ts": 1798549666.8094227
+    },
+    {
+      "t": "2027 8217 amid banned bgis borrowed can caught controversies gets its krafton list money one out player post prize recent ringing rules serious squad take throw using whole",
+      "ts": 1798549670.1632562
+    },
+    {
+      "t": "alone appeared away beijing china enough first games isn its krafton license maker own post problem pubg run says seoul take talkespor tencent wants",
+      "ts": 1798549673.6283147
+    },
+    {
+      "t": "alike amongst arguably but casuals choice community continues counter criticism everyone face faceit frustrations growing most platform players popular professional professionals strike taking their upset why",
+      "ts": 1798549677.013351
+    },
+    {
+      "t": "182 2025 402 45 8217 about behind cents company dollar every game made marvel million post publisher rivals royalties sales that took went",
+      "ts": 1798549680.4378357
     }
   ]
 }
