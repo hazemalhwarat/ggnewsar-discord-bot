@@ -1,10 +1,5 @@
 {
   "urls": [
-    "https://news.google.com/rss/articles/CBMimAFBVV95cUxOWG1SaldHRnBOWmo5bXJnZTJOSU5mUHlFTWowUmpjTThIcHBWMVVLaG9WZjJyMWlPVDVzcURSbW1LMWlpQlVET1RycVpXVHBuNDBxUGlxekJGRHhoTmQtWjVIeWlIc2l1V0lXOWNGYkd1aVdob2FmSTRLZjcxaWQxa2QwOThQTWdJX3hFTG5Gb2pMa2haM2NJWA?oc=5",
-    "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5qUUNXb2hEWGdTWDQ5T0N0cnFyQzhnenZSRmZFbUJVQk5ERUY0anNwNml4X1FWM1BvczhuS21UdGlEMTBsQnpjN3pfWVRSZ09ZZk45WlcydXNCV0RGY2hpdGd0M0JfZw?oc=5",
-    "https://news.google.com/rss/articles/CBMisAFBVV95cUxPMElGeVR1eS1HZVMtbTlFM09yN0FnRGp5NEJ1OWZfUmwwSkNZSE84Z25qRGZiWkNmMkxYbHY5R19IN2RqVDg2X0FLRXRJQVF2a1JkS0NPdktXV3FSX0xqajNSX1ZvQWcyMVVOcF9iWUU5V2VrdzdwUTE0M180TVZrTmNQU0JjaTB5RnEtcDhmZDExSGhQZXo0c2Q1S25iak5RUEFIdjBQT1JVbmFyU0ZyZw?oc=5",
-    "https://news.google.com/rss/articles/CBMifEFVX3lxTFAwd1dBWFdwaUpQZU9DamlfVmQxaGc2OW01ZTN1VVl5NktxY3ZocFl2R1JTbF82dzZKZnpQa3Z3SDBUMko3VkFrRm9sTm9UNkZadDdnejdVdWFRRk5PTE9rV2tJQXpVcHo0X0RtZVVPdGRXTi0zNWFfVFVUSkE?oc=5",
-    "https://www.global-esports.news/call-of-duty/cod-modern-warfare-4-can-i-level-up-my-multiplayer-weapons-in-dmz-heres-how-progression-works-between-the-two-modes/",
     "https://esportsradar.gg/loud-signs-brazilian-hardware-brand-pcyes-as-new-sponsor/",
     "https://esportsradar.gg/esports-tribunal-iget-signs-collaboration-letter-with-hong-kong-international-mediation-centre/",
     "https://esportsradar.gg/riot-games-launches-its-first-official-roblox-games-in-partnership-with-twin-atlas/",
@@ -7999,14 +7994,14 @@
     "https://www.invenglobal.com/articles/30648/black-desert-lifts-the-fitness-cap-to-70-and-buffs-pve-skills",
     "https://www.invenglobal.com/articles/30643/lineage-w-adds-recipes-for-hero-armor-and-weapon-selection-boxes",
     "https://www.invenglobal.com/articles/30638/ragnarok-m-introduces-cenia-and-boosts-new-years-dungeon-rewards",
-    "https://www.invenglobal.com/articles/30639/the-great-merchant-confirms-admin-takes-no-1-spot"
+    "https://www.invenglobal.com/articles/30639/the-great-merchant-confirms-admin-takes-no-1-spot",
+    "https://www.invenglobal.com/articles/30640/crimson-desert-enhanced-and-aion-2-go-platinum-on-steam",
+    "https://www.invenglobal.com/articles/30637/sol-enchant-sets-first-lord-god-selection-for-february-6th",
+    "https://www.invenglobal.com/articles/30636/dplus-kia-pay-dispute-prompts-industry-wide-esports-review",
+    "https://www.invenglobal.com/articles/30635/uma-musume-pretty-derby-launches-gs25-collab-on-its-korean-server",
+    "https://www.invenglobal.com/articles/30634/t1-unveils-starbound-apparel-and-jewelry-with-ohtnyc"
   ],
   "title_hashes": [
-    "048b731211126f34b542aaba4134c16f",
-    "c92a10324374fac681719d63979d00fe",
-    "a974226c4de66dc40bc86addca1cfb8e",
-    "0267ca5b9bc5ffd18379a023efe17dce",
-    "68101918ca82e0af1f6f839955cc7adc",
     "b7e982bd0b0b1d6dbbbcdab8a9865a2a",
     "61d5d02064f5b0cb9597d0b9282705d5",
     "0be521127e87c3ad40314696c2ddae84",
@@ -16001,7 +15996,12 @@
     "38c0e0d43bcf30bd6169a59999707cc5",
     "5cc85eec3711a2df3c281a5d1e25774f",
     "e6d47664c2d982400c1f37c069752b45",
-    "6f246eb9804af3e6d8b900efa062a994"
+    "6f246eb9804af3e6d8b900efa062a994",
+    "a611f1152c1e60e52f04b2a8b7f5bf96",
+    "263ff7a890b06681548f4dfea62062b6",
+    "bd5c4a29943efdda24a9b9fbaa464d64",
+    "5a9d748235ad076cc7bd95e17fac4419",
+    "b852a4e7d9d3839563b7a77f2ba814e2"
   ],
   "transfers": {
     "pages": {
@@ -20948,6 +20948,26 @@
     {
       "t": "1 admin administrator character compete confirms directly game great intervene leaderboard merchant players privileges spot takes took used where",
       "ts": 1798620202.597443
+    },
+    {
+      "t": "2 2026 aion alongside counts crimson desert end enhanced first games gaming has highlighted its machine most platinum played player rankings released revenue steam time valve year",
+      "ts": 1798620207.9342737
+    },
+    {
+      "t": "30th 6th changed cores crafting december enchant existing february first god have higher level limit lord lower nine now requirements rules selection selling sets sol wednesday weekly worlds",
+      "ts": 1798620211.34723
+    },
+    {
+      "t": "30th culture december dispute dplus esports examine industry jung kang kia launch meeting minister ministry pay players prompts review said sports that tourism unpaid wages wide will would",
+      "ts": 1798620214.7434616
+    },
+    {
+      "t": "2027 30th 9th began cafe collab collaboration community december derby fan february game games gs25 host its kakao korean launches musume official pretty promotion runs said server through two uma will",
+      "ts": 1798620218.3572586
+    },
+    {
+      "t": "amp apparel based brand collection created entertainment fashion jewelry launching new ohtnyc sports starbound t1 unveils york",
+      "ts": 1798620221.721542
     }
   ]
 }
