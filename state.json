@@ -1,10 +1,5 @@
 {
   "urls": [
-    "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNQjEwdXhDOThQTzRxcDVNdk9lUHNqSHkyM1JHa09sT01CZ3dkdnowM1hOaE1OYVBlWTFaUlVyTHlNT1V4dFVRYzc4UUhRWmswdDdmbVc3TEdmbWl6X0dPdndvbm1ZZWkwcUdXMDNLZVlYTTFFMEptWHloQ3k0dU5GTkpqeVMyZG92MzBVc0duSHdPaElPU185ZnZTLUZIbVV0TjJTNnJMTkltbWtUWDJTeVkwT0F1ZWlqVUh1NlI5RW5yajBGUEcwejQwWVBlWnJIYTZn?oc=5",
-    "https://news.google.com/rss/articles/CBMihgFBVV95cUxPWEhsNGJMUm1qRS10NVZtcU4tUHN4RmVGMEhiX1k5RnVxTnEwZk5DM2paWktXWk11dDZ2c0NKbWU3NUYwRnUwbmhva2tmalJZUk1OSTctOWFQazhHMno2cjBmclczLTZqOW9kT05tWTFhQk9XTWFmSkZRWDF5Sm1mLUg0dzhzdw?oc=5",
-    "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNTFF6SXh5ZnlyMWt1R3BPaVJmUS1JX3owQlVNX3ZhbkdVelVJb2Z5aGp0anJhSWg5UWJXbUpMNUNXeWtnYmVHdmxZd24zYlRVemJaS0dpWnZERlFhYjdBMVVEWVZadHpKOFFpQmNBQnU3ekhPS2pvS0stN2NkNmJBX2VWNE5mVm9rR200clN5YUg4a0hibExTSTVBa3JxSEh6YVNId0VTT2tENko2M3Jxb2FIQ29TT0J6?oc=5",
-    "https://news.google.com/rss/articles/CBMiWEFVX3lxTE10TnZiMVBlT3YtX0k1aTR4d0pjSmpjNVpOaHdRNFNzX1JYV1dZUGx6V2NpOXRFZ0l0ZUlfTnRLMFRZLXJnSjUxblhFNVhWS0FwcTFwY0FBbkc?oc=5",
-    "https://news.google.com/rss/articles/CBMiYkFVX3lxTE05cEFVeHZDYURGQmU3THRGelk3VXBuMkhqVFA0MDZaUUdQaWJwSnJWSEtWT0lQS1ltN3lVUjlseTJHRzU4cnpDdGFFS0otcTBtWFJoWGN5blljaW9FblBpb0t3?oc=5",
     "https://news.google.com/rss/articles/CBMifEFVX3lxTE5tZmFZdWdvQXFlNkZPQUJvb2szelBZNXNnS0FOUWE3VXNadGJmeUJ5emktSDB4ejlYVTcwX1IweVdObjV6M3FyX29KUkxibE9KVnlZeGNTcmtTQ1VSMERnRFRnSDlZMF9rTldGengzWmdWRW9oNTQyMV9HZFI?oc=5",
     "https://www.talkesport.com/news/arkheron-shutdown-bonfire-studios-closing/",
     "https://www.talkesport.com/news/arc-raiders-pve-mode-ceasefire-snowblind-update-2-9-0/",
@@ -7999,14 +7994,14 @@
     "https://news.google.com/rss/articles/CBMiYEFVX3lxTE84QmtiRGpQYXl3azhUeGFuazdtbXZkOGUzbV9hd0R2dF9ibUJRTnZBMFNlZmc4aUFpUHNZWnhRMTJraWdzMmRxLVowWlJaSzhON1dSRjNjcGU4X0p3SXg0NA?oc=5",
     "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOV2ZuaVNXSllOWWdLR2pROWZVNTJlMDhlWEZ5eFBLaVBNem9KY25sYUs5Q1FwQ2ZDdHlTWVk0SmROdUNnQzVpS3ZpdFcwbXM3dmRabDh5N3JjT0llNjNPdGRCcGdfRWdDaW5Oc2J1dXRnOVJ4MW1malR6Q3hXeUNnbWREVGJHei1vcXF0dG1EV0V3ZmJhLTN6OHpBUVdjMVJ3bGlEMzdOZkZvNFZ4QVFiQVcxX1hJcHU5czA4RjJkX25RTjkzUk5HdXhSQkFtNHJTUzJTdU5ITWJWc0c1anNpbkJieTJXdS1uc0E?oc=5",
     "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1oaVdCc3dhU1lrZ1ZObnhCQl95RldZcmY3Y3hNVXRhN2x6alZjR01pa3RMVVU3U2RpVzJKZm02eHlaUjJlSFRYSk1nRjJlUFhVTE1vcWFwY0pvWFdhN2EySUZVSWxocEVo?oc=5",
-    "https://news.google.com/rss/articles/CBMi1AFBVV95cUxON185cUZ5S2lEMlh6ZkpmU3dseHV0eE0zMWZQS2kyRGtHeHNGOW5ZQk5jTkFpeEZhb2J2V2lyRndLSEpFRWdNUGFNUHpEWkwzM1dTajJEQnpHSFJpaWtkRkpaM2dBNVV1ajl4MEU0am9VOTI0aXlkMURvZVkyS0M2Q0FjUTRHN3N1XzNrQmlvT0dSaFU4Nk9WeTIzcUNWRVRfUmFaTXEteGRtSTRqQy1sU1p2V3hBaFA4VWJYMG9nZllRc3FXSTMtbW9lUnRraEItX1o3UQ?oc=5"
+    "https://news.google.com/rss/articles/CBMi1AFBVV95cUxON185cUZ5S2lEMlh6ZkpmU3dseHV0eE0zMWZQS2kyRGtHeHNGOW5ZQk5jTkFpeEZhb2J2V2lyRndLSEpFRWdNUGFNUHpEWkwzM1dTajJEQnpHSFJpaWtkRkpaM2dBNVV1ajl4MEU0am9VOTI0aXlkMURvZVkyS0M2Q0FjUTRHN3N1XzNrQmlvT0dSaFU4Nk9WeTIzcUNWRVRfUmFaTXEteGRtSTRqQy1sU1p2V3hBaFA4VWJYMG9nZllRc3FXSTMtbW9lUnRraEItX1o3UQ?oc=5",
+    "https://www.invenglobal.com/articles/30663/starcraft-ii-arcade-map-publishing-stays-disabled-a-week-after-malware-scare",
+    "https://www.invenglobal.com/articles/30662/meccha-chameleon-hits-22-million-copies-as-lemorion-reveals-a-new-competitive-game-and-penguin-hotel-3",
+    "https://www.invenglobal.com/articles/30661/asgc-projects-20000-game-industry-job-losses-in-2027",
+    "https://www.invenglobal.com/articles/30660/lck-puts-both-dplus-kia-league-slots-up-for-sale",
+    "https://www.invenglobal.com/articles/30659/nc-secures-a-china-launch-license-for-guild-wars-card-game-mistbound"
   ],
   "title_hashes": [
-    "079ad02ec5c60f89262ea4ed4f0e7602",
-    "c638f0a645d18090f48f2c6347ecba7f",
-    "289ee5e0aa5c27969fe6f36d197cc870",
-    "508ceafc6a94d079fa80ae5f54d0ecae",
-    "8b8d72cf34f9e2a57e4c93c1908a2ae3",
     "96386a7a80ded5e9c7e01c9997eb817c",
     "783699edafac1614bf521496943c84fd",
     "8a9678f9826caeb068cf58f4d414d0b0",
@@ -16001,7 +15996,12 @@
     "04cfc1b3f5c9d77d1ba00b1180c25cd2",
     "81dd068e8dd68c104c55d22807cd1867",
     "0779f3129a4eeaa80975ddc3d4389e9f",
-    "df64ff52184cf85d7723e1c640688f05"
+    "df64ff52184cf85d7723e1c640688f05",
+    "c918100858a009dc60f06267dfd02abe",
+    "6089dcfc4deae356759716e887456fa0",
+    "0126323196455d2d2f91d62f7296de66",
+    "3ee09e8c00f1d57ea6e2b3659c3c707f",
+    "a2c01f1ea7b26645ce9a9d0f656eb2c4"
   ],
   "transfers": {
     "pages": {
@@ -20710,154 +20710,6 @@
   ],
   "recent_fingerprints": [
     {
-      "t": "000 2 5 500 achievement action awakening ceo copies dragonsword felt goes has hound13 impossible jungsic nintendo once open park playstation ropie rpg says sells sold studio switch that versions who works world",
-      "ts": 1798577243.548638
-    },
-    {
-      "t": "3d blender builds consumer drop explorable first generates gpu has into large model mundus one open panorama photos ready released runs says scenes sin source speridlabs text that unity unreal world worlds",
-      "ts": 1798577246.8445764
-    },
-    {
-      "t": "17 2026 22 28 4 5 6 active alinea auto averaged both charts christmas consol daily day dec dominates estimated estimates grand gta million over players playstation theft topping user week xbox",
-      "ts": 1798577250.1754267
-    },
-    {
-      "t": "4 attacker broke carbon christmas cloud code copied copies cyber environment gemini google hosting hydrogen into intrusion its models obtained over says standalone suffered testing two versions when",
-      "ts": 1798577253.5228975
-    },
-    {
-      "t": "2039 4a ahead appears branded company developer founded games has kyiv labels limited malta metro minis now officially organization registered russia series studio undesirable",
-      "ts": 1798577256.8776624
-    },
-    {
-      "t": "after alleged appeared away being chief collection commands computer dedicated dur halo issue master mcc multiplayer not now opponent play player players reddit run said security server stay their user warned warns",
-      "ts": 1798577262.1864343
-    },
-    {
-      "t": "0 2 20 3d 7th announced arknights brings developed end endfield free game gryphline has hypergryph island january landship launch pallid play playing real rhodes role rpg strategy that time version will",
-      "ts": 1798577265.5617762
-    },
-    {
-      "t": "ahead astralis circle dawy departs expected his inner leaves move rifler team ukrainian",
-      "ts": 1798577269.0226126
-    },
-    {
-      "t": "10 2026 appeared back days everything first games gaming gem here hidden impossible insider keep make post should sure ten these video you",
-      "ts": 1798577272.3118536
-    },
-    {
-      "t": "10 2026 added available being best games many more must nintendo online play post should still switch there these think while you",
-      "ts": 1798577275.6062503
-    },
-    {
-      "t": "2026 8217 appeared best biggest but caught first games gaming good guard had hit hits how insider lot off plenty post surprise that they which",
-      "ts": 1798577280.568413
-    },
-    {
-      "t": "11 2027 21 32 american championship dates esports four league leagues makes north pgs phases places plus points pubg puts regional roadmap safe separate spots team that total world",
-      "ts": 1798577283.9113889
-    },
-    {
-      "t": "believes benefit boss both comeback companies competition executive former giving layden longtime make more playstation rooting says shawn sony stronger that ultimately wants will would xbox",
-      "ts": 1798577287.2871895
-    },
-    {
-      "t": "10 after all almost audiences broken christmas coming count debut during ever finding free has highest holidays its launch nearly new platform play player reaches record social steam still ten time vrchat within years",
-      "ts": 1798577290.6395695
-    },
-    {
-      "t": "activity after center chief cla claims collection commands computer during found hackers halo has itself master match multiplayer online player ran reported scare security suspicious their",
-      "ts": 1798577293.9310312
-    },
-    {
-      "t": "8217 advanced again aimbots allows apex cheating console could discovered enable find getting hackers have jailbroken legends new once pla problem ps4 reportedly software that them use wallhacks workaround worse",
-      "ts": 1798577298.9114645
-    },
-    {
-      "t": "abandoning backlash behind clear developer generative growing has intention its making marbles pixel refuses responded responds stop stream studio surrounding technology that use using",
-      "ts": 1798577302.2044454
-    },
-    {
-      "t": "affiliate after angeles body cost decided esports european event federation federations flagship games gef global have its leave los national over plans postponed repayment seek seeks six withdraw",
-      "ts": 1798577305.5381708
-    },
-    {
-      "t": "1 2027 asks befo before betting club clubs cup declare esports fixing form foundation handing makes match million money out owe players post program sanctions sponsors unpaid wages world you your",
-      "ts": 1798577308.8938642
-    },
-    {
-      "t": "000 58 96 after arrow autumn clip clips cs2 ended ends episodes even german has its post show team though tripled views weekly weeks youtube",
-      "ts": 1798577312.2177184
-    },
-    {
-      "t": "000 10m 7 92 about american behind business cash college company crore destro dissolved end esports had has india indian its mogo post raised september shut signed then",
-      "ts": 1798577317.1728091
-    },
-    {
-      "t": "app can data global its lets lists new now opt out personal players playstation policy post privacy sony train updates way your",
-      "ts": 1798577320.4261901
-    },
-    {
-      "t": "cenat chat clip elite expensive gamepl gameplay give goal how kai like make need not ordinary people post return setup sharing skill streamers them voice watching worth you",
-      "ts": 1798577323.7020857
-    },
-    {
-      "t": "413 admitting after artwork bad days favourite five got its logged marbles more negative post reviews said seven some steam stream than twitch uses years",
-      "ts": 1798577327.0042775
-    },
-    {
-      "t": "after angeles bosnia croatia esports federation federations games global herzegovina its jordan leave leaving los montenegro national norway post postponed six slovenia",
-      "ts": 1798577330.2934132
-    },
-    {
-      "t": "100 19 asia can cities compete connections cs2 indian its league limit meet most ping players post pro queue solo takes team tested without",
-      "ts": 1798577335.188566
-    },
-    {
-      "t": "2027 advance already before changes check expected features february fire forward free here looking march ob57 off opening out players release server try upcoming update",
-      "ts": 1798577338.5028977
-    },
-    {
-      "t": "28 basketball big college december games has here overall picked picks plenty record season started that there this week will year",
-      "ts": 1798577341.8193753
-    },
-    {
-      "t": "2026 2027 after breathe down expects faker fans has healthier healthy him himself laner left little livestream look mid modest more rela room set slow slower soop stay t1 target that told trophyless wants year",
-      "ts": 1798577345.1368575
-    },
-    {
-      "t": "accounts attacks christmas claimed control hack has hits including johnqt lost method munchkin nrg one other over person pros says sentinels several skuba t1 their valorant wave weekend",
-      "ts": 1798577348.487231
-    },
-    {
-      "t": "adrian allwyn appe betting brands chief data former group hires its joins lead leovegas lottery move one onto platform post prepares product tipico vella",
-      "ts": 1798577353.513352
-    },
-    {
-      "t": "cs2 dust2 every failing filmed fixed grab has jump known ledge mid random rifler ropz says seemingly servers subtick tickrate time vitality well work would xbox",
-      "ts": 1798577356.7760174
-    },
-    {
-      "t": "1 2026 best but cache cs2 eight four furia had major map maps one only rate topped vitality win won world",
-      "ts": 1798577360.0171251
-    },
-    {
-      "t": "1 2027 all already can decides early five fnatic get have invites last one online qualifier still they three tier two whether",
-      "ts": 1798577363.2818768
-    },
-    {
-      "t": "drofan esports giantx itero join koussay nbsp set sheep sources",
-      "ts": 1798577366.766801
-    },
-    {
-      "t": "2027 cblol ceos esports idl join kabum nbsp set sheep sources",
-      "ts": 1798577371.6160054
-    },
-    {
-      "t": "2027 axelent esports join les melilla nbsp sayn set sheep sources thomas titans",
-      "ts": 1798577374.8620062
-    },
-    {
       "t": "30th abyss black character december dedicated desert hyperboost mobile pearl players progression returning reveals server unveiled world",
       "ts": 1798595168.5163763
     },
@@ -21020,6 +20872,26 @@
     {
       "t": "100 2026 24 after chart deadlock finished games gold group invite makes missing most played steam still top year",
       "ts": 1798620271.3519409
+    },
+    {
+      "t": "after arcade blizzard cannot custom disabled feature files have made malware map maps off over player players publish publishing scare shut starcraft stays still suspicious temporarily through uploaded week",
+      "ts": 1798648395.503682
+    },
+    {
+      "t": "092 2026 22 29 3 627 chameleon competitive copies december developer fiscal game hide hit hits hotel indie japanese lemorio lemorion meccha million new paint penguin reveals said seek sold year yourself",
+      "ts": 1798648398.927412
+    },
+    {
+      "t": "000 20 2027 always asgc community could estimated find first forecast game games global group helps industry job jobs lose losses people projects supporting that their",
+      "ts": 1798648402.4425292
+    },
+    {
+      "t": "2027 accept aims both champions deal dplus formally has intent january kia korea launched lck league legends letters process puts sale sign slot slots will",
+      "ts": 1798648405.8127701
+    },
+    {
+      "t": "card china country developed developing game games guild has launch license mistbound need official outside secured secures wars",
+      "ts": 1798648409.2424178
     }
   ]
 }
