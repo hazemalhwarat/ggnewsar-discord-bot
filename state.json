@@ -1,10 +1,5 @@
 {
   "urls": [
-    "https://www.invenglobal.com/articles/29702/gt-world-series-2026-world-finals-heat-up-tokyo-with-honda-racing-joining-as-official-partner",
-    "https://www.invenglobal.com/articles/29701/regulatory-rationalization-committee-to-consult-with-ngcc-and-grac-after-receiving-9-game-industry-proposals",
-    "https://www.invenglobal.com/articles/29700/blue-archive-updates-main-story-part-2",
-    "https://www.invenglobal.com/articles/29699/bonfire-studios-to-close-arkheron-shutting-down-dec-31",
-    "https://www.invenglobal.com/articles/29697/sesisoft-officially-launches-cheonsangbi-m2-on-pc-and-mobile",
     "https://www.invenglobal.com/articles/29698/the-first-descendant-announces-armis-retirement-and-melee-combat-overhaul",
     "https://www.invenglobal.com/articles/29696/beyond-level-60-to-level-61-fast-growing-infinity-server-rankings",
     "https://www.invenglobal.com/articles/29695/polyphony-ceo-yamauchi-manufacturers-including-hyundai-requested-gt7s-ev-mode-first",
@@ -7999,14 +7994,14 @@
     "https://www.invenglobal.com/articles/30625/onestore-brings-onedrama-to-onestory-and-story-global",
     "https://www.invenglobal.com/articles/30624/cookierun-kingdom-puts-anniversary-concert-tickets-on-sale-dec-30th",
     "https://www.invenglobal.com/articles/30623/koongya-restaurantz-roblox-contest-names-11-winners",
-    "https://www.invenglobal.com/articles/30622/ai-cloning-fears-push-indie-developers-to-pull-their-demos"
+    "https://www.invenglobal.com/articles/30622/ai-cloning-fears-push-indie-developers-to-pull-their-demos",
+    "https://www.invenglobal.com/articles/30621/humans-are-so-stupid-meta-ai-chief-alexandr-wang-told-founders-ai-will-make-them-obsolete-leaked-audio-shows",
+    "https://www.invenglobal.com/articles/30620/girls-frontline-the-lunasia-covenant-opens-pre-registration-as-sunborn-targets-a-first-player-test-in-the-first-half-of-2027",
+    "https://www.invenglobal.com/articles/30619/star-ocean-and-valkyrie-profile-studio-tri-ace-names-ex-sega-and-snk-executive-yoshiki-sugiyama-as-new-leader",
+    "https://www.invenglobal.com/articles/30618/deeply-shaken-microsoft-ai-ceo-mustafa-suleyman-says-ai-will-outsmart-any-human-by-end-of-2027",
+    "https://www.invenglobal.com/articles/30617/warhammer-40000-dark-heresy-delayed-to-february-25-as-owlcat-teases-a-wider-audience-reveal"
   ],
   "title_hashes": [
-    "b40aab8082cc37baacfd23c528aba2c3",
-    "c701b215ef09e973ff342578964af25e",
-    "7289317e88992bace1fc8f2c166bb2c0",
-    "29f700fc74ff5dbdb1d40918ad119c34",
-    "9d04f21a7b5bf73eb8c1f4bf1d103a9f",
     "89fa4942d40a464bf51d7f5b9dab3401",
     "dbbe452a831d93dbddb9815a17d01988",
     "5dcc5e28a481dd8405f49ba203261352",
@@ -16001,7 +15996,12 @@
     "001787abaa9a5e50c581a8e88a2fb819",
     "3f7690350c78716fd77413cd46dc0f17",
     "19466da3d84f8fb0a181d1e330f7658a",
-    "f9f50d5f23e7b20c483a24427c4ac6d8"
+    "f9f50d5f23e7b20c483a24427c4ac6d8",
+    "0c6ef0d9d89a20eecf2ea7fa2798c90b",
+    "b8fb9eb2781e41b6d5c04c3f2ee0ba72",
+    "1b344b5fe5da354dc467f2705171f10b",
+    "99168ff854512c7f3dbc5268973e7bee",
+    "405fa81a1c9bf18f303f3746b251e21c"
   ],
   "transfers": {
     "pages": {
@@ -21092,6 +21092,26 @@
     {
       "t": "12 2026 30 awards back biggest cloning demos developers fears few game games headline indie industry inven look out pull push shook stand stories that their this wed when year",
       "ts": 1798595201.1731148
+    },
+    {
+      "t": "according alexandr audio called chief founders humans leaked make meta new obsolete obtained officer recording room shows startup stupid that them time told verified wang will york",
+      "ts": 1798595206.035453
+    },
+    {
+      "t": "2027 account announced covenant english first frontline game girls half has lunasia network official opened opens player pre pve registration set shooter sunborn targets test universe",
+      "ts": 1798595209.3206415
+    },
+    {
+      "t": "ace behind director executive gotanda has its japanese leader longtime named names new ocean profile replacing representative sega series snk star studio sugiyama tri valkyrie who yoshiharu yoshiki",
+      "ts": 1798595212.5620904
+    },
+    {
+      "t": "15 2027 any capable ceo deeply end far feels human list microsoft more mustafa outsmart says seeing shaken smarter suleyman than that track what will",
+      "ts": 1798595215.8657224
+    },
+    {
+      "t": "000 2027 25 28 40 aud audience bring crpg dark delayed february four game games has heresy hinting inquisition january moving owlcat reveal teases that warhammer weeks wider working",
+      "ts": 1798595219.1763914
     }
   ]
 }
