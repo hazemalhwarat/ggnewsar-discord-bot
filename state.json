@@ -1,10 +1,5 @@
 {
   "urls": [
-    "https://news.google.com/rss/articles/CBMinwFBVV95cUxPVU11VWNfc0NkV1JGS25oZ19OeV9GZDZrUlplQnc0WlV1Q3JCSXFWSFhoT0Voa0dZZjdjNGVQWkMzTWFYdnNQWjB6blhTVmQyNmNHdnRudWRmNDJiN3lsbTcxbDBPUy1UWksxbElMNllhUGZZN2tSTlA3T1V1dkVpVk5EQlRyNjhfcW1WRlp4YWgyT2MyZXpuc19rZ0lQeVk?oc=5",
-    "https://www.invenglobal.com/articles/29706/from-projectors-to-ai-glasses-xgimis-blueprint-for-2027",
-    "https://www.invenglobal.com/articles/29705/jun-maeda-creator-of-clannad-and-heaven-burns-red-passes-away-from-pharyngeal-cancer-at-age-52",
-    "https://www.invenglobal.com/articles/29704/leaping-to-magic-deck-core-with-paralysis-and-silk-thread-a-look-at-awakened-bael",
-    "https://www.invenglobal.com/articles/29703/soop-to-host-starcraft-tournament-kevin-scrim-2-on-dec-910",
     "https://www.invenglobal.com/articles/29702/gt-world-series-2026-world-finals-heat-up-tokyo-with-honda-racing-joining-as-official-partner",
     "https://www.invenglobal.com/articles/29701/regulatory-rationalization-committee-to-consult-with-ngcc-and-grac-after-receiving-9-game-industry-proposals",
     "https://www.invenglobal.com/articles/29700/blue-archive-updates-main-story-part-2",
@@ -7999,14 +7994,14 @@
     "https://www.invenglobal.com/articles/30629/lionheart-studio-gives-20-million-won-to-goodwill-store",
     "https://www.invenglobal.com/articles/30630/samgukji-nanse-gyeokjeon-names-park-sung-woong-its-ambassador",
     "https://www.invenglobal.com/articles/30628/doubleu-games-clears-90-threshold-in-doubledown-tender-offer",
-    "https://www.invenglobal.com/articles/30627/kang-yu-jung-asks-esports-players-about-pay-and-prize-money"
+    "https://www.invenglobal.com/articles/30627/kang-yu-jung-asks-esports-players-about-pay-and-prize-money",
+    "https://www.invenglobal.com/articles/30626/lost-ark-removes-item-level-requirements-for-endgame-content",
+    "https://www.invenglobal.com/articles/30625/onestore-brings-onedrama-to-onestory-and-story-global",
+    "https://www.invenglobal.com/articles/30624/cookierun-kingdom-puts-anniversary-concert-tickets-on-sale-dec-30th",
+    "https://www.invenglobal.com/articles/30623/koongya-restaurantz-roblox-contest-names-11-winners",
+    "https://www.invenglobal.com/articles/30622/ai-cloning-fears-push-indie-developers-to-pull-their-demos"
   ],
   "title_hashes": [
-    "788a8de4c14c1c27177b9d5a8ef353da",
-    "4579f261903272680b4b68167338329f",
-    "ca38eb2acd8f58b6a93cf9d748ba1608",
-    "0dbb1660a045e52fe85ad7beeef0cc29",
-    "0107fb1adfbe1092b468345e60df4577",
     "b40aab8082cc37baacfd23c528aba2c3",
     "c701b215ef09e973ff342578964af25e",
     "7289317e88992bace1fc8f2c166bb2c0",
@@ -16001,7 +15996,12 @@
     "95bb078d8f8b3598c6adaf79b7092578",
     "1fb1c3ab2bb136705af37f1c67d4ce8c",
     "28b53fd512c6dfa8407f90e11807e592",
-    "6560195caf754704e4c64349c24b7b44"
+    "6560195caf754704e4c64349c24b7b44",
+    "c88de06ac4ac6ef6a3f8bbbe145d1d75",
+    "001787abaa9a5e50c581a8e88a2fb819",
+    "3f7690350c78716fd77413cd46dc0f17",
+    "19466da3d84f8fb0a181d1e330f7658a",
+    "f9f50d5f23e7b20c483a24427c4ac6d8"
   ],
   "transfers": {
     "pages": {
@@ -21072,6 +21072,26 @@
     {
       "t": "30th about asks culture december discuss district esports fame hall jung kang mapo met minister money pay players prize protecting rights seoul sports their tourism",
       "ts": 1798595181.8907423
+    },
+    {
+      "t": "30th ark byung content december director during endgame game item its lee level lost maintenance regular removed removes requirements wednesday",
+      "ts": 1798595186.7689273
+    },
+    {
+      "t": "29th add bring brings december form global its novels onedrama onestore onestory platform said series short story that web webtoons will",
+      "ts": 1798595190.269971
+    },
+    {
+      "t": "30th 8 anniversary concert cookierun dec december kingdom kst puts rhapsody sale sixth tickets",
+      "ts": 1798595194.4989235
+    },
+    {
+      "t": "11 135 30th based contest create december entered games had high its koongya made mnb mostly names netmarble restaurantz roblox said school subsidiary teams that total winners wrapped",
+      "ts": 1798595197.897932
+    },
+    {
+      "t": "12 2026 30 awards back biggest cloning demos developers fears few game games headline indie industry inven look out pull push shook stand stories that their this wed when year",
+      "ts": 1798595201.1731148
     }
   ]
 }
