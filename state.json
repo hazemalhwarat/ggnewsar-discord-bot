@@ -1,10 +1,5 @@
 {
   "urls": [
-    "https://thegamehaus.com/college-football/college-football-bowl-picks/2026/12/07/",
-    "https://thegamehaus.com/college-football/college-football-playoff-picks/2026/12/07/",
-    "https://thegamehaus.com/mlb/mlb-offseason-grades-outfielders-catchers-and-dhs/2026/12/07/",
-    "https://thegamehaus.com/mlb/mlb-offseason-grades-infielders-and-utility/2026/12/07/",
-    "https://thegamehaus.com/nfl-draft/nfl-draft-prospects-in-the-2026-hawaii-bowl/2026/12/07/",
     "https://thegamehaus.com/college-football/2026-sheraton-hawaii-bowl-preview/2026/12/07/",
     "https://esports-news.co.uk/2026/12/08/lgd-gaming-come-from-behind-to-beat-second-ranked-parivision-at-dreamleague-season-30/",
     "https://theloadout.com/spider-man-beyond-the-spider-verse-trailer-shows-two-miles-morales",
@@ -7999,14 +7994,14 @@
     "https://www.invenglobal.com/articles/30651/unofficial-gta-vi-pc-port-vodka-discontinued-days-after-take-two-takedown",
     "https://www.invenglobal.com/articles/30650/russias-fsb-public-council-calls-for-state-regulation-of-video-games",
     "https://www.invenglobal.com/articles/30649/bushiroad-signs-capital-alliance-with-sbi-holdings-raises-234bn-for-tcg-growth",
-    "https://www.invenglobal.com/articles/30647/team-spirit-parts-ways-with-counter-strike-2-player-zont1x"
+    "https://www.invenglobal.com/articles/30647/team-spirit-parts-ways-with-counter-strike-2-player-zont1x",
+    "https://www.invenglobal.com/articles/30646/fortnite-chief-creative-officer-charlie-wen-leaves-epic-games",
+    "https://www.invenglobal.com/articles/30645/nintendo-to-make-image-recognition-partner-pux-corporation-a-consolidated-subsidiary",
+    "https://www.invenglobal.com/articles/30644/former-ence-counter-strike-player-roope-tomsku-simpanen-shot-dead-in-thailand-at-32",
+    "https://www.invenglobal.com/articles/30642/fans-revive-shut-down-ubisoft-shooter-xdefiant-with-open-source-battlecat-private-servers",
+    "https://www.invenglobal.com/articles/30641/mobile-suit-gundam-rg-xarx-zero-sets-april-2027-fuji-tv-broadcast-with-new-trailer-and-cast"
   ],
   "title_hashes": [
-    "2cd2a2eaf0947db72b73930c0de151c0",
-    "2cfe919353794fe38434737bb6d8485e",
-    "2c6d0123498c10693df9924f5d29be72",
-    "35cd75c71b6526fa543cddeaf4978fdd",
-    "04af7d90bd855b27a33d96f889e730d8",
     "da4899216e9ad12a83b17a40377401cc",
     "8e6ee60c5b05921e1ad9902b961fa302",
     "fbb0c795f35e6a73e6139ab780e728c6",
@@ -16001,7 +15996,12 @@
     "b2000935e5a7e7258d85a990a288091f",
     "5d57075352f31b50da7ca19c5082aeba",
     "77571921caff8471c6e233c35ace9ee2",
-    "9108f938533b5e8b2d7c835fd852fd23"
+    "9108f938533b5e8b2d7c835fd852fd23",
+    "408a68815877b6d67441ce8dafd1ddcd",
+    "dbfd357e591dc0d26f1e3e4a943e6822",
+    "f8f7c5a759371ce4c543cfbce632aeac",
+    "4c6a9cacc03c2b351b62850f0fcc096e",
+    "c1eca24acaa3b36b5153b8cb0494d37a"
   ],
   "transfers": {
     "pages": {
@@ -21000,6 +21000,26 @@
     {
       "t": "2 25th announced counter december formerly has myroslav organisation parted parts player spirit strike team twitter ways zont1x",
       "ts": 1798669874.7827
+    },
+    {
+      "t": "according change charlie chief creative developer epic fortnite games has his leaves left media officer official profile social wen",
+      "ts": 1798669880.079219
+    },
+    {
+      "t": "00 22 49 70 acquire additional agreed based consolidated corporation developer has image its lifting make nintendo osaka ownership partner pux recognition shares software stake subsidiary",
+      "ts": 1798669883.5301707
+    },
+    {
+      "t": "32 age been counter dead ence finnish former global has offensive pattaya player roope shot simpanen strike thailand tomsku",
+      "ts": 1798669887.0340943
+    },
+    {
+      "t": "arena battlecat christmas client community developers down fans free have open over play private project released revive revived server servers shooter shut source through ubisoft xdefiant",
+      "ts": 1798669890.4851234
+    },
+    {
+      "t": "2027 27 air anime april bandai broadcast broadcaster cast confirmed filmworks first fuji gundam have marking mobile namco nationwide new sets suit television that trailer will xarx yea zero",
+      "ts": 1798669893.8643525
     }
   ]
 }
