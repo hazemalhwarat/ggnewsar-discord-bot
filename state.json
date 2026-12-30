@@ -1,10 +1,5 @@
 {
   "urls": [
-    "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNVTB1dkc5empEbmFMQU1nNHBzQ3hya3BHUFoyM1VuaExHakpGeUNBT2l4YlVMWTZ5VGVra1VacHl4bjJnOGxLYnl1czI1RDQtRDI1SG5nMHg5dUZCbFZ6dXhCVVN3czZfczh1bUFwRmc2LWVjMThwUDB4emt3NHF3eEdJS29XX2ZFLUFITFJBWUhReVd3V1R5bXNRdUpNcjFoal9IamtTUEZ4ZE51aDlaSTBteVBYOVVnMlVJ?oc=5",
-    "https://news.google.com/rss/articles/CBMiTEFVX3lxTE82dC10S0R4d0tibVRnQnY0Y19fM2VvbWNvLTlFd1hxOTdTZVdEVlR6WVdHbmVSVGkyUERwdWkyOGtSVEFqRlBEYnN3QzE?oc=5",
-    "https://news.google.com/rss/articles/CBMilgFBVV95cUxPcjJVZmNUQVc3NUVoQ0JHUW5wWHl6WmttOWR2ZEkyWktKU0NhTUdFMDJSZV96elFzSEYtZXZ0dHpPNjAxSkxiZjJmMHVTNmpKVVR4YThGc0x0Qjc1N3RlUjhkZ1UyV1pZQ1BWUzF6eXVOZ1J6NnVUaUV0THRCSGQyaEIwX1hZSFFjOFd3djNmZWpFa0tGOXc?oc=5",
-    "https://pley.gg/cs2/everything-depends-on-their-major-run-banks-on-navi-changes/",
-    "https://pley.gg/cs2/kane-on-the-major-whose-first-two-stages-you-just-want-to-skip/",
     "https://pley.gg/cs2/sycrone-after-the-major-exit-its-not-the-same-mouz-that-you-saw-before/",
     "https://pley.gg/cs2/its-like-were-not-playing-together-donk-on-spirits-comms/",
     "https://pley.gg/cs2/gabe-newell-wanted-valve-to-sell-an-actual-knife-for-counter-strike/",
@@ -7999,14 +7994,14 @@
     "https://www.hltv.org/news/46331/n1ssim-returns-to-pain-as-igl-as-biguzera-takes-up-awp",
     "https://www.hltv.org/news/46330/gamerlegion-bid-rez-farewell",
     "https://gameriv.com/sick-gun-photos-kyedae-controversy/",
-    "https://gameriv.com/lol-ranked-rush-2027-rewards-ranked-changes/"
+    "https://gameriv.com/lol-ranked-rush-2027-rewards-ranked-changes/",
+    "https://gameriv.com/xbox-game-pass-ultimate-ea-games-leaving-2027/",
+    "https://gameriv.com/moore-threads-mtt-s180-96gb-gaming-gpu/",
+    "https://gameriv.com/xqc-ai-best-game-development-studio/",
+    "https://gameriv.com/marathon-cryo-archive-spawn-balance-changes/",
+    "https://estnn.com/cdl-schedule-major-1-qualifiers-eastern-time/"
   ],
   "title_hashes": [
-    "5d7a86e7bc2093be110b9c89b5b0447b",
-    "0fac1374736a740ef51d0aacff6db193",
-    "be3135509122b2a73bfa16851d5b2e9f",
-    "93518ef6dbae6857791dacda75449ac5",
-    "0ae6c76401c10038b8ecce018985a793",
     "1c9e163d06f61d239176c0a1d796872c",
     "b31b34c9d8274171265e8420a5b1e32b",
     "830c145c41f159006af33d231d922957",
@@ -16001,7 +15996,12 @@
     "e9195a8123ea172172eacae42094bcda",
     "3c21127a5db8c9fb3969e9e88f331fc2",
     "2bae3344ba6f1fea89fa3232d08472a6",
-    "2136e0b5269c3e60310b15e34ec1b6b5"
+    "2136e0b5269c3e60310b15e34ec1b6b5",
+    "b6e4b4798561748bb6c10942f86baf9f",
+    "7bd92265bb4e74d5c35152daff0741a2",
+    "fd6f11cd6ed1cd465956a08b88eabaf0",
+    "a0c67b45628c541e0d2ea3f6004d4d5b",
+    "b6757717f910e011dab09b8584836a48"
   ],
   "transfers": {
     "pages": {
@@ -20932,6 +20932,26 @@
     {
       "t": "2027 changes complete earn experience faster featuring games iron league legends major opportunity progression rank ranked reset riot rush season shaking skins special timeless var victorious visible",
       "ts": 1798648446.9744318
+    },
+    {
+      "t": "2027 25 access arts college early electronic few first footbal game games has including its leaving lose madden months nfl over pass play removal revealing schedule set subscribers that three ultimate updated xbox",
+      "ts": 1798648452.3749928
+    },
+    {
+      "t": "5090 8217 96gb capacity card chinese company featuring flagship gaming gpu graphics has its manufacturer massive memory moore mtt new nvidia packs rtx s180 threads three times triple unveiled unveils vram",
+      "ts": 1798648455.7346897
+    },
+    {
+      "t": "8220 8221 after artificial awards best creating development dozens félix game gaming has intelligence kick lengyel picked popular prototypes question recent reportedly response says streamer studio twitch xqc",
+      "ts": 1798648459.2967286
+    },
+    {
+      "t": "8217 about adjusts another archive bungie changes claymore community count crew cryo feedback following making map marathon match maximum mechanics pacing plans reduces restrictions restrictive round routing season spawn spawns symbiosis upcomi",
+      "ts": 1798648462.7072575
+    },
+    {
+      "t": "12 2027 42 8 all call cdl dates duty each eastern every february five january lan league major paris place plus qualifier qualifiers returns schedule takes time where",
+      "ts": 1798648466.1464422
     }
   ]
 }
