@@ -1,10 +1,5 @@
 {
   "urls": [
-    "https://www.hltv.org/news/46208/media-legacy-turn-to-luchov-as-insani-alternative",
-    "https://thegamehaus.com/nfl/nfl-week-14-picks-against-the-spread/2026/12/08/",
-    "https://thegamehaus.com/nfl/nfl-week-14-picks/2026/12/08/",
-    "https://thegamehaus.com/college-football/college-basketball-picks-week-of-december-7/2026/12/07/",
-    "https://thegamehaus.com/college-football/college-football-bowl-picks-against-the-spread/2026/12/07/",
     "https://thegamehaus.com/college-football/college-football-bowl-picks/2026/12/07/",
     "https://thegamehaus.com/college-football/college-football-playoff-picks/2026/12/07/",
     "https://thegamehaus.com/mlb/mlb-offseason-grades-outfielders-catchers-and-dhs/2026/12/07/",
@@ -7999,14 +7994,14 @@
     "https://www.invenglobal.com/articles/30666/go-korea-faker-fronts-korean-government-campaign-joins-iu-on-jtbc",
     "https://www.invenglobal.com/articles/30665/2022-worlds-champion-drx-files-for-a-singapore-listing-as-revenue-jumps-404-but-losses-widen",
     "https://www.invenglobal.com/articles/30654/tyloo-benches-counter-strike-2-awper-jee",
-    "https://www.invenglobal.com/articles/30653/dutch-court-bans-meta-from-selling-smart-glasses-in-the-netherlands"
+    "https://www.invenglobal.com/articles/30653/dutch-court-bans-meta-from-selling-smart-glasses-in-the-netherlands",
+    "https://www.invenglobal.com/articles/30652/okko-becomes-official-russian-language-broadcast-studio-for-esl-and-pgl-tournaments",
+    "https://www.invenglobal.com/articles/30651/unofficial-gta-vi-pc-port-vodka-discontinued-days-after-take-two-takedown",
+    "https://www.invenglobal.com/articles/30650/russias-fsb-public-council-calls-for-state-regulation-of-video-games",
+    "https://www.invenglobal.com/articles/30649/bushiroad-signs-capital-alliance-with-sbi-holdings-raises-234bn-for-tcg-growth",
+    "https://www.invenglobal.com/articles/30647/team-spirit-parts-ways-with-counter-strike-2-player-zont1x"
   ],
   "title_hashes": [
-    "173901fb10ab66952372f22ee59bee26",
-    "35c0f481774e6640f39eb7e94fabdbb8",
-    "503742bc56fa5f8e4ff9bf9e65afc4dc",
-    "63c03724334d28486889ffba2f0e0842",
-    "9affd7259b329fa7686148373a09769a",
     "2cd2a2eaf0947db72b73930c0de151c0",
     "2cfe919353794fe38434737bb6d8485e",
     "2c6d0123498c10693df9924f5d29be72",
@@ -16001,7 +15996,12 @@
     "cf51e56ce65aed815f5d3ae9e54f2080",
     "14f0b2b052be657b3c1448f3292a2e74",
     "10252ea8a44870f3dc3397dd92a2366a",
-    "e0ff5233265d6c2c5c5df366d2159732"
+    "e0ff5233265d6c2c5c5df366d2159732",
+    "f6f847c020cf583b3791f1283f78868c",
+    "b2000935e5a7e7258d85a990a288091f",
+    "5d57075352f31b50da7ca19c5082aeba",
+    "77571921caff8471c6e233c35ace9ee2",
+    "9108f938533b5e8b2d7c835fd852fd23"
   ],
   "transfers": {
     "pages": {
@@ -20980,6 +20980,26 @@
     {
       "t": "amsterdam ban bans barred breach court devices district dutch finding glasses has immediate law meta netherlands ordered privacy recordings sales selling smart using",
       "ts": 1798669855.552597
+    },
+    {
+      "t": "become becomes betting broadcast counter deal esl fonbet has language multi official okko partners pgl russian service signed streaming studio tournaments winline year",
+      "ts": 1798669860.6733885
+    },
+    {
+      "t": "after auto been days developer discontinued dmca github grand gta has interactive its notice port project removed take takedown theft two unofficial vodka",
+      "ts": 1798669864.1739688
+    },
+    {
+      "t": "called calls council country covering development distribution federal fsb games has public regulation russia security service state under video",
+      "ts": 1798669867.5859342
+    },
+    {
+      "t": "2 34bn alliance bushiroad business capital card company entered entertainment financial game group growth has holdings into japanese raises raising roughly sbi signs tcg third through trading",
+      "ts": 1798669871.0867336
+    },
+    {
+      "t": "2 25th announced counter december formerly has myroslav organisation parted parts player spirit strike team twitter ways zont1x",
+      "ts": 1798669874.7827
     }
   ]
 }
