@@ -1,11 +1,5 @@
 {
   "urls": [
-    "https://www.hotspawn.com/valorant/news/vct-players-multiple-regions",
-    "https://www.hotspawn.com/league-of-legends/news/lcp-2027-roster-tracker",
-    "https://www.hotspawn.com/league-of-legends/news/league-of-legends-and-tft-roblox",
-    "https://news.google.com/rss/articles/CBMigwFBVV95cUxOVExyb3RzNUFvNUlMa2hpRkJiMVNhSTJZRjlMbnJ0OFU5T2ZNb1hYMGJPc25UU21kdkhNSGRZWjhFaXVieHB0ZHptUlJPUWFoMTNKMlZhTWZ0U2NVWE5CWVI4THk1VmFmcXZ6YVZUa3BmUWVtOHZVNjB2ZWtja1NVQ09ybw?oc=5",
-    "https://news.google.com/rss/articles/CBMijAFBVV95cUxPYml6Q2U2M0dDREhlR3otSUNvMUYxbEh1VWdRTjZyN2h1VVhCZnQ1UGdOWUxPZU1LaW9QTlhOMWg0RXZydGx1TlQxSlhQbmNvT0ZrUG5Xb3JRbGtoQUhSdVJmN3Z5Uzk2UWZ5SGxRa05JSENTMDNRUnlOOV9DSV8tQ0dtWEtIdkplcEI0SQ?oc=5",
-    "https://news.google.com/rss/articles/CBMipAFBVV95cUxPWXU4aGxCWl93ZndVOFVwdlhuSlFMZC02S3VLZzk0bl9CNUVOYUt2Si1fRWpfaVIwdTlpaXc1Y29yWlJwakE0bWZUczlQdl9pLXpXaEx2MldxNWpkVVA1NENHeTZuT01FRHRJODR3NFNZODh4TG0wR2dYTnlxbnc3U1VMdEx4emY4dW9iZ1BHOVV5THBTMlZyRlozWEZNNktDYi1oYQ?oc=5",
     "https://news.google.com/rss/articles/CBMimAFBVV95cUxOWG1SaldHRnBOWmo5bXJnZTJOSU5mUHlFTWowUmpjTThIcHBWMVVLaG9WZjJyMWlPVDVzcURSbW1LMWlpQlVET1RycVpXVHBuNDBxUGlxekJGRHhoTmQtWjVIeWlIc2l1V0lXOWNGYkd1aVdob2FmSTRLZjcxaWQxa2QwOThQTWdJX3hFTG5Gb2pMa2haM2NJWA?oc=5",
     "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5qUUNXb2hEWGdTWDQ5T0N0cnFyQzhnenZSRmZFbUJVQk5ERUY0anNwNml4X1FWM1BvczhuS21UdGlEMTBsQnpjN3pfWVRSZ09ZZk45WlcydXNCV0RGY2hpdGd0M0JfZw?oc=5",
     "https://news.google.com/rss/articles/CBMisAFBVV95cUxPMElGeVR1eS1HZVMtbTlFM09yN0FnRGp5NEJ1OWZfUmwwSkNZSE84Z25qRGZiWkNmMkxYbHY5R19IN2RqVDg2X0FLRXRJQVF2a1JkS0NPdktXV3FSX0xqajNSX1ZvQWcyMVVOcF9iWUU5V2VrdzdwUTE0M180TVZrTmNQU0JjaTB5RnEtcDhmZDExSGhQZXo0c2Q1S25iak5RUEFIdjBQT1JVbmFyU0ZyZw?oc=5",
@@ -7999,15 +7993,15 @@
     "https://news.google.com/rss/articles/CBMibEFVX3lxTE9jXzZ6RWVWTFdaX1FROFhFR1ZNbThMVUhWQWtRWmV6RXpTSUoyZ3cyZEJXWlVmTmdXazJnMmpnOU9YRmpQdFZqeHEtWEhHamtReFBmVFRIRXl2X19UclVNX1hTS25PM1BwcTVsQQ?oc=5",
     "https://news.google.com/rss/articles/CBMie0FVX3lxTE9XSVdEQ3lmTUxjTzBQcDBvMGJPNXV1NjcyMUNXZ3FGMm5HRkNjdlFFVDlyOE5hSVUzVlIyYkdtZnRzVzVicTdEU1FMQXV3WmlzVzh2eWJVeV8wWE9RYXlQdVNiQVQ4N1FrUGZtWmJUMlVCZGJGYVBBalowUQ?oc=5",
     "https://news.google.com/rss/articles/CBMitgFBVV95cUxOTTFSSnBKUFZDNXNncGhGQko4LUp3SkpSVW5RZDFpY3htSHVVeVFmcWRBZ2w4SlBNUUFTVWxJX3k3c0RtVmhNUmwyS1BqY2NnR3pLMUt6eXl4cms3cE1zLTNCRUFuY0lsWjBWbDZCMG5NelU2WlFLOFh5XzJsdnZEWjRHYy16dExQRncwZURUSFlZc3BfM1U1Z3JNQ203ZG1XM1JNb1BDNkROdUhnZFRyeTM5dmtsQQ?oc=5",
-    "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPWVJaRWpqcENmYXV6eE4xQU1rZi01MWhyc2tSMFlabHhZSlNYd1BHQkZJX2VJQ3B6eW5yZlQxYTgyWndLaW1TV0dtbzNsWU1rV2tSSDMwaXNiWTEzV18zWk9lUVI4NFBSRXpucWJFMFFnMW5VeUtuLVlEM1BWR3pZQXpsWDZFcnY2YVlsNVhTODVOMmY3U1BvLXVTQW4yS3BPdllod0xfYW9aUllsSU80cFY1MWFkWWpITVA3TzFSSlhHTHJUYUk0WQ?oc=5"
+    "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPWVJaRWpqcENmYXV6eE4xQU1rZi01MWhyc2tSMFlabHhZSlNYd1BHQkZJX2VJQ3B6eW5yZlQxYTgyWndLaW1TV0dtbzNsWU1rV2tSSDMwaXNiWTEzV18zWk9lUVI4NFBSRXpucWJFMFFnMW5VeUtuLVlEM1BWR3pZQXpsWDZFcnY2YVlsNVhTODVOMmY3U1BvLXVTQW4yS3BPdllod0xfYW9aUllsSU80cFY1MWFkWWpITVA3TzFSSlhHTHJUYUk0WQ?oc=5",
+    "https://www.invenglobal.com/articles/30656/odin-q-live-action-teaser-sets-the-stage-for-ragnar%C3%B6k",
+    "https://www.invenglobal.com/articles/30655/lineage-classic-expands-the-tower-of-insolence-to-floor-60",
+    "https://www.invenglobal.com/articles/30648/black-desert-lifts-the-fitness-cap-to-70-and-buffs-pve-skills",
+    "https://www.invenglobal.com/articles/30643/lineage-w-adds-recipes-for-hero-armor-and-weapon-selection-boxes",
+    "https://www.invenglobal.com/articles/30638/ragnarok-m-introduces-cenia-and-boosts-new-years-dungeon-rewards",
+    "https://www.invenglobal.com/articles/30639/the-great-merchant-confirms-admin-takes-no-1-spot"
   ],
   "title_hashes": [
-    "8badc4b4cba8797bad3c927bfc10c5d9",
-    "db5156932fbf8f8dd9a2d8e0c7de042f",
-    "b16547383241b6ac8129086bc3b10a30",
-    "f72de5ee27cd06b00f1bb8c01f947f71",
-    "2938085ae2659d27b3c8efc1e507b963",
-    "0b05a8a428d5ca3a6b5caa87a656de40",
     "048b731211126f34b542aaba4134c16f",
     "c92a10324374fac681719d63979d00fe",
     "a974226c4de66dc40bc86addca1cfb8e",
@@ -16001,7 +15995,13 @@
     "e9c6805ffe9a5e9ec491a7794ba24cd6",
     "1a10e2ef295d1c2ef85c230c56196d57",
     "ecb35ece9e5ace36ff6c46986652bacc",
-    "352fe5abfae7c9a09e4b7d0f0bc3f605"
+    "352fe5abfae7c9a09e4b7d0f0bc3f605",
+    "ff8952936dc3984a546e330a506ade92",
+    "887e1a6c46b3603e0a7ee0eb15a52cf9",
+    "38c0e0d43bcf30bd6169a59999707cc5",
+    "5cc85eec3711a2df3c281a5d1e25774f",
+    "e6d47664c2d982400c1f37c069752b45",
+    "6f246eb9804af3e6d8b900efa062a994"
   ],
   "transfers": {
     "pages": {
@@ -20710,202 +20710,6 @@
   ],
   "recent_fingerprints": [
     {
-      "t": "29th character chat crack december district funeral held outside peaceful players protest requests seocho seoul service set six take technologies wreaths wrtn",
-      "ts": 1798549551.8669717
-    },
-    {
-      "t": "agreement announced champions deal dplus even extends has its kia korea lck league legends logitech over partnership remains sale slot three unresolved year",
-      "ts": 1798549555.2641912
-    },
-    {
-      "t": "2027 6th 9th annual ces consumer early electronics focus gaming hardware january largest las likely look new offers place practical puts show take tech time trends vegas will world",
-      "ts": 1798549558.7379696
-    },
-    {
-      "t": "after ahead beats bluespy card clones draw game generative has its launch lie official party post released roblox showcasing spread steam studios suggested using version video would",
-      "ts": 1798549562.2191637
-    },
-    {
-      "t": "000 1 11 15 2025 2026 5 69 76 about accounting content disclosed disclosures games generative jump launched more new number over pages releases rose steam store than that their triple using",
-      "ts": 1798549565.7105618
-    },
-    {
-      "t": "29th 5 according adds announced december ephemeros event fate grand introduces its lacrimation mobile netmarble new order release releasing rpg star that typhon wings",
-      "ts": 1798549571.0029125
-    },
-    {
-      "t": "agency content creative demand dips division doubts game gaming head its jun kim kocca korea levels new participation play player previous rate return said seong studios technology track urges will",
-      "ts": 1798549574.6617506
-    },
-    {
-      "t": "2025 2027 been chronicles content director fantasy final has ivalice kazutoyo launched mae maehiro prepared preparing rpg says tactical tactics team teases unveil unveils which will year",
-      "ts": 1798549578.0854037
-    },
-    {
-      "t": "29th china companies content culture december enter following force game government help industry joint jung kang korea launched launches makers minister negotiations other sports task tourism",
-      "ts": 1798549581.481711
-    },
-    {
-      "t": "2026 251 29th 383 adventurers ark december draws drew gods its lost more new release returning said smilegate summer than that update war winter",
-      "ts": 1798549584.8661537
-    },
-    {
-      "t": "29th added ahead anniversary character debuts december delta develops events game games genesis kicked legendary line meerkat mobile off rpg strategy third two war",
-      "ts": 1798549589.828348
-    },
-    {
-      "t": "29th 31st announced big booth brings comiket days december its japanese last origin place programming running sight subsidiary takes that three through tokyo valofe which",
-      "ts": 1798549593.2476926
-    },
-    {
-      "t": "29th 70 bang celebration december dream event fes free game global its kicks new notes off offers our pulls rhythm server year",
-      "ts": 1798549596.7042232
-    },
-    {
-      "t": "2025 4 all beat both bracket challenger china days dropped esl final gaming gives grand international map one runners season take team tidebound title twice two upper week win xtreme",
-      "ts": 1798549600.121242
-    },
-    {
-      "t": "14 2027 20th among aurora big continue cs2 event get has march missing mongolz named names not pgl place reading spirit team teams them łódź",
-      "ts": 1798549603.5100238
-    },
-    {
-      "t": "10 6 champion champions different end every exact game get handling happens have into lane level moment one over six some spikes survive take ten that them these turns ultimate who you",
-      "ts": 1798549608.4295468
-    },
-    {
-      "t": "6 8217 amp discovered dropped enter explained find gta headlines her house how location lucia mandy once out players post temporarily where",
-      "ts": 1798549612.0009758
-    },
-    {
-      "t": "2 2026 charts counter esports has leading league legends mlbb most post revealed strike tournaments watched way what",
-      "ts": 1798549615.4196284
-    },
-    {
-      "t": "2 8217 after belonging better castle conquerors control corruption destro destroy entire exile faction has interesting into karui league loot mass path players secured taken turn turning used weapon wraeclast zone",
-      "ts": 1798549618.810216
-    },
-    {
-      "t": "against artificial asmongold certain developers explaining expresse game goes gone happy has heated intelligence popular possibility rant replace replacing says see streamer them welcomes why zack",
-      "ts": 1798549622.2777572
-    },
-    {
-      "t": "5060 again alarming appears before bursts card catching circulating concerning fire flames footage geforce graphics into just makes media nvidia particularly reportedly restarts rtx seconds show six social tha twice video what within",
-      "ts": 1798549627.712175
-    },
-    {
-      "t": "8217 after allows attention attracting company data dedicated developme emails explaining how including information may opt out personal player players playstation policy privacy received renewed sony their training updated use used",
-      "ts": 1798549631.3007705
-    },
-    {
-      "t": "11 2027 2k25 aion claim closure date dates down eastern every first games goes more must nba new offline open playable pokémon refunds shutting stays still then time unite what which world you",
-      "ts": 1798549634.6966374
-    },
-    {
-      "t": "10 14 2027 aurora between but champi december decline down early field final furia have invited lead major mongolz navi pgl play possible rematch rest sets singapore spirit teams top turned vrs will łódź",
-      "ts": 1798549638.036687
-    },
-    {
-      "t": "2 30 africa african brief card championship christmas deadline december ean esports game ghana league one pan prime report shoestring silver studios time voice won world",
-      "ts": 1798549641.4309475
-    },
-    {
-      "t": "10 2026 8217 across biggest countries developments different dollar esports have industry might million missed more most much multi organisations partnerships prominent radar regions shaped than tournaments under you",
-      "ts": 1798549646.3295121
-    },
-    {
-      "t": "3 affected after command computer concerns dedicated during halo have mcc multiplayer opened people play player prompt rce report reported safe said server surfaced that their windows",
-      "ts": 1798549649.9869533
-    },
-    {
-      "t": "accounts alerts among certain chat claims could discord exploit games invites joining pcs play point put rce risk roblox safe sent spreading that through users warnings windows",
-      "ts": 1798549653.6778994
-    },
-    {
-      "t": "2027 6 amd boss card ces confirmed every gamers gta india intel ist keynote matters new nvidia post show stage take that time two what yet",
-      "ts": 1798549657.0558293
-    },
-    {
-      "t": "appeared club dated day deal dplus first kia lck league logitech more over post said same sell signs slot talkesport three unpaid wages would years",
-      "ts": 1798549660.9405124
-    },
-    {
-      "t": "15 39 7 8217 860 barely bestseller but carry denting flooding games half just label launches list more new november post steam than top valve",
-      "ts": 1798549666.8094227
-    },
-    {
-      "t": "2027 8217 amid banned bgis borrowed can caught controversies gets its krafton list money one out player post prize recent ringing rules serious squad take throw using whole",
-      "ts": 1798549670.1632562
-    },
-    {
-      "t": "alone appeared away beijing china enough first games isn its krafton license maker own post problem pubg run says seoul take talkespor tencent wants",
-      "ts": 1798549673.6283147
-    },
-    {
-      "t": "alike amongst arguably but casuals choice community continues counter criticism everyone face faceit frustrations growing most platform players popular professional professionals strike taking their upset why",
-      "ts": 1798549677.013351
-    },
-    {
-      "t": "182 2025 402 45 8217 about behind cents company dollar every game made marvel million post publisher rivals royalties sales that took went",
-      "ts": 1798549680.4378357
-    },
-    {
-      "t": "alongside appeared back beyn could creator deal down drx first five flashback him kiwoom may now post reportedly return set starting talkesport turned",
-      "ts": 1798549685.8630228
-    },
-    {
-      "t": "appeared casimba delulu doubled entering fir five games gaming has instant its july market more platform portfolio post since slots studio takes than win",
-      "ts": 1798549689.2717156
-    },
-    {
-      "t": "2026 advertising austria biggest countries european finland gambling limits markets month moved new open other passed post raised stories tax their while year",
-      "ts": 1798549692.643709
-    },
-    {
-      "t": "2031 821 best but casino could cut entertainment give host hosts human kind live new only operators payroll performers post rather than they treated way won",
-      "ts": 1798549695.9542422
-    },
-    {
-      "t": "000x 4 6 booster boosters builds coloured evoplay format four has jackpot launches moons other post release seasonal several slot slots studio this used winter year",
-      "ts": 1798549699.301391
-    },
-    {
-      "t": "2026 all blask brand casino danske denmark gambling has interest leads market more online post power rankings regulation search spil than three trends tripled while year",
-      "ts": 1798549704.66527
-    },
-    {
-      "t": "africa african agreement another booming deal describes games gives its key markets one operator post signs slot slots south studio which yesplay",
-      "ts": 1798549708.031544
-    },
-    {
-      "t": "big contract ends faze gr1ks his jboen leaving linked loan out reportedly return runs when",
-      "ts": 1798549711.3965664
-    },
-    {
-      "t": "33 apex captain doubts drops early expect expects have him his level might playing retirement still stop vitality when will zywoo",
-      "ts": 1798549714.6996741
-    },
-    {
-      "t": "5 better duelist ended even first jawgemo maps matches new official practice probably sayonara says scrims ten than vitality",
-      "ts": 1798549718.0712311
-    },
-    {
-      "t": "2026 2027 acs duelist fragger had highest joins kills most paper per primmie rex round season signed thai top vct who",
-      "ts": 1798549722.9946885
-    },
-    {
-      "t": "2026 83 behind end fell fifth final hltv last losing navi points ranking replaced spirit syph0 third vitality week zont1x",
-      "ts": 1798549726.3125105
-    },
-    {
-      "t": "40 algs all but championship changed coaching earned five has have name new one places player qualifying sapporo since staff team teams that their trios",
-      "ts": 1798549731.2583194
-    },
-    {
-      "t": "2027 esports falcons igl nbsp next niko sheep team what",
-      "ts": 1798549734.6229188
-    },
-    {
       "t": "000 2 5 500 achievement action awakening ceo copies dragonsword felt goes has hound13 impossible jungsic nintendo once open park playstation ropie rpg says sells sold studio switch that versions who works world",
       "ts": 1798577243.548638
     },
@@ -21124,6 +20928,26 @@
     {
       "t": "252525252520cup 252525252520world com esports football nbsp",
       "ts": 1798595230.5096395
+    },
+    {
+      "t": "29th action corp december games highlight kakao live odin ragnarök reel released sets stage teaser teasing three",
+      "ts": 1798620188.434339
+    },
+    {
+      "t": "20 41 50 60 awaits boss classic cougar drops each expanded expands floor floors gear has insolence lineage lord mummy piece through tower unique",
+      "ts": 1798620191.8443956
+    },
+    {
+      "t": "30th adding adds armor boxes december evening event gear hero lineage moving mysterious new recipes selection spawn times tree updated weapon wednesday winter",
+      "ts": 1798620195.2070513
+    },
+    {
+      "t": "170 29th added also boosts cenia company december dungeon eternal event five gives gravity higher introduces its level love mmorpg mobile new players ragnarok rewards run said that times usual will year",
+      "ts": 1798620199.1537068
+    },
+    {
+      "t": "1 admin administrator character compete confirms directly game great intervene leaderboard merchant players privileges spot takes took used where",
+      "ts": 1798620202.597443
     }
   ]
 }
