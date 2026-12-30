@@ -1,11 +1,5 @@
 {
   "urls": [
-    "https://news.google.com/rss/articles/CBMifEFVX3lxTE5tZmFZdWdvQXFlNkZPQUJvb2szelBZNXNnS0FOUWE3VXNadGJmeUJ5emktSDB4ejlYVTcwX1IweVdObjV6M3FyX29KUkxibE9KVnlZeGNTcmtTQ1VSMERnRFRnSDlZMF9rTldGengzWmdWRW9oNTQyMV9HZFI?oc=5",
-    "https://www.talkesport.com/news/arkheron-shutdown-bonfire-studios-closing/",
-    "https://www.talkesport.com/news/arc-raiders-pve-mode-ceasefire-snowblind-update-2-9-0/",
-    "https://www.talkesport.com/news/fortnite/fortnite-rendering-mode-switch-disabled-restart-directx-12/",
-    "https://www.talkesport.com/guides/minecraft/minecraft-jukebox-playlist-how-to-make/",
-    "https://www.talkesport.com/guides/gta-6-dundreary-65-chino-location/",
     "https://www.talkesport.com/guides/gta-6-scarface-easter-egg-little-friend-smg-tony-montana-car/",
     "https://www.talkesport.com/news/uk-social-media-ban-under-16s-may-2027/",
     "https://www.talkesport.com/news/valorant/blast-valorant-online-circuit-job-listing-riot/",
@@ -7999,15 +7993,15 @@
     "https://www.invenglobal.com/articles/30662/meccha-chameleon-hits-22-million-copies-as-lemorion-reveals-a-new-competitive-game-and-penguin-hotel-3",
     "https://www.invenglobal.com/articles/30661/asgc-projects-20000-game-industry-job-losses-in-2027",
     "https://www.invenglobal.com/articles/30660/lck-puts-both-dplus-kia-league-slots-up-for-sale",
-    "https://www.invenglobal.com/articles/30659/nc-secures-a-china-launch-license-for-guild-wars-card-game-mistbound"
+    "https://www.invenglobal.com/articles/30659/nc-secures-a-china-launch-license-for-guild-wars-card-game-mistbound",
+    "https://www.invenglobal.com/articles/30658/lineage-m-sets-january-2nd-start-for-weekend-special-crafting",
+    "https://www.invenglobal.com/articles/30657/lck-secures-sale-rights-for-dplus-kias-league-slot",
+    "https://insider-gaming.com/2027-gaming-leaks/",
+    "https://insider-gaming.com/insider-gamings-best-fighting-game-of-the-year-2026/",
+    "https://insider-gaming.com/stalker-2-dlc-trailer-uploaded-gsc-game-world/",
+    "https://insider-gaming.com/nudist-key-lento-location-gta-6-tiki-touchdown/"
   ],
   "title_hashes": [
-    "96386a7a80ded5e9c7e01c9997eb817c",
-    "783699edafac1614bf521496943c84fd",
-    "8a9678f9826caeb068cf58f4d414d0b0",
-    "1b1c2a283cecfb4ebc8001e8ab63a825",
-    "21050d50ea5c10d23577f4982c39eb78",
-    "417a478a2bace65fa41a21b46acb7745",
     "d76bcc16e0d27bcf2a303b17a4c776b3",
     "002056a7ad355d8eb64c1542cb0b0db3",
     "d1e28538c3b1ecf290cf13343f3b2a6a",
@@ -16001,7 +15995,13 @@
     "6089dcfc4deae356759716e887456fa0",
     "0126323196455d2d2f91d62f7296de66",
     "3ee09e8c00f1d57ea6e2b3659c3c707f",
-    "a2c01f1ea7b26645ce9a9d0f656eb2c4"
+    "a2c01f1ea7b26645ce9a9d0f656eb2c4",
+    "43ece18173fedff7e49b971b2ecbd194",
+    "a554567ecf52d2c8faba4c2511d57233",
+    "ed944aeb4968592a05570f2d609116f6",
+    "36f552c42c282122e45af601e602c8b3",
+    "fa837252087e53a5f0a4ca8dd16507a7",
+    "5733f9999ba79126d53425f3ee6bd744"
   ],
   "transfers": {
     "pages": {
@@ -20892,6 +20892,26 @@
     {
       "t": "card china country developed developing game games guild has launch license mistbound need official outside secured secures wars",
       "ts": 1798648409.2424178
+    },
+    {
+      "t": "1 2027 2nd 30 30th 4 6th battle crafting december every fivewednesday halphas january kst legacy limited lineage pouch recipe sets special start stone this uses wednesday week weekend",
+      "ts": 1798648414.4744182
+    },
+    {
+      "t": "30th champions december dplus follow issued kia korea lck league legends rights sale secures situation slot statement",
+      "ts": 1798648417.9248183
+    },
+    {
+      "t": "10 2027 announced biggest come everyone games gaming have hopes hoping leaks least many not post released some that there these true yet",
+      "ts": 1798648421.3052273
+    },
+    {
+      "t": "2026 8217 appeared best brought but excellent fighting first game games gaming here insider pick post some table year",
+      "ts": 1798648424.6961265
+    },
+    {
+      "t": "6 bar check early find gta how key lento location looking nudist out post should tiki touchdown you",
+      "ts": 1798648428.1342044
     }
   ]
 }
