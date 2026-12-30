@@ -1,10 +1,5 @@
 {
   "urls": [
-    "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPTFZzVFhuUUhDUUJTLU5xblRraUxHYjB6U19oOE93Rno1VXFCZXlfZ1QyV3N5V1NLckl5MDlKNFBfVVFEWDgwX21jRjZJYXY4RVRTc1ZHbTNrWlpkem1rd1Z1bzhGSVY3cGQ0R25CZ0JIQXdCSkwzN0N5TjRwMENTT0hQdHVsLUNaQjBHVkVpRGo1bm9Fdko2NzJma0s1X2traTk3eElzUFFjUQ?oc=5",
-    "https://news.google.com/rss/articles/CBMiswFBVV95cUxPLVQwSXl4VXJzQlRlZmlDM3pGd3BjSXp4Q3poaEpsR2hCWnZsT3hQcVM0WV9BNU5WUlBacVhhMk5kTkpJa1hUWGUxY0NEX1k3cEwyY1BxRG9Hdm8yVFVILTBDU213dVBSVzlBdWptOWJnZWVYUHhFczRmTEQxdGt5YWRJOU1lNlA4bkg3MlA3WmQ1NkItd3pVSFR2MW9TLU45UnMtbEVzUVBPeWZFRW5iSklGYw?oc=5",
-    "https://news.google.com/rss/articles/CBMijAFBVV95cUxPWjFFQ1RWaXFVRWpZOEJ6ZzRjMEFtWDdDc09aNTM0S2Zob1dvY3dyZ1hlOVZOYW5pTldDTU01WGNZRWlJYkl6eV9mNERuSFlNRU5JOGRXSWI3dkMydDN1U0pxYTkwTl9VbFB3TXFfWEdIRlJWV3d3OHJnVHlidDFhZ1c0TkpOSm9JVkhySg?oc=5",
-    "https://news.google.com/rss/articles/CBMihAFBVV95cUxQMV92eE5hWW5QMnpRNkpIWXdaY3NKc0l2UUhrblNFeDRnQTFTa05relhUMUpHVl9lMGZ4dkNsOUtGTG9mN1ZuaVFOVmRFNFRkeGdkdldZbVE5U3JqampPRC1kZnROTFBnN1hKSkZ6MmdhakU2ZmZjdDZDX3NoTUpGVFdxeTA?oc=5",
-    "https://www.invenglobal.com/articles/29729/20-second-limit-on-shield-rotation-introduced-in-tl-large-scale-pvp-balance-update",
     "https://www.invenglobal.com/articles/29727/black-desert-updates-new-treasure-ataniss-shining-bowl",
     "https://www.invenglobal.com/articles/29728/marvel-rivals-launches-second-half-of-season-11-on-dec-11",
     "https://www.invenglobal.com/articles/29726/gta-vi-now-playable-without-a-console-via-samsung-smart-tvs",
@@ -7999,14 +7994,14 @@
     "https://pley.gg/cs2/donk-faceit-is-dead-s1mple/",
     "https://pley.gg/cs2/cs2-xp-exploit-red-service-medal/",
     "https://pley.gg/cs2/m80-ceo-90-sticker-revenue-drop/",
-    "https://pley.gg/cs2/pgl-zero-debt-2027-payment-dates/"
+    "https://pley.gg/cs2/pgl-zero-debt-2027-payment-dates/",
+    "https://pley.gg/cs2/dawy-leaves-inner-circle-astralis/",
+    "https://pley.gg/valorant/vitalitys-sayonara-on-waiting-to-turn-18-i-am-better-than-everyone-here/",
+    "https://pley.gg/cs2/imperial-noway-chelo-out-felps-tomate/",
+    "https://pley.gg/cs2/astralis-fall-out-of-hltvs-top-30-for-the-first-time/",
+    "https://pley.gg/cs2/insani-hints-at-new-contract-navi-mibr/"
   ],
   "title_hashes": [
-    "44493d5364af11666f0d5c8aff050dc3",
-    "b73276215040d316c0c956c91142bc67",
-    "8c18fad16d3b068b014641825d1a2d03",
-    "042b3790a04be4ddebf222f2adf06056",
-    "874c6b171ac38222e0b3a4306ec1e09a",
     "5cb2b8762924bc4c5e56a29faa70d4a7",
     "6d43db70e2406d1059d33cfdd9a2db7c",
     "5b9035d088c9e4190f3f76447e54c9ba",
@@ -16001,7 +15996,12 @@
     "5682bbb42a529dbf0b612e8f05bf98c2",
     "b819344128dcaab9b45a1bb2413df975",
     "1a97790186eb5a342dda4e3097d1cbd4",
-    "57af2cee37468c3613878615fa0829fe"
+    "57af2cee37468c3613878615fa0829fe",
+    "76621f0e1304b11a015e2d91aecdbdd4",
+    "a8ce5727f36c8609aeb600559c6863c6",
+    "f6cb538fb39163a5cf75dfc386cdf2dd",
+    "579a1b5c7946e02e35c6010ef26b3bb9",
+    "d098dbfc92b960d5d31ceb9490fadcdc"
   ],
   "transfers": {
     "pages": {
@@ -21012,6 +21012,26 @@
     {
       "t": "2026 2027 ceo dates debt entering events everyone make paid payment pgl promises public says silviu stroie zero",
       "ts": 1798648524.6792626
+    },
+    {
+      "t": "after astralis circle close dawy expected has his inner leaves left months move next team three year",
+      "ts": 1798648529.8835838
+    },
+    {
+      "t": "17 18 annoyed best better could everyone had here not play sayonara says signed team than then turn turned until vct vitality waiting watching",
+      "ts": 1798648533.2368267
+    },
+    {
+      "t": "before blast bounty chelo felps imperial leave linked noway out qualifier replace reported them tomate",
+      "ts": 1798648536.6440625
+    },
+    {
+      "t": "28 30 36th astralis confirmed december ever exit fall first hltv lowest out ranking since staehr their time top world",
+      "ts": 1798648540.0354648
+    },
+    {
+      "t": "contract deal hints his insani linked mibr navi new out runs still team",
+      "ts": 1798648543.4389
     }
   ]
 }
