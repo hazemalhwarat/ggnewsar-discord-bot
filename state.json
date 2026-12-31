@@ -1,10 +1,5 @@
 {
   "urls": [
-    "https://www.invenglobal.com/articles/29757/netmarble-neo-director-jin-seong-gun-receives-presidential-commendation",
-    "https://www.invenglobal.com/articles/29758/supporting-domestic-indie-games-seeking-exposure-enchant-rallies-18-creators-for-stream-relay",
-    "https://www.invenglobal.com/articles/29756/play-ps5-games-without-a-console-the-new-playstation-portal",
-    "https://www.invenglobal.com/articles/29755/nexon-korea-co-ceo-dae-hyun-kang-nominated-as-new-nexon-ceo",
-    "https://www.invenglobal.com/articles/29754/smilegate-strategy-director-yeo-byung-ho-receives-prime-ministers-commendation-one-day-an-esports-tournament-in-pyongyang",
     "https://www.invenglobal.com/articles/29753/netmarble-neo-director-jin-sung-geon-receives-presidential-commendation-accepting-on-behalf-of-many-people",
     "https://www.invenglobal.com/articles/29752/presidential-commendation-caster-jeon-yong-june-the-way-people-view-us-has-grown-warm",
     "https://www.invenglobal.com/articles/29751/voice-of-esports-jun-yong-jun-receives-presidential-commendation",
@@ -7999,14 +7994,14 @@
     "https://www.invenglobal.com/articles/30675/gate-of-gates-details-outfit-and-stage-unlock-changes-after-beta",
     "https://www.invenglobal.com/articles/30674/not-even-an-evangelion-crossover-could-save-another-live-service-shooter-terminull-brigade",
     "https://www.invenglobal.com/articles/30673/kakao-games-helps-about-80-deaf-students-attend-rebecca",
-    "https://www.invenglobal.com/articles/30672/goddess-of-victory-nikke-adds-dorothy-goddess-for-new-year"
+    "https://www.invenglobal.com/articles/30672/goddess-of-victory-nikke-adds-dorothy-goddess-for-new-year",
+    "https://www.invenglobal.com/articles/30671/crimson-desert-enhanced-wins-four-awards-in-algeria-three-in-mideast",
+    "https://www.invenglobal.com/articles/30670/the-seven-deadly-sins-origin-adds-assault-mode-meliodas-and-kaynes",
+    "https://www.invenglobal.com/articles/30669/slotbound-creator-min-kim-earns-invens-person-of-the-year-award",
+    "https://www.invenglobal.com/articles/30668/think-you-can-make-a-better-game-than-concord-asmongold-launches-100000-ai-game-jam",
+    "https://gameriv.com/starcraft-2-malware-arcade-map-publishing-disabled/"
   ],
   "title_hashes": [
-    "261fbf85e75ec61c88be306215312007",
-    "9634915c115ba24270013e2a07b9c727",
-    "05c0fea66aea880e859401d46f1f2407",
-    "9e6ab116cd7edf551fe29dbdcf78d405",
-    "424f99dd5362970048ccd0eba6fa63e8",
     "7773dd5120a2678ba258415097170b7d",
     "f23eb352d9b4294b2972bf620b6f48bf",
     "fa6bcd77794000a7754c0d870995c14d",
@@ -16001,7 +15996,12 @@
     "00f9aa3114531fd74c294e5bb22780d7",
     "fdaa225998b0664591ca186a3fda4e9e",
     "25f5fdaa65a29500fc182aad448ec15b",
-    "e595560dad8cda90c8c3691723e7a9f6"
+    "e595560dad8cda90c8c3691723e7a9f6",
+    "55122df55f7dc6fe506fcac6f18d59b0",
+    "85323950f22a538cf6a1dcee1f8ddb61",
+    "d81e3047caf37d6bbf15f61540dc3283",
+    "ddff733722daae5047e0572bfcd4a81e",
+    "d1615c7c8b9537ddfcd51dd6fe45c5c8"
   ],
   "transfers": {
     "pages": {
@@ -21028,6 +21028,26 @@
     {
       "t": "31st adds announced december developed dorothy goddess infinite level major new nikke receive shift that update victory would year",
       "ts": 1798685883.4529305
+    },
+    {
+      "t": "abyss according africa algeria awards ceremony crimson desert east enhanced four gaming middle mideast one pearl release three wins won",
+      "ts": 1798685888.5171
+    },
+    {
+      "t": "31st action added adds amp announced assault content deadly december developed has kaynes meliodas mode netmarble new open origin other rpg seven sins that world",
+      "ts": 1798685891.7926502
+    },
+    {
+      "t": "2026 award awards companies creator earns game inven kim left made mark min name people person slotbound spotlight teams that their themselves this those who year",
+      "ts": 1798685895.1125555
+    },
+    {
+      "t": "000 1 100 2027 30 5 announced asmongold better build can cash competition concord dec game games initiative jam january launches make new online participants prizes starting streamer than think which will you",
+      "ts": 1798685898.4066014
+    },
+    {
+      "t": "8217 after arcade being blizzard custom disabled disables discovered distributed entertainment following game has malware map mode players previews publishing rece reported reports several starcraft temporarily through",
+      "ts": 1798685901.70286
     }
   ]
 }
