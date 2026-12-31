@@ -1,15 +1,5 @@
 {
   "urls": [
-    "https://news.google.com/rss/articles/CBMilwFBVV95cUxQWlJiODVYRFIwTDAza0I5M0dtbkxEZ3NfOC1BaDVjNG5MYXZmYWJra2ZlS2VQNTRFa3VkTTRMN1BvTDZMa1UwNjZzcnZndkJBMnVJYnhyLUtoVVZfX0FBbC1tVUtWUkYtZXo4R19QTmVleG8yaUh3MWlnXzU5ME9nY2d2VE5pUXJJY2s2dktZcXQ4UFgydUtZ?oc=5",
-    "https://news.google.com/rss/articles/CBMilAFBVV95cUxQRGVTWE5WQ0k5eG9vYThUOTZjcncxS3o4VjM3RWlXUDN3NFJqWHVoZFh3ZGRlWnlIZVMxaExVRjVDMmt1WTJKY2d3NkplUFRQY29WNnNMNWwyeUdpOTQ0TVpqTFF4Y0NDSEoza0VqNGNBc0I3bHBvZElmalVQMGRvQ29KUHJxaE9PSzNleTkwNDhEeVNO?oc=5",
-    "https://news.google.com/rss/articles/CBMie0FVX3lxTE9DR2VSUF9WSzdqSGE2c0kwc251eVlGWVBhMHl5NllxUU12dlV6cm9MTWFCTXlrQTNmYkFvWWJWVWw3U1NGeUZLaGtwVm5kQXBPMlpCS2VzdGRSck9XU0FtRVRaVkI3SGRhOEt4cmNzNzN4cS1zSjVkeVJicw?oc=5",
-    "https://news.google.com/rss/articles/CBMifEFVX3lxTE1SemlRNnkwZ2lHcXNRcEY3RDVZZjd1NmNvdlJHQTlHN2hneTVkT3RHMHR4LVlNTTA0Qm52Ml9FVzBreGs5Z3EyOExBOXFrcExwR1ppUnNFQU9JYThyNTJXZzBVaGw5OUZ4d3lKbDBjZVJBSnUwNGRxTjBwaVo?oc=5",
-    "https://news.google.com/rss/articles/CBMijAFBVV95cUxOVy1rcjc3bS1LeUsydm1PWExDRTk5MjdtekptUFNGNWtScVRoeHAyQVFid3pONzZOT0RrSHdHVEk4Z0x4VWRqMm9QMVI1YVlTU1V2QjEyUGJ0V2dxM2tzQndPSjh0cEU5T3Q2UFZXNHctVzY0bjVJZGhqVjJLZnBDSFN6WHFqamFQd0x0Ng?oc=5",
-    "https://news.google.com/rss/articles/CBMif0FVX3lxTE1kUUVYNDNjSVV0eXh2cG9UUU5VcTVLYmJUWml3Uk5PSjI3Z3IzanBPS2ZpZEpLRnloZmxVQThtZ2ZiMkNyV1I1UDBCblpmUjNrUC1mVHFwcjd4U1laazJVWkd2QmpDRTdNMDR0eFctaXQwa2l0N1ZmdW4wUlViR0U?oc=5",
-    "https://news.google.com/rss/articles/CBMid0FVX3lxTE94NmFITGpvbWd1LWpHYXRYRm1hR1ZXemZQclJQNG0zOUZCdG5EeHhyWjM4TktOTHVUaGpSV0tvUWN4RWdVYUFRUUxTS25jQzZlZkhnWS1KcEJVXzdBMTlFV3hsa0pZVjRjQ0gtQ3NTQVV2U2gycTFR?oc=5",
-    "https://news.google.com/rss/articles/CBMicEFVX3lxTE9rOVdEUFYyV3NoeTJXaHFKNjlWUHhiNTlmNDBHMExkaE1nN2NQUjVpUURCLXA4RnUwN19vQnJvdGJWQ3ByX2xFaFlUX2FHemxIak1tZHdIODUyZjhjLWRCdi1fR2szc0ljUVdBZjhzSDY?oc=5",
-    "https://news.google.com/rss/articles/CBMigAFBVV95cUxQZ09ieGF2MkRjYTBLd055RC1nZ2hoWmVLWVVYLVNqZUw2VWFBYnpva3VjTDEzQXIyYVlyOUtNTVlhZTUyaGl1clVvQnVxRmRSMXUweUd5UGxyTl9aVk1oWl81bVlDSTNTaDVJMTZObWJGX1ZRb21JX3RBVFZ5U21rdg?oc=5",
-    "https://news.google.com/rss/articles/CBMilAFBVV95cUxQWHQ3VURvQXhuRGRJY0h2Wm9nS3czTHJsZjBuSm5JcDZTOVI5TFZhWDNpSUZqWUJ1SDRZaVNWN0l5YWtjVUJ5RG51VGhnd09DeWNlbkNNc2JuV1J4bEwwNGtfVVdubEt2d192REhZYkpEaGdGWGtROXhBU2xyMHNuS0kxQ01aeHV4SnFod2hxUk85c0dL?oc=5",
     "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPMDJ5b2JGZ1d4a3JFb0d5TmhsTDVoRExrOVp6d3g2Y2tad3NVUWJLTmkxQkNIMFktVTJYUDQ4TXVrbXNTRjZBYUJOdWpqS0dIcWxoWTZ3aVdsWHF0QVZfV0hWbVB5S0dkVmlMc1A4VHVwbXc5ODhNeDFxMzMyRDdXN2VfdEE2T2RZV1FlLWVvem43TTRRUmhLSnB5a2UxSTFyUFplRmpwXzZWQQ?oc=5",
     "https://news.google.com/rss/articles/CBMigwFBVV95cUxQRmtoZ196cFpJUV9MMjJHYm4zVU9GTHdQcWg0QlIwdDhyRGFNUC1iTWhGbDlEQW1aaW5ldldENEQ5VkF4b2ZxYXlZMkh3cHFQWjUyWUN2NmdZdzFBYVpSQzZDbGJ2MXUwQzFNZVg1TnNNemtFNGxTV1J5X2VkRm56anF1VQ?oc=5",
     "https://www.hotspawn.com/league-of-legends/news/league-of-legends-patch-27-1",
@@ -7999,19 +7989,19 @@
     "https://www.invenglobal.com/articles/30678/star-sailors-adds-weekly-arena-seasons-and-a-three-star-partner",
     "https://www.dotabuff.com/blog/2026-12-09-understanding-midway-of-madness",
     "https://esportsinsider.com/2026/12/british-esports-wins-full-iesf-membership-and-a-vote-as-federation-rewrites-its-rules",
-    "https://www.hltv.org/news/46334/tyloo-confirm-z4kr-signing"
+    "https://www.hltv.org/news/46334/tyloo-confirm-z4kr-signing",
+    "https://www.vlr.gg/805941/kiwoom-drx-parts-with-flicker-xons-ngen-apex",
+    "https://www.nerfplz.com/2026/12/weird-pick-180-support-hwei.html",
+    "https://www.nerfplz.com/2026/12/most-overrated-champions-in-lol-10-that.html",
+    "https://www.dexerto.com/fortnite/fortnite-pro-huty-kicked-from-org-days-after-flipping-off-camera-at-fncs-globals-3414261/",
+    "https://www.dexerto.com/rocket-league/rocket-league-pro-kofyr-banned-from-rlcs-until-2027-after-allegations-of-inappropriate-touching-3414253/",
+    "https://insider-gaming.com/games-that-should-be-esports-in-2027/",
+    "https://insider-gaming.com/nyt-connections-hints-solutions-december-31-1299/",
+    "https://www.esports.net/news/gaming/faceit-permanently-bans-father-of-auroras-nine-year-old-cs2-prospect-shalun/",
+    "https://www.talkesport.com/news/esports/t1-jd-gaming-leave-overwatch-world-champions-disband/",
+    "https://www.talkesport.com/editorials/state-of-indian-esports-2026/"
   ],
   "title_hashes": [
-    "638e00dab0b8640c817f9a5dd1b692d8",
-    "b159e9d8592408e84f3c51400f66741e",
-    "297d493e982071cfd7a64cf045a7533d",
-    "6e87a72a1557343b76ce2375bb668338",
-    "3e3a1742a594557ee4dc7a7388c9f42a",
-    "41084a96639dbb5aed930007da6b7707",
-    "0e761e74657d471bb85839a1f3bf7517",
-    "729a4dd645db3b9fe6dcb5b9da09b418",
-    "10c7d900b42e6292e92576b524c90c8d",
-    "067a8af6f7f8952509df664b493a3b13",
     "58da8c7deba7b886c5e4efb9df8dc637",
     "0529d89e43c63949a0aad789f7a9657a",
     "9ae313c2bed8a37e3713fd606279c3f4",
@@ -16001,7 +15991,17 @@
     "3ee4a40f9d4f98b123f5d267cb8f3ba3",
     "facfa43800aa540862eee3ee1a73d687",
     "8098ded35aee76a04658fcd7530c8b2f",
-    "2fd46e6f5d55ac6e86af89920565df17"
+    "2fd46e6f5d55ac6e86af89920565df17",
+    "e9c1bbd6dbdacb98bb60a2667bb0dc3e",
+    "1c4e46ca30d2b6a807ffe1d3ba4f1e4d",
+    "49863695fc88c2cd541bfea5b9bd849d",
+    "edf264cc1e4ffbd315c01abb4150a3f1",
+    "3ceee4608d60be3e20a2f7c322541188",
+    "3f42271caba4ba1122de624e7e47733b",
+    "5f993ca0b0b2ecf7010abc716d4be6e9",
+    "dbb6bf9078671fdadd4f3a2c7e748278",
+    "ad3c63b4d4ccfd4fa8e8d579cc063266",
+    "8c86d9791562e5cfb430a6c735be5576"
   ],
   "transfers": {
     "pages": {
@@ -21108,6 +21108,26 @@
     {
       "t": "after awper challenge chinese confirm embarks lynn new over seven signing tyloo vision years z4kr",
       "ts": 1798711503.2155862
+    },
+    {
+      "t": "after apex big drx flicker fourth horizon kiwoom krx ngen parts shift xons",
+      "ts": 1798711508.5156438
+    },
+    {
+      "t": "2027 8217 appeared become been esports excel farming fir games have here like love major microsoft post see simulator some video",
+      "ts": 1798711511.947749
+    },
+    {
+      "t": "abuse age alim applies aurora banned bans case cs2 detailed explanation faceit father gaming has how its nine old permanently platform prospect shalun sovetov tests without year",
+      "ts": 1798711515.337745
+    },
+    {
+      "t": "25 about after closed days disband disbanded follow gaming have hours its just later overwatch own post roster t1 team their three title winning world",
+      "ts": 1798711518.707263
+    },
+    {
+      "t": "2026 2027 abroad arenas build can esports filled indian isn its jagasia jaipur japan karan nalawade pathak players post pranav rohit rushindra showed sinha take tell what who will win yet",
+      "ts": 1798711522.1278238
     }
   ]
 }
