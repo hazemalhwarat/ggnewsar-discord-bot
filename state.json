@@ -1,13 +1,5 @@
 {
   "urls": [
-    "https://news.google.com/rss/articles/CBMidEFVX3lxTE95MUNBVWpnSTlpLTFod3poQTg5RFIxemYwaldhYk1nMjRaZ1dLVU1QTzF5ODNFVUVHRnNKa0JMUE1WelVaOGRBMk83ZUFTTUs5R2xJaV9vbm9pX3kxMzFubGpPUEI3UXoxVDdiT3lual8tVXBG?oc=5",
-    "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOUmY2SXJXUGtreWZFREpsbzFsMW5oZXNWMDdkTDFNUlVnT1ZBWkNnbENyVEktY25qdENYcXdoeVUyS1NmSzRwXzN4cGRuQU5wY05YV3BwX0MyQkdMUTVnSGZ3Z2ROamRaVzI2eTE1Rk1aaGtEeEhtUGhTWTBkd28xeTA1OEIxeHpIeXhhc1VrSDJNVTdCbnl0Ukw4N3ZUY2F4S182LXVnWE03M2JxRHdiRTR1X01Gb3ZlbmNENXEwV0tQRFJwOGhxR2tqbUlUeGNlSEtVYUJJZnFzZw?oc=5",
-    "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5FaWZ2RFNzX1dOWjVqN0syaTFXMkVRTE5Gemdpc0xQYjdGdnNQUWdYdjBWSkYtZURXUnZiZVRtel80SnZnT2xZME52ZWJ4QXEyVnotUFJrVTVvZEdYeVFvbVVpaw?oc=5",
-    "https://news.google.com/rss/articles/CBMitgFBVV95cUxPVjZHSVZfYVQtN3N1b192dHFBMU5LZWRlMHlhVmJURFo3TnplRWZTS1pTQk9XWEhMT2tEQmNRaWE0Q2J1Mlc2RGhaOE9pM3h2SXpYVzBYU20zNUJHNVV3cUNmaUhqVVZaTTJuZmc5blM5RW02VjFuUDV1bkJtVmFwXzEtQUxRT3E1cXdhQ2kxUnJtd0UwZTVNUldMQzhyX2VJR0pORnFCS1g0QllTTUk0Z2NEMUN2QQ?oc=5",
-    "https://news.google.com/rss/articles/CBMisAFBVV95cUxObC1WbnRBSy1pN2JYUDc1LXdBaV85d3VmQ2c0Rmhma0hxQlA2bHBMcTc5Y1Q0cmItVXFlRlVzR085N2cydUVWZGdtdVNqZGdQb0RVaE9qWWlMdnhqLWZtQ2VaMkUxNmJFUXNHZ3RncDlXSloyeTQzU0RxRllTUG1jMkFvVTd1OTd3WTk5dWJYd05VSWRsOVFublo0MWp3UUk0UEx0aWoyekRZV2k0RVM0bw?oc=5",
-    "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNWUVLZkFpdDBESHNpZU9EMHhQeTRJX1dnMzBhMHdNcTRrQkl5X1F6MVZla3hKM3hUYmFiMUxZeUptS0c2NFhfQklhc3RtUlR3ZkdkRGVaQlFSUklKSHVlRGxFMHN4QUFtUTlpWWVWT2FkNkdGMkszQUt5eTBnQ3NrZFpIV3NMbVRrNHdyUC1acHJLc3ZFbDVyRHlBZlBqb2FoZExfelBic1JFaVpKaklibzhIcFNtRUI1bTR4RUwzbzdFcnZzc3lMWXZvTzUzSlUwRUZ4aWFteXFocUJQcVRfY1pKYmpLZEk5anY2bjhFR2VIV1U0YmlR?oc=5",
-    "https://news.google.com/rss/articles/CBMipwFBVV95cUxNVFppWUF0OGN3dndSb1JtRUR6N3dUcU52NUFfbWRXd3FNS0FBUnhqWGNUc1RjTWxLdUN3d1BpTHJhZE96dENpdWMzSmNJR3pncHFFQk1YVWMxVEVCRHhlUmprdWNNN3lPYjFua0F1bEduMk44Y1dxdU5zOGZIMVBaU0c0UV9TelQyeGZnT3ZlbkU0NWtqQVdGaDR4V3l6cGxtQS1FdlVubw?oc=5",
-    "https://news.google.com/rss/articles/CBMimwFBVV95cUxPcWZlWTNSUndIR2k5MW5vb3RHWFUyS3ZWVlgtb2tXZDZhU3U2amJ0WWJpRlB5eERZc0lfTmYyVTg0SWxJU0xuWWZ5cEFzc2NLVkpONGlZMVhiZzljdVp6Q1VRdFpoU3BEbFcwOUY3VElYeWNBMEphYUtoaG8tSDZWaDdRaEdqOHVOdlptZmxhamRwdnp2VGx1LXRoc9IBoAFBVV95cUxOaS00bDUzS1NmSy11SGwwNnd4NnBfbW13YWF5TUtzeFhBV05ndlpZT3IwNlRKRnI5MnpRM0tCRVFacVZXNkpPckRRUGRLNDlMR1M4ellGLUFTb05UenF5VnV1VGtQanVYU28wamozQy1KUDFXdUR5Q0lmM1p6SE5xTVp3aE9xM2VZWFNFYWlwRjBET1paNmxNM21ZSXZ3cC1F?oc=5",
     "https://news.google.com/rss/articles/CBMigwFBVV95cUxQZmdrellhX0E4REQ2YVVLYVItbDFYbUUxaTllNmh3RWk4SXRFc01PR2VQaUtUTmtCcVJyc0o5TVEyWXZZcmlKNmxNdHAzWUtIM0o1eWR4RV9DS0lRMmNYUEJvM0dPX3lNbnVtT1FHWVc4Z2xzbkpmZnlLSndzY3BmYk9ZMA?oc=5",
     "https://news.google.com/rss/articles/CBMif0FVX3lxTE05amM0WmFsUHFsWThXSGJpUHJRZk1Kd0RnVmhVcVJQOERuY1JHcFRRczNiTVNoSVp4aFhpdnR6TkM3Ym5XZUpyY1hFLU1YcUY4VWp3VWZrTlVsdG5BRDdKRnA1TXNNR05Wdi1LYzNlc1pwNHlkRnp1WEhYTUxLdUE?oc=5",
     "https://news.google.com/rss/articles/CBMipAFBVV95cUxQZnRwcV9YcmdlOGpRYUhiQXN1cDhnTy1lMmNwcW4xRVVZLUtlRVNOVHg2QmlBZUJDUUNIcmQ0X1pENzdsUjBWemVBRDNBRTg4VHpybFh5bWswZkNGZnRtUUhrTFJCa2ZjTGduNGhaZ0lFV2JfR3JtQTlsaWEzaHY4b1l5cnBUc3dEWHpvS3ByQ1JhNTF0dVJiUlpuNWh4S1I3Z2lNaQ?oc=5",
@@ -7999,17 +7991,17 @@
     "https://www.hltv.org/news/46338/top-20-players-of-2026-spinx-12",
     "https://www.hltv.org/news/46337/mibr-bid-farewell-to-insani",
     "https://www.hltv.org/news/46336/lynn-vision-cease-operations",
-    "https://www.hltv.org/news/46335/dexter-announces-retirement"
+    "https://www.hltv.org/news/46335/dexter-announces-retirement",
+    "https://esports-news.co.uk/2026/12/31/rez-leaves-gamerlegion-luminosity-cs2/",
+    "https://estnn.com/ffxiv-heavensturn-dreambringer-minion-quest-rewards/",
+    "https://estnn.com/diablo-david-brevik-real-time-kitchen-vote/",
+    "https://estnn.com/algs-championship-schedule-eastern-time-groups-prize-money/",
+    "https://esportsadvocate.net/2026/12/drx-singapore-ipo-filing/",
+    "https://news.google.com/rss/articles/CBMigAFBVV95cUxQbHBHclhiX2Y0UldONzBOWjJGTHdiSUNEZjJKeEZUcEtQRzlnLUFwdTJBSm8tZ0pDLUdxQm9lRHZjb1NnMjBObkRGelRHRmZNSHFkSFdLUnB3dTRHeDQ3czh2b0dlYzJzTWx6blIyZVZBX0wxNDcxM3hkLW50MXo0Yg?oc=5",
+    "https://news.google.com/rss/articles/CBMijwFBVV95cUxQN2tkaUxETnlSOF9QRVZER1UzWHBtOEw3dUJzbVVHb1hTTklNUU1ONW1iYk9YZkIyakc4UVdDbXBWTnNlTnhFLXkydURRdUE5MXMwcDlHdnUwZXZ0U3R2UHgxc3hXV2RIUDZ3R2FNTTEzblhSRWtrN0k5V2V6Qm82Z0lxdnNjOE54TGtTOC1mRQ?oc=5",
+    "https://gameriv.com/t1-overwatch-disband-world-championship/"
   ],
   "title_hashes": [
-    "3caaf67cd2c743dc88bde86f8fcb311c",
-    "bbca4fae09d6b7ad828b3989f4e6e6f8",
-    "4ed50bce4b7c88a6cd6ba883afcc84f3",
-    "bcf750ca02f4d601177fe8e43d8796d7",
-    "17d8d6d18f3508fd42e702399b376125",
-    "deaf4bd28030886dcbbb6cb2cc5103a0",
-    "44d075673f5056bce97d108c3793c139",
-    "5371fc0574afc9284e8c352b2d3b8e3c",
     "e5c4c1fd5a2512627e98c90699f33c57",
     "b91fbc4d129a35c7ad4623b8b436a012",
     "03e78662f1e21e5cf3fdf690a109493d",
@@ -16001,7 +15993,15 @@
     "8b16f316cd86e52a01bf7e1f67da7fb4",
     "61678da664fd134ec107ddd2f50f021b",
     "32268f802b6ae58afaf87393ea754acd",
-    "156749947516b95cb5fea55cf4b8883a"
+    "156749947516b95cb5fea55cf4b8883a",
+    "e308c24129674d7bec6a0a88512ff701",
+    "90663736df3616e79cd08d097527b691",
+    "4ab3202e4e5a8d5288a9b8b2c77296aa",
+    "384b92116941c552875bfccae30283fb",
+    "2166026fc7c2b5e08595255f901eb603",
+    "f6e0b1cd9c02b9daf82ddde2c02cf5b8",
+    "315990ab9b21e8ee5441d0ed5b9f0920",
+    "71df81e7113d3b73e757615b97447d7e"
   ],
   "transfers": {
     "pages": {
@@ -20880,6 +20880,26 @@
     {
       "t": "2027 announces australian decided dexter hang has heading his into keyboard mouse retirement",
       "ts": 1798739659.1605546
+    },
+    {
+      "t": "after been continue gamerlegion has have leaves linked luminosity majors nearly next parted played reading rep reportedly rez swede team two ways years",
+      "ts": 1798739664.3818817
+    },
+    {
+      "t": "1995 based brevik built creator david diablo does explains feels few game hours its kitchen later lone lost made own stay still that turn version vote wanted way why",
+      "ts": 1798739667.8721948
+    },
+    {
+      "t": "11 2 2027 27 6 algs all championship coast east eastern every fans four groups how january leaves maps million one pacific prime schedule see session split starts time year",
+      "ts": 1798739671.3561802
+    },
+    {
+      "t": "according asking back cash company drx earns esports filed grow halves has initial investors ipo its korean losses money most offering organization outside prelimina public seeks singapore south that underlying",
+      "ts": 1798739674.8535566
+    },
+    {
+      "t": "25 after announced announcement bringing championship comes competitive days departure end esports exits has its just korean officially organization overwatch roster south t1 unexpected winning world",
+      "ts": 1798739678.2467833
     }
   ]
 }
