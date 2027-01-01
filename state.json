@@ -1,25 +1,5 @@
 {
   "urls": [
-    "https://news.google.com/rss/articles/CBMioAFBVV95cUxOWmVVMldSX093TVZUWjBIQmVKZVl3cVBqcE1IclhsMi02SmhwVFBQdTJHZTIzQWp5ZVc3b0J1ek12NFhEV0NLaWo0SXpMVHc0N1FpTzZMdi1rNEtEckM3MHlqX1dqVU5WU2ZrQklvSGpOcjVfZUJOVFBKRDQ5UkJtSnJWYXE3SkhYTFBsRHYyYldlSTFoX3JZTHFoZ0w5WTJa?oc=5",
-    "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9uVU1wUHFaQ2JDWHI3aHppejVfa2dRTnpDb2Y1cDA1dkRyb1BzYU1za0otZV9CWHRrYXh5X2NVT2pUVVNYTE5CZFlCN3NrYmpuRGFLU3hPUGtPZ2JrV0NpVg?oc=5",
-    "https://news.google.com/rss/articles/CBMimwFBVV95cUxORjRGWjJUQXlKWENDeTYtU25SbHBRcjNiRjV0ZkxXNEl1TEhUOTJuT2kwQTRnXzhGc2ZzMHpLMnFwRlFfMGl1WmxTVW5KN3VyVDVUcWhycGh1TTJRdEZTaU12TzJoQ2dnT0NyVW9mYXVpeHBIMzdIdnVtS19EQlhIUmdtR0FpZW5LTll2aXc5QUdpRGlXRUNQTGs3Zw?oc=5",
-    "https://news.google.com/rss/articles/CBMilAFBVV95cUxOdVJSUTctcHRfVTJHZGtuTzdBUml5ZVVrNm1yTzI2bk9jUWRiTWs0VGpycDNaUm45bHpFR2ZjRS1ZRmF6YVQ2WERHWlBDSU1kcWFTSk5VLTFzajNjQU5RZU1VQzE2dzB3Wk42MEFlVGZxUC1uQ0xqUmtYdTRmazN5QUFDN3Y4RFAtUmxjUFIwVEZ1NU5m?oc=5",
-    "https://news.google.com/rss/articles/CBMiswFBVV95cUxNZ3BCczlFa255Y01sMEtWZTY0eDNQWFdFcGtsNkRQSHRKb0RuN3o2MlM4TWZMdVVCYldXaE9WZ29mdmZjOUNGNW5nN1ZYZDZUd041Y29XRFRmb19zZE5UXzJsSk5Ld3JseER5WnFpbmo2Y25acGZQMktsQjZxRGVLQmRaQllLaEJHQ3NQeWpaa1ZXV210S0lmbFd3eHhHOGk3cTlrT2pwSFVUNHBwWVZ4U2huMA?oc=5",
-    "https://news.google.com/rss/articles/CBMirgFBVV95cUxQM3FmYmhudHR3V2ItR0FGUExEOUlOQWdvZVB5OVAwR3YzV05RdFBPWlIxV0t1TjgzVE5XbU0zZDJSa0FsajFxeFdqRFEyOHE2X2E5dzVOR0IyVG9UOW9SMDlGYXVrNHhNeUZEcjFXbFJveDJfNzdOTGJ5V2FuRkhKREdZTkM4MzduNDZrOWx5Tm9jazlzMnl0RGZZSzJMTU15NmdKRXlGQnlSdkFaSFE?oc=5",
-    "https://news.google.com/rss/articles/CBMiswFBVV95cUxNNVZDVktuNkpUOUNTekZrNWVUVzZDdEJlU3FkX3RTTThRYndEVENXeUZiTTlKODBWTkU0c2pqOTYtU0N0bHpXQnplN1pmcUY0WFpBNU1wd2FDNFdrNHZJSEg1dUJZTk1vVGJvOHZndGdEaXNCX1RwNUNqMzRXSHhiR1ZnWkdCZC0zSUM0NzZmWXUxUXdXTzhWSTNKQjNNZEU5bGxSSGdkWVJaVGZhRzNyYXotSQ?oc=5",
-    "https://news.google.com/rss/articles/CBMickFVX3lxTE9uZlFrRlV0azFDdUwwU3FiZzN5ZWlScWRHUnppbG1IUTQ0Wld5cGlXTi1VTHUxWkhLUDFJRjVZelJMOTZTaUtTbHViczY0VWtTRHl1YnZJOHYzTkRNd0pqV1RRRmw4TE92T3FkbzRDalFnQQ?oc=5",
-    "https://news.google.com/rss/articles/CBMimAFBVV95cUxPQ0o3VHpLeTJOU05yWWppMEYwU2EwZEdqZHdBUHlVT2ljT0VhdVdEdVFKS2hURW9LU0hHdWhZZnZrMV8tYk9JWTRnMTVxSmtfQk81ejBBR2I0MDRIaGJNU2NjRU5JWEVqUmlWc0pIQUMySE1UcnZGbjRMNDQ3WFI3WjkwUlVMdmdfZTZCZ0dncmZabE9EWGVLOQ?oc=5",
-    "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNcDV5ZV92WWtfaktWV3RmRS1BSFhIYzBpV3dScXh1am84eFNPODdUSlZ3MDBPb3ZYdWE3aWprYnM5WXlVZnFPWjN2eFAyOThEbmRBZWpUTWJ2M2d0Y3d0dERPamEzTnhPNlRVRjcxaURSanJpR2o1VVZpMkNSTmhUcTdqeG96OHNkRXEzT2V3YlRQdHdieVVaZGxaR2puWFdsbFJWRU5YUHo?oc=5",
-    "https://www.invenglobal.com/articles/29830/ark-dragontopia-launches-december-10-with-12-dragons-and-customizable-airships",
-    "https://www.invenglobal.com/articles/29828/drenched-in-green-a-tour-of-razers-singapore-headquarters",
-    "https://www.invenglobal.com/articles/29827/from-the-faker-collection-to-signature-editions-razers-design-philosophy",
-    "https://www.invenglobal.com/articles/29826/over-a-decade-of-partnership-razer-says-faker-is-truly-a-special-player",
-    "https://www.invenglobal.com/articles/29825/two-new-evo-classes-added-to-25fsl-and-25hr-with-new-traits",
-    "https://www.invenglobal.com/articles/29824/supporting-universal-decks-with-follow-up-attacks-gideon-joins-alongside-karma-balance-adjustments",
-    "https://www.invenglobal.com/articles/29823/kojima-productions-10th-anniversary-exhibition-beyond-the-strand",
-    "https://www.invenglobal.com/articles/29822/vindictus-supports-character-growth-with-heros-leap",
-    "https://www.invenglobal.com/articles/29821/halted-by-hack-japanese-uma-musume-set-to-return-dec-23",
-    "https://www.invenglobal.com/articles/29820/overcoming-pain-for-first-overseas-challenge-clozer-lee-ju-hyeon-heads-to-lpl",
     "https://www.invenglobal.com/articles/29819/seven-knights-rebirth-releases-15th-anniversary-encore-update",
     "https://www.invenglobal.com/articles/29818/nexon-releases-new-transcendence-class-sierra-in-counter-strike-online",
     "https://www.invenglobal.com/articles/29817/turning-hits-into-revenue-kocca-names-biz-matrix-as-2027-content-industry-keyword",
@@ -7999,29 +7979,29 @@
     "https://insider-gaming.com/playstation-plus-january-games-revealed/",
     "https://insider-gaming.com/stalzone-promo-codes-stalcraft-codes/",
     "https://insider-gaming.com/how-to-get-free-diamonds-in-free-fire-guide/",
-    "https://insider-gaming.com/how-to-get-free-diamonds-in-free-fire-max-guide/"
+    "https://insider-gaming.com/how-to-get-free-diamonds-in-free-fire-max-guide/",
+    "https://insider-gaming.com/metro-2039-devs-undesirable-russian-government/",
+    "https://insider-gaming.com/nyt-connections-hints-solutions-january-1-1300/",
+    "https://insider-gaming.com/insider-gamings-game-of-the-year-2026/",
+    "https://www.nerfplz.com/2027/01/lol-champion-classes-explained-all-7.html",
+    "https://news.google.com/rss/articles/CBMiakFVX3lxTE5ocVJuakJJM3R5a1dFOGxXX0dtWVpPM0I0dlRMVmNOdHdEMzdXV0xfQnppckxOVy1DN0c1MGx1R3pFQ19OaVZfbUpuVmotSGVycFJjS2hNd1E0YWg0OFRQN3hqOGo3VzQ2V2c?oc=5",
+    "https://news.google.com/rss/articles/CBMiZEFVX3lxTE00cFNYREtNUGhPdXE5RXcwUVBRNDVFak1BNm9saUpvQzg1NTBkNTZJck94aVBmNkl2b2ZKbHNZYzdoMkNvOWRnWTQzQVAzSDBuTDFSOWpidjJtYkF1b05fc0owQmE?oc=5",
+    "https://news.google.com/rss/articles/CBMiigFBVV95cUxPWUQyM2xPRVJmMTRNNGRuZXU5LXM3WGhjWU52WDk5SVMxbktOM1ZFcUZ2NzIwUzM4MjFncnB4SFFXNm1BTk9PSF84eTFnd3hEWGExWkJKUndFbGtCZG1Ra3N0MTBUUFcxNXp2Y1BoRFN6VEk0aDVhSEk0amplVjlGWmczemhVb3ZjR0E?oc=5",
+    "https://news.google.com/rss/articles/CBMie0FVX3lxTE5hWDJMNTBjc29lVFJsekJPREJETVZzbFVpeHo1ZzNkZXhRZm5tTnFBVkhNX0JfUFNrejctYnI5WDdHOF9vbHdzUmJWOEpMb0Jwa2hBc3VzOTlBeHJOWkJhUUZUS3hyczFDWW5DVHhWbDZRVEFQMzltSW9rSQ?oc=5",
+    "https://news.google.com/rss/articles/CBMiekFVX3lxTE84TWJhZF9tcUhBQWxXd2VJTnFqMndJbTdwZVVnTGxBNkFfa1VMLTZGcjl6RzBkUXpHRnBoajVNdzB2VXljSV9lU0ZvZlRya3VzTC1wLUlBcXJMWlBNbmNORHJabXN4bjF6SU1jUzM4WVRQbGZweDQ4MnRR?oc=5",
+    "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9OYjkxMjYyX3dGSV9pdm1uUzkzS1Y5YXZNbXBON081REdsMF9LUmpZa0hjTTVBNHZoQ0ZpOXN6T2hiRF9menJUODhoYlU1S2tDTXg3TWNTSVpDYjBTSjJId01sQ2s2UFQ2?oc=5",
+    "https://news.google.com/rss/articles/CBMiigFBVV95cUxQMXd6VHpTc1pkVDNXZUZFYzl6NmtkN1lCUURFUFdLX191UXBXNFFRTk9mLXE0eVcxQUFIcmJWZ0pGalZNTHhELTZlbDV1bWtteXp2NkRXVERKaXZlZ1VWaDdrV25lX3VTWkdLVmRXRXdXeWQzWDc2ZDFyNGdkanQ4NGQ3YWpTaUdRdXc?oc=5",
+    "https://news.google.com/rss/articles/CBMia0FVX3lxTE1oVHBtVTlxM3FnNl9RTkFhOGVHQ09SWTVlT2R6QkY3bm1SR1pKYUcyUXozWlpicWI2cUNYMWxscFlKbEN1YkZiR1RRcjhXakFVYzQ4eEJuUE9ucXFVb293Y0szUGZHZEVFQk1z?oc=5",
+    "https://news.google.com/rss/articles/CBMimgFBVV95cUxONWc3OFNzaEluUmhvc0FuVEp0UnhUakNsdmw5ZXR3S0NyeW4yN0M1am1PQjEyNTh1NUd5WXZfdXZMa1ZCU2xycnRIdWdNZHVjSS1vaDF6S2xtYmI1ZjdBUlM5THJsYzcxUmkwSzNYRUJ6MEtyR29meDlzeUkxVzMwQmZMYjRuNS1Xd2RCNTFMUWRTQnBzZW5WUEt3?oc=5",
+    "https://news.google.com/rss/articles/CBMijgFBVV95cUxONUdQcjVjaTlCVHhFcWp2Vlo5TUI5a0FTUk1YVHc1cS1TelJBaG5QU1ljZzN5STRJVnJfY25UdUJucmpHTlpjS0JYSm5oZHRocEIwQVRWa3VtekIxc2VyXzkzUnJVQVdLa2trc2U0amY5YzMycUY5Q0E0MDNNLXhORVZWUDdHRjV1dk5yTERn?oc=5",
+    "https://news.google.com/rss/articles/CBMicEFVX3lxTE5WM0V1bldPWFJfdTFDRUFGV09PZmo2djJBWHE2cm5ORVdJd2trVmI4R1pqby1zZFpvN3ZUMkxhUzNjNFlwOHBUUVFXTWJmZzgzdzJHdHhyZkZESFhFMXg2Q01uNXlBUWxZb0dhZHRhczY?oc=5",
+    "https://news.google.com/rss/articles/CBMieEFVX3lxTE51M0R1RkU3NG5QSGQ3WDRMbTVyNXZia0YtUmJSbVhBdmlMTkVTY294WVV5cjZ6VWpVcEx4dnowYkRVQlp0dU82Y2lzVkc2a1Rlb3BET0I0ZFA0UVRXaUN5ZVZYanE1QURCN3MwSTlKQW5wQ3pMRVRXTw?oc=5",
+    "https://news.google.com/rss/articles/CBMif0FVX3lxTFBYVDV0a0FGdmk1ZzNRODNFbmNzdm9ZSno1ZVZqU242Uy1VRFUwaUpfU0N6eEVSeGw1TldkaHdFYjRxajBEOGdpbGk5S2JiR1VXLTdiWWRONENRRmtwMmhHWW1GVzJyTmxGWGxCbFhjbDk5OHJyRTlzQXZpREY3UlU?oc=5",
+    "https://news.google.com/rss/articles/CBMib0FVX3lxTE5mOU03M1FLQ1VhR3ZwcDY5YmtfWjd6UXluNmhtMTBMaHc3Qk5LeE9rRG9jRHpsRWJXeTY1MGY3T3E1ZU9UdnVLOXlhRWdkaGJQQVdWSkoyZkl1T1pDSGhmQmkwWlRCSDNFSkJzM2Y0OA?oc=5",
+    "https://esportsadvocate.net/2027/01/lynn-vision-new-owner-free/",
+    "https://esportsadvocate.net/2027/01/enthusiast-gaming-ccaa-boardwalk-bid-deadline/"
   ],
   "title_hashes": [
-    "d35b4819a40e0042b5f7909668a1858a",
-    "714d21af17c6763f5203389394c93005",
-    "f266d6b15b33abdb9629b7cb8d5acb16",
-    "9faede459a066c15fc2956147f133f50",
-    "aa523bb14b1eea2923f7addc4ec39077",
-    "6ea8dafe0f4c20699bf68087391ecd7a",
-    "7e755e7f424639b921b34e73d4192542",
-    "4cb813996bed0fbd53a89a9617d1ed95",
-    "6ab2a52a8449e41118e3b598d8d81d41",
-    "6c6bdfe7c1f96aa75606ac1994f29159",
-    "c420e5ab24c66d76bb72f6518772d344",
-    "ac8bfe2dcef06846a9015af47cc36e4a",
-    "c74f86f208c466b66e5057a3c347cf78",
-    "edb8990c24def9270c3c34ae32d27278",
-    "4fd8bf877970cbad53a05a68913f4589",
-    "f0aa80a6a4a309020a392d0e15ae16b2",
-    "c06dc5fcf04e4028bd156b5998bd97b2",
-    "82f1a5b008b684b2fbc5761d6a0a7c7f",
-    "f97a0f1fbc916a5333cbd8afacdb33ba",
-    "da28d31ed3f38423a8e496c14522f23c",
     "19da6ccbef79a6e04019f9151b9145c4",
     "98b2eb0b674dd72429a7929e598f2e9f",
     "4779c7225ae6d907ba855b6172468ed7",
@@ -16001,7 +15981,27 @@
     "1dc1cda77242f4882ed5d5adc84faed4",
     "ebce7f85390ee8ee0c3cbb2131ac3270",
     "5668cd73d095e7300c4cfae9f9ed2edb",
-    "22992d605d28d9d498f9dc341f1fe839"
+    "22992d605d28d9d498f9dc341f1fe839",
+    "36365c0a9c04369919d64fe25810ae5a",
+    "1cfe2c2d23d26ec043c5476211b11322",
+    "3644c783bd642653f2e95e526b7e2c08",
+    "68fe564bd497904c76b381b03f356525",
+    "1a8ceda4700649dd92c39b6cb3bccea7",
+    "8762543e4db17a6b7eddf2b861e80e34",
+    "2f064e12d7f1b75b92259041dc10e0be",
+    "73a6a449e4fcb6968f44587ba7b972fa",
+    "de8c98de4cd6acd2c5d46913b6c59db2",
+    "b9fdf92371e706158392afce40728ca9",
+    "4c80dc3a9ab111e2e053225d8b578e09",
+    "8072fbd67e37f688afea95d77e64aa9b",
+    "53fb1249072566d72678d8012beaa1df",
+    "e00af153cc8176460972451f087e5c6b",
+    "e797238a216f266485071283e84e818f",
+    "88c1580026313f115a4d852ccc3ccfc9",
+    "7c66920a3fa09974c247210c4292c04e",
+    "1270a7c5ad19dafe2af2f96b3ef76e79",
+    "661d37a097906ee6d39e2f643fa27ab9",
+    "bc484e64ae9b9b8cd5bc20e25fa94d5f"
   ],
   "transfers": {
     "pages": {
@@ -20848,6 +20848,26 @@
     {
       "t": "2027 active all codes diamonds fire free further got guide january latest look looking max need post than this you",
       "ts": 1798831135.561509
+    },
+    {
+      "t": "2039 4a 8216 8217 before branded dev game games governm government has labeled launch mere metro month post released russian scheduled undesirable weeks",
+      "ts": 1798831141.001614
+    },
+    {
+      "t": "2026 8217 appeared award big first game gamin gaming given has indeed insider its post reveal time which year",
+      "ts": 1798831144.5162787
+    },
+    {
+      "t": "11 173 7 all champion champions classes controller explained fighter five into its league lol mage marksman slayer sorts specialist split subclas subclasses tank those",
+      "ts": 1798831147.986654
+    },
+    {
+      "t": "2 2017 after all but ceasing chinese club continue counter founded free handed its lynn new nothing operations owner paid play profit said says set strike team that thursday under vision who without years",
+      "ts": 1798831151.5156333
+    },
+    {
+      "t": "13 34 50 50m 6 bid bidders cad challenge court deadline director enthusiast faces firm former fund gaming gnat have investment jan jordan leads led million offer process rival roughly until usd",
+      "ts": 1798831154.99678
     }
   ]
 }
