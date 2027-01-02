@@ -1,13 +1,5 @@
 {
   "urls": [
-    "https://www.invenglobal.com/articles/29900/warframe-and-soulframe-reveal-new-trailers-at-the-game-awards",
-    "https://www.invenglobal.com/articles/29902/armored-core-prisoners-vigil-revealed-as-largest-entry-in-series-history",
-    "https://www.invenglobal.com/articles/29899/square-enix-debuts-new-final-fantasy-vii-revelation-trailer-at-the-game-awards",
-    "https://www.invenglobal.com/articles/29898/warner-bros-games-reveals-injustice-3-launching-april-27th-2027",
-    "https://www.invenglobal.com/articles/29897/the-final-showdown-between-batman-and-superman-injustice-3-revealed",
-    "https://www.invenglobal.com/articles/29896/cygames-unveils-new-trailer-for-lost-order",
-    "https://www.invenglobal.com/articles/29889/vindictus-defying-fate-confirms-january-open-beta",
-    "https://www.invenglobal.com/articles/29882/seoul-battles-giant-mechs-cinder-city-enters-global-cbt-in-march",
     "https://www.invenglobal.com/articles/29868/lords-of-the-fallen-ii-dated-for-april-29th-2027-on-pc-ps5-xbox-and-switch-2",
     "https://insider-gaming.com/team-vitalitys-javokhir-sindarov-becomes-world-chess-champion/",
     "https://insider-gaming.com/cat-shelters-built-for-pubg-united-2026/",
@@ -7999,17 +7991,17 @@
     "https://esportsafricanews.com/wanted-south-africas-league-of-legends-squad-for-the-nations-cup/",
     "https://esportsafricanews.com/harry-kappa-takes-the-coast-mombasa-gets-a-final-worth-watching/",
     "https://esportsafricanews.com/from-morocco-to-forbes-the-esports-manager-africa-should-be-studying/",
-    "https://esportsafricanews.com/kenya-gets-a-league-of-its-own-with-a-door-to-the-esports-world-cup/"
+    "https://esportsafricanews.com/kenya-gets-a-league-of-its-own-with-a-door-to-the-esports-world-cup/",
+    "https://www.talkesport.com/news/valorant/vct-2027-emea-kickoff-rosters/",
+    "https://www.talkesport.com/news/valorant/valorant-goat-bundle-leaked-price-release-date/",
+    "https://www.talkesport.com/mobile-gaming/bgmi/clutchgod-joins-revenant-xspark-as-creator/",
+    "https://www.talkesport.com/news/pubg-mobile-4-8-update-top-features-revealed/",
+    "https://www.talkesport.com/marvel-rivals/marvel-rivals-season-12-release-date-start-time-doctor-doom/",
+    "https://www.talkesport.com/news/dead-island-3-release-window-dambuster-accounts/",
+    "https://www.talkesport.com/news/fortnite/fortnite-season-end-date-2027/",
+    "https://www.talkesport.com/mobile-gaming/bgmi/skyesports-championship-vanguard-bgmi-points-table/"
   ],
   "title_hashes": [
-    "03149af6fbd9fd5c683b127f8c78f60e",
-    "b7a0c545280cd68ccd54cdc8b37948ab",
-    "4e13ab4812248308b101708dc990b49e",
-    "3d41d6440cee2721c999a4bc1b7269b6",
-    "06fecfca8245ca3f46edf006604a778e",
-    "ea70b2cf2af3bdb177a807bc3268a06c",
-    "949ad7194ed32d4e0aea1e1c6febaeb0",
-    "b430824960f2286e762244c87e8a8b54",
     "79c8af88ebd7c1f0f055785e9b1becd6",
     "95cee1609025ae9cfeb91f9d45f717a2",
     "ed922c53adafff0f8a1d212286038856",
@@ -16001,7 +15993,15 @@
     "26444f219357940ee87c3ffd21871c94",
     "fafc3b091fc1fdd43e2e6f469307b742",
     "0f6588421ebd3a61f35713288ce400c7",
-    "2a9388e9f2d88bdb2503a66f85061a7d"
+    "2a9388e9f2d88bdb2503a66f85061a7d",
+    "0447a97a9ca0138ee772bec45a27fe10",
+    "a241e00bd7d2398150839395a3691114",
+    "7ea1fb897cc94b5253c108fce72710ca",
+    "70cf6487bd95d94c80854fe0beb5b4fa",
+    "69278b5c06680862bf384fa12eb5c899",
+    "632c7ce36e398143e1b8d594c3a8c978",
+    "1df030f363a36663a80fa7312d72c29e",
+    "8ba17660e3ca26e790da19f59070ab3c"
   ],
   "transfers": {
     "pages": {
@@ -20836,6 +20836,26 @@
     {
       "t": "15 27 cup door esports ewc federation gets homeboyz its january kenya launch league own pathway qualifier world",
       "ts": 1798901156.4669657
+    },
+    {
+      "t": "12 2027 all bbl before bench benched berlin coaches confirmed emea esports every have here ist kickoff matches open opening player players returns rosters rosé seats team teams three two vct weeks",
+      "ts": 1798901161.4887447
+    },
+    {
+      "t": "clarify clutchgod competitive content creator former future ghatak has his joins madkin neyoo organisation reunites revenant signed teammates xspark yet",
+      "ts": 1798901164.8215716
+    },
+    {
+      "t": "14 2027 4 8 already battlegrounds beta changes coming exciting features get has into january lik mobile players powers pubg release revealed set some top update version will",
+      "ts": 1798901168.2698853
+    },
+    {
+      "t": "2028 3 8217 accounts dambuster dead developer early every give island last leave longer new now out post release though window working year",
+      "ts": 1798901171.661234
+    },
+    {
+      "t": "1 20 75 after apex bgmi championship clear day esports gaming higgboson lead poin points post skyesports table team third vanguard veltrik",
+      "ts": 1798901175.3341928
     }
   ]
 }
